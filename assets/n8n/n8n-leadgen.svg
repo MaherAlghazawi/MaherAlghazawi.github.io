@@ -1,0 +1,420 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 -876 9468 3646" width="9468" height="3646" font-family="Segoe UI, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#3a3f44"/></pattern></defs>
+<rect x="4" y="-876" width="9468" height="3646" fill="#1f2326"/><rect x="4" y="-876" width="9468" height="3646" fill="url(#dots)"/>
+<rect x="896" y="-816" width="560" height="440" rx="10" fill="#3a3a3a" fill-opacity=".55"/>
+<path d="M4356,1874.0 C4416,1874.0 4404,1874.0 4464,1874.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7588,1938.0 C7648,1938.0 7620,1938.0 7680,1938.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7988,1921.3333333333333 C8050.0,1921.3333333333333 8050.0,1922.0 8112,1922.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7988,1954.6666666666667 C8058.0,1954.6666666666667 8058.0,2098.0 8128,2098.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M4564,1874.0 C4624,1874.0 4596,1874.0 4656,1874.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M4756,1874.0 C4816,1874.0 4804,1874.0 4864,1874.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M4964,1874.0 C5026.0,1874.0 5026.0,1874.0 5088,1874.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7780,1938.0 C7840,1938.0 7828,1938.0 7888,1938.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M996,1490.0 C1056,1490.0 1044,1490.0 1104,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M3732,1890.0 C3890.0,1890.0 3890.0,1874.0 4048,1874.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M5188,1874.0 C5306.0,1874.0 5306.0,1874.0 5424,1874.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M5524,1857.3333333333333 C6262.0,1857.3333333333333 3310.0,1874.0 4048,1874.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M5524,1890.6666666666667 C5650.0,1890.6666666666667 5650.0,2482.0 5776,2482.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M5524,1890.6666666666667 C5690.0,1890.6666666666667 5690.0,1890.0 5856,1890.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M5524,1890.6666666666667 C5786.0,1890.6666666666667 5786.0,1458.0 6048,1458.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M5876,2482.0 C5936,2482.0 5908,2482.0 5968,2482.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M4148,1874.0 C4208,1874.0 4196,1874.0 4256,1874.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M164,1666.0 C426.0,1666.0 426.0,1954.0 688,1954.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M164,1666.0 C426.0,1666.0 426.0,1490.0 688,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1076,-142.0 C1138.0,-142.0 1138.0,-142.0 1200,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1076,-142.0 C1146.0,-142.0 1146.0,98.0 1216,98.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M788,1490.0 C848,1490.0 836,1490.0 896,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8404,1922.0 C8464,1922.0 8436,1922.0 8496,1922.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8596,1922.0 C8656,1922.0 8628,1922.0 8688,1922.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8788,1922.0 C8848,1922.0 8836,1922.0 8896,1922.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6068,2482.0 C6128,2482.0 6100,2482.0 6160,2482.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6260,2482.0 C6322.0,2482.0 6322.0,2482.0 6384,2482.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6484,2482.0 C6544,2482.0 6516,2482.0 6576,2482.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6676,2465.3333333333335 C6736,2465.3333333333335 6516,2162.0 6576,2162.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6676,2498.6666666666665 C6754.0,2498.6666666666665 6754.0,2610.0 6832,2610.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M468,-142.0 C528,-142.0 516,-142.0 576,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8212,1922.0 C8272,1922.0 8244,1922.0 8304,1922.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1204,1490.0 C1264,1490.0 1252,1490.0 1312,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M788,1954.0 C866.0,1954.0 866.0,1954.0 944,1954.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1044,1954.0 C1104,1954.0 1076,1954.0 1136,1954.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8996,1922.0 C9058.0,1922.0 9058.0,1922.0 9120,1922.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M676,-142.0 C736,-142.0 724,-142.0 784,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M884,-142.0 C944,-142.0 916,-142.0 976,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M9220,1922.0 C9280,1922.0 9252,1922.0 9312,1922.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1300,-142.0 C1360,-142.0 1348,-142.0 1408,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1508,-142.0 C1568,-142.0 1556,-142.0 1616,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M3524,1890.0 C3584,1890.0 3572,1890.0 3632,1890.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1908,-142.0 C2010.0,-142.0 2010.0,-14.0 2112,-14.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2404,-14.0 C2464,-14.0 2452,-14.0 2512,-14.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2612,-14.0 C2672,-14.0 2644,-110.0 2704,-110.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2612,-14.0 C2672,-14.0 2644,82.0 2704,82.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2804,-110.0 C2864,-110.0 2852,-110.0 2912,-110.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M3012,-110.0 C3072,-110.0 3044,-110.0 3104,-110.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6852,2322.0 C6912,2322.0 6868,2322.0 6928,2322.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7028,2322.0 C7088,2322.0 7028,2322.0 7088,2322.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7188,2322.0 C7338.0,2322.0 7338.0,1938.0 7488,1938.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M9412,1922.0 C10278.0,1922.0 6814.0,1490.0 7680,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7780,1490.0 C7840,1490.0 7812,1490.0 7872,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7972,1490.0 C8032,1490.0 8020,1490.0 8080,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8180,1490.0 C8240,1490.0 8212,1490.0 8272,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8372,1490.0 C8432,1490.0 8420,1490.0 8480,1490.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M9060,1474.0 C9846.0,1474.0 6702.0,1938.0 7488,1938.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1236,1954.0 C1410.0,1954.0 1410.0,1954.0 1584,1954.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2292,1954.0 C2410.0,1954.0 2410.0,2082.0 2528,2082.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2292,1954.0 C2410.0,1954.0 2410.0,1826.0 2528,1826.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2628,2082.0 C2722.0,2082.0 2722.0,2066.0 2816,2066.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8580,1490.0 C8650.0,1490.0 8650.0,1474.0 8720,1474.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8820,1474.0 C8890.0,1474.0 8890.0,1474.0 8960,1474.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M8228,2098.0 C8288,2098.0 8260,2098.0 8320,2098.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1684,1954.0 C1744,1954.0 1700,1954.0 1760,1954.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1860,1954.0 C1920,1954.0 1908,1954.0 1968,1954.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2068,1954.0 C2130.0,1954.0 2130.0,1954.0 2192,1954.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2628,1826.0 C2890.0,1826.0 2890.0,2018.0 3152,2018.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M3252,2001.3333333333333 C3338.0,2001.3333333333333 3338.0,1890.0 3424,1890.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M3252,2034.6666666666667 C3338.0,2034.6666666666667 3338.0,2082.0 3424,2082.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M5956,1890.0 C6016,1890.0 5972,1890.0 6032,1890.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6132,1890.0 C6194.0,1890.0 6194.0,1890.0 6256,1890.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6356,1890.0 C6416,1890.0 6404,1890.0 6464,1890.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1316,98.0 C1582.0,98.0 518.0,-142.0 784,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1716,-142.0 C1776,-142.0 1652,-286.0 1712,-286.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1812,-302.6666666666667 C2326.0,-302.6666666666667 270.0,-142.0 784,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1812,-269.3333333333333 C1872,-269.3333333333333 1748,-142.0 1808,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2212,-14.0 C2272,-14.0 2148,-158.0 2208,-158.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2308,-174.66666666666666 C3070.0,-174.66666666666666 22.0,-142.0 784,-142.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2308,-141.33333333333331 C2368,-141.33333333333331 2244,-14.0 2304,-14.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6676,2162.0 C6736,2162.0 6692,2162.0 6752,2162.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6852,2145.3333333333335 C6912,2145.3333333333335 6868,2082.0 6928,2082.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M6852,2178.6666666666665 C6978.0,2178.6666666666665 6978.0,2162.0 7104,2162.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7028,2082.0 C7088,2082.0 7044,2162.0 7104,2162.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7204,2162.0 C7264,2162.0 7220,2162.0 7280,2162.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7380,2145.3333333333335 C7694.0,2145.3333333333335 6438.0,2322.0 6752,2322.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M7380,2178.6666666666665 C7654.0,2178.6666666666665 6558.0,2610.0 6832,2610.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<g><rect x="4256" y="1824" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="4306.0" y="1883.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="7488" y="1888" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="7538.0" y="1947.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="7888" y="1888" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="7938.0" y="1947.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="688" y="1904" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="738.0" y="1963.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="4464" y="1824" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="4514.0" y="1883.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="4656" y="1824" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="4706.0" y="1883.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="4864" y="1824" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="4914.0" y="1883.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="7680" y="1888" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="7730.0" y="1947.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="896" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="946.0" y="1499.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="8112" y="1872" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="8162.0" y="1931.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="3632" y="1840" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="3682.0" y="1899.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="5088" y="1824" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="5138.0" y="1883.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="5424" y="1824" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="5474.0" y="1883.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="5776" y="2432" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="5826.0" y="2491.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="4048" y="1824" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="4098.0" y="1883.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="576" y="-192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="626.0" y="-133.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="64" y="1616" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="114.0" y="1675.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">⏰</text>
+</g>
+<g><rect x="8896" y="1872" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="8946.0" y="1931.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="976" y="-192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="1026.0" y="-133.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="1200" y="-192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="1250.0" y="-133.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="5968" y="2432" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="6018.0" y="2491.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="8320" y="2048" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="8370.0" y="2107.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="1104" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="1154.0" y="1499.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="688" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="738.0" y="1499.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="8304" y="1872" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="8354.0" y="1931.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="8496" y="1872" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="8546.0" y="1931.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="8688" y="1872" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="8738.0" y="1931.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="1808" y="-192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1858.0" y="-133.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="1312" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="1362.0" y="1499.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="6160" y="2432" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="6210.0" y="2491.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="6384" y="2432" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="6434.0" y="2491.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="6576" y="2432" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="6626.0" y="2491.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="6832" y="2560" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="6882.0" y="2619.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="368" y="-192" width="100" height="100" rx="38" fill="#2a2f33" stroke="#e8743b" stroke-width="3"/><text x="418.0" y="-133.0" text-anchor="middle" font-size="24" font-weight="700" fill="#e8743b">⚡</text>
+</g>
+<g><rect x="5856" y="1840" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="5906.0" y="1899.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="944" y="1904" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="994.0" y="1963.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="1136" y="1904" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="1186.0" y="1963.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="9120" y="1872" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="9170.0" y="1931.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="9312" y="1872" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="9362.0" y="1931.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="784" y="-192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="834.0" y="-133.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⏱</text>
+</g>
+<g><rect x="1408" y="-192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1458.0" y="-133.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="1616" y="-192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="1666.0" y="-133.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="3424" y="1840" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="3474.0" y="1899.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="6048" y="1408" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="6098.0" y="1467.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="2112" y="-64" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2162.0" y="-5.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="2304" y="-64" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="2354.0" y="-5.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="2512" y="-64" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2562.0" y="-5.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="2704" y="-160" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2754.0" y="-101.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="2912" y="-160" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="2962.0" y="-101.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="3104" y="-160" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="3154.0" y="-101.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="2704" y="32" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="2754.0" y="91.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="6752" y="2272" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="6802.0" y="2331.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="6928" y="2272" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="6978.0" y="2331.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="7088" y="2272" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="7138.0" y="2331.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="7680" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="7730.0" y="1499.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="7872" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="7922.0" y="1499.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⏱</text>
+</g>
+<g><rect x="8080" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="8130.0" y="1499.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="8272" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="8322.0" y="1499.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="8480" y="1440" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="8530.0" y="1499.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="8960" y="1424" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="9010.0" y="1483.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="1584" y="1904" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1634.0" y="1963.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="2192" y="1904" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2242.0" y="1963.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="2528" y="2032" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="2578.0" y="2091.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="2816" y="2016" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="2866.0" y="2075.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Gmail</text>
+</g>
+<g><rect x="8720" y="1424" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="8770.0" y="1483.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="8128" y="2048" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="8178.0" y="2107.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="1760" y="1904" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1810.0" y="1963.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="1968" y="1904" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="2018.0" y="1963.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="2528" y="1776" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="2578.0" y="1835.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="3152" y="1968" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="3202.0" y="2027.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="3424" y="2032" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="3474.0" y="2091.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="6032" y="1840" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="6082.0" y="1899.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="6256" y="1840" width="100" height="100" rx="12" fill="#2a2f33" stroke="#0d9488" stroke-width="3"/><text x="6306.0" y="1899.0" text-anchor="middle" font-size="20" font-weight="700" fill="#0d9488">Table</text>
+</g>
+<g><rect x="6464" y="1840" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="6514.0" y="1899.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="1216" y="48" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="1266.0" y="107.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="1712" y="-336" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="1762.0" y="-277.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="2208" y="-208" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="2258.0" y="-149.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="6576" y="2112" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="6626.0" y="2171.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="6752" y="2112" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="6802.0" y="2171.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="6928" y="2032" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="6978.0" y="2091.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="7104" y="2112" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="7154.0" y="2171.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="7280" y="2112" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="7330.0" y="2171.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<text x="4306.0" y="1950" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apollo People</text>
+<text x="4306.0" y="1971" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Search</text>
+<text x="7538.0" y="2014" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apollo Reveal</text>
+<text x="7538.0" y="2035" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Phone</text>
+<text x="7938.0" y="2014" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">IF Reveal OK?</text>
+<text x="738.0" y="2030" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Set Config</text>
+<text x="4514.0" y="1950" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Normalize</text>
+<text x="4514.0" y="1971" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Results</text>
+<text x="4706.0" y="1950" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Filter &amp;</text>
+<text x="4706.0" y="1971" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Qualify</text>
+<text x="4706.0" y="1992" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Prospects</text>
+<text x="4914.0" y="1950" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Filter By</text>
+<text x="4914.0" y="1971" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Phone Country</text>
+<text x="4914.0" y="1992" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">(Pre-Reveal)</text>
+<text x="7730.0" y="2014" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Validate Phone</text>
+<text x="946.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build History</text>
+<text x="946.0" y="1587" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Lookup</text>
+<text x="8162.0" y="1998" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Sort By</text>
+<text x="8162.0" y="2019" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Company Name</text>
+<text x="3682.0" y="1966" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Init</text>
+<text x="3682.0" y="1987" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Pagination</text>
+<text x="5138.0" y="1950" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Update</text>
+<text x="5138.0" y="1971" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Pagination</text>
+<text x="5138.0" y="1992" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">State</text>
+<text x="5474.0" y="1950" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Continue</text>
+<text x="5474.0" y="1971" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Pagination?</text>
+<text x="5826.0" y="2558" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Emit</text>
+<text x="5826.0" y="2579" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Accumulated</text>
+<text x="5826.0" y="2600" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Leads</text>
+<text x="4098.0" y="1950" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build Apollo</text>
+<text x="4098.0" y="1971" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">URL</text>
+<text x="626.0" y="-66" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Update Phone</text>
+<text x="626.0" y="-45" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">From Webhook</text>
+<text x="114.0" y="1742" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Schedule</text>
+<text x="114.0" y="1763" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Trigger</text>
+<text x="8946.0" y="1998" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save Lead</text>
+<text x="8946.0" y="2019" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Assignment</text>
+<text x="1026.0" y="-66" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Find Lead</text>
+<text x="1026.0" y="-45" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Assignment</text>
+<text x="1250.0" y="-66" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Merge Phone</text>
+<text x="1250.0" y="-45" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">With Lead</text>
+<text x="6018.0" y="2558" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Skip Already</text>
+<text x="6018.0" y="2579" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Assigned</text>
+<text x="8370.0" y="2174" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save Skipped</text>
+<text x="8370.0" y="2195" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Lead</text>
+<text x="1154.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Read Assigned</text>
+<text x="1154.0" y="1587" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Leads</text>
+<text x="738.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CRM Fetch</text>
+<text x="738.0" y="1587" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Leads</text>
+<text x="8354.0" y="1998" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build CRM</text>
+<text x="8354.0" y="2019" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Payload</text>
+<text x="8546.0" y="1998" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CRM Create</text>
+<text x="8546.0" y="2019" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Lead</text>
+<text x="8738.0" y="1998" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Parse CRM</text>
+<text x="8738.0" y="2019" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Result</text>
+<text x="1858.0" y="-66" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CRM Update</text>
+<text x="1858.0" y="-45" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Phones</text>
+<text x="1362.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build Legacy</text>
+<text x="1362.0" y="1587" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Lookup</text>
+<text x="6210.0" y="2558" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apollo Match</text>
+<text x="6210.0" y="2579" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">(Email Only)</text>
+<text x="6434.0" y="2558" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Mark Legacy</text>
+<text x="6434.0" y="2579" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Duplicates</text>
+<text x="6626.0" y="2558" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Is New Lead?</text>
+<text x="6882.0" y="2686" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save Duplicate</text>
+<text x="6882.0" y="2707" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Skip</text>
+<text x="418.0" y="-66" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Webhook</text>
+<text x="418.0" y="-45" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Receive Phone</text>
+<text x="5906.0" y="1966" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Run Health</text>
+<text x="5906.0" y="1987" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Check</text>
+<text x="994.0" y="2030" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CRM Write</text>
+<text x="994.0" y="2051" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Check</text>
+<text x="1186.0" y="2030" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Assert CRM</text>
+<text x="1186.0" y="2051" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Write Access</text>
+<text x="9170.0" y="1998" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build New Lead</text>
+<text x="9170.0" y="2019" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Lookup Marks</text>
+<text x="9362.0" y="1998" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Mark New Lead</text>
+<text x="9362.0" y="2019" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Lookups</text>
+<text x="834.0" y="-66" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Wait For</text>
+<text x="834.0" y="-45" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Assignment</text>
+<text x="834.0" y="-24" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save</text>
+<text x="1458.0" y="-66" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CRM Get Lead</text>
+<text x="1666.0" y="-66" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Merge With</text>
+<text x="1666.0" y="-45" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Existing</text>
+<text x="1666.0" y="-24" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Phones</text>
+<text x="3474.0" y="1966" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Read Search</text>
+<text x="3474.0" y="1987" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Cursor</text>
+<text x="6098.0" y="1534" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save Search</text>
+<text x="6098.0" y="1555" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Cursor</text>
+<text x="2162.0" y="62" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Find Phone</text>
+<text x="2162.0" y="83" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Conflicts</text>
+<text x="2354.0" y="62" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CRM Get</text>
+<text x="2354.0" y="83" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Conflicting</text>
+<text x="2354.0" y="104" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Lead</text>
+<text x="2562.0" y="62" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Drop</text>
+<text x="2562.0" y="83" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Conflicting</text>
+<text x="2562.0" y="104" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Phones</text>
+<text x="2754.0" y="-34" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Only If</text>
+<text x="2754.0" y="-13" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Numbers Left</text>
+<text x="2962.0" y="-34" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CRM Save</text>
+<text x="2962.0" y="-13" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Remaining</text>
+<text x="2962.0" y="8" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Phones</text>
+<text x="3154.0" y="-34" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Check Phone</text>
+<text x="3154.0" y="-13" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save</text>
+<text x="2754.0" y="158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Add Conflict</text>
+<text x="2754.0" y="179" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Note</text>
+<text x="6802.0" y="2398" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build Org</text>
+<text x="6802.0" y="2419" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Search</text>
+<text x="6978.0" y="2398" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apollo Org</text>
+<text x="6978.0" y="2419" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Decision</text>
+<text x="6978.0" y="2440" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Makers</text>
+<text x="7138.0" y="2398" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Plan Company</text>
+<text x="7138.0" y="2419" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Queues</text>
+<text x="7730.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Collect Round</text>
+<text x="7922.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Wait For Round</text>
+<text x="7922.0" y="1587" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Phones</text>
+<text x="8130.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">CRM Get Round</text>
+<text x="8130.0" y="1587" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Lead</text>
+<text x="8322.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Evaluate Round</text>
+<text x="8530.0" y="1566" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Another Round?</text>
+<text x="9010.0" y="1550" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Split Next</text>
+<text x="9010.0" y="1571" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">People</text>
+<text x="1634.0" y="2030" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apollo Credit</text>
+<text x="1634.0" y="2051" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Check</text>
+<text x="2242.0" y="2030" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Assert Apollo</text>
+<text x="2242.0" y="2051" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Credits</text>
+<text x="2578.0" y="2158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Credits Low?</text>
+<text x="2866.0" y="2142" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Send Low</text>
+<text x="2866.0" y="2163" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Credits</text>
+<text x="2866.0" y="2184" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Warning</text>
+<text x="8770.0" y="1550" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apollo Credit</text>
+<text x="8770.0" y="1571" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Check (Round)</text>
+<text x="8178.0" y="2174" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Only Real</text>
+<text x="8178.0" y="2195" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Skips</text>
+<text x="1810.0" y="2030" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apollo Credit</text>
+<text x="1810.0" y="2051" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Cycle</text>
+<text x="2018.0" y="2030" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Read Credit</text>
+<text x="2018.0" y="2051" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Day</text>
+<text x="2578.0" y="1902" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save Credit</text>
+<text x="2578.0" y="1923" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Day</text>
+<text x="3202.0" y="2094" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Budget Left</text>
+<text x="3202.0" y="2115" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Today?</text>
+<text x="3474.0" y="2158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Plan Used Up</text>
+<text x="3474.0" y="2179" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Alert</text>
+<text x="6082.0" y="1966" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Search Dry?</text>
+<text x="6306.0" y="1966" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save Dry Alert</text>
+<text x="6306.0" y="1987" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Date</text>
+<text x="6514.0" y="1966" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Search</text>
+<text x="6514.0" y="1987" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Exhausted</text>
+<text x="6514.0" y="2008" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Alert</text>
+<text x="1266.0" y="174" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Phones Still</text>
+<text x="1266.0" y="195" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Waiting</text>
+<text x="1762.0" y="-210" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Retry Phone</text>
+<text x="1762.0" y="-189" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Read?</text>
+<text x="2258.0" y="-82" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Retry Phone</text>
+<text x="2258.0" y="-61" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save?</text>
+<text x="6626.0" y="2238" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build HQ</text>
+<text x="6626.0" y="2259" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Country Check</text>
+<text x="6802.0" y="2238" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Any HQ Check?</text>
+<text x="6978.0" y="2158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apollo HQ</text>
+<text x="6978.0" y="2179" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Country Check</text>
+<text x="7154.0" y="2238" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Apply HQ Check</text>
+<text x="7330.0" y="2238" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">HQ in Target</text>
+<text x="7330.0" y="2259" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Market?</text>
+</svg>

@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="484 -60 3112 1402" width="3112" height="1402" font-family="Segoe UI, IBM Plex Sans, Arial, sans-serif">
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#3a3f44"/></pattern></defs>
+<rect x="484" y="-60" width="3112" height="1402" fill="#1f2326"/><rect x="484" y="-60" width="3112" height="1402" fill="url(#dots)"/>
+<rect x="544" y="0" width="1296" height="736" rx="10" fill="#1f4a35" fill-opacity=".55"/>
+<rect x="544" y="800" width="1296" height="496" rx="10" fill="#3a2a5a" fill-opacity=".55"/>
+<rect x="1904" y="0" width="1632" height="736" rx="10" fill="#4a2340" fill-opacity=".55"/>
+<path d="M1320,209.33333333333334 C1380,209.33333333333334 1380,226.0 1440,226.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1320,242.66666666666669 C1380,242.66666666666669 1380,402.0 1440,402.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1320,242.66666666666669 C1660.0,242.66666666666669 1660.0,930.0 2000,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1540,226.0 C1600,226.0 1572,226.0 1632,226.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M872.0,544 C872.0,494 1220.0,326 1220.0,276" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M984.0,544 C984.0,494 1220.0,326 1220.0,276" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M692,946.0 C752,946.0 740,946.0 800,946.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M900,946.0 C978.0,946.0 978.0,930.0 1056,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1256,913.3333333333334 C1324.0,913.3333333333334 1324.0,930.0 1392,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1256,946.6666666666666 C1628.0,946.6666666666666 1628.0,930.0 2000,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1000.0,1152 C1000.0,1102 1156.0,1030 1156.0,980" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M2100,194.0 C2162.0,194.0 2162.0,194.0 2224,194.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2324,194.0 C2386.0,194.0 2386.0,194.0 2448,194.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M3204,194.0 C3266.0,194.0 3266.0,194.0 3328,194.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2100,530.0 C2162.0,530.0 2162.0,530.0 2224,530.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2324,513.3333333333334 C2394.0,513.3333333333334 2394.0,418.0 2464,418.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2324,546.6666666666666 C2394.0,546.6666666666666 2394.0,642.0 2464,642.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2564,418.0 C2626.0,418.0 2626.0,418.0 2688,418.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2788,418.0 C2848,418.0 2836,418.0 2896,418.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M708,162.0 C768,162.0 724,242.0 784,242.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M3428,194.0 C3702.0,194.0 2606.0,194.0 2880,194.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M884,242.0 C944,242.0 868,242.0 928,242.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1028,242.0 C1088,242.0 1060,226.0 1120,226.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2548,177.33333333333334 C2610.0,177.33333333333334 2610.0,194.0 2672,194.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2548,210.66666666666669 C2822.0,210.66666666666669 1726.0,930.0 2000,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2772,194.0 C2832,194.0 2820,194.0 2880,194.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2980,210.66666666666669 C3042.0,210.66666666666669 3042.0,194.0 3104,194.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M2100,930.0 C2162.0,930.0 2162.0,930.0 2224,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1492,930.0 C1552,930.0 1524,930.0 1584,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1684,913.3333333333334 C1744,913.3333333333334 1716,866.0 1776,866.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1684,946.6666666666666 C1744,946.6666666666666 1716,1058.0 1776,1058.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1876,1058.0 C1938.0,1058.0 1938.0,930.0 2000,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
+<path d="M1112.0,544 C1112.0,494 1220.0,326 1220.0,276" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M1240.0,544 C1240.0,494 1220.0,326 1220.0,276" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M1368.0,544 C1368.0,494 1220.0,326 1220.0,276" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M1512.0,544 C1512.0,494 1220.0,326 1220.0,276" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M1672.0,544 C1672.0,494 1220.0,326 1220.0,276" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M1560.0,1152 C1560.0,1102 1156.0,1030 1156.0,980" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M1128.0,1152 C1128.0,1102 1156.0,1030 1156.0,980" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M1272.0,1152 C1272.0,1102 1156.0,1030 1156.0,980" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<path d="M1416.0,1152 C1416.0,1102 1156.0,1030 1156.0,980" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
+<g><rect x="784" y="192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="834.0" y="251.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+</g>
+<g><rect x="1120" y="176" width="200" height="100" rx="12" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="1220.0" y="235.0" text-anchor="middle" font-size="20" font-weight="700" fill="#8b5cf6">AI Agent</text>
+</g>
+<g><rect x="1440" y="176" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="1490.0" y="235.0" text-anchor="middle" font-size="24" font-weight="700" fill="#16a34a">WA</text>
+</g>
+<g><rect x="1632" y="176" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="1682.0" y="235.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">↩</text>
+</g>
+<g><circle cx="872.0" cy="584.0" r="40.0" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="872.0" y="592.0" text-anchor="middle" font-size="22" font-weight="700" fill="#8b5cf6">GPT</text>
+</g>
+<g><circle cx="984.0" cy="584.0" r="40.0" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="984.0" y="592.0" text-anchor="middle" font-size="22" font-weight="700" fill="#8b5cf6">Mem</text>
+</g>
+<g><rect x="592" y="896" width="100" height="100" rx="38" fill="#2a2f33" stroke="#e8743b" stroke-width="3"/><text x="642.0" y="955.0" text-anchor="middle" font-size="24" font-weight="700" fill="#e8743b">IMAP</text>
+</g>
+<g><rect x="800" y="896" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="850.0" y="955.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="1056" y="880" width="200" height="100" rx="12" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="1156.0" y="939.0" text-anchor="middle" font-size="20" font-weight="700" fill="#8b5cf6">AI Agent</text>
+</g>
+<g><rect x="1392" y="880" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="1442.0" y="939.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="1776" y="816" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="1826.0" y="875.0" text-anchor="middle" font-size="24" font-weight="700" fill="#16a34a">SMTP</text>
+</g>
+<g><circle cx="1000.0" cy="1192.0" r="40.0" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="1000.0" y="1200.0" text-anchor="middle" font-size="22" font-weight="700" fill="#8b5cf6">GPT</text>
+</g>
+<g><rect x="2000" y="144" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2050.0" y="203.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">⏰</text>
+</g>
+<g><rect x="2000" y="480" width="100" height="100" rx="38" fill="#2a2f33" stroke="#e8743b" stroke-width="3"/><text x="2050.0" y="539.0" text-anchor="middle" font-size="24" font-weight="700" fill="#e8743b">⚡</text>
+</g>
+<g><rect x="2224" y="144" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2274.0" y="203.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+</g>
+<g><rect x="2448" y="144" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="2498.0" y="203.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+</g>
+<g><rect x="2880" y="144" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="2930.0" y="203.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">↻</text>
+</g>
+<g><rect x="2672" y="144" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2722.0" y="203.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="3104" y="144" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="3154.0" y="203.0" text-anchor="middle" font-size="24" font-weight="700" fill="#16a34a">WA</text>
+</g>
+<g><rect x="3328" y="144" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="3378.0" y="203.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⏱</text>
+</g>
+<g><rect x="2224" y="480" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="2274.0" y="539.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="2464" y="592" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="2514.0" y="651.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">↩</text>
+</g>
+<g><rect x="2464" y="368" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2514.0" y="427.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+</g>
+<g><rect x="2688" y="368" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="2738.0" y="427.0" text-anchor="middle" font-size="24" font-weight="700" fill="#16a34a">WA</text>
+</g>
+<g><rect x="2896" y="368" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="2946.0" y="427.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">↩</text>
+</g>
+<g><rect x="608" y="112" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="658.0" y="171.0" text-anchor="middle" font-size="24" font-weight="700" fill="#16a34a">WA</text>
+</g>
+<g><rect x="928" y="192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="978.0" y="251.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><circle cx="1112.0" cy="584.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1112.0" y="592.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><circle cx="1240.0" cy="584.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1240.0" y="592.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><circle cx="1368.0" cy="584.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1368.0" y="592.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><circle cx="1512.0" cy="584.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1512.0" y="592.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><circle cx="1672.0" cy="584.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1672.0" y="592.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><circle cx="1560.0" cy="1192.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1560.0" y="1200.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><circle cx="1128.0" cy="1192.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1128.0" y="1200.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><circle cx="1272.0" cy="1192.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1272.0" y="1200.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><circle cx="1416.0" cy="1192.0" r="40.0" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1416.0" y="1200.0" text-anchor="middle" font-size="22" font-weight="700" fill="#3b82f6">API</text>
+</g>
+<g><rect x="1440" y="352" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="1490.0" y="411.0" text-anchor="middle" font-size="24" font-weight="700" fill="#16a34a">WA</text>
+</g>
+<g><rect x="2000" y="880" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="2050.0" y="939.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+</g>
+<g><rect x="2224" y="880" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="2274.0" y="939.0" text-anchor="middle" font-size="24" font-weight="700" fill="#16a34a">WA</text>
+</g>
+<g><rect x="1584" y="880" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="1634.0" y="939.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+</g>
+<g><rect x="1776" y="1008" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="1826.0" y="1067.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+</g>
+<text x="834.0" y="318" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Extract</text>
+<text x="834.0" y="339" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Message</text>
+<text x="1220.0" y="302" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">AI Agent</text>
+<text x="1490.0" y="302" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Send WhatsApp</text>
+<text x="1490.0" y="323" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Reply</text>
+<text x="1682.0" y="302" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Respond to</text>
+<text x="1682.0" y="323" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Webhook</text>
+<text x="872.0" y="650" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">GPT-4o</text>
+<text x="984.0" y="650" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Conversation</text>
+<text x="984.0" y="671" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Memory</text>
+<text x="642.0" y="1022" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Email Trigger</text>
+<text x="850.0" y="1022" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Is B2B</text>
+<text x="850.0" y="1043" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Request?</text>
+<text x="1156.0" y="1006" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">B2B AI Agent</text>
+<text x="1442.0" y="1006" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Parse Agent</text>
+<text x="1442.0" y="1027" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Output</text>
+<text x="1826.0" y="942" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Send</text>
+<text x="1826.0" y="963" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Confirmation</text>
+<text x="1826.0" y="984" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Email</text>
+<text x="1000.0" y="1258" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">GPT-4o (B2B)</text>
+<text x="2050.0" y="270" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Daily 9AM</text>
+<text x="2050.0" y="291" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Trigger</text>
+<text x="2050.0" y="606" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Odoo PO</text>
+<text x="2050.0" y="627" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Webhook</text>
+<text x="2274.0" y="270" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Calculate 90</text>
+<text x="2274.0" y="291" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Days Range</text>
+<text x="2498.0" y="270" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Fetch Ink</text>
+<text x="2498.0" y="291" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Orders (Odoo)</text>
+<text x="2930.0" y="270" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Loop Customers</text>
+<text x="2722.0" y="270" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build Reminder</text>
+<text x="2722.0" y="291" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Message</text>
+<text x="3154.0" y="270" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Send Reminder</text>
+<text x="3154.0" y="291" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">WhatsApp</text>
+<text x="3378.0" y="270" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Wait 3s (Rate</text>
+<text x="3378.0" y="291" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Limit)</text>
+<text x="2274.0" y="606" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Verify PO</text>
+<text x="2274.0" y="627" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Secret</text>
+<text x="2514.0" y="718" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Unauthorized</text>
+<text x="2514.0" y="494" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Build PO</text>
+<text x="2514.0" y="515" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Notification</text>
+<text x="2738.0" y="494" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Notify Admin</text>
+<text x="2738.0" y="515" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">WhatsApp</text>
+<text x="2946.0" y="494" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">PO Webhook</text>
+<text x="2946.0" y="515" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Response</text>
+<text x="658.0" y="238" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">WhatsApp</text>
+<text x="658.0" y="259" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Trigger</text>
+<text x="978.0" y="318" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Has Message</text>
+<text x="978.0" y="339" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Text?</text>
+<text x="1112.0" y="650" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">search_partner</text>
+<text x="1240.0" y="650" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">create_partner</text>
+<text x="1368.0" y="650" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">search_product</text>
+<text x="1512.0" y="650" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">create_sale_order</text>
+<text x="1672.0" y="650" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">create_repair_order</text>
+<text x="1560.0" y="1258" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">search_company</text>
+<text x="1128.0" y="1258" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">create_company</text>
+<text x="1272.0" y="1258" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">search_product_b2b</text>
+<text x="1416.0" y="1258" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">create_quotation</text>
+<text x="1490.0" y="478" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Fallback Reply</text>
+<text x="1490.0" y="499" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">WhatsApp</text>
+<text x="2050.0" y="1006" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Format Error</text>
+<text x="2050.0" y="1027" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Alert</text>
+<text x="2274.0" y="1006" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Alert Admin</text>
+<text x="2274.0" y="1027" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">WhatsApp</text>
+<text x="1634.0" y="1006" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Parsed OK?</text>
+<text x="1826.0" y="1134" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">B2B Review</text>
+<text x="1826.0" y="1155" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Alert</text>
+</svg>
