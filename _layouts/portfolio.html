@@ -20,6 +20,11 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{{ page.title }}">
 <meta name="twitter:card" content="summary_large_image">
+<script>
+try {
+  if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+} catch {}
+</script>
 <script src="/assets/portfolio.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,6 +46,7 @@
    <a href="#proof"><span lang="en">Awards</span><span lang="ar">الجوائز</span></a>
    <a href="#contact"><span lang="en">Contact</span><span lang="ar">التواصل</span></a>
   </nav>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden><span lang="en">Dark mode</span><span lang="ar">الوضع الداكن</span></button>
   <a class="lang" id="language-link" href="{{ page.alternate_path }}" lang="{{ page.alternate_lang }}" hreflang="{{ page.alternate_lang }}">{{ page.alternate_label }}</a>
  </div>
 </header>
@@ -123,7 +129,7 @@
     <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">CVs arrived from several channels, with scanned PDFs and duplicate applications.</span><span lang="ar">كانت السير الذاتية تصل من عدة قنوات، ومنها ملفات ممسوحة ضوئيًا وطلبات مكرّرة.</span></dd></div>
     <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I built n8n workflows for CV processing, ranking and interview scheduling, with daily health checks and error alerts.</span><span lang="ar">بنيت مسارات n8n لمعالجة السير الذاتية وترتيب المرشحين وجدولة المقابلات، مع فحوص يومية وتنبيهات أخطاء.</span></dd></div>
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Use OCR for scans and check job requirements with rules before sending candidates through GPT scoring.</span><span lang="ar">استخدمت OCR لقراءة الملفات الممسوحة، وطبّقت قواعد متطلبات الوظيفة قبل إرسال المرشحين إلى مرحلة تقييم GPT.</span></dd></div>
-    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en"><strong>2,000+ CVs processed</strong> since February 2026 across eight workflows.</span><span lang="ar"><strong>أكثر من 2,000 سيرة ذاتية عالجها النظام</strong> منذ شباط 2026، عبر ثمانية مسارات عمل.</span></dd></div>
+    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en"><strong>2,000+ CVs processed</strong> since February 2026 across eight workflows. The team receives structured profiles, and shortlisted candidates receive scheduling emails automatically.</span><span lang="ar"><strong>أكثر من 2,000 سيرة ذاتية عالجها النظام</strong> منذ شباط 2026 عبر ثمانية مسارات. يتسلّم الفريق ملفات مرشحين منظّمة، وتصل رسائل تنسيق المقابلات تلقائيًا إلى المرشحين المختارين.</span></dd></div>
    </dl>
    <ol class="route c-blue">
     <li><span lang="en">CVs arrive</span><span lang="ar">استلام السير</span></li>
@@ -186,7 +192,7 @@
    </ul>
    <ul lang="ar">
     <li>يتجاوز النظام العملاء الموجودين في CRM قبل صرف أي رصيد من Apollo، وتضبط ميزانية يومية وتنبيهات انخفاض الرصيد التكلفة.</li>
-    <li>ساهم في تطوير نظام CRM الداخلي وكتب ربطه عبر REST API: يدخل العملاء الجدد مجموعة مشتركة، ويُفحص كل رقم هاتف مقابل العملاء الآخرين أولًا.</li>
+    <li>ساهمت في تطوير نظام CRM الداخلي وكتبت ربطه عبر REST API: يدخل العملاء الجدد مجموعة مشتركة، ويُفحص كل رقم هاتف مقابل العملاء الآخرين أولًا.</li>
     <li>مسار تنبيه خاص يرسل بريدًا للفريق عند فشل أي مرحلة.</li>
    </ul>
    <p class="project-links"><a href="https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup"><span lang="en">Read and run a deduplication example</span><span lang="ar">راجع وشغّل مثالًا لإزالة التكرار</span></a></p>
@@ -401,7 +407,7 @@
     <h3><span lang="en">Codeavour 5.0 International</span><span lang="ar">مسابقة Codeavour 5.0 الدولية</span></h3>
     <p class="sub">2023–24</p>
     <p lang="en">Trained student teams on AI computer-vision projects for skin and plant disease detection; one team won 3rd place nationally in Syria. Earned Codeavour's Accredited Training of Trainers certificate.</p>
-    <p lang="ar">درّب فرق الطلاب على مشاريع رؤية حاسوبية بالذكاء الاصطناعي لكشف الأمراض الجلدية وأمراض النبات، وحصل أحد الفرق على المركز الثالث على مستوى سوريا. نال شهادة مدرب معتمد من Codeavour.</p>
+    <p lang="ar">درّبت فرق الطلاب على مشاريع رؤية حاسوبية بالذكاء الاصطناعي لكشف الأمراض الجلدية وأمراض النبات، وحصل أحد الفرق على المركز الثالث على مستوى سوريا. نلت شهادة مدرب معتمد من Codeavour.</p>
    </article>
    <article class="item" id="pictoblox">
     <h3><span lang="en">AI and coding for ages 7–17</span><span lang="ar">الذكاء الاصطناعي والبرمجة للأعمار 7–17</span></h3>
@@ -431,7 +437,7 @@
    <div>
     <h3><span lang="en">Awards</span><span lang="ar">الجوائز</span></h3>
     <ul class="certs">
-     <li><div><span lang="en">Bronze medal (3rd place), ARC9 Syria Annual Robotic Competition, Robotics Projects category</span><span lang="ar">الميدالية البرونزية (المركز الثالث)، المسابقة السورية السنوية للروبوت ARC9، فئة المشاريع الروبوتية</span><br><span>Apr 2024</span></div></li>
+     <li><div><span lang="en">Bronze medal (3rd place), ARC9 Syria Annual Robotic Competition, Robotics Projects category</span><span lang="ar">الميدالية البرونزية (المركز الثالث)، المسابقة السورية السنوية للروبوت ARC9، فئة المشاريع الروبوتية</span><br><span><span lang="en">Apr 2024</span><span lang="ar">نيسان 2024</span></span></div></li>
      <li><div><span lang="en">3rd place nationally (Syria), Codeavour 5.0 International AI competition, as team trainer</span><span lang="ar">المركز الثالث على مستوى سوريا، مسابقة Codeavour 5.0 الدولية للذكاء الاصطناعي، بصفة مدرب الفريق</span><br><span>2023–24</span></div></li>
     </ul>
     <div class="gallery award-gallery">
@@ -442,9 +448,9 @@
    <div>
     <h3><span lang="en">Selected certificates</span><span lang="ar">شهادات مختارة</span></h3>
     <ul class="certs">
-     <li><div>ChatGPT Prompt Engineering for Developers<br><span>DeepLearning.AI &amp; OpenAI, Oct 2025</span></div><a aria-label="{{ page.verify_label }} ChatGPT Prompt Engineering for Developers" href="https://learn.deeplearning.ai/accomplishments/169eaae6-44a1-41cf-add4-507e568f395f"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Generative AI with Large Language Models<br><span>DeepLearning.AI &amp; AWS (Coursera), Aug 2025</span></div><a aria-label="{{ page.verify_label }} Generative AI with Large Language Models" href="https://www.coursera.org/account/accomplishments/verify/YTFQUHB2MJ53"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Introduction to Retrieval Augmented Generation (RAG)<br><span>Coursera, Aug 2025</span></div><a aria-label="{{ page.verify_label }} Introduction to Retrieval Augmented Generation (RAG)" href="https://www.coursera.org/account/accomplishments/verify/YQDU7RAW4VCP"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>ChatGPT Prompt Engineering for Developers<br><span>DeepLearning.AI &amp; OpenAI, <span lang="en">Oct 2025</span><span lang="ar">تشرين الأول 2025</span></span></div><a aria-label="{{ page.verify_label }} ChatGPT Prompt Engineering for Developers" href="https://learn.deeplearning.ai/accomplishments/169eaae6-44a1-41cf-add4-507e568f395f"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Generative AI with Large Language Models<br><span>DeepLearning.AI &amp; AWS (Coursera), <span lang="en">Aug 2025</span><span lang="ar">آب 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI with Large Language Models" href="https://www.coursera.org/account/accomplishments/verify/YTFQUHB2MJ53"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Introduction to Retrieval Augmented Generation (RAG)<br><span>Coursera, <span lang="en">Aug 2025</span><span lang="ar">آب 2025</span></span></div><a aria-label="{{ page.verify_label }} Introduction to Retrieval Augmented Generation (RAG)" href="https://www.coursera.org/account/accomplishments/verify/YQDU7RAW4VCP"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
     </ul>
     <h3 style="margin-top:30px"><span lang="en">Education</span><span lang="ar">التعليم</span></h3>
     <ul class="certs">
@@ -456,13 +462,13 @@
   <details class="disclosure">
     <summary><span lang="en">All other certificates and training</span><span lang="ar">جميع الشهادات والدورات الأخرى</span></summary>
     <ul class="certs">
-     <li><div>Prompt Engineering for ChatGPT<br><span>Vanderbilt University (Coursera), Jul 2025</span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for ChatGPT" href="https://www.coursera.org/account/accomplishments/verify/P5TCLPOBQHPX"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Generative AI Essentials<br><span>IBM (Coursera), Jun 2025</span></div><a aria-label="{{ page.verify_label }} Generative AI Essentials" href="https://www.coursera.org/account/accomplishments/verify/J1LX0NT3ITGF"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Prompt Engineering for Generative AI<br><span>IBM (Coursera), Jun 2025</span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for Generative AI" href="https://www.coursera.org/account/accomplishments/verify/0X0J0ZP0UV9N"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Step into RPA<br><span>UiPath (Coursera), Jun 2025</span></div><a aria-label="{{ page.verify_label }} Step into RPA" href="https://www.coursera.org/account/accomplishments/verify/DLORUZFIYUIC"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Artificial Intelligence Essentials V2<br><span>IBM (Credly badge), Jun 2025</span></div><a aria-label="{{ page.verify_label }} Artificial Intelligence Essentials V2" href="https://www.credly.com/badges/a2aab53a-5893-4924-84a8-cca8643673bb"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>AI For Everyone<br><span>DeepLearning.AI (Coursera), May 2025</span></div><a aria-label="{{ page.verify_label }} AI For Everyone" href="https://coursera.org/verify/GDNXUUDQCIJV"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Generative AI for Everyone<br><span>DeepLearning.AI (Coursera), May 2025</span></div><a aria-label="{{ page.verify_label }} Generative AI for Everyone" href="https://www.coursera.org/account/accomplishments/verify/W5CG9YWQY06U"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Prompt Engineering for ChatGPT<br><span>Vanderbilt University (Coursera), <span lang="en">Jul 2025</span><span lang="ar">تموز 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for ChatGPT" href="https://www.coursera.org/account/accomplishments/verify/P5TCLPOBQHPX"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Generative AI Essentials<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI Essentials" href="https://www.coursera.org/account/accomplishments/verify/J1LX0NT3ITGF"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Prompt Engineering for Generative AI<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for Generative AI" href="https://www.coursera.org/account/accomplishments/verify/0X0J0ZP0UV9N"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Step into RPA<br><span>UiPath (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Step into RPA" href="https://www.coursera.org/account/accomplishments/verify/DLORUZFIYUIC"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Artificial Intelligence Essentials V2<br><span>IBM (Credly badge), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Artificial Intelligence Essentials V2" href="https://www.credly.com/badges/a2aab53a-5893-4924-84a8-cca8643673bb"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>AI For Everyone<br><span>DeepLearning.AI (Coursera), <span lang="en">May 2025</span><span lang="ar">أيار 2025</span></span></div><a aria-label="{{ page.verify_label }} AI For Everyone" href="https://coursera.org/verify/GDNXUUDQCIJV"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Generative AI for Everyone<br><span>DeepLearning.AI (Coursera), <span lang="en">May 2025</span><span lang="ar">أيار 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI for Everyone" href="https://www.coursera.org/account/accomplishments/verify/W5CG9YWQY06U"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
     </ul>
     <div class="gallery award-gallery">
    <figure><a href="/assets/img/cert-edraak.jpg"><img class="contain" src="/assets/thumb/cert-edraak.webp" alt="{{ page.award_edraak_alt }}" loading="lazy"></a><figcaption><span lang="en">Edraak, Train-the-Trainer, May 2024</span><span lang="ar">إدراك، تدريب المدربين، أيار 2024</span></figcaption></figure>
@@ -470,8 +476,8 @@
     </div>
     <h3 style="margin-top:30px"><span lang="en">Other training</span><span lang="ar">تدريبات أخرى</span></h3>
     <ul class="certs">
-     <li><div><span lang="en">Training of Trainers, Student Club of Languages and Informatics</span><span lang="ar">تدريب المدربين، النادي الطلابي للغات والمعلوماتية</span><br><span>May 2024</span></div></li>
-     <li><div><span lang="en">3-Day AI Camp: AI-Powered Employment Hack, Fonte Aperta</span><span lang="ar">معسكر ذكاء اصطناعي لثلاثة أيام، Fonte Aperta</span><br><span>Jul 2025</span></div></li>
+     <li><div><span lang="en">Training of Trainers, Student Club of Languages and Informatics</span><span lang="ar">تدريب المدربين، النادي الطلابي للغات والمعلوماتية</span><br><span><span lang="en">May 2024</span><span lang="ar">أيار 2024</span></span></div></li>
+     <li><div><span lang="en">3-Day AI Camp: AI-Powered Employment Hack, Fonte Aperta</span><span lang="ar">معسكر ذكاء اصطناعي لثلاثة أيام، Fonte Aperta</span><br><span><span lang="en">Jul 2025</span><span lang="ar">تموز 2025</span></span></div></li>
      <li><div><span lang="en">Researcher Workshop, Evo-Tech Incubator</span><span lang="ar">ورشة انطلاقة باحث، حاضنة Evo-Tech</span><br><span>2024</span></div></li>
     </ul>
    </details>
@@ -488,6 +494,9 @@
    <p lang="ar">أنا متاح للعمل عن بُعد في هندسة الذكاء الاصطناعي والأتمتة. يمكنكم التواصل معي أيضًا بشأن مشروع أتمتة مستقل.</p>
    <ul class="footer-links">
     <li><a href="https://linkedin.com/in/maher-alghazawi"><span lang="en">Discuss an automation project on LinkedIn</span><span lang="ar">ناقش مشروع أتمتة معي عبر LinkedIn</span></a></li>
+    <li><a href="mailto:maheralghazawi701@gmail.com"><bdi dir="ltr">maheralghazawi701@gmail.com</bdi></a></li>
+    <li><a href="https://wa.me/963998393701"><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a></li>
+    <li><a href="tel:+963998393701"><span lang="en">Call</span><span lang="ar">اتصال</span> <bdi dir="ltr">+963 998 393 701</bdi></a></li>
     <li><a href="https://github.com/MaherAlghazawi">GitHub</a></li>
    </ul>
   </div>
