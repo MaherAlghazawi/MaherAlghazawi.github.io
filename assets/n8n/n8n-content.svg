@@ -1,303 +1,803 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4140 -60 6380 1934" width="6380" height="1934" font-family="Segoe UI, IBM Plex Sans, Arial, sans-serif">
-<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#3a3f44"/></pattern></defs>
-<rect x="-4140" y="-60" width="6380" height="1934" fill="#1f2326"/><rect x="-4140" y="-60" width="6380" height="1934" fill="url(#dots)"/>
-<rect x="-4080" y="976" width="1280" height="384" rx="10" fill="#5a4a1f" fill-opacity=".55"/>
-<rect x="-2320" y="1056" width="1584" height="768" rx="10" fill="#1f3a5a" fill-opacity=".55"/>
-<rect x="-3808" y="80" width="992" height="352" rx="10" fill="#1f3a5a" fill-opacity=".55"/>
-<path d="M1828,434.0 C1954.0,434.0 1954.0,770.0 2080,770.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M260,450.0 C394.0,450.0 394.0,546.0 528,546.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M388,1058.0 C642.0,1058.0 642.0,1058.0 896,1058.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3628,242.0 C-3566.0,242.0 -3566.0,242.0 -3504,242.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1676,665.0 C-1558.0,665.0 -1558.0,674.0 -1440,674.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1676,690.0 C-1558.0,690.0 -1558.0,674.0 -1440,674.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1676,715.0 C-1558.0,715.0 -1558.0,930.0 -1440,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3164,242.0 C-3102.0,242.0 -3102.0,242.0 -3040,242.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3484,1154.0 C-3422.0,1154.0 -3422.0,1154.0 -3360,1154.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3036,1250.0 C-2976,1250.0 -3004,1154.0 -2944,1154.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3036,1058.0 C-2976,1058.0 -3004,1154.0 -2944,1154.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-2844,1154.0 C-2518.0,1154.0 -2518.0,706.0 -2192,706.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1340,674.0 C-1280,674.0 -1324,674.0 -1264,674.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M100,50.0 C160,50.0 148,82.0 208,82.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1868,706.0 C-1808,706.0 -1836,690.0 -1776,690.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M308,82.0 C368,82.0 340,82.0 400,82.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1064,674.0 C-1004,674.0 -1004,674.0 -944,674.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1032.0,336 C-1032.0,286 -1164.0,774 -1164.0,724" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
-<path d="M-2092,706.0 C-2030.0,706.0 -2030.0,706.0 -1968,706.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-2940,242.0 C-2566.0,242.0 -2566.0,706.0 -2192,706.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M1844,626.0 C1962.0,626.0 1962.0,770.0 2080,770.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M116,1209.0 C202.0,1209.0 202.0,1058.0 288,1058.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M116,1234.0 C202.0,1234.0 202.0,1250.0 288,1250.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M116,1259.0 C202.0,1259.0 202.0,1442.0 288,1442.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M2180,770.0 C3262.0,770.0 -1066.0,1234.0 16,1234.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3260,1137.3333333333333 C-3198.0,1137.3333333333333 -3198.0,1058.0 -3136,1058.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3260,1170.6666666666667 C-3198.0,1170.6666666666667 -3198.0,1250.0 -3136,1250.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M388,1250.0 C498.0,1250.0 498.0,1250.0 608,1250.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1240.0,480 C-1240.0,430 -1164.0,774 -1164.0,724" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
-<path d="M-1240.0,480 C-1240.0,430 -1032.0,466 -1032.0,416" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-dasharray="7 6"/>
-<path d="M388,1442.0 C506.0,1442.0 506.0,1442.0 624,1442.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M724,1442.0 C818.0,1442.0 818.0,1442.0 912,1442.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M708,1250.0 C810.0,1250.0 810.0,1250.0 912,1250.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M84,513.3333333333334 C144,513.3333333333334 100,450.0 160,450.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M84,546.6666666666666 C144,546.6666666666666 100,642.0 160,642.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M260,642.0 C394.0,642.0 394.0,546.0 528,546.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3932,1138.0 C-3872,1138.0 -3900,1138.0 -3840,1138.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-2172,1426.0 C-2112,1426.0 -2140,1426.0 -2080,1426.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M996,1058.0 C1162.0,1058.0 1162.0,1058.0 1328,1058.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3740,1121.3333333333333 C-3006.0,1121.3333333333333 -3006.0,1426.0 -2272,1426.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3740,1154.6666666666667 C-3662.0,1154.6666666666667 -3662.0,1154.0 -3584,1154.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M1012,1250.0 C1178.0,1250.0 1178.0,1250.0 1344,1250.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M1012,1442.0 C1178.0,1442.0 1178.0,1442.0 1344,1442.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M1268,82.0 C1394.0,82.0 1394.0,162.0 1520,162.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M500,82.0 C560,82.0 532,82.0 592,82.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M692,82.0 C818.0,82.0 818.0,82.0 944,82.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M1044,82.0 C1106.0,82.0 1106.0,82.0 1168,82.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M1620,162.0 C2438.0,162.0 -834.0,530.0 -16,530.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1980,1426.0 C-1920,1426.0 -1964,1426.0 -1904,1426.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1276,1634.0 C-1214.0,1634.0 -1214.0,1714.0 -1152,1714.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1500,1442.0 C-1438.0,1442.0 -1438.0,1634.0 -1376,1634.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1804,1409.3333333333333 C-1702.0,1409.3333333333333 -1702.0,1442.0 -1600,1442.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1804,1442.6666666666667 C-1744,1442.6666666666667 -1820,1634.0 -1760,1634.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1340,930.0 C-1134.0,930.0 -1134.0,930.0 -928,930.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-556,802.0 C-496,802.0 -508,802.0 -448,802.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-844,674.0 C-750.0,674.0 -750.0,802.0 -656,802.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-828,930.0 C-742.0,930.0 -742.0,802.0 -656,802.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-348,785.3333333333334 C-174.0,785.3333333333334 -174.0,50.0 0,50.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-348,818.6666666666666 C866.0,818.6666666666666 866.0,770.0 2080,770.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-1660,1634.0 C-1600,1634.0 -1660,1442.0 -1600,1442.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M-3404,242.0 C-3334.0,242.0 -3334.0,242.0 -3264,242.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M628,546.0 C1178.0,546.0 1178.0,434.0 1728,434.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<path d="M628,546.0 C1186.0,546.0 1186.0,626.0 1744,626.0" fill="none" stroke="#8a9299" stroke-width="3"/>
-<g><rect x="288" y="1008" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="338.0" y="1067.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<svg width="7059" height="471"
+ viewBox="0.00 0.00 7058.40 470.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 445.2)">
+<title>workflow</title>
+<polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-445.2 7033.2,-445.2 7033.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="3504" y="-396.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Draft, review and publish social content</text>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6314.07,-258C6334.91,-258 6356.95,-258 6377.41,-258"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6377.57,-260.56 6384.87,-258 6377.57,-255.45 6377.57,-260.56"/>
 </g>
-<g><rect x="1728" y="384" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="1778.0" y="443.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Drive</text>
+<!-- n1&#45;&gt;n24 -->
+<g id="edge0" class="edge">
+<title>n1&#45;&gt;n24</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5735.05,-187C5752.21,-187 5769.08,-187 5783.61,-187"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5783.69,-189.56 5790.99,-187 5783.69,-184.45 5783.69,-189.56"/>
 </g>
-<g><rect x="160" y="400" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="210.0" y="459.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n2&#45;&gt;n33 -->
+<g id="edge1" class="edge">
+<title>n2&#45;&gt;n33</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5331.07,-252.59C5344.96,-248.73 5358.49,-244.96 5370.63,-241.59"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5371.65,-243.96 5378,-239.54 5370.28,-239.03 5371.65,-243.96"/>
 </g>
-<g><rect x="896" y="1008" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="946.0" y="1067.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Gmail</text>
+<!-- n3&#45;&gt;n36 -->
+<g id="edge38" class="edge">
+<title>n3&#45;&gt;n36</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6536.16,-258C6562.52,-258 6592.07,-258 6618.15,-258"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6618.47,-260.56 6625.77,-258 6618.47,-255.45 6618.47,-260.56"/>
 </g>
-<g><rect x="-2272" y="1376" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="-2222.0" y="1435.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n4&#45;&gt;n46 -->
+<g id="edge37" class="edge">
+<title>n4&#45;&gt;n46</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M608.83,-331.7C625.03,-331.82 642.16,-331.96 659.01,-332.09"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="659.41,-334.65 666.73,-332.15 659.45,-329.54 659.41,-334.65"/>
 </g>
-<g><rect x="-1152" y="1664" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="-1102.0" y="1723.0" text-anchor="middle" font-size="24" font-weight="700" fill="#16a34a">in</text>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge3" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M590.02,-97C614.95,-97 643.59,-97 670.77,-97"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="671.1,-99.56 678.4,-97 671.1,-94.45 671.1,-99.56"/>
 </g>
-<g><rect x="-3728" y="192" width="100" height="100" rx="38" fill="#2a2f33" stroke="#e8743b" stroke-width="3"/><text x="-3678.0" y="251.0" text-anchor="middle" font-size="24" font-weight="700" fill="#e8743b">Form</text>
+<!-- n7&#45;&gt;n9 -->
+<g id="edge60" class="edge">
+<title>n7&#45;&gt;n9</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M873.81,-97C893.9,-97 915.15,-97 935.5,-97"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="935.65,-99.56 942.95,-97 935.65,-94.45 935.65,-99.56"/>
 </g>
-<g><rect x="-3504" y="192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-3454.0" y="251.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n8&#45;&gt;n14 -->
+<g id="edge4" class="edge">
+<title>n8&#45;&gt;n14</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2096.75,-129.79C2116.12,-129.27 2137.15,-129.12 2157.44,-129.36"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2157.54,-131.92 2164.88,-129.46 2157.61,-126.81 2157.54,-131.92"/>
 </g>
-<g><rect x="-1776" y="640" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="-1726.0" y="699.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⇉</text>
+<!-- n8&#45;&gt;n14 -->
+<g id="edge5" class="edge">
+<title>n8&#45;&gt;n14</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2096.75,-148.91C2116.12,-149.48 2137.15,-149.64 2157.44,-149.38"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2157.62,-151.94 2164.88,-149.27 2157.54,-146.83 2157.62,-151.94"/>
 </g>
-<g><rect x="-3264" y="192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-3214.0" y="251.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n8&#45;&gt;n50 -->
+<g id="edge6" class="edge">
+<title>n8&#45;&gt;n50</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2093.22,-168.55C2112.01,-175.76 2132.18,-183.32 2151,-190 2163.64,-194.49 2177.19,-199.07 2190.27,-203.39"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2189.75,-205.9 2197.48,-205.75 2191.34,-201.05 2189.75,-205.9"/>
 </g>
-<g><rect x="-3584" y="1104" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="-3534.0" y="1163.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n9&#45;&gt;n21 -->
+<g id="edge7" class="edge">
+<title>n9&#45;&gt;n21</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1139.37,-98.48C1164.48,-98.86 1191.38,-99.27 1216.07,-99.64"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1216.31,-102.2 1223.65,-99.76 1216.39,-97.09 1216.31,-102.2"/>
 </g>
-<g><rect x="-3136" y="1008" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-3086.0" y="1067.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n10&#45;&gt;n25 -->
+<g id="edge8" class="edge">
+<title>n10&#45;&gt;n25</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M620.05,-248.22C637.39,-248.08 655.44,-247.94 672.83,-247.8"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="672.96,-250.36 680.24,-247.74 672.92,-245.25 672.96,-250.36"/>
 </g>
-<g><rect x="-3136" y="1200" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-3086.0" y="1259.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n11&#45;&gt;n13 -->
+<g id="edge10" class="edge">
+<title>n11&#45;&gt;n13</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1133.79,-176C1151.75,-176 1170.81,-176 1189.45,-176"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1189.54,-178.56 1196.84,-176 1189.54,-173.45 1189.54,-178.56"/>
 </g>
-<g><rect x="-2944" y="1104" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="-2894.0" y="1163.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">–</text>
+<!-- n12&#45;&gt;n13 -->
+<g id="edge9" class="edge">
+<title>n12&#45;&gt;n13</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1115.4,-232.99C1149.38,-222.81 1189.84,-210.67 1224.69,-200.23"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1225.78,-202.57 1232.04,-198.02 1224.31,-197.67 1225.78,-202.57"/>
 </g>
-<g><rect x="-1440" y="624" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-1390.0" y="683.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+<!-- n13&#45;&gt;n20 -->
+<g id="edge11" class="edge">
+<title>n13&#45;&gt;n20</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1416.13,-159.83C1434.3,-157.12 1452.93,-154.35 1470.41,-151.74"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1470.99,-154.24 1477.83,-150.64 1470.24,-149.19 1470.99,-154.24"/>
 </g>
-<g><rect x="0" y="0" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="50.0" y="59.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n14&#45;&gt;n18 -->
+<g id="edge12" class="edge">
+<title>n14&#45;&gt;n18</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2354.04,-111.3C2377.62,-104.32 2402.73,-96.88 2425.66,-90.09"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2426.42,-92.53 2432.7,-88.01 2424.97,-87.63 2426.42,-92.53"/>
 </g>
-<g><rect x="-1968" y="656" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-1918.0" y="715.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+<!-- n15&#45;&gt;n17 -->
+<g id="edge13" class="edge">
+<title>n15&#45;&gt;n17</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3467.23,-191.46C3480.01,-191.69 3493.37,-191.93 3506.55,-192.17"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3506.51,-194.72 3513.85,-192.3 3506.6,-189.61 3506.51,-194.72"/>
 </g>
-<g><rect x="208" y="32" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="258.0" y="91.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+<!-- n16&#45;&gt;n8 -->
+<g id="edge14" class="edge">
+<title>n16&#45;&gt;n8</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1860.58,-139C1882.68,-139 1907.47,-139 1930.66,-139"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1930.83,-141.56 1938.13,-139 1930.83,-136.45 1930.83,-141.56"/>
 </g>
-<g><rect x="-1264" y="624" width="200" height="100" rx="12" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="-1164.0" y="683.0" text-anchor="middle" font-size="20" font-weight="700" fill="#8b5cf6">AI Agent</text>
+<!-- n17&#45;&gt;n43 -->
+<g id="edge15" class="edge">
+<title>n17&#45;&gt;n43</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3703.3,-194C3716.11,-194 3729.27,-194 3742.12,-194"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3742.34,-196.56 3749.64,-194 3742.34,-191.45 3742.34,-196.56"/>
 </g>
-<g><circle cx="-1032.0" cy="376.0" r="40.0" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="-1032.0" y="384.0" text-anchor="middle" font-size="22" font-weight="700" fill="#8b5cf6">JSON</text>
+<!-- n18&#45;&gt;n52 -->
+<g id="edge16" class="edge">
+<title>n18&#45;&gt;n52</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2601.11,-87.42C2615.87,-90.85 2631.01,-94.38 2645.41,-97.72"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2645.18,-100.29 2652.87,-99.46 2646.34,-95.32 2645.18,-100.29"/>
 </g>
-<g><rect x="-2192" y="656" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-2142.0" y="715.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n19&#45;&gt;n18 -->
+<g id="edge17" class="edge">
+<title>n19&#45;&gt;n18</title>
+<path fill="none" stroke="#b4a3e6" stroke-width="1.6" stroke-dasharray="5,2" d="M2368.26,-58.68C2381.26,-59.37 2394.48,-60.07 2407.36,-60.74"/>
+<polygon fill="#b4a3e6" stroke="#b4a3e6" stroke-width="1.6" points="2407.46,-63.31 2414.89,-61.14 2407.73,-58.21 2407.46,-63.31"/>
 </g>
-<g><rect x="-3040" y="192" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-2990.0" y="251.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n20&#45;&gt;n16 -->
+<g id="edge18" class="edge">
+<title>n20&#45;&gt;n16</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1636.22,-139C1661.36,-139 1689.17,-139 1714.14,-139"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1714.14,-141.56 1721.44,-139 1714.14,-136.45 1714.14,-141.56"/>
 </g>
-<g><rect x="1744" y="576" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1794.0" y="635.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+<!-- n21&#45;&gt;n20 -->
+<g id="edge19" class="edge">
+<title>n21&#45;&gt;n20</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1389.21,-113.5C1415.2,-117.47 1444.02,-121.88 1470.28,-125.89"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1470.02,-128.44 1477.62,-127.01 1470.79,-123.38 1470.02,-128.44"/>
 </g>
-<g><rect x="16" y="1184" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="66.0" y="1243.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⇉</text>
+<!-- n22&#45;&gt;n24 -->
+<g id="edge20" class="edge">
+<title>n22&#45;&gt;n24</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5705.73,-243.94C5718.65,-239.69 5731.8,-234.99 5744,-230 5757.37,-224.53 5771.48,-217.7 5784.22,-211.11"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5785.47,-213.34 5790.75,-207.69 5783.09,-208.81 5785.47,-213.34"/>
 </g>
-<g><rect x="2080" y="720" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="2130.0" y="779.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⋈</text>
+<!-- n23&#45;&gt;n0 -->
+<g id="edge21" class="edge">
+<title>n23&#45;&gt;n0</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6081.22,-213.44C6102.09,-220.07 6124.39,-227.15 6144.92,-233.67"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6144.37,-236.18 6152.1,-235.95 6145.92,-231.31 6144.37,-236.18"/>
 </g>
-<g><rect x="-3360" y="1104" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="-3310.0" y="1163.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+<!-- n23&#45;&gt;n26 -->
+<g id="edge22" class="edge">
+<title>n23&#45;&gt;n26</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6081.22,-187C6093.88,-187 6107.06,-187 6120.05,-187"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6120.38,-189.56 6127.68,-187 6120.38,-184.45 6120.38,-189.56"/>
 </g>
-<g><rect x="288" y="1200" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="338.0" y="1259.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n23&#45;&gt;n28 -->
+<g id="edge23" class="edge">
+<title>n23&#45;&gt;n28</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6081.22,-160.56C6102.09,-153.93 6124.39,-146.85 6144.92,-140.33"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6145.92,-142.69 6152.1,-138.05 6144.37,-137.82 6145.92,-142.69"/>
 </g>
-<g><circle cx="-1240.0" cy="520.0" r="40.0" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="-1240.0" y="528.0" text-anchor="middle" font-size="22" font-weight="700" fill="#8b5cf6">GPT</text>
+<!-- n24&#45;&gt;n23 -->
+<g id="edge24" class="edge">
+<title>n24&#45;&gt;n23</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5866.04,-187C5877.86,-187 5891.54,-187 5905.49,-187"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5905.5,-189.56 5912.8,-187 5905.5,-184.45 5905.5,-189.56"/>
 </g>
-<g><rect x="288" y="1392" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="338.0" y="1451.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n25&#45;&gt;n11 -->
+<g id="edge25" class="edge">
+<title>n25&#45;&gt;n11</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M871.58,-221.47C894.17,-215.37 918.34,-208.84 941.12,-202.69"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="942.08,-205.08 948.46,-200.71 940.75,-200.15 942.08,-205.08"/>
 </g>
-<g><rect x="624" y="1392" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="674.0" y="1451.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n25&#45;&gt;n12 -->
+<g id="edge26" class="edge">
+<title>n25&#45;&gt;n12</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M871.58,-249.88C888.72,-250.4 906.76,-250.95 924.42,-251.48"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="924.59,-254.05 931.96,-251.71 924.75,-248.94 924.59,-254.05"/>
 </g>
-<g><rect x="608" y="1200" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="658.0" y="1259.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n26&#45;&gt;n30 -->
+<g id="edge27" class="edge">
+<title>n26&#45;&gt;n30</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6317.11,-187C6329.91,-187 6343.12,-187 6356.08,-187"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6356.38,-189.56 6363.68,-187 6356.38,-184.45 6356.38,-189.56"/>
 </g>
-<g><rect x="-16" y="480" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="34.0" y="539.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+<!-- n27&#45;&gt;n18 -->
+<g id="edge28" class="edge">
+<title>n27&#45;&gt;n18</title>
+<path fill="none" stroke="#b4a3e6" stroke-width="1.6" stroke-dasharray="5,2" d="M2104.28,-12.09C2175.45,-5.93 2279.03,-1.78 2368,-17 2396.01,-21.79 2425.88,-31.65 2450.72,-41.27"/>
+<polygon fill="#b4a3e6" stroke="#b4a3e6" stroke-width="1.6" points="2449.86,-43.68 2457.59,-43.98 2451.73,-38.93 2449.86,-43.68"/>
 </g>
-<g><rect x="160" y="592" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="210.0" y="651.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n27&#45;&gt;n19 -->
+<g id="edge29" class="edge">
+<title>n27&#45;&gt;n19</title>
+<path fill="none" stroke="#b4a3e6" stroke-width="1.6" stroke-dasharray="5,2" d="M2104.13,-33.06C2116.85,-34.7 2130.13,-36.42 2143.34,-38.13"/>
+<polygon fill="#b4a3e6" stroke="#b4a3e6" stroke-width="1.6" points="2143.1,-40.67 2150.67,-39.07 2143.75,-35.6 2143.1,-40.67"/>
 </g>
-<g><rect x="528" y="496" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="578.0" y="555.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⋈</text>
+<!-- n28&#45;&gt;n29 -->
+<g id="edge30" class="edge">
+<title>n28&#45;&gt;n29</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6317.11,-116C6331.58,-116 6346.56,-116 6361.12,-116"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6361.4,-118.56 6368.7,-116 6361.4,-113.45 6361.4,-118.56"/>
 </g>
-<g><rect x="-4032" y="1088" width="100" height="100" rx="38" fill="#2a2f33" stroke="#e8743b" stroke-width="3"/><text x="-3982.0" y="1147.0" text-anchor="middle" font-size="24" font-weight="700" fill="#e8743b">⚡</text>
+<!-- n29&#45;&gt;n40 -->
+<g id="edge31" class="edge">
+<title>n29&#45;&gt;n40</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6552.27,-116C6566.75,-116 6581.77,-116 6596.31,-116"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6596.57,-118.56 6603.87,-116 6596.57,-113.45 6596.57,-118.56"/>
 </g>
-<g><rect x="-3840" y="1088" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="-3790.0" y="1147.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+<!-- n30&#45;&gt;n39 -->
+<g id="edge32" class="edge">
+<title>n30&#45;&gt;n39</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6557.2,-187C6571.83,-187 6586.88,-187 6601.34,-187"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6601.54,-189.56 6608.84,-187 6601.54,-184.45 6601.54,-189.56"/>
 </g>
-<g><rect x="1328" y="1008" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="1378.0" y="1067.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n31&#45;&gt;n2 -->
+<g id="edge33" class="edge">
+<title>n31&#45;&gt;n2</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5047.38,-223.55C5066.09,-230.51 5086.34,-238.04 5106.02,-245.37"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5105.23,-247.8 5112.96,-247.95 5107.01,-243.01 5105.23,-247.8"/>
 </g>
-<g><rect x="1344" y="1200" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="1394.0" y="1259.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Gmail</text>
+<!-- n31&#45;&gt;n32 -->
+<g id="edge34" class="edge">
+<title>n31&#45;&gt;n32</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5049.08,-193.01C5067.69,-192.78 5087.74,-192.53 5107.21,-192.29"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5107.37,-194.85 5114.64,-192.2 5107.31,-189.74 5107.37,-194.85"/>
 </g>
-<g><rect x="1344" y="1392" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="1394.0" y="1451.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Gmail</text>
+<!-- n32&#45;&gt;n33 -->
+<g id="edge35" class="edge">
+<title>n32&#45;&gt;n33</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5312.2,-208.63C5332.41,-212.28 5352.87,-215.97 5370.43,-219.14"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5370.13,-221.69 5377.77,-220.47 5371.04,-216.66 5370.13,-221.69"/>
 </g>
-<g><rect x="912" y="1200" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="962.0" y="1259.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+<!-- n33&#45;&gt;n1 -->
+<g id="edge61" class="edge">
+<title>n33&#45;&gt;n1</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5463.38,-219.6C5477.59,-216.75 5494.23,-213.42 5511.33,-209.99"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5512.03,-212.46 5518.69,-208.51 5511.03,-207.44 5512.03,-212.46"/>
 </g>
-<g><rect x="912" y="1392" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="962.0" y="1451.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+<!-- n33&#45;&gt;n22 -->
+<g id="edge62" class="edge">
+<title>n33&#45;&gt;n22</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5463.38,-235.78C5475.12,-237.96 5488.52,-240.45 5502.47,-243.05"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5502.16,-245.59 5509.81,-244.41 5503.1,-240.56 5502.16,-245.59"/>
 </g>
-<g><rect x="1168" y="32" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="1218.0" y="91.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+<!-- n34&#45;&gt;n35 -->
+<g id="edge36" class="edge">
+<title>n34&#45;&gt;n35</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M210.11,-290C223.45,-290 236.77,-290 249.2,-290"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="249.51,-292.56 256.81,-290 249.51,-287.45 249.51,-292.56"/>
 </g>
-<g><rect x="1520" y="112" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="1570.0" y="171.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+<!-- n35&#45;&gt;n4 -->
+<g id="edge39" class="edge">
+<title>n35&#45;&gt;n4</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M371.01,-301.31C386.82,-304.51 404.49,-308.08 421.95,-311.6"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="421.75,-314.17 429.41,-313.11 422.76,-309.16 421.75,-314.17"/>
 </g>
-<g><rect x="400" y="32" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="450.0" y="91.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+<!-- n35&#45;&gt;n10 -->
+<g id="edge40" class="edge">
+<title>n35&#45;&gt;n10</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M371.01,-278.69C383.4,-276.19 396.93,-273.45 410.61,-270.69"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="411.12,-273.19 417.77,-269.24 410.11,-268.18 411.12,-273.19"/>
 </g>
-<g><rect x="592" y="32" width="100" height="100" rx="12" fill="#2a2f33" stroke="#8b5cf6" stroke-width="3"/><text x="642.0" y="91.0" text-anchor="middle" font-size="24" font-weight="700" fill="#8b5cf6">GPT</text>
+<!-- n39&#45;&gt;n37 -->
+<g id="edge41" class="edge">
+<title>n39&#45;&gt;n37</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6772.19,-187C6788.13,-187 6804.98,-187 6821.31,-187"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6821.47,-189.56 6828.77,-187 6821.47,-184.45 6821.47,-189.56"/>
 </g>
-<g><rect x="944" y="32" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="994.0" y="91.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">{ }</text>
+<!-- n40&#45;&gt;n38 -->
+<g id="edge42" class="edge">
+<title>n40&#45;&gt;n38</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6777.27,-116C6790.03,-116 6803.27,-116 6816.27,-116"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6816.59,-118.56 6823.89,-116 6816.59,-113.45 6816.59,-118.56"/>
 </g>
-<g><rect x="-2080" y="1376" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="-2030.0" y="1435.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n41&#45;&gt;n42 -->
+<g id="edge43" class="edge">
+<title>n41&#45;&gt;n42</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4594.24,-194C4606.81,-194 4620.16,-194 4633.47,-194"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4633.55,-196.56 4640.85,-194 4633.55,-191.45 4633.55,-196.56"/>
 </g>
-<g><rect x="-1376" y="1584" width="100" height="100" rx="12" fill="#2a2f33" stroke="#3b82f6" stroke-width="3"/><text x="-1326.0" y="1643.0" text-anchor="middle" font-size="24" font-weight="700" fill="#3b82f6">HTTP</text>
+<!-- n42&#45;&gt;n31 -->
+<g id="edge47" class="edge">
+<title>n42&#45;&gt;n31</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4838.1,-194C4851.13,-194 4864.44,-194 4877.31,-194"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4877.53,-196.56 4884.83,-194 4877.53,-191.45 4877.53,-196.56"/>
 </g>
-<g><rect x="-1600" y="1392" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-1550.0" y="1451.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n43&#45;&gt;n44 -->
+<g id="edge44" class="edge">
+<title>n43&#45;&gt;n44</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3929.05,-194C3941.96,-194 3955.38,-194 3968.62,-194"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3968.65,-196.56 3975.95,-194 3968.65,-191.45 3968.65,-196.56"/>
 </g>
-<g><rect x="-1904" y="1376" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="-1854.0" y="1435.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+<!-- n44&#45;&gt;n45 -->
+<g id="edge45" class="edge">
+<title>n44&#45;&gt;n45</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4179.27,-194C4192.26,-194 4205.53,-194 4218.43,-194"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4218.69,-196.56 4225.99,-194 4218.69,-191.45 4218.69,-196.56"/>
 </g>
-<g><rect x="-1440" y="880" width="100" height="100" rx="12" fill="#2a2f33" stroke="#16a34a" stroke-width="3"/><text x="-1390.0" y="939.0" text-anchor="middle" font-size="20" font-weight="700" fill="#16a34a">Sheets</text>
+<!-- n45&#45;&gt;n41 -->
+<g id="edge46" class="edge">
+<title>n45&#45;&gt;n41</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4405.14,-194C4418.22,-194 4431.6,-194 4444.43,-194"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4444.62,-196.56 4451.92,-194 4444.62,-191.45 4444.62,-196.56"/>
 </g>
-<g><rect x="-656" y="752" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="-606.0" y="811.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⋈</text>
+<!-- n46&#45;&gt;n49 -->
+<g id="edge48" class="edge">
+<title>n46&#45;&gt;n49</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M885.11,-333C909.66,-333 935.33,-333 958.55,-333"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="958.7,-335.56 966,-333 958.7,-330.45 958.7,-335.56"/>
 </g>
-<g><rect x="-944" y="624" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-894.0" y="683.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n47&#45;&gt;n5 -->
+<g id="edge49" class="edge">
+<title>n47&#45;&gt;n5</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1884.28,-332C1904.87,-332 1926.39,-332 1945.94,-332"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1946.03,-334.56 1953.33,-332 1946.03,-329.45 1946.03,-334.56"/>
 </g>
-<g><rect x="-928" y="880" width="100" height="100" rx="12" fill="#2a2f33" stroke="#94a3b8" stroke-width="3"/><text x="-878.0" y="939.0" text-anchor="middle" font-size="24" font-weight="700" fill="#94a3b8">✎</text>
+<!-- n48&#45;&gt;n47 -->
+<g id="edge50" class="edge">
+<title>n48&#45;&gt;n47</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1651.03,-332C1663.88,-332 1677.13,-332 1690.11,-332"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1690.41,-334.56 1697.71,-332 1690.41,-329.45 1690.41,-334.56"/>
 </g>
-<g><rect x="-448" y="752" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="-398.0" y="811.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">IF</text>
+<!-- n49&#45;&gt;n48 -->
+<g id="edge51" class="edge">
+<title>n49&#45;&gt;n48</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1116.1,-330.7C1141.72,-330.01 1170.62,-329.34 1197,-329 1294.33,-327.74 1318.67,-327.96 1416,-329 1428.72,-329.14 1442.08,-329.34 1455.3,-329.58"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1455.28,-332.14 1462.62,-329.72 1455.37,-327.03 1455.28,-332.14"/>
 </g>
-<g><rect x="-1760" y="1584" width="100" height="100" rx="12" fill="#2a2f33" stroke="#64748b" stroke-width="3"/><text x="-1710.0" y="1643.0" text-anchor="middle" font-size="24" font-weight="700" fill="#64748b">⏱</text>
+<!-- n49&#45;&gt;n55 -->
+<g id="edge52" class="edge">
+<title>n49&#45;&gt;n55</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1116.1,-341.72C1165.48,-347.53 1228.31,-354.92 1267.73,-359.56"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1267.74,-362.13 1275.29,-360.45 1268.34,-357.06 1267.74,-362.13"/>
 </g>
-<text x="338.0" y="1134" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Append row in</text>
-<text x="338.0" y="1155" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">sheet</text>
-<text x="1778.0" y="510" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Upload</text>
-<text x="1778.0" y="531" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">generated img</text>
-<text x="1778.0" y="552" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">to drive</text>
-<text x="210.0" y="526" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Generate</text>
-<text x="210.0" y="547" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Timestamp</text>
-<text x="210.0" y="568" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">based ID…</text>
-<text x="946.0" y="1134" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Send a message</text>
-<text x="-2222.0" y="1502" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Update row in</text>
-<text x="-2222.0" y="1523" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">sheet</text>
-<text x="-1102.0" y="1790" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Create a post</text>
-<text x="-3678.0" y="318" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">instant</text>
-<text x="-3678.0" y="339" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">posting</text>
-<text x="-3454.0" y="318" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">extract fields</text>
-<text x="-3454.0" y="339" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">from the form</text>
-<text x="-1726.0" y="766" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">first time gen</text>
-<text x="-1726.0" y="787" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">, or feedback</text>
-<text x="-1726.0" y="808" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">re gen?</text>
-<text x="-3214.0" y="318" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">isFirstContentCreation</text>
-<text x="-3534.0" y="1230" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">grab the row</text>
-<text x="-3534.0" y="1251" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">user want to</text>
-<text x="-3534.0" y="1272" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">complain about</text>
-<text x="-3086.0" y="1134" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">set user</text>
-<text x="-3086.0" y="1155" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">feedback on</text>
-<text x="-3086.0" y="1176" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">text</text>
-<text x="-3086.0" y="1326" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">set user</text>
-<text x="-3086.0" y="1347" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">feedback on</text>
-<text x="-3086.0" y="1368" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">img</text>
-<text x="-2894.0" y="1230" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">No Operation,</text>
-<text x="-2894.0" y="1251" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">do nothing</text>
-<text x="-1390.0" y="750" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">text content</text>
-<text x="-1390.0" y="771" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">prompt</text>
-<text x="-1390.0" y="792" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">selector(firs…</text>
-<text x="50.0" y="126" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">first time img</text>
-<text x="50.0" y="147" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">gen prompt</text>
-<text x="-1918.0" y="782" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">path detection</text>
-<text x="258.0" y="158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">img gen prompt</text>
-<text x="258.0" y="179" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">selector(first</text>
-<text x="258.0" y="200" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">creation vs…</text>
-<text x="-1164.0" y="750" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Content writer</text>
-<text x="-1164.0" y="771" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Agent</text>
-<text x="-1032.0" y="442" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Structured</text>
-<text x="-1032.0" y="463" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Output Parser</text>
-<text x="-2142.0" y="782" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">set company</text>
-<text x="-2142.0" y="803" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">info</text>
-<text x="-2990.0" y="318" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">set initial</text>
-<text x="-2990.0" y="339" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">prompts</text>
-<text x="1794.0" y="702" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Save image to</text>
-<text x="1794.0" y="723" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">imgbb</text>
-<text x="66.0" y="1310" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">first time gen</text>
-<text x="66.0" y="1331" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">, or feedback</text>
-<text x="66.0" y="1352" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">re gen?1</text>
-<text x="2130.0" y="846" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Merge</text>
-<text x="-3310.0" y="1230" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">if it is</text>
-<text x="-3310.0" y="1251" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">feedback about</text>
-<text x="-3310.0" y="1272" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">text</text>
-<text x="338.0" y="1326" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Update row in</text>
-<text x="338.0" y="1347" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">sheet1</text>
-<text x="-1240.0" y="586" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">OpenAI Chat</text>
-<text x="-1240.0" y="607" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Model</text>
-<text x="338.0" y="1518" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Update row in</text>
-<text x="338.0" y="1539" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">sheet2</text>
-<text x="674.0" y="1518" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">grab row to</text>
-<text x="674.0" y="1539" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">fill email</text>
-<text x="658.0" y="1326" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">grab row to</text>
-<text x="658.0" y="1347" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">fill email1</text>
-<text x="34.0" y="606" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">if it is 1st</text>
-<text x="34.0" y="627" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">creation</text>
-<text x="34.0" y="648" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">generate new…</text>
-<text x="210.0" y="718" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">get existing</text>
-<text x="210.0" y="739" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">ID (serves as</text>
-<text x="210.0" y="760" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">img&amp;Row ID )</text>
-<text x="578.0" y="622" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Merge2</text>
-<text x="-3982.0" y="1214" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">on user filled</text>
-<text x="-3982.0" y="1235" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">content</text>
-<text x="-3982.0" y="1256" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">approve/rejec…</text>
-<text x="-3790.0" y="1214" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">If approved</text>
-<text x="1378.0" y="1134" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">log extradata</text>
-<text x="1394.0" y="1326" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Reply to a</text>
-<text x="1394.0" y="1347" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">message</text>
-<text x="1394.0" y="1518" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Reply to a</text>
-<text x="1394.0" y="1539" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">message1</text>
-<text x="962.0" y="1326" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">sheet row to</text>
-<text x="962.0" y="1347" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">JSON</text>
-<text x="962.0" y="1518" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">sheet row to</text>
-<text x="962.0" y="1539" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">JSON1</text>
-<text x="1218.0" y="158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">HTTP Request1</text>
-<text x="1570.0" y="238" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">convert base64</text>
-<text x="1570.0" y="259" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">img to binary</text>
-<text x="1570.0" y="280" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">img</text>
-<text x="450.0" y="158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">remove</text>
-<text x="450.0" y="179" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">problematic</text>
-<text x="450.0" y="200" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">characters</text>
-<text x="642.0" y="158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">craft an image</text>
-<text x="642.0" y="179" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">creation</text>
-<text x="642.0" y="200" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">prompt</text>
-<text x="994.0" y="158" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">remove</text>
-<text x="994.0" y="179" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">problematic</text>
-<text x="994.0" y="200" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">characters1</text>
-<text x="-2030.0" y="1502" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">grab the row</text>
-<text x="-2030.0" y="1523" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">of approved</text>
-<text x="-2030.0" y="1544" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">content</text>
-<text x="-1326.0" y="1710" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">get the image</text>
-<text x="-1326.0" y="1731" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">binary</text>
-<text x="-1550.0" y="1518" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">combine post</text>
-<text x="-1550.0" y="1539" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">text &amp;</text>
-<text x="-1550.0" y="1560" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">hashtags</text>
-<text x="-1854.0" y="1502" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">instant</text>
-<text x="-1854.0" y="1523" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">posting?</text>
-<text x="-1390.0" y="1006" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">grab the row</text>
-<text x="-606.0" y="878" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">standardized</text>
-<text x="-606.0" y="899" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">content field</text>
-<text x="-894.0" y="750" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">extract</text>
-<text x="-894.0" y="771" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">content</text>
-<text x="-878.0" y="1006" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">extract</text>
-<text x="-878.0" y="1027" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">content1</text>
-<text x="-398.0" y="878" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">if img</text>
-<text x="-398.0" y="899" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">generation is</text>
-<text x="-398.0" y="920" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">needed</text>
-<text x="-1710.0" y="1710" text-anchor="middle" font-size="18" fill="#e6e9eb" stroke="#1f2326" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Wait</text>
+<!-- n50&#45;&gt;n53 -->
+<g id="edge53" class="edge">
+<title>n50&#45;&gt;n53</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2321.57,-223.29C2403.31,-220.99 2548.6,-216.92 2640.43,-214.34"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2640.54,-216.9 2647.77,-214.14 2640.4,-211.79 2640.54,-216.9"/>
+</g>
+<!-- n51&#45;&gt;n54 -->
+<g id="edge54" class="edge">
+<title>n51&#45;&gt;n54</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3037.23,-151C3050.14,-151 3063.4,-151 3076.32,-151"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3076.58,-153.56 3083.88,-151 3076.58,-148.45 3076.58,-153.56"/>
+</g>
+<!-- n52&#45;&gt;n51 -->
+<g id="edge55" class="edge">
+<title>n52&#45;&gt;n51</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2797.03,-127.51C2811.29,-129.82 2826.54,-132.29 2841.58,-134.73"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2841.33,-137.28 2848.95,-135.92 2842.15,-132.23 2841.33,-137.28"/>
+</g>
+<!-- n53&#45;&gt;n51 -->
+<g id="edge56" class="edge">
+<title>n53&#45;&gt;n51</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2802.15,-190.49C2814.86,-186.9 2828.22,-183.13 2841.42,-179.4"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2842.41,-181.78 2848.74,-177.34 2841.02,-176.86 2842.41,-181.78"/>
+</g>
+<!-- n54&#45;&gt;n15 -->
+<g id="edge57" class="edge">
+<title>n54&#45;&gt;n15</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3258.02,-166.75C3271.08,-169.14 3284.56,-171.61 3297.64,-174"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3297.22,-176.52 3304.86,-175.33 3298.14,-171.5 3297.22,-176.52"/>
+</g>
+<!-- n54&#45;&gt;n24 -->
+<g id="edge58" class="edge">
+<title>n54&#45;&gt;n24</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3258.18,-139.97C3345.92,-129.71 3485.95,-116 3607.5,-116 3607.5,-116 3607.5,-116 5421.5,-116 5565.37,-116 5605.77,-104.09 5744,-144 5758.14,-148.08 5772.69,-154.63 5785.6,-161.4"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5784.56,-163.74 5792.2,-164.95 5786.98,-159.24 5784.56,-163.74"/>
+</g>
+<!-- n55&#45;&gt;n48 -->
+<g id="edge59" class="edge">
+<title>n55&#45;&gt;n48</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1337.97,-360.08C1367.31,-356.3 1413.34,-350.37 1455.55,-344.93"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1455.92,-347.46 1462.84,-344 1455.27,-342.4 1455.92,-347.46"/>
+</g>
+<!-- n0 -->
+<g id="node0" class="node">
+<title>n0</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6302,-280C6302,-280 6143,-280 6143,-280 6137,-280 6131,-274 6131,-268 6131,-268 6131,-248 6131,-248 6131,-242 6137,-236 6143,-236 6143,-236 6302,-236 6302,-236 6308,-236 6314,-242 6314,-248 6314,-248 6314,-268 6314,-268 6314,-274 6308,-280 6302,-280"/>
+<text text-anchor="start" x="6145" y="-260" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Append row in sheet</text>
+<text text-anchor="start" x="6183" y="-248.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n1 -->
+<g id="node1" class="node">
+<title>n1</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M5723,-216.5C5723,-216.5 5531,-216.5 5531,-216.5 5525,-216.5 5519,-210.5 5519,-204.5 5519,-204.5 5519,-169.5 5519,-169.5 5519,-163.5 5525,-157.5 5531,-157.5 5531,-157.5 5723,-157.5 5723,-157.5 5729,-157.5 5735,-163.5 5735,-169.5 5735,-169.5 5735,-204.5 5735,-204.5 5735,-210.5 5729,-216.5 5723,-216.5"/>
+<text text-anchor="start" x="5533" y="-196.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Upload generated img to</text>
+<text text-anchor="start" x="5533" y="-181.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">drive</text>
+<text text-anchor="start" x="5592" y="-169.7" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Drive</text>
+</g>
+<!-- n2 -->
+<g id="node2" class="node">
+<title>n2</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5319,-322C5319,-322 5108,-322 5108,-322 5102,-322 5096,-316 5096,-310 5096,-310 5096,-260 5096,-260 5096,-254 5102,-248 5108,-248 5108,-248 5319,-248 5319,-248 5325,-248 5331,-254 5331,-260 5331,-260 5331,-310 5331,-310 5331,-316 5325,-322 5319,-322"/>
+<text text-anchor="start" x="5110" y="-302" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Generate Timestamp based</text>
+<text text-anchor="start" x="5110" y="-287" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">ID (serves as img&amp;Row ID</text>
+<text text-anchor="start" x="5110" y="-272" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">)</text>
+<text text-anchor="start" x="5204.5" y="-260.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n3 -->
+<g id="node3" class="node">
+<title>n3</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6524,-280C6524,-280 6397,-280 6397,-280 6391,-280 6385,-274 6385,-268 6385,-268 6385,-248 6385,-248 6385,-242 6391,-236 6397,-236 6397,-236 6524,-236 6524,-236 6530,-236 6536,-242 6536,-248 6536,-248 6536,-268 6536,-268 6536,-274 6530,-280 6524,-280"/>
+<text text-anchor="start" x="6399" y="-260" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send a message</text>
+<text text-anchor="start" x="6445" y="-248.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+</g>
+<!-- n4 -->
+<g id="node4" class="node">
+<title>n4</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M596.5,-353C596.5,-353 441.5,-353 441.5,-353 435.5,-353 429.5,-347 429.5,-341 429.5,-341 429.5,-321 429.5,-321 429.5,-315 435.5,-309 441.5,-309 441.5,-309 596.5,-309 596.5,-309 602.5,-309 608.5,-315 608.5,-321 608.5,-321 608.5,-341 608.5,-341 608.5,-347 602.5,-353 596.5,-353"/>
+<text text-anchor="start" x="443.5" y="-333" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update row in sheet</text>
+<text text-anchor="start" x="479.5" y="-321.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n5 -->
+<g id="node5" class="node">
+<title>n5</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2069.5,-354C2069.5,-354 1965.5,-354 1965.5,-354 1959.5,-354 1953.5,-348 1953.5,-342 1953.5,-342 1953.5,-322 1953.5,-322 1953.5,-316 1959.5,-310 1965.5,-310 1965.5,-310 2069.5,-310 2069.5,-310 2075.5,-310 2081.5,-316 2081.5,-322 2081.5,-322 2081.5,-342 2081.5,-342 2081.5,-348 2075.5,-354 2069.5,-354"/>
+<text text-anchor="start" x="1967.5" y="-334" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Create a post</text>
+<text text-anchor="start" x="1994.5" y="-322.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">linked In</text>
+</g>
+<!-- n6 -->
+<g id="node6" class="node">
+<title>n6</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M578,-119C578,-119 460,-119 460,-119 454,-119 448,-113 448,-107 448,-107 448,-87 448,-87 448,-81 454,-75 460,-75 460,-75 578,-75 578,-75 584,-75 590,-81 590,-87 590,-87 590,-107 590,-107 590,-113 584,-119 578,-119"/>
+<text text-anchor="start" x="462" y="-99" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">instant posting</text>
+<text text-anchor="start" x="485.5" y="-87.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">form Trigger</text>
+</g>
+<!-- n7 -->
+<g id="node7" class="node">
+<title>n7</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M861.5,-126.5C861.5,-126.5 690.5,-126.5 690.5,-126.5 684.5,-126.5 678.5,-120.5 678.5,-114.5 678.5,-114.5 678.5,-79.5 678.5,-79.5 678.5,-73.5 684.5,-67.5 690.5,-67.5 690.5,-67.5 861.5,-67.5 861.5,-67.5 867.5,-67.5 873.5,-73.5 873.5,-79.5 873.5,-79.5 873.5,-114.5 873.5,-114.5 873.5,-120.5 867.5,-126.5 861.5,-126.5"/>
+<text text-anchor="start" x="692.5" y="-106.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">extract fields form the</text>
+<text text-anchor="start" x="692.5" y="-91.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Form that ran</text>
+<text text-anchor="start" x="767" y="-79.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n8 -->
+<g id="node8" class="node">
+<title>n8</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M2084.5,-168.5C2084.5,-168.5 1950.5,-168.5 1950.5,-168.5 1944.5,-168.5 1938.5,-162.5 1938.5,-156.5 1938.5,-156.5 1938.5,-121.5 1938.5,-121.5 1938.5,-115.5 1944.5,-109.5 1950.5,-109.5 1950.5,-109.5 2084.5,-109.5 2084.5,-109.5 2090.5,-109.5 2096.5,-115.5 2096.5,-121.5 2096.5,-121.5 2096.5,-156.5 2096.5,-156.5 2096.5,-162.5 2090.5,-168.5 2084.5,-168.5"/>
+<text text-anchor="start" x="1952.5" y="-148.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">first time gen , or</text>
+<text text-anchor="start" x="1952.5" y="-133.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">feedback re gen?</text>
+<text text-anchor="start" x="1999.5" y="-121.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">switch</text>
+</g>
+<!-- n9 -->
+<g id="node9" class="node">
+<title>n9</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1127,-119C1127,-119 955,-119 955,-119 949,-119 943,-113 943,-107 943,-107 943,-87 943,-87 943,-81 949,-75 955,-75 955,-75 1127,-75 1127,-75 1133,-75 1139,-81 1139,-87 1139,-87 1139,-107 1139,-107 1139,-113 1133,-119 1127,-119"/>
+<text text-anchor="start" x="957" y="-99" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">isFirstContentCreation</text>
+<text text-anchor="start" x="1032" y="-87.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n10 -->
+<g id="node10" class="node">
+<title>n10</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M608,-278.5C608,-278.5 430,-278.5 430,-278.5 424,-278.5 418,-272.5 418,-266.5 418,-266.5 418,-231.5 418,-231.5 418,-225.5 424,-219.5 430,-219.5 430,-219.5 608,-219.5 608,-219.5 614,-219.5 620,-225.5 620,-231.5 620,-231.5 620,-266.5 620,-266.5 620,-272.5 614,-278.5 608,-278.5"/>
+<text text-anchor="start" x="432" y="-258.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab the row user want</text>
+<text text-anchor="start" x="432" y="-243.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">to complain about</text>
+<text text-anchor="start" x="479.5" y="-231.7" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n11 -->
+<g id="node11" class="node">
+<title>n11</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1121.5,-205.5C1121.5,-205.5 960.5,-205.5 960.5,-205.5 954.5,-205.5 948.5,-199.5 948.5,-193.5 948.5,-193.5 948.5,-158.5 948.5,-158.5 948.5,-152.5 954.5,-146.5 960.5,-146.5 960.5,-146.5 1121.5,-146.5 1121.5,-146.5 1127.5,-146.5 1133.5,-152.5 1133.5,-158.5 1133.5,-158.5 1133.5,-193.5 1133.5,-193.5 1133.5,-199.5 1127.5,-205.5 1121.5,-205.5"/>
+<text text-anchor="start" x="962.5" y="-185.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">set user feedback on</text>
+<text text-anchor="start" x="962.5" y="-170.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">text</text>
+<text text-anchor="start" x="1032" y="-158.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n12 -->
+<g id="node12" class="node">
+<title>n12</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1138,-277C1138,-277 944,-277 944,-277 938,-277 932,-271 932,-265 932,-265 932,-245 932,-245 932,-239 938,-233 944,-233 944,-233 1138,-233 1138,-233 1144,-233 1150,-239 1150,-245 1150,-245 1150,-265 1150,-265 1150,-271 1144,-277 1138,-277"/>
+<text text-anchor="start" x="946" y="-257" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">set user feedback on img</text>
+<text text-anchor="start" x="1032" y="-245.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n13 -->
+<g id="node13" class="node">
+<title>n13</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1404,-198C1404,-198 1209,-198 1209,-198 1203,-198 1197,-192 1197,-186 1197,-186 1197,-166 1197,-166 1197,-160 1203,-154 1209,-154 1209,-154 1404,-154 1404,-154 1410,-154 1416,-160 1416,-166 1416,-166 1416,-186 1416,-186 1416,-192 1410,-198 1404,-198"/>
+<text text-anchor="start" x="1211" y="-178" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">No Operation, do nothing</text>
+<text text-anchor="start" x="1289.5" y="-166.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">no Op</text>
+</g>
+<!-- n14 -->
+<g id="node14" class="node">
+<title>n14</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2342,-176C2342,-176 2177,-176 2177,-176 2171,-176 2165,-170 2165,-164 2165,-164 2165,-114 2165,-114 2165,-108 2171,-102 2177,-102 2177,-102 2342,-102 2342,-102 2348,-102 2354,-108 2354,-114 2354,-114 2354,-164 2354,-164 2354,-170 2348,-176 2342,-176"/>
+<text text-anchor="start" x="2179" y="-156" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">text content prompt</text>
+<text text-anchor="start" x="2179" y="-141" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">selector(first creation</text>
+<text text-anchor="start" x="2179" y="-126" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">vs feedback)</text>
+<text text-anchor="start" x="2246" y="-114.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n15 -->
+<g id="node15" class="node">
+<title>n15</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3455,-219.5C3455,-219.5 3317,-219.5 3317,-219.5 3311,-219.5 3305,-213.5 3305,-207.5 3305,-207.5 3305,-172.5 3305,-172.5 3305,-166.5 3311,-160.5 3317,-160.5 3317,-160.5 3455,-160.5 3455,-160.5 3461,-160.5 3467,-166.5 3467,-172.5 3467,-172.5 3467,-207.5 3467,-207.5 3467,-213.5 3461,-219.5 3455,-219.5"/>
+<text text-anchor="start" x="3319" y="-199.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">first time img gen</text>
+<text text-anchor="start" x="3319" y="-184.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">prompt</text>
+<text text-anchor="start" x="3377" y="-172.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n16 -->
+<g id="node16" class="node">
+<title>n16</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1848.5,-161C1848.5,-161 1733.5,-161 1733.5,-161 1727.5,-161 1721.5,-155 1721.5,-149 1721.5,-149 1721.5,-129 1721.5,-129 1721.5,-123 1727.5,-117 1733.5,-117 1733.5,-117 1848.5,-117 1848.5,-117 1854.5,-117 1860.5,-123 1860.5,-129 1860.5,-129 1860.5,-149 1860.5,-149 1860.5,-155 1854.5,-161 1848.5,-161"/>
+<text text-anchor="start" x="1735.5" y="-141" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">path detection</text>
+<text text-anchor="start" x="1777.5" y="-129.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n17 -->
+<g id="node17" class="node">
+<title>n17</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3691,-231C3691,-231 3526,-231 3526,-231 3520,-231 3514,-225 3514,-219 3514,-219 3514,-169 3514,-169 3514,-163 3520,-157 3526,-157 3526,-157 3691,-157 3691,-157 3697,-157 3703,-163 3703,-169 3703,-169 3703,-219 3703,-219 3703,-225 3697,-231 3691,-231"/>
+<text text-anchor="start" x="3528" y="-211" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">img gen prompt</text>
+<text text-anchor="start" x="3528" y="-196" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">selector(first creation</text>
+<text text-anchor="start" x="3528" y="-181" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">vs img feedback)</text>
+<text text-anchor="start" x="3595" y="-169.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n18 -->
+<g id="node18" class="node">
+<title>n18</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M2589,-88C2589,-88 2427,-88 2427,-88 2421,-88 2415,-82 2415,-76 2415,-76 2415,-56 2415,-56 2415,-50 2421,-44 2427,-44 2427,-44 2589,-44 2589,-44 2595,-44 2601,-50 2601,-56 2601,-56 2601,-76 2601,-76 2601,-82 2595,-88 2589,-88"/>
+<text text-anchor="start" x="2429" y="-68" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Content writer Agent</text>
+<text text-anchor="start" x="2492" y="-56.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+</g>
+<!-- n19 -->
+<g id="node19" class="node">
+<title>n19</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M2356,-75C2356,-75 2163,-75 2163,-75 2157,-75 2151,-69 2151,-63 2151,-63 2151,-43 2151,-43 2151,-37 2157,-31 2163,-31 2163,-31 2356,-31 2356,-31 2362,-31 2368,-37 2368,-43 2368,-43 2368,-63 2368,-63 2368,-69 2362,-75 2356,-75"/>
+<text text-anchor="start" x="2165" y="-55" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Structured Output Parser</text>
+<text text-anchor="start" x="2191.5" y="-43.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">output Parser Structured</text>
+</g>
+<!-- n20 -->
+<g id="node20" class="node">
+<title>n20</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1624,-161C1624,-161 1490,-161 1490,-161 1484,-161 1478,-155 1478,-149 1478,-149 1478,-129 1478,-129 1478,-123 1484,-117 1490,-117 1490,-117 1624,-117 1624,-117 1630,-117 1636,-123 1636,-129 1636,-129 1636,-149 1636,-149 1636,-155 1630,-161 1624,-161"/>
+<text text-anchor="start" x="1492" y="-141" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">set company info</text>
+<text text-anchor="start" x="1548" y="-129.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n21 -->
+<g id="node21" class="node">
+<title>n21</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1377,-123C1377,-123 1236,-123 1236,-123 1230,-123 1224,-117 1224,-111 1224,-111 1224,-91 1224,-91 1224,-85 1230,-79 1236,-79 1236,-79 1377,-79 1377,-79 1383,-79 1389,-85 1389,-91 1389,-91 1389,-111 1389,-111 1389,-117 1383,-123 1377,-123"/>
+<text text-anchor="start" x="1238" y="-103" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">set initial prompts</text>
+<text text-anchor="start" x="1297.5" y="-91.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n22 -->
+<g id="node22" class="node">
+<title>n22</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5732,-288C5732,-288 5522,-288 5522,-288 5516,-288 5510,-282 5510,-276 5510,-276 5510,-256 5510,-256 5510,-250 5516,-244 5522,-244 5522,-244 5732,-244 5732,-244 5738,-244 5744,-250 5744,-256 5744,-256 5744,-276 5744,-276 5744,-282 5738,-288 5732,-288"/>
+<text text-anchor="start" x="5524" y="-268" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Save Image to imgbb.com3</text>
+<text text-anchor="start" x="5591" y="-256.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n23 -->
+<g id="node23" class="node">
+<title>n23</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M6069,-216.5C6069,-216.5 5925,-216.5 5925,-216.5 5919,-216.5 5913,-210.5 5913,-204.5 5913,-204.5 5913,-169.5 5913,-169.5 5913,-163.5 5919,-157.5 5925,-157.5 5925,-157.5 6069,-157.5 6069,-157.5 6075,-157.5 6081,-163.5 6081,-169.5 6081,-169.5 6081,-204.5 6081,-204.5 6081,-210.5 6075,-216.5 6069,-216.5"/>
+<text text-anchor="start" x="5927" y="-196.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">first time gen , or</text>
+<text text-anchor="start" x="5927" y="-181.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">feedback re gen?1</text>
+<text text-anchor="start" x="5979" y="-169.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">switch</text>
+</g>
+<!-- n24 -->
+<g id="node24" class="node">
+<title>n24</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M5854,-209C5854,-209 5803,-209 5803,-209 5797,-209 5791,-203 5791,-197 5791,-197 5791,-177 5791,-177 5791,-171 5797,-165 5803,-165 5803,-165 5854,-165 5854,-165 5860,-165 5866,-171 5866,-177 5866,-177 5866,-197 5866,-197 5866,-203 5860,-209 5854,-209"/>
+<text text-anchor="start" x="5805" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Merge</text>
+<text text-anchor="start" x="5810.5" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">merge</text>
+</g>
+<!-- n25 -->
+<g id="node25" class="node">
+<title>n25</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M859.5,-276.5C859.5,-276.5 692.5,-276.5 692.5,-276.5 686.5,-276.5 680.5,-270.5 680.5,-264.5 680.5,-264.5 680.5,-229.5 680.5,-229.5 680.5,-223.5 686.5,-217.5 692.5,-217.5 692.5,-217.5 859.5,-217.5 859.5,-217.5 865.5,-217.5 871.5,-223.5 871.5,-229.5 871.5,-229.5 871.5,-264.5 871.5,-264.5 871.5,-270.5 865.5,-276.5 859.5,-276.5"/>
+<text text-anchor="start" x="694.5" y="-256.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">if it is feedback about</text>
+<text text-anchor="start" x="694.5" y="-241.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">text</text>
+<text text-anchor="start" x="772.5" y="-229.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n26 -->
+<g id="node26" class="node">
+<title>n26</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6305,-209C6305,-209 6140,-209 6140,-209 6134,-209 6128,-203 6128,-197 6128,-197 6128,-177 6128,-177 6128,-171 6134,-165 6140,-165 6140,-165 6305,-165 6305,-165 6311,-165 6317,-171 6317,-177 6317,-177 6317,-197 6317,-197 6317,-203 6311,-209 6305,-209"/>
+<text text-anchor="start" x="6142" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update row in sheet1</text>
+<text text-anchor="start" x="6183" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n27 -->
+<g id="node27" class="node">
+<title>n27</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M2092,-44C2092,-44 1943,-44 1943,-44 1937,-44 1931,-38 1931,-32 1931,-32 1931,-12 1931,-12 1931,-6 1937,0 1943,0 1943,0 2092,0 2092,0 2098,0 2104,-6 2104,-12 2104,-12 2104,-32 2104,-32 2104,-38 2098,-44 2092,-44"/>
+<text text-anchor="start" x="1945" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">OpenAI Chat Model</text>
+<text text-anchor="start" x="1972" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
+</g>
+<!-- n28 -->
+<g id="node28" class="node">
+<title>n28</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6305,-138C6305,-138 6140,-138 6140,-138 6134,-138 6128,-132 6128,-126 6128,-126 6128,-106 6128,-106 6128,-100 6134,-94 6140,-94 6140,-94 6305,-94 6305,-94 6311,-94 6317,-100 6317,-106 6317,-106 6317,-126 6317,-126 6317,-132 6311,-138 6305,-138"/>
+<text text-anchor="start" x="6142" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update row in sheet2</text>
+<text text-anchor="start" x="6183" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n29 -->
+<g id="node29" class="node">
+<title>n29</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6540,-138C6540,-138 6381,-138 6381,-138 6375,-138 6369,-132 6369,-126 6369,-126 6369,-106 6369,-106 6369,-100 6375,-94 6381,-94 6381,-94 6540,-94 6540,-94 6546,-94 6552,-100 6552,-106 6552,-106 6552,-126 6552,-126 6552,-132 6546,-138 6540,-138"/>
+<text text-anchor="start" x="6383" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab row to fill email</text>
+<text text-anchor="start" x="6421" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n30 -->
+<g id="node30" class="node">
+<title>n30</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6545,-209C6545,-209 6376,-209 6376,-209 6370,-209 6364,-203 6364,-197 6364,-197 6364,-177 6364,-177 6364,-171 6370,-165 6376,-165 6376,-165 6545,-165 6545,-165 6551,-165 6557,-171 6557,-177 6557,-177 6557,-197 6557,-197 6557,-203 6551,-209 6545,-209"/>
+<text text-anchor="start" x="6378" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab row to fill email1</text>
+<text text-anchor="start" x="6421" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n31 -->
+<g id="node31" class="node">
+<title>n31</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M5037,-223.5C5037,-223.5 4897,-223.5 4897,-223.5 4891,-223.5 4885,-217.5 4885,-211.5 4885,-211.5 4885,-176.5 4885,-176.5 4885,-170.5 4891,-164.5 4897,-164.5 4897,-164.5 5037,-164.5 5037,-164.5 5043,-164.5 5049,-170.5 5049,-176.5 5049,-176.5 5049,-211.5 5049,-211.5 5049,-217.5 5043,-223.5 5037,-223.5"/>
+<text text-anchor="start" x="4899" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">if it is 1st creation</text>
+<text text-anchor="start" x="4899" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">generate new ID</text>
+<text text-anchor="start" x="4963.5" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n32 -->
+<g id="node32" class="node">
+<title>n32</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5300,-220.5C5300,-220.5 5127,-220.5 5127,-220.5 5121,-220.5 5115,-214.5 5115,-208.5 5115,-208.5 5115,-173.5 5115,-173.5 5115,-167.5 5121,-161.5 5127,-161.5 5127,-161.5 5300,-161.5 5300,-161.5 5306,-161.5 5312,-167.5 5312,-173.5 5312,-173.5 5312,-208.5 5312,-208.5 5312,-214.5 5306,-220.5 5300,-220.5"/>
+<text text-anchor="start" x="5129" y="-200.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">get existing ID (serves</text>
+<text text-anchor="start" x="5129" y="-185.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">as img&amp;Row ID )</text>
+<text text-anchor="start" x="5204.5" y="-173.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n33 -->
+<g id="node33" class="node">
+<title>n33</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M5451,-250C5451,-250 5390,-250 5390,-250 5384,-250 5378,-244 5378,-238 5378,-238 5378,-218 5378,-218 5378,-212 5384,-206 5390,-206 5390,-206 5451,-206 5451,-206 5457,-206 5463,-212 5463,-218 5463,-218 5463,-238 5463,-238 5463,-244 5457,-250 5451,-250"/>
+<text text-anchor="start" x="5392" y="-230" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Merge2</text>
+<text text-anchor="start" x="5402.5" y="-218.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">merge</text>
+</g>
+<!-- n34 -->
+<g id="node34" class="node">
+<title>n34</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M198,-319.5C198,-319.5 12,-319.5 12,-319.5 6,-319.5 0,-313.5 0,-307.5 0,-307.5 0,-272.5 0,-272.5 0,-266.5 6,-260.5 12,-260.5 12,-260.5 198,-260.5 198,-260.5 204,-260.5 210,-266.5 210,-272.5 210,-272.5 210,-307.5 210,-307.5 210,-313.5 204,-319.5 198,-319.5"/>
+<text text-anchor="start" x="14" y="-299.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">on user filled content</text>
+<text text-anchor="start" x="14" y="-284.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">approve/rejection FORM</text>
+<text text-anchor="start" x="80.5" y="-272.7" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">webhook</text>
+</g>
+<!-- n35 -->
+<g id="node35" class="node">
+<title>n35</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M359,-312C359,-312 269,-312 269,-312 263,-312 257,-306 257,-300 257,-300 257,-280 257,-280 257,-274 263,-268 269,-268 269,-268 359,-268 359,-268 365,-268 371,-274 371,-280 371,-280 371,-300 371,-300 371,-306 365,-312 359,-312"/>
+<text text-anchor="start" x="271" y="-292" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">If approved</text>
+<text text-anchor="start" x="310.5" y="-280.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n36 -->
+<g id="node36" class="node">
+<title>n36</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6743,-280C6743,-280 6638,-280 6638,-280 6632,-280 6626,-274 6626,-268 6626,-268 6626,-248 6626,-248 6626,-242 6632,-236 6638,-236 6638,-236 6743,-236 6743,-236 6749,-236 6755,-242 6755,-248 6755,-248 6755,-268 6755,-268 6755,-274 6749,-280 6743,-280"/>
+<text text-anchor="start" x="6640" y="-260" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">log extradata</text>
+<text text-anchor="start" x="6651" y="-248.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n37 -->
+<g id="node37" class="node">
+<title>n37</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6991,-209C6991,-209 6841,-209 6841,-209 6835,-209 6829,-203 6829,-197 6829,-197 6829,-177 6829,-177 6829,-171 6835,-165 6841,-165 6841,-165 6991,-165 6991,-165 6997,-165 7003,-171 7003,-177 7003,-177 7003,-197 7003,-197 7003,-203 6997,-209 6991,-209"/>
+<text text-anchor="start" x="6843" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Reply to a message</text>
+<text text-anchor="start" x="6900.5" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+</g>
+<!-- n38 -->
+<g id="node38" class="node">
+<title>n38</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6996,-138C6996,-138 6836,-138 6836,-138 6830,-138 6824,-132 6824,-126 6824,-126 6824,-106 6824,-106 6824,-100 6830,-94 6836,-94 6836,-94 6996,-94 6996,-94 7002,-94 7008,-100 7008,-106 7008,-106 7008,-126 7008,-126 7008,-132 7002,-138 6996,-138"/>
+<text text-anchor="start" x="6838" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Reply to a message1</text>
+<text text-anchor="start" x="6900.5" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+</g>
+<!-- n39 -->
+<g id="node39" class="node">
+<title>n39</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6760,-209C6760,-209 6621,-209 6621,-209 6615,-209 6609,-203 6609,-197 6609,-197 6609,-177 6609,-177 6609,-171 6615,-165 6621,-165 6621,-165 6760,-165 6760,-165 6766,-165 6772,-171 6772,-177 6772,-177 6772,-197 6772,-197 6772,-203 6766,-209 6760,-209"/>
+<text text-anchor="start" x="6623" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">sheet row to JSON</text>
+<text text-anchor="start" x="6677" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n40 -->
+<g id="node40" class="node">
+<title>n40</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6765,-138C6765,-138 6616,-138 6616,-138 6610,-138 6604,-132 6604,-126 6604,-126 6604,-106 6604,-106 6604,-100 6610,-94 6616,-94 6616,-94 6765,-94 6765,-94 6771,-94 6777,-100 6777,-106 6777,-106 6777,-126 6777,-126 6777,-132 6771,-138 6765,-138"/>
+<text text-anchor="start" x="6618" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">sheet row to JSON1</text>
+<text text-anchor="start" x="6677" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n41 -->
+<g id="node41" class="node">
+<title>n41</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4582,-216C4582,-216 4464,-216 4464,-216 4458,-216 4452,-210 4452,-204 4452,-204 4452,-184 4452,-184 4452,-178 4458,-172 4464,-172 4464,-172 4582,-172 4582,-172 4588,-172 4594,-178 4594,-184 4594,-184 4594,-204 4594,-204 4594,-210 4588,-216 4582,-216"/>
+<text text-anchor="start" x="4466" y="-196" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">HTTP Request1</text>
+<text text-anchor="start" x="4487" y="-184.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n42 -->
+<g id="node42" class="node">
+<title>n42</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4826,-223.5C4826,-223.5 4653,-223.5 4653,-223.5 4647,-223.5 4641,-217.5 4641,-211.5 4641,-211.5 4641,-176.5 4641,-176.5 4641,-170.5 4647,-164.5 4653,-164.5 4653,-164.5 4826,-164.5 4826,-164.5 4832,-164.5 4838,-170.5 4838,-176.5 4838,-176.5 4838,-211.5 4838,-211.5 4838,-217.5 4832,-223.5 4826,-223.5"/>
+<text text-anchor="start" x="4655" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">convert base64 img to</text>
+<text text-anchor="start" x="4655" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">binary img</text>
+<text text-anchor="start" x="4726" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n43 -->
+<g id="node43" class="node">
+<title>n43</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3917,-223.5C3917,-223.5 3762,-223.5 3762,-223.5 3756,-223.5 3750,-217.5 3750,-211.5 3750,-211.5 3750,-176.5 3750,-176.5 3750,-170.5 3756,-164.5 3762,-164.5 3762,-164.5 3917,-164.5 3917,-164.5 3923,-164.5 3929,-170.5 3929,-176.5 3929,-176.5 3929,-211.5 3929,-211.5 3929,-217.5 3923,-223.5 3917,-223.5"/>
+<text text-anchor="start" x="3764" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">remove problematic</text>
+<text text-anchor="start" x="3764" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">characters</text>
+<text text-anchor="start" x="3826" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n44 -->
+<g id="node44" class="node">
+<title>n44</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M4167,-223.5C4167,-223.5 3988,-223.5 3988,-223.5 3982,-223.5 3976,-217.5 3976,-211.5 3976,-211.5 3976,-176.5 3976,-176.5 3976,-170.5 3982,-164.5 3988,-164.5 3988,-164.5 4167,-164.5 4167,-164.5 4173,-164.5 4179,-170.5 4179,-176.5 4179,-176.5 4179,-211.5 4179,-211.5 4179,-217.5 4173,-223.5 4167,-223.5"/>
+<text text-anchor="start" x="3990" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">craft an image creation</text>
+<text text-anchor="start" x="3990" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">prompt</text>
+<text text-anchor="start" x="4056.5" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">open Ai</text>
+</g>
+<!-- n45 -->
+<g id="node45" class="node">
+<title>n45</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4393,-223.5C4393,-223.5 4238,-223.5 4238,-223.5 4232,-223.5 4226,-217.5 4226,-211.5 4226,-211.5 4226,-176.5 4226,-176.5 4226,-170.5 4232,-164.5 4238,-164.5 4238,-164.5 4393,-164.5 4393,-164.5 4399,-164.5 4405,-170.5 4405,-176.5 4405,-176.5 4405,-211.5 4405,-211.5 4405,-217.5 4399,-223.5 4393,-223.5"/>
+<text text-anchor="start" x="4240" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">remove problematic</text>
+<text text-anchor="start" x="4240" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">characters1</text>
+<text text-anchor="start" x="4302" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n46 -->
+<g id="node46" class="node">
+<title>n46</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M873,-362.5C873,-362.5 679,-362.5 679,-362.5 673,-362.5 667,-356.5 667,-350.5 667,-350.5 667,-315.5 667,-315.5 667,-309.5 673,-303.5 679,-303.5 679,-303.5 873,-303.5 873,-303.5 879,-303.5 885,-309.5 885,-315.5 885,-315.5 885,-350.5 885,-350.5 885,-356.5 879,-362.5 873,-362.5"/>
+<text text-anchor="start" x="681" y="-342.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab the row of approved</text>
+<text text-anchor="start" x="681" y="-327.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">content</text>
+<text text-anchor="start" x="736.5" y="-315.7" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n47 -->
+<g id="node47" class="node">
+<title>n47</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1872,-354C1872,-354 1710,-354 1710,-354 1704,-354 1698,-348 1698,-342 1698,-342 1698,-322 1698,-322 1698,-316 1704,-310 1710,-310 1710,-310 1872,-310 1872,-310 1878,-310 1884,-316 1884,-322 1884,-322 1884,-342 1884,-342 1884,-348 1878,-354 1872,-354"/>
+<text text-anchor="start" x="1712" y="-334" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">get the image binary</text>
+<text text-anchor="start" x="1755" y="-322.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n48 -->
+<g id="node48" class="node">
+<title>n48</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1639,-361.5C1639,-361.5 1475,-361.5 1475,-361.5 1469,-361.5 1463,-355.5 1463,-349.5 1463,-349.5 1463,-314.5 1463,-314.5 1463,-308.5 1469,-302.5 1475,-302.5 1475,-302.5 1639,-302.5 1639,-302.5 1645,-302.5 1651,-308.5 1651,-314.5 1651,-314.5 1651,-349.5 1651,-349.5 1651,-355.5 1645,-361.5 1639,-361.5"/>
+<text text-anchor="start" x="1477" y="-341.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">compine posts text &amp;</text>
+<text text-anchor="start" x="1477" y="-326.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">hashtags</text>
+<text text-anchor="start" x="1548" y="-314.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n49 -->
+<g id="node49" class="node">
+<title>n49</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1104,-355C1104,-355 978,-355 978,-355 972,-355 966,-349 966,-343 966,-343 966,-323 966,-323 966,-317 972,-311 978,-311 978,-311 1104,-311 1104,-311 1110,-311 1116,-317 1116,-323 1116,-323 1116,-343 1116,-343 1116,-349 1110,-355 1104,-355"/>
+<text text-anchor="start" x="980" y="-335" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">instant posting?</text>
+<text text-anchor="start" x="1037.5" y="-323.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n50 -->
+<g id="node50" class="node">
+<title>n50</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M2309.5,-247C2309.5,-247 2209.5,-247 2209.5,-247 2203.5,-247 2197.5,-241 2197.5,-235 2197.5,-235 2197.5,-215 2197.5,-215 2197.5,-209 2203.5,-203 2209.5,-203 2209.5,-203 2309.5,-203 2309.5,-203 2315.5,-203 2321.5,-209 2321.5,-215 2321.5,-215 2321.5,-235 2321.5,-235 2321.5,-241 2315.5,-247 2309.5,-247"/>
+<text text-anchor="start" x="2211.5" y="-227" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab the row</text>
+<text text-anchor="start" x="2220" y="-215.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n51 -->
+<g id="node51" class="node">
+<title>n51</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M3025,-180.5C3025,-180.5 2861,-180.5 2861,-180.5 2855,-180.5 2849,-174.5 2849,-168.5 2849,-168.5 2849,-133.5 2849,-133.5 2849,-127.5 2855,-121.5 2861,-121.5 2861,-121.5 3025,-121.5 3025,-121.5 3031,-121.5 3037,-127.5 3037,-133.5 3037,-133.5 3037,-168.5 3037,-168.5 3037,-174.5 3031,-180.5 3025,-180.5"/>
+<text text-anchor="start" x="2863" y="-160.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">standardized content</text>
+<text text-anchor="start" x="2863" y="-145.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">field</text>
+<text text-anchor="start" x="2925" y="-133.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">merge</text>
+</g>
+<!-- n52 -->
+<g id="node52" class="node">
+<title>n52</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2785,-138C2785,-138 2665,-138 2665,-138 2659,-138 2653,-132 2653,-126 2653,-126 2653,-106 2653,-106 2653,-100 2659,-94 2665,-94 2665,-94 2785,-94 2785,-94 2791,-94 2797,-100 2797,-106 2797,-106 2797,-126 2797,-126 2797,-132 2791,-138 2785,-138"/>
+<text text-anchor="start" x="2667" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">extract content</text>
+<text text-anchor="start" x="2716" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n53 -->
+<g id="node53" class="node">
+<title>n53</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2790,-234C2790,-234 2660,-234 2660,-234 2654,-234 2648,-228 2648,-222 2648,-222 2648,-202 2648,-202 2648,-196 2654,-190 2660,-190 2660,-190 2790,-190 2790,-190 2796,-190 2802,-196 2802,-202 2802,-202 2802,-222 2802,-222 2802,-228 2796,-234 2790,-234"/>
+<text text-anchor="start" x="2662" y="-214" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">extract content1</text>
+<text text-anchor="start" x="2716" y="-202.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n54 -->
+<g id="node54" class="node">
+<title>n54</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M3246,-180.5C3246,-180.5 3096,-180.5 3096,-180.5 3090,-180.5 3084,-174.5 3084,-168.5 3084,-168.5 3084,-133.5 3084,-133.5 3084,-127.5 3090,-121.5 3096,-121.5 3096,-121.5 3246,-121.5 3246,-121.5 3252,-121.5 3258,-127.5 3258,-133.5 3258,-133.5 3258,-168.5 3258,-168.5 3258,-174.5 3252,-180.5 3246,-180.5"/>
+<text text-anchor="start" x="3098" y="-160.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">if img generation is</text>
+<text text-anchor="start" x="3098" y="-145.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">needed</text>
+<text text-anchor="start" x="3167.5" y="-133.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n55 -->
+<g id="node55" class="node">
+<title>n55</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1325.5,-386C1325.5,-386 1287.5,-386 1287.5,-386 1281.5,-386 1275.5,-380 1275.5,-374 1275.5,-374 1275.5,-354 1275.5,-354 1275.5,-348 1281.5,-342 1287.5,-342 1287.5,-342 1325.5,-342 1325.5,-342 1331.5,-342 1337.5,-348 1337.5,-354 1337.5,-354 1337.5,-374 1337.5,-374 1337.5,-380 1331.5,-386 1325.5,-386"/>
+<text text-anchor="start" x="1289.5" y="-366" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Wait</text>
+<text text-anchor="start" x="1294.5" y="-354.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">wait</text>
+</g>
+</g>
 </svg>

@@ -1,0 +1,93 @@
+<svg width="1418" height="129"
+ viewBox="0.00 0.00 1417.40 128.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 103.2)">
+<title>workflow</title>
+<polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-103.2 1392.2,-103.2 1392.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="683.5" y="-54.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Daily recruiting health check</text>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge0" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M172.23,-22C185.37,-22 198.69,-22 211.14,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="211.46,-24.56 218.76,-22 211.46,-19.45 211.46,-24.56"/>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M326.18,-22C338.28,-22 351.59,-22 365.12,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="365.36,-24.56 372.66,-22 365.36,-19.45 365.36,-24.56"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M579.22,-22C592.26,-22 605.52,-22 618.32,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="618.5,-24.56 625.8,-22 618.5,-19.45 618.5,-24.56"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M790.15,-22C803.39,-22 816.9,-22 829.56,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="829.6,-24.56 836.9,-22 829.6,-19.45 829.6,-24.56"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M947.13,-22C959.48,-22 972.97,-22 986.46,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="986.66,-24.56 993.96,-22 986.66,-19.45 986.66,-24.56"/>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1170.01,-22C1183.03,-22 1196.43,-22 1209.34,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1209.58,-24.56 1216.88,-22 1209.58,-19.45 1209.58,-24.56"/>
+</g>
+<!-- n0 -->
+<g id="node0" class="node">
+<title>n0</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M160,-44C160,-44 12,-44 12,-44 6,-44 0,-38 0,-32 0,-32 0,-12 0,-12 0,-6 6,0 12,0 12,0 160,0 160,0 166,0 172,-6 172,-12 172,-12 172,-32 172,-32 172,-38 166,-44 160,-44"/>
+<text text-anchor="start" x="14" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Every day at 08:00</text>
+<text text-anchor="start" x="40.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">schedule Trigger</text>
+</g>
+<!-- n1 -->
+<g id="node1" class="node">
+<title>n1</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M314,-44C314,-44 231,-44 231,-44 225,-44 219,-38 219,-32 219,-32 219,-12 219,-12 219,-6 225,0 231,0 231,0 314,0 314,0 320,0 326,-6 326,-12 326,-12 326,-32 326,-32 326,-38 320,-44 314,-44"/>
+<text text-anchor="start" x="233" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read Log</text>
+<text text-anchor="start" x="233" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n2 -->
+<g id="node2" class="node">
+<title>n2</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M567,-44C567,-44 385,-44 385,-44 379,-44 373,-38 373,-32 373,-32 373,-12 373,-12 373,-6 379,0 385,0 385,0 567,0 567,0 573,0 579,-6 579,-12 579,-12 579,-32 579,-32 579,-38 573,-44 567,-44"/>
+<text text-anchor="start" x="387" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read Job_Requirements</text>
+<text text-anchor="start" x="436.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n3 -->
+<g id="node3" class="node">
+<title>n3</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M778,-44C778,-44 638,-44 638,-44 632,-44 626,-38 626,-32 626,-32 626,-12 626,-12 626,-6 632,0 638,0 638,0 778,0 778,0 784,0 790,-6 790,-12 790,-12 790,-32 790,-32 790,-38 784,-44 778,-44"/>
+<text text-anchor="start" x="640" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read Applications</text>
+<text text-anchor="start" x="668.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n4 -->
+<g id="node4" class="node">
+<title>n4</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M935,-44C935,-44 849,-44 849,-44 843,-44 837,-38 837,-32 837,-32 837,-12 837,-12 837,-6 843,0 849,0 849,0 935,0 935,0 941,0 947,-6 947,-12 947,-12 947,-32 947,-32 947,-38 941,-44 935,-44"/>
+<text text-anchor="start" x="851" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Find issues</text>
+<text text-anchor="start" x="878.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n5 -->
+<g id="node5" class="node">
+<title>n5</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1158,-44C1158,-44 1006,-44 1006,-44 1000,-44 994,-38 994,-32 994,-32 994,-12 994,-12 994,-6 1000,0 1006,0 1006,0 1158,0 1158,0 1164,0 1170,-6 1170,-12 1170,-12 1170,-32 1170,-32 1170,-38 1164,-44 1158,-44"/>
+<text text-anchor="start" x="1008" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Anything to report?</text>
+<text text-anchor="start" x="1078.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n6 -->
+<g id="node6" class="node">
+<title>n6</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1355,-44C1355,-44 1229,-44 1229,-44 1223,-44 1217,-38 1217,-32 1217,-32 1217,-12 1217,-12 1217,-6 1223,0 1229,0 1229,0 1355,0 1355,0 1361,0 1367,-6 1367,-12 1367,-12 1367,-32 1367,-32 1367,-38 1361,-44 1355,-44"/>
+<text text-anchor="start" x="1231" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Email the report</text>
+<text text-anchor="start" x="1276.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,661 @@
+<svg width="7288" height="594"
+ viewBox="0.00 0.00 7287.40 593.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 568.2)">
+<title>workflow</title>
+<polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-568.2 7262.2,-568.2 7262.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="3618.5" y="-519.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Revisit companies with incomplete results</text>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge0" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M155.18,-216C168.35,-216 181.86,-216 194.5,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="194.54,-218.56 201.84,-216 194.54,-213.45 194.54,-218.56"/>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M309.28,-216C321.61,-216 335.05,-216 348.4,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="348.5,-218.56 355.8,-216 348.5,-213.45 348.5,-218.56"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M514.19,-216C526.82,-216 540.12,-216 553.38,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="553.44,-218.56 560.74,-216 553.44,-213.45 553.44,-218.56"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M773.05,-216C786.08,-216 799.34,-216 812.21,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="812.44,-218.56 819.74,-216 812.44,-213.45 812.44,-218.56"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M997.2,-216C1010.08,-216 1023.37,-216 1036.35,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1036.64,-218.56 1043.94,-216 1036.64,-213.45 1036.64,-218.56"/>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1216.28,-216C1229.23,-216 1242.57,-216 1255.44,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1255.66,-218.56 1262.96,-216 1255.66,-213.45 1255.66,-218.56"/>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge6" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1413.02,-216C1425.76,-216 1439.17,-216 1452.44,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1452.49,-218.56 1459.79,-216 1452.49,-213.45 1452.49,-218.56"/>
+</g>
+<!-- n7&#45;&gt;n8 -->
+<g id="edge7" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1645.25,-216C1658.26,-216 1671.55,-216 1684.33,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1684.5,-218.56 1691.8,-216 1684.5,-213.45 1684.5,-218.56"/>
+</g>
+<!-- n8&#45;&gt;n10 -->
+<g id="edge39" class="edge">
+<title>n8&#45;&gt;n10</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1841.2,-216C1853.76,-216 1867.07,-216 1880.39,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1880.48,-218.56 1887.78,-216 1880.48,-213.45 1880.48,-218.56"/>
+</g>
+<!-- n9&#45;&gt;n13 -->
+<g id="edge42" class="edge">
+<title>n9&#45;&gt;n13</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2769.79,-252C2785.63,-252 2802.44,-252 2819.08,-252"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2819.41,-254.56 2826.71,-252 2819.41,-249.45 2819.41,-254.56"/>
+</g>
+<!-- n10&#45;&gt;n11 -->
+<g id="edge8" class="edge">
+<title>n10&#45;&gt;n11</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2103.33,-216C2116.22,-216 2129.36,-216 2142.17,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2142.36,-218.56 2149.66,-216 2142.36,-213.45 2142.36,-218.56"/>
+</g>
+<!-- n11&#45;&gt;n12 -->
+<g id="edge9" class="edge">
+<title>n11&#45;&gt;n12</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2337.04,-216C2350.06,-216 2363.38,-216 2376.24,-216"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2376.44,-218.56 2383.74,-216 2376.44,-213.45 2376.44,-218.56"/>
+</g>
+<!-- n12&#45;&gt;n9 -->
+<g id="edge40" class="edge">
+<title>n12&#45;&gt;n9</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2539.27,-228.59C2555.24,-231.21 2572.25,-234 2588.74,-236.7"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2588.66,-239.28 2596.28,-237.94 2589.49,-234.24 2588.66,-239.28"/>
+</g>
+<!-- n12&#45;&gt;n42 -->
+<g id="edge41" class="edge">
+<title>n12&#45;&gt;n42</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2539.27,-203.76C2552,-201.73 2565.37,-199.6 2578.63,-197.48"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2579.17,-199.98 2585.97,-196.31 2578.36,-194.94 2579.17,-199.98"/>
+</g>
+<!-- n13&#45;&gt;n14 -->
+<g id="edge10" class="edge">
+<title>n13&#45;&gt;n14</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2985.61,-274.01C3026.67,-294.5 3087.86,-325.03 3131,-346.55"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3130.09,-348.95 3137.76,-349.93 3132.37,-344.38 3130.09,-348.95"/>
+</g>
+<!-- n13&#45;&gt;n35 -->
+<g id="edge11" class="edge">
+<title>n13&#45;&gt;n35</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3054,-268.84C3068.79,-271.05 3083.73,-273.29 3097.92,-275.41"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3097.68,-277.96 3105.28,-276.52 3098.44,-272.91 3097.68,-277.96"/>
+</g>
+<!-- n13&#45;&gt;n41 -->
+<g id="edge12" class="edge">
+<title>n13&#45;&gt;n41</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3054,-235.63C3067.39,-233.68 3080.91,-231.71 3093.88,-229.82"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3094.6,-232.3 3101.46,-228.72 3093.87,-227.24 3094.6,-232.3"/>
+</g>
+<!-- n14&#45;&gt;n15 -->
+<g id="edge13" class="edge">
+<title>n14&#45;&gt;n15</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3261.27,-376.27C3281.5,-377.39 3303.53,-378.61 3324.54,-379.77"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3324.49,-382.33 3331.92,-380.18 3324.77,-377.23 3324.49,-382.33"/>
+</g>
+<!-- n15&#45;&gt;n16 -->
+<g id="edge14" class="edge">
+<title>n15&#45;&gt;n16</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3508.08,-385C3527.13,-385 3547.49,-385 3567.18,-385"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3567.39,-387.56 3574.69,-385 3567.39,-382.45 3567.39,-387.56"/>
+</g>
+<!-- n16&#45;&gt;n17 -->
+<g id="edge15" class="edge">
+<title>n16&#45;&gt;n17</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3773.3,-385C3786.23,-385 3799.48,-385 3812.4,-385"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3812.67,-387.56 3819.97,-385 3812.67,-382.45 3812.67,-387.56"/>
+</g>
+<!-- n17&#45;&gt;n18 -->
+<g id="edge16" class="edge">
+<title>n17&#45;&gt;n18</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4002.05,-398.55C4015.18,-400.53 4028.59,-402.54 4041.41,-404.47"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4041.28,-407.04 4048.88,-405.6 4042.04,-401.99 4041.28,-407.04"/>
+</g>
+<!-- n18&#45;&gt;n19 -->
+<g id="edge17" class="edge">
+<title>n18&#45;&gt;n19</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4189.01,-416C4201.91,-416 4215.42,-416 4228.4,-416"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4228.68,-418.56 4235.98,-416 4228.68,-413.45 4228.68,-418.56"/>
+</g>
+<!-- n19&#45;&gt;n20 -->
+<g id="edge18" class="edge">
+<title>n19&#45;&gt;n20</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4363.13,-438.08C4384.32,-445.79 4408.23,-454.49 4429.94,-462.4"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4429.17,-464.84 4436.91,-464.94 4430.92,-460.04 4429.17,-464.84"/>
+</g>
+<!-- n19&#45;&gt;n33 -->
+<g id="edge19" class="edge">
+<title>n19&#45;&gt;n33</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4367.16,-416C4383.31,-416 4400.83,-416 4417.62,-416"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4417.97,-418.56 4425.27,-416 4417.97,-413.45 4417.97,-418.56"/>
+</g>
+<!-- n20&#45;&gt;n21 -->
+<g id="edge20" class="edge">
+<title>n20&#45;&gt;n21</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4583.13,-487C4598.48,-487 4614.52,-487 4629.92,-487"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4630.12,-489.56 4637.42,-487 4630.12,-484.45 4630.12,-489.56"/>
+</g>
+<!-- n21&#45;&gt;n22 -->
+<g id="edge21" class="edge">
+<title>n21&#45;&gt;n22</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4794.6,-484.04C4809.76,-483.47 4825.74,-482.86 4841.15,-482.27"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4841.47,-484.82 4848.67,-481.98 4841.28,-479.71 4841.47,-484.82"/>
+</g>
+<!-- n22&#45;&gt;n23 -->
+<g id="edge22" class="edge">
+<title>n22&#45;&gt;n23</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5007.17,-473.4C5019.91,-472.49 5033.3,-471.53 5046.58,-470.58"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5046.84,-473.13 5053.94,-470.06 5046.48,-468.03 5046.84,-473.13"/>
+</g>
+<!-- n23&#45;&gt;n24 -->
+<g id="edge23" class="edge">
+<title>n23&#45;&gt;n24</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5253.14,-459.79C5265.99,-459.37 5279.21,-458.94 5292.21,-458.52"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5292.62,-461.06 5299.83,-458.27 5292.45,-455.96 5292.62,-461.06"/>
+</g>
+<!-- n24&#45;&gt;n25 -->
+<g id="edge24" class="edge">
+<title>n24&#45;&gt;n25</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5503.15,-454.6C5516.03,-454.55 5529.28,-454.49 5542.31,-454.44"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5542.67,-457 5549.96,-454.41 5542.65,-451.89 5542.67,-457"/>
+</g>
+<!-- n25&#45;&gt;n26 -->
+<g id="edge25" class="edge">
+<title>n25&#45;&gt;n26</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5759.07,-446.81C5772.38,-445.88 5785.77,-444.95 5798.45,-444.07"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5798.71,-446.62 5805.82,-443.56 5798.36,-441.52 5798.71,-446.62"/>
+</g>
+<!-- n26&#45;&gt;n27 -->
+<g id="edge26" class="edge">
+<title>n26&#45;&gt;n27</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M5939.26,-436.51C5951.74,-436.04 5965.1,-435.54 5978.47,-435.03"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="5978.69,-437.58 5985.89,-434.75 5978.5,-432.47 5978.69,-437.58"/>
+</g>
+<!-- n27&#45;&gt;n28 -->
+<g id="edge27" class="edge">
+<title>n27&#45;&gt;n28</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6186.21,-429.33C6199.11,-429.12 6212.33,-428.89 6225.24,-428.68"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6225.55,-431.23 6232.8,-428.55 6225.46,-426.12 6225.55,-431.23"/>
+</g>
+<!-- n28&#45;&gt;n29 -->
+<g id="edge28" class="edge">
+<title>n28&#45;&gt;n29</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6419.15,-426.13C6432.18,-426.01 6445.49,-425.88 6458.27,-425.76"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6458.45,-428.31 6465.72,-425.69 6458.4,-423.2 6458.45,-428.31"/>
+</g>
+<!-- n29&#45;&gt;n30 -->
+<g id="edge29" class="edge">
+<title>n29&#45;&gt;n30</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6613.19,-424.62C6625.96,-424.56 6639.33,-424.49 6652.32,-424.42"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6652.63,-426.97 6659.91,-424.38 6652.6,-421.86 6652.63,-426.97"/>
+</g>
+<!-- n30&#45;&gt;n31 -->
+<g id="edge30" class="edge">
+<title>n30&#45;&gt;n31</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M6809.13,-424C6821.85,-424 6835.23,-424 6848.42,-424"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="6848.43,-426.56 6855.73,-424 6848.43,-421.45 6848.43,-426.56"/>
+</g>
+<!-- n31&#45;&gt;n32 -->
+<g id="edge31" class="edge">
+<title>n31&#45;&gt;n32</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M7033.26,-409.1C7046.21,-406.9 7059.53,-404.64 7072.43,-402.45"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="7073.2,-404.91 7079.96,-401.17 7072.34,-399.87 7073.2,-404.91"/>
+</g>
+<!-- n32&#45;&gt;n17 -->
+<g id="edge32" class="edge">
+<title>n32&#45;&gt;n17</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M7079.88,-377.69C6995.35,-367.36 6856.07,-353 6735.5,-353 4300.5,-353 4300.5,-353 4300.5,-353 4201.17,-353 4088.05,-363.52 4009.59,-372.49"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4009.06,-369.98 4002.1,-373.36 4009.65,-375.06 4009.06,-369.98"/>
+</g>
+<!-- n33&#45;&gt;n34 -->
+<g id="edge33" class="edge">
+<title>n33&#45;&gt;n34</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M4571.56,-416C4587.79,-416 4605.25,-416 4622.2,-416"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4622.64,-418.56 4629.94,-416 4622.64,-413.45 4622.64,-418.56"/>
+</g>
+<!-- n35&#45;&gt;n36 -->
+<g id="edge34" class="edge">
+<title>n35&#45;&gt;n36</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3260.62,-293.87C3274.9,-294.96 3290.09,-296.13 3305.2,-297.28"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3305.13,-299.84 3312.61,-297.85 3305.52,-294.75 3305.13,-299.84"/>
+</g>
+<!-- n35&#45;&gt;n37 -->
+<g id="edge35" class="edge">
+<title>n35&#45;&gt;n37</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3260.62,-270.72C3277.65,-266.88 3295.99,-262.74 3313.93,-258.7"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3314.49,-261.19 3321.05,-257.09 3313.37,-256.2 3314.49,-261.19"/>
+</g>
+<!-- n37&#45;&gt;n38 -->
+<g id="edge36" class="edge">
+<title>n37&#45;&gt;n38</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3528.24,-235C3547.39,-235 3567.15,-235 3585.66,-235"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3585.67,-237.56 3592.97,-235 3585.67,-232.45 3585.67,-237.56"/>
+</g>
+<!-- n38&#45;&gt;n39 -->
+<g id="edge37" class="edge">
+<title>n38&#45;&gt;n39</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3755.22,-235C3778.73,-235 3804.47,-235 3828.09,-235"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3828.38,-237.56 3835.68,-235 3828.38,-232.45 3828.38,-237.56"/>
+</g>
+<!-- n39&#45;&gt;n40 -->
+<g id="edge38" class="edge">
+<title>n39&#45;&gt;n40</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3986.08,-235C4005.22,-235 4025.82,-235 4044.91,-235"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="4045.13,-237.56 4052.43,-235 4045.13,-232.45 4045.13,-237.56"/>
+</g>
+<!-- n42&#45;&gt;n43 -->
+<g id="edge43" class="edge">
+<title>n42&#45;&gt;n43</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2780.23,-181C2803.84,-181 2828.99,-181 2852.16,-181"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2852.31,-183.56 2859.61,-181 2852.31,-178.45 2852.31,-183.56"/>
+</g>
+<!-- n43&#45;&gt;n44 -->
+<g id="edge44" class="edge">
+<title>n43&#45;&gt;n44</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3021.25,-163.43C3044.42,-158.32 3069.86,-152.71 3093.54,-147.49"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3094.24,-149.96 3100.82,-145.89 3093.14,-144.97 3094.24,-149.96"/>
+</g>
+<!-- n44&#45;&gt;n45 -->
+<g id="edge45" class="edge">
+<title>n44&#45;&gt;n45</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3265.2,-140.44C3287.71,-143.89 3312.18,-147.64 3334.85,-151.11"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3334.54,-153.65 3342.15,-152.23 3335.32,-148.6 3334.54,-153.65"/>
+</g>
+<!-- n44&#45;&gt;n47 -->
+<g id="edge46" class="edge">
+<title>n44&#45;&gt;n47</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3265.2,-115.91C3288.19,-112.48 3313.23,-108.75 3336.3,-105.32"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3336.87,-107.82 3343.72,-104.21 3336.12,-102.76 3336.87,-107.82"/>
+</g>
+<!-- n44&#45;&gt;n49 -->
+<g id="edge47" class="edge">
+<title>n44&#45;&gt;n49</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3219.48,-105.91C3244.67,-90.84 3279.62,-71.12 3312,-57 3320.34,-53.36 3329.19,-49.89 3338.08,-46.64"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3339.2,-48.96 3345.21,-44.09 3337.47,-44.15 3339.2,-48.96"/>
+</g>
+<!-- n45&#45;&gt;n46 -->
+<g id="edge48" class="edge">
+<title>n45&#45;&gt;n46</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3497.63,-164C3523.18,-164 3551.94,-164 3578.67,-164"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3578.85,-166.56 3586.15,-164 3578.85,-161.45 3578.85,-166.56"/>
+</g>
+<!-- n47&#45;&gt;n48 -->
+<g id="edge49" class="edge">
+<title>n47&#45;&gt;n48</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M3496.27,-93C3528.76,-93 3566.66,-93 3599.01,-93"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="3599.37,-95.56 3606.67,-93 3599.37,-90.45 3599.37,-95.56"/>
+</g>
+<!-- n0 -->
+<g id="node0" class="node">
+<title>n0</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M143,-238C143,-238 12,-238 12,-238 6,-238 0,-232 0,-226 0,-226 0,-206 0,-206 0,-200 6,-194 12,-194 12,-194 143,-194 143,-194 149,-194 155,-200 155,-206 155,-206 155,-226 155,-226 155,-232 149,-238 143,-238"/>
+<text text-anchor="start" x="14" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Schedule Trigger</text>
+<text text-anchor="start" x="32" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">schedule Trigger</text>
+</g>
+<!-- n1 -->
+<g id="node1" class="node">
+<title>n1</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M297,-238C297,-238 214,-238 214,-238 208,-238 202,-232 202,-226 202,-226 202,-206 202,-206 202,-200 208,-194 214,-194 214,-194 297,-194 297,-194 303,-194 309,-200 309,-206 309,-206 309,-226 309,-226 309,-232 303,-238 297,-238"/>
+<text text-anchor="start" x="216" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Set Config</text>
+<text text-anchor="start" x="242" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n2 -->
+<g id="node2" class="node">
+<title>n2</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M502,-238C502,-238 368,-238 368,-238 362,-238 356,-232 356,-226 356,-226 356,-206 356,-206 356,-200 362,-194 368,-194 368,-194 502,-194 502,-194 508,-194 514,-200 514,-206 514,-206 514,-226 514,-226 514,-232 508,-238 502,-238"/>
+<text text-anchor="start" x="370" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">CRM Write Check</text>
+<text text-anchor="start" x="399" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n3 -->
+<g id="node3" class="node">
+<title>n3</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M761,-238C761,-238 573,-238 573,-238 567,-238 561,-232 561,-226 561,-226 561,-206 561,-206 561,-200 567,-194 573,-194 573,-194 761,-194 761,-194 767,-194 773,-200 773,-206 773,-206 773,-226 773,-226 773,-232 767,-238 761,-238"/>
+<text text-anchor="start" x="575" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Assert CRM Write Access</text>
+<text text-anchor="start" x="653.5" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n4 -->
+<g id="node4" class="node">
+<title>n4</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M985,-238C985,-238 832,-238 832,-238 826,-238 820,-232 820,-226 820,-226 820,-206 820,-206 820,-200 826,-194 832,-194 832,-194 985,-194 985,-194 991,-194 997,-200 997,-206 997,-206 997,-226 997,-226 997,-232 991,-238 985,-238"/>
+<text text-anchor="start" x="834" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Apollo Credit Check</text>
+<text text-anchor="start" x="872.5" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n5 -->
+<g id="node5" class="node">
+<title>n5</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1204,-238C1204,-238 1056,-238 1056,-238 1050,-238 1044,-232 1044,-226 1044,-226 1044,-206 1044,-206 1044,-200 1050,-194 1056,-194 1056,-194 1204,-194 1204,-194 1210,-194 1216,-200 1216,-206 1216,-206 1216,-226 1216,-226 1216,-232 1210,-238 1204,-238"/>
+<text text-anchor="start" x="1058" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Apollo Credit Cycle</text>
+<text text-anchor="start" x="1094" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n6 -->
+<g id="node6" class="node">
+<title>n6</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M1401,-238C1401,-238 1275,-238 1275,-238 1269,-238 1263,-232 1263,-226 1263,-226 1263,-206 1263,-206 1263,-200 1269,-194 1275,-194 1275,-194 1401,-194 1401,-194 1407,-194 1413,-200 1413,-206 1413,-206 1413,-226 1413,-226 1413,-232 1407,-238 1401,-238"/>
+<text text-anchor="start" x="1277" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read Credit Day</text>
+<text text-anchor="start" x="1309" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n7 -->
+<g id="node7" class="node">
+<title>n7</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1633,-238C1633,-238 1472,-238 1472,-238 1466,-238 1460,-232 1460,-226 1460,-226 1460,-206 1460,-206 1460,-200 1466,-194 1472,-194 1472,-194 1633,-194 1633,-194 1639,-194 1645,-200 1645,-206 1645,-206 1645,-226 1645,-226 1645,-232 1639,-238 1633,-238"/>
+<text text-anchor="start" x="1474" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Assert Apollo Credits</text>
+<text text-anchor="start" x="1539" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n8 -->
+<g id="node8" class="node">
+<title>n8</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M1829,-238C1829,-238 1704,-238 1704,-238 1698,-238 1692,-232 1692,-226 1692,-226 1692,-206 1692,-206 1692,-200 1698,-194 1704,-194 1704,-194 1829,-194 1829,-194 1835,-194 1841,-200 1841,-206 1841,-206 1841,-226 1841,-226 1841,-232 1835,-238 1829,-238"/>
+<text text-anchor="start" x="1706" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Save Credit Day</text>
+<text text-anchor="start" x="1737.5" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n9 -->
+<g id="node9" class="node">
+<title>n9</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M2757.5,-274C2757.5,-274 2608.5,-274 2608.5,-274 2602.5,-274 2596.5,-268 2596.5,-262 2596.5,-262 2596.5,-242 2596.5,-242 2596.5,-236 2602.5,-230 2608.5,-230 2608.5,-230 2757.5,-230 2757.5,-230 2763.5,-230 2769.5,-236 2769.5,-242 2769.5,-242 2769.5,-262 2769.5,-262 2769.5,-268 2763.5,-274 2757.5,-274"/>
+<text text-anchor="start" x="2610.5" y="-254" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Budget Left Today?</text>
+<text text-anchor="start" x="2679.5" y="-242.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n10 -->
+<g id="node10" class="node">
+<title>n10</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M2091,-238C2091,-238 1900,-238 1900,-238 1894,-238 1888,-232 1888,-226 1888,-226 1888,-206 1888,-206 1888,-200 1894,-194 1900,-194 1900,-194 2091,-194 2091,-194 2097,-194 2103,-200 2103,-206 2103,-206 2103,-226 2103,-226 2103,-232 2097,-238 2091,-238"/>
+<text text-anchor="start" x="1902" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read Company Research</text>
+<text text-anchor="start" x="1966.5" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n11 -->
+<g id="node11" class="node">
+<title>n11</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M2325,-238C2325,-238 2162,-238 2162,-238 2156,-238 2150,-232 2150,-226 2150,-226 2150,-206 2150,-206 2150,-200 2156,-194 2162,-194 2162,-194 2325,-194 2325,-194 2331,-194 2337,-200 2337,-206 2337,-206 2337,-226 2337,-226 2337,-232 2331,-238 2325,-238"/>
+<text text-anchor="start" x="2164" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read Assigned Leads</text>
+<text text-anchor="start" x="2214.5" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n12 -->
+<g id="node12" class="node">
+<title>n12</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2527,-238C2527,-238 2396,-238 2396,-238 2390,-238 2384,-232 2384,-226 2384,-226 2384,-206 2384,-206 2384,-200 2390,-194 2396,-194 2396,-194 2527,-194 2527,-194 2533,-194 2539,-200 2539,-206 2539,-206 2539,-226 2539,-226 2539,-232 2533,-238 2527,-238"/>
+<text text-anchor="start" x="2398" y="-218" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">CRM Fetch Leads</text>
+<text text-anchor="start" x="2425.5" y="-206.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n13 -->
+<g id="node13" class="node">
+<title>n13</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3042,-274C3042,-274 2839,-274 2839,-274 2833,-274 2827,-268 2827,-262 2827,-262 2827,-242 2827,-242 2827,-236 2833,-230 2839,-230 2839,-230 3042,-230 3042,-230 3048,-230 3054,-236 3054,-242 3054,-242 3054,-262 3054,-262 3054,-268 3048,-274 3042,-274"/>
+<text text-anchor="start" x="2841" y="-254" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Pick Re&#45;Search Companies</text>
+<text text-anchor="start" x="2927" y="-242.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n14 -->
+<g id="node14" class="node">
+<title>n14</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3249,-394C3249,-394 3117,-394 3117,-394 3111,-394 3105,-388 3105,-382 3105,-382 3105,-362 3105,-362 3105,-356 3111,-350 3117,-350 3117,-350 3249,-350 3249,-350 3255,-350 3261,-356 3261,-362 3261,-362 3261,-382 3261,-382 3261,-388 3255,-394 3249,-394"/>
+<text text-anchor="start" x="3119" y="-374" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build Org Search</text>
+<text text-anchor="start" x="3169.5" y="-362.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n15 -->
+<g id="node15" class="node">
+<title>n15</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3496,-414.5C3496,-414.5 3344,-414.5 3344,-414.5 3338,-414.5 3332,-408.5 3332,-402.5 3332,-402.5 3332,-367.5 3332,-367.5 3332,-361.5 3338,-355.5 3344,-355.5 3344,-355.5 3496,-355.5 3496,-355.5 3502,-355.5 3508,-361.5 3508,-367.5 3508,-367.5 3508,-402.5 3508,-402.5 3508,-408.5 3502,-414.5 3496,-414.5"/>
+<text text-anchor="start" x="3346" y="-394.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Apollo Org Decision</text>
+<text text-anchor="start" x="3346" y="-379.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Makers</text>
+<text text-anchor="start" x="3384" y="-367.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n16 -->
+<g id="node16" class="node">
+<title>n16</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3761,-407C3761,-407 3587,-407 3587,-407 3581,-407 3575,-401 3575,-395 3575,-395 3575,-375 3575,-375 3575,-369 3581,-363 3587,-363 3587,-363 3761,-363 3761,-363 3767,-363 3773,-369 3773,-375 3773,-375 3773,-395 3773,-395 3773,-401 3767,-407 3761,-407"/>
+<text text-anchor="start" x="3589" y="-387" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Plan Company Queues</text>
+<text text-anchor="start" x="3660.5" y="-375.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n17 -->
+<g id="node17" class="node">
+<title>n17</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3990,-407C3990,-407 3832,-407 3832,-407 3826,-407 3820,-401 3820,-395 3820,-395 3820,-375 3820,-375 3820,-369 3826,-363 3832,-363 3832,-363 3990,-363 3990,-363 3996,-363 4002,-369 4002,-375 4002,-375 4002,-395 4002,-395 4002,-401 3996,-407 3990,-407"/>
+<text text-anchor="start" x="3834" y="-387" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Apollo Reveal Phone</text>
+<text text-anchor="start" x="3875" y="-375.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n18 -->
+<g id="node18" class="node">
+<title>n18</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4177,-438C4177,-438 4061,-438 4061,-438 4055,-438 4049,-432 4049,-426 4049,-426 4049,-406 4049,-406 4049,-400 4055,-394 4061,-394 4061,-394 4177,-394 4177,-394 4183,-394 4189,-400 4189,-406 4189,-406 4189,-426 4189,-426 4189,-432 4183,-438 4177,-438"/>
+<text text-anchor="start" x="4063" y="-418" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Validate Phone</text>
+<text text-anchor="start" x="4105.5" y="-406.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n19 -->
+<g id="node19" class="node">
+<title>n19</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M4355,-438C4355,-438 4248,-438 4248,-438 4242,-438 4236,-432 4236,-426 4236,-426 4236,-406 4236,-406 4236,-400 4242,-394 4248,-394 4248,-394 4355,-394 4355,-394 4361,-394 4367,-400 4367,-406 4367,-406 4367,-426 4367,-426 4367,-432 4361,-438 4355,-438"/>
+<text text-anchor="start" x="4250" y="-418" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">IF Reveal OK?</text>
+<text text-anchor="start" x="4298" y="-406.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n20 -->
+<g id="node20" class="node">
+<title>n20</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4571,-509C4571,-509 4426,-509 4426,-509 4420,-509 4414,-503 4414,-497 4414,-497 4414,-477 4414,-477 4414,-471 4420,-465 4426,-465 4426,-465 4571,-465 4571,-465 4577,-465 4583,-471 4583,-477 4583,-477 4583,-497 4583,-497 4583,-503 4577,-509 4571,-509"/>
+<text text-anchor="start" x="4428" y="-489" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build CRM Payload</text>
+<text text-anchor="start" x="4485" y="-477.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n21 -->
+<g id="node21" class="node">
+<title>n21</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4782.5,-509C4782.5,-509 4649.5,-509 4649.5,-509 4643.5,-509 4637.5,-503 4637.5,-497 4637.5,-497 4637.5,-477 4637.5,-477 4637.5,-471 4643.5,-465 4649.5,-465 4649.5,-465 4782.5,-465 4782.5,-465 4788.5,-465 4794.5,-471 4794.5,-477 4794.5,-477 4794.5,-497 4794.5,-497 4794.5,-503 4788.5,-509 4782.5,-509"/>
+<text text-anchor="start" x="4651.5" y="-489" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">CRM Create Lead</text>
+<text text-anchor="start" x="4680" y="-477.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n22 -->
+<g id="node22" class="node">
+<title>n22</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4995,-501C4995,-501 4861,-501 4861,-501 4855,-501 4849,-495 4849,-489 4849,-489 4849,-469 4849,-469 4849,-463 4855,-457 4861,-457 4861,-457 4995,-457 4995,-457 5001,-457 5007,-463 5007,-469 5007,-469 5007,-489 5007,-489 5007,-495 5001,-501 4995,-501"/>
+<text text-anchor="start" x="4863" y="-481" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Parse CRM Result</text>
+<text text-anchor="start" x="4914.5" y="-469.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n23 -->
+<g id="node23" class="node">
+<title>n23</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M5241,-485C5241,-485 5066,-485 5066,-485 5060,-485 5054,-479 5054,-473 5054,-473 5054,-453 5054,-453 5054,-447 5060,-441 5066,-441 5066,-441 5241,-441 5241,-441 5247,-441 5253,-447 5253,-453 5253,-453 5253,-473 5253,-473 5253,-479 5247,-485 5241,-485"/>
+<text text-anchor="start" x="5068" y="-465" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Save Lead Assignment</text>
+<text text-anchor="start" x="5124.5" y="-453.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n24 -->
+<g id="node24" class="node">
+<title>n24</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5491,-484.5C5491,-484.5 5312,-484.5 5312,-484.5 5306,-484.5 5300,-478.5 5300,-472.5 5300,-472.5 5300,-437.5 5300,-437.5 5300,-431.5 5306,-425.5 5312,-425.5 5312,-425.5 5491,-425.5 5491,-425.5 5497,-425.5 5503,-431.5 5503,-437.5 5503,-437.5 5503,-472.5 5503,-472.5 5503,-478.5 5497,-484.5 5491,-484.5"/>
+<text text-anchor="start" x="5314" y="-464.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build New Lead Lookup</text>
+<text text-anchor="start" x="5314" y="-449.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Marks</text>
+<text text-anchor="start" x="5388" y="-437.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n25 -->
+<g id="node25" class="node">
+<title>n25</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5747,-476C5747,-476 5562,-476 5562,-476 5556,-476 5550,-470 5550,-464 5550,-464 5550,-444 5550,-444 5550,-438 5556,-432 5562,-432 5562,-432 5747,-432 5747,-432 5753,-432 5759,-438 5759,-444 5759,-444 5759,-464 5759,-464 5759,-470 5753,-476 5747,-476"/>
+<text text-anchor="start" x="5564" y="-456" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Mark New Lead Lookups</text>
+<text text-anchor="start" x="5618.5" y="-444.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n26 -->
+<g id="node26" class="node">
+<title>n26</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5927,-461C5927,-461 5818,-461 5818,-461 5812,-461 5806,-455 5806,-449 5806,-449 5806,-429 5806,-429 5806,-423 5812,-417 5818,-417 5818,-417 5927,-417 5927,-417 5933,-417 5939,-423 5939,-429 5939,-429 5939,-449 5939,-449 5939,-455 5933,-461 5927,-461"/>
+<text text-anchor="start" x="5820" y="-441" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Collect Round</text>
+<text text-anchor="start" x="5859" y="-429.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n27 -->
+<g id="node27" class="node">
+<title>n27</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6174,-453C6174,-453 5998,-453 5998,-453 5992,-453 5986,-447 5986,-441 5986,-441 5986,-421 5986,-421 5986,-415 5992,-409 5998,-409 5998,-409 6174,-409 6174,-409 6180,-409 6186,-415 6186,-421 6186,-421 6186,-441 6186,-441 6186,-447 6180,-453 6174,-453"/>
+<text text-anchor="start" x="6000" y="-433" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Wait For Round Phones</text>
+<text text-anchor="start" x="6074" y="-421.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">wait</text>
+</g>
+<!-- n28 -->
+<g id="node28" class="node">
+<title>n28</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6407,-449C6407,-449 6245,-449 6245,-449 6239,-449 6233,-443 6233,-437 6233,-437 6233,-417 6233,-417 6233,-411 6239,-405 6245,-405 6245,-405 6407,-405 6407,-405 6413,-405 6419,-411 6419,-417 6419,-417 6419,-437 6419,-437 6419,-443 6413,-449 6407,-449"/>
+<text text-anchor="start" x="6247" y="-429" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">CRM Get Round Lead</text>
+<text text-anchor="start" x="6290" y="-417.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n29 -->
+<g id="node29" class="node">
+<title>n29</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6601,-447C6601,-447 6478,-447 6478,-447 6472,-447 6466,-441 6466,-435 6466,-435 6466,-415 6466,-415 6466,-409 6472,-403 6478,-403 6478,-403 6601,-403 6601,-403 6607,-403 6613,-409 6613,-415 6613,-415 6613,-435 6613,-435 6613,-441 6607,-447 6601,-447"/>
+<text text-anchor="start" x="6480" y="-427" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Evaluate Round</text>
+<text text-anchor="start" x="6526" y="-415.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n30 -->
+<g id="node30" class="node">
+<title>n30</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M6797,-446C6797,-446 6672,-446 6672,-446 6666,-446 6660,-440 6660,-434 6660,-434 6660,-414 6660,-414 6660,-408 6666,-402 6672,-402 6672,-402 6797,-402 6797,-402 6803,-402 6809,-408 6809,-414 6809,-414 6809,-434 6809,-434 6809,-440 6803,-446 6797,-446"/>
+<text text-anchor="start" x="6674" y="-426" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Another Round?</text>
+<text text-anchor="start" x="6731" y="-414.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n31 -->
+<g id="node31" class="node">
+<title>n31</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M7021,-453.5C7021,-453.5 6868,-453.5 6868,-453.5 6862,-453.5 6856,-447.5 6856,-441.5 6856,-441.5 6856,-406.5 6856,-406.5 6856,-400.5 6862,-394.5 6868,-394.5 6868,-394.5 7021,-394.5 7021,-394.5 7027,-394.5 7033,-400.5 7033,-406.5 7033,-406.5 7033,-441.5 7033,-441.5 7033,-447.5 7027,-453.5 7021,-453.5"/>
+<text text-anchor="start" x="6870" y="-433.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Apollo Credit Check</text>
+<text text-anchor="start" x="6870" y="-418.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">(Round)</text>
+<text text-anchor="start" x="6908.5" y="-406.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n32 -->
+<g id="node32" class="node">
+<title>n32</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M7225,-410C7225,-410 7092,-410 7092,-410 7086,-410 7080,-404 7080,-398 7080,-398 7080,-378 7080,-378 7080,-372 7086,-366 7092,-366 7092,-366 7225,-366 7225,-366 7231,-366 7237,-372 7237,-378 7237,-378 7237,-398 7237,-398 7237,-404 7231,-410 7225,-410"/>
+<text text-anchor="start" x="7094" y="-390" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Split Next People</text>
+<text text-anchor="start" x="7145" y="-378.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n33 -->
+<g id="node33" class="node">
+<title>n33</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4559.5,-438C4559.5,-438 4437.5,-438 4437.5,-438 4431.5,-438 4425.5,-432 4425.5,-426 4425.5,-426 4425.5,-406 4425.5,-406 4425.5,-400 4431.5,-394 4437.5,-394 4437.5,-394 4559.5,-394 4559.5,-394 4565.5,-394 4571.5,-400 4571.5,-406 4571.5,-406 4571.5,-426 4571.5,-426 4571.5,-432 4565.5,-438 4559.5,-438"/>
+<text text-anchor="start" x="4439.5" y="-418" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Only Real Skips</text>
+<text text-anchor="start" x="4485" y="-406.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n34 -->
+<g id="node34" class="node">
+<title>n34</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M4790,-438C4790,-438 4642,-438 4642,-438 4636,-438 4630,-432 4630,-426 4630,-426 4630,-406 4630,-406 4630,-400 4636,-394 4642,-394 4642,-394 4790,-394 4790,-394 4796,-394 4802,-400 4802,-406 4802,-406 4802,-426 4802,-426 4802,-432 4796,-438 4790,-438"/>
+<text text-anchor="start" x="4644" y="-418" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Save Skipped Lead</text>
+<text text-anchor="start" x="4687" y="-406.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n35 -->
+<g id="node35" class="node">
+<title>n35</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3248.5,-310C3248.5,-310 3117.5,-310 3117.5,-310 3111.5,-310 3105.5,-304 3105.5,-298 3105.5,-298 3105.5,-278 3105.5,-278 3105.5,-272 3111.5,-266 3117.5,-266 3117.5,-266 3248.5,-266 3248.5,-266 3254.5,-266 3260.5,-272 3260.5,-278 3260.5,-278 3260.5,-298 3260.5,-298 3260.5,-304 3254.5,-310 3248.5,-310"/>
+<text text-anchor="start" x="3119.5" y="-290" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build Pool Moves</text>
+<text text-anchor="start" x="3169.5" y="-278.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n36 -->
+<g id="node36" class="node">
+<title>n36</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M3515,-328C3515,-328 3325,-328 3325,-328 3319,-328 3313,-322 3313,-316 3313,-316 3313,-296 3313,-296 3313,-290 3319,-284 3325,-284 3325,-284 3515,-284 3515,-284 3521,-284 3527,-290 3527,-296 3527,-296 3527,-316 3527,-316 3527,-322 3521,-328 3515,-328"/>
+<text text-anchor="start" x="3327" y="-308" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Save Company Research</text>
+<text text-anchor="start" x="3391" y="-296.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n37 -->
+<g id="node37" class="node">
+<title>n37</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3516,-257C3516,-257 3324,-257 3324,-257 3318,-257 3312,-251 3312,-245 3312,-245 3312,-225 3312,-225 3312,-219 3318,-213 3324,-213 3324,-213 3516,-213 3516,-213 3522,-213 3528,-219 3528,-225 3528,-225 3528,-245 3528,-245 3528,-251 3522,-257 3516,-257"/>
+<text text-anchor="start" x="3326" y="-237" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Only Companies To Move</text>
+<text text-anchor="start" x="3406.5" y="-225.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n38 -->
+<g id="node38" class="node">
+<title>n38</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3743,-257C3743,-257 3605,-257 3605,-257 3599,-257 3593,-251 3593,-245 3593,-245 3593,-225 3593,-225 3593,-219 3599,-213 3605,-213 3605,-213 3743,-213 3743,-213 3749,-213 3755,-219 3755,-225 3755,-225 3755,-245 3755,-245 3755,-251 3749,-257 3743,-257"/>
+<text text-anchor="start" x="3607" y="-237" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">CRM Move To Pool</text>
+<text text-anchor="start" x="3638" y="-225.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n39 -->
+<g id="node39" class="node">
+<title>n39</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3974,-257C3974,-257 3848,-257 3848,-257 3842,-257 3836,-251 3836,-245 3836,-245 3836,-225 3836,-225 3836,-219 3842,-213 3848,-213 3848,-213 3974,-213 3974,-213 3980,-213 3986,-219 3986,-225 3986,-225 3986,-245 3986,-245 3986,-251 3980,-257 3974,-257"/>
+<text text-anchor="start" x="3850" y="-237" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build Pool Notes</text>
+<text text-anchor="start" x="3897.5" y="-225.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n40 -->
+<g id="node40" class="node">
+<title>n40</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4173.5,-257C4173.5,-257 4064.5,-257 4064.5,-257 4058.5,-257 4052.5,-251 4052.5,-245 4052.5,-245 4052.5,-225 4052.5,-225 4052.5,-219 4058.5,-213 4064.5,-213 4064.5,-213 4173.5,-213 4173.5,-213 4179.5,-213 4185.5,-219 4185.5,-225 4185.5,-225 4185.5,-245 4185.5,-245 4185.5,-251 4179.5,-257 4173.5,-257"/>
+<text text-anchor="start" x="4066.5" y="-237" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Add Pool Note</text>
+<text text-anchor="start" x="4083" y="-225.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n41 -->
+<g id="node41" class="node">
+<title>n41</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3252.5,-239C3252.5,-239 3113.5,-239 3113.5,-239 3107.5,-239 3101.5,-233 3101.5,-227 3101.5,-227 3101.5,-207 3101.5,-207 3101.5,-201 3107.5,-195 3113.5,-195 3113.5,-195 3252.5,-195 3252.5,-195 3258.5,-195 3264.5,-201 3264.5,-207 3264.5,-207 3264.5,-227 3264.5,-227 3264.5,-233 3258.5,-239 3252.5,-239"/>
+<text text-anchor="start" x="3115.5" y="-219" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Run Health Check</text>
+<text text-anchor="start" x="3169.5" y="-207.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n42 -->
+<g id="node42" class="node">
+<title>n42</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2768,-203C2768,-203 2598,-203 2598,-203 2592,-203 2586,-197 2586,-191 2586,-191 2586,-171 2586,-171 2586,-165 2592,-159 2598,-159 2598,-159 2768,-159 2768,-159 2774,-159 2780,-165 2780,-171 2780,-171 2780,-191 2780,-191 2780,-197 2774,-203 2768,-203"/>
+<text text-anchor="start" x="2600" y="-183" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Find Late Gulf Mobiles</text>
+<text text-anchor="start" x="2669.5" y="-171.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n43 -->
+<g id="node43" class="node">
+<title>n43</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3009,-203C3009,-203 2872,-203 2872,-203 2866,-203 2860,-197 2860,-191 2860,-191 2860,-171 2860,-171 2860,-165 2866,-159 2872,-159 2872,-159 3009,-159 3009,-159 3015,-159 3021,-165 3021,-171 3021,-171 3021,-191 3021,-191 3021,-197 3015,-203 3009,-203"/>
+<text text-anchor="start" x="2874" y="-183" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Move Late To Pool</text>
+<text text-anchor="start" x="2904.5" y="-171.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n44 -->
+<g id="node44" class="node">
+<title>n44</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3253,-150C3253,-150 3113,-150 3113,-150 3107,-150 3101,-144 3101,-138 3101,-138 3101,-118 3101,-118 3101,-112 3107,-106 3113,-106 3113,-106 3253,-106 3253,-106 3259,-106 3265,-112 3265,-118 3265,-118 3265,-138 3265,-138 3265,-144 3259,-150 3253,-150"/>
+<text text-anchor="start" x="3115" y="-130" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Late Move Results</text>
+<text text-anchor="start" x="3169.5" y="-118.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n45 -->
+<g id="node45" class="node">
+<title>n45</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3485.5,-186C3485.5,-186 3354.5,-186 3354.5,-186 3348.5,-186 3342.5,-180 3342.5,-174 3342.5,-174 3342.5,-154 3342.5,-154 3342.5,-148 3348.5,-142 3354.5,-142 3354.5,-142 3485.5,-142 3485.5,-142 3491.5,-142 3497.5,-148 3497.5,-154 3497.5,-154 3497.5,-174 3497.5,-174 3497.5,-180 3491.5,-186 3485.5,-186"/>
+<text text-anchor="start" x="3356.5" y="-166" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Only Late Moved</text>
+<text text-anchor="start" x="3406.5" y="-154.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n46 -->
+<g id="node46" class="node">
+<title>n46</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M3749.5,-186C3749.5,-186 3598.5,-186 3598.5,-186 3592.5,-186 3586.5,-180 3586.5,-174 3586.5,-174 3586.5,-154 3586.5,-154 3586.5,-148 3592.5,-142 3598.5,-142 3598.5,-142 3749.5,-142 3749.5,-142 3755.5,-142 3761.5,-148 3761.5,-154 3761.5,-154 3761.5,-174 3761.5,-174 3761.5,-180 3755.5,-186 3749.5,-186"/>
+<text text-anchor="start" x="3600.5" y="-166" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Save Late Research</text>
+<text text-anchor="start" x="3645" y="-154.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n47 -->
+<g id="node47" class="node">
+<title>n47</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3484,-115C3484,-115 3356,-115 3356,-115 3350,-115 3344,-109 3344,-103 3344,-103 3344,-83 3344,-83 3344,-77 3350,-71 3356,-71 3356,-71 3484,-71 3484,-71 3490,-71 3496,-77 3496,-83 3496,-83 3496,-103 3496,-103 3496,-109 3490,-115 3484,-115"/>
+<text text-anchor="start" x="3358" y="-95" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build Late Notes</text>
+<text text-anchor="start" x="3406.5" y="-83.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n48 -->
+<g id="node48" class="node">
+<title>n48</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3729,-115C3729,-115 3619,-115 3619,-115 3613,-115 3607,-109 3607,-103 3607,-103 3607,-83 3607,-83 3607,-77 3613,-71 3619,-71 3619,-71 3729,-71 3729,-71 3735,-71 3741,-77 3741,-83 3741,-83 3741,-103 3741,-103 3741,-109 3735,-115 3729,-115"/>
+<text text-anchor="start" x="3621" y="-95" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Add Late Note</text>
+<text text-anchor="start" x="3638" y="-83.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n49 -->
+<g id="node49" class="node">
+<title>n49</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3490,-44C3490,-44 3350,-44 3350,-44 3344,-44 3338,-38 3338,-32 3338,-32 3338,-12 3338,-12 3338,-6 3344,0 3350,0 3350,0 3490,0 3490,0 3496,0 3502,-6 3502,-12 3502,-12 3502,-32 3502,-32 3502,-38 3496,-44 3490,-44"/>
+<text text-anchor="start" x="3352" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Late Moves Check</text>
+<text text-anchor="start" x="3406.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+</g>
+</svg>

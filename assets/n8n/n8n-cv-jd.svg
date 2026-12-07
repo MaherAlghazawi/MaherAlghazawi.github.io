@@ -1,0 +1,205 @@
+<svg width="2613" height="246"
+ viewBox="0.00 0.00 2612.40 245.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 220.2)">
+<title>workflow</title>
+<polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-220.2 2587.2,-220.2 2587.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="1281" y="-171.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Job description analysis</text>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge0" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M575.09,-137.56C699.17,-148.12 981.97,-166.02 1217,-135.5 1235.23,-133.13 1254.52,-129.01 1272.57,-124.4"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1273.27,-126.86 1279.69,-122.54 1271.98,-121.91 1273.27,-126.86"/>
+</g>
+<!-- n0&#45;&gt;n12 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n12</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M575.12,-120.13C588.01,-117.83 601.64,-115.39 614.75,-113.05"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="615.23,-115.56 621.97,-111.76 614.33,-110.53 615.23,-115.56"/>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#b4a3e6" stroke-width="1.6" stroke-dasharray="5,2" d="M1193.08,-51.58C1218.06,-59.39 1246.3,-68.22 1271.84,-76.21"/>
+<polygon fill="#b4a3e6" stroke="#b4a3e6" stroke-width="1.6" points="1271.23,-78.7 1278.96,-78.44 1272.76,-73.82 1271.23,-78.7"/>
+</g>
+<!-- n1&#45;&gt;n8 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n8</title>
+<path fill="none" stroke="#b4a3e6" stroke-width="1.6" stroke-dasharray="5,2" d="M1213.09,-29.5C1375.29,-29.5 1714.38,-29.5 1886.67,-29.5"/>
+<polygon fill="#b4a3e6" stroke="#b4a3e6" stroke-width="1.6" points="1886.69,-32.06 1893.99,-29.5 1886.69,-26.95 1886.69,-32.06"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1437,-100.5C1450.05,-100.5 1463.45,-100.5 1476.33,-100.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1476.54,-103.06 1483.84,-100.5 1476.54,-97.95 1476.54,-103.06"/>
+</g>
+<!-- n3&#45;&gt;n7 -->
+<g id="edge5" class="edge">
+<title>n3&#45;&gt;n7</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1627.21,-100.5C1639.75,-100.5 1652.97,-100.5 1666.01,-100.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1666.36,-103.06 1673.66,-100.5 1666.36,-97.95 1666.36,-103.06"/>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M188.08,-131.5C201.1,-131.5 214.45,-131.5 227.38,-131.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="227.64,-134.06 234.94,-131.5 227.64,-128.95 227.64,-134.06"/>
+</g>
+<!-- n6&#45;&gt;n0 -->
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n0</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M399.21,-131.5C412.25,-131.5 425.66,-131.5 438.43,-131.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="438.58,-134.06 445.88,-131.5 438.58,-128.95 438.58,-134.06"/>
+</g>
+<!-- n7&#45;&gt;n4 -->
+<g id="edge8" class="edge">
+<title>n7&#45;&gt;n4</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1847.31,-95.98C1966.87,-89.68 2184.25,-78.22 2321.16,-71"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2321.68,-73.53 2328.84,-70.6 2321.41,-68.43 2321.68,-73.53"/>
+</g>
+<!-- n7&#45;&gt;n8 -->
+<g id="edge9" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1833.17,-78.42C1858.54,-70.61 1887.21,-61.78 1913.14,-53.79"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1914.15,-56.15 1920.38,-51.56 1912.65,-51.27 1914.15,-56.15"/>
+</g>
+<!-- n8&#45;&gt;n9 -->
+<g id="edge10" class="edge">
+<title>n8&#45;&gt;n9</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2092.29,-29.5C2105.37,-29.5 2118.65,-29.5 2131.33,-29.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2131.42,-32.06 2138.72,-29.5 2131.42,-26.95 2131.42,-32.06"/>
+</g>
+<!-- n9&#45;&gt;n4 -->
+<g id="edge11" class="edge">
+<title>n9&#45;&gt;n4</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2282.04,-40.1C2294.58,-41.98 2307.98,-43.99 2321.48,-46.02"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2321.4,-48.59 2329,-47.15 2322.16,-43.54 2321.4,-48.59"/>
+</g>
+<!-- n10&#45;&gt;n11 -->
+<g id="edge12" class="edge">
+<title>n10&#45;&gt;n11</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M979.17,-100.5C992.01,-100.5 1005.29,-100.5 1018.34,-100.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1018.69,-103.06 1025.99,-100.5 1018.69,-97.95 1018.69,-103.06"/>
+</g>
+<!-- n11&#45;&gt;n2 -->
+<g id="edge13" class="edge">
+<title>n11&#45;&gt;n2</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1217.12,-100.5C1230.04,-100.5 1243.29,-100.5 1256.18,-100.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1256.43,-103.06 1263.73,-100.5 1256.43,-97.95 1256.43,-103.06"/>
+</g>
+<!-- n12&#45;&gt;n10 -->
+<g id="edge14" class="edge">
+<title>n12&#45;&gt;n10</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M750.01,-100.5C762.57,-100.5 776.03,-100.5 789.44,-100.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="789.57,-103.06 796.87,-100.5 789.57,-97.95 789.57,-103.06"/>
+</g>
+<!-- n12&#45;&gt;n13 -->
+<g id="edge15" class="edge">
+<title>n12&#45;&gt;n13</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M749.18,-78.42C770.91,-70.71 795.44,-62.01 817.71,-54.1"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="818.83,-56.41 824.85,-51.56 817.12,-51.6 818.83,-56.41"/>
+</g>
+<!-- n0 -->
+<g id="node0" class="node">
+<title>n0</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M563,-153.5C563,-153.5 458,-153.5 458,-153.5 452,-153.5 446,-147.5 446,-141.5 446,-141.5 446,-121.5 446,-121.5 446,-115.5 452,-109.5 458,-109.5 458,-109.5 563,-109.5 563,-109.5 569,-109.5 575,-115.5 575,-121.5 575,-121.5 575,-141.5 575,-141.5 575,-147.5 569,-153.5 563,-153.5"/>
+<text text-anchor="start" x="460" y="-133.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Has JD text?1</text>
+<text text-anchor="start" x="507" y="-121.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n1 -->
+<g id="node1" class="node">
+<title>n1</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1201,-51.5C1201,-51.5 1042,-51.5 1042,-51.5 1036,-51.5 1030,-45.5 1030,-39.5 1030,-39.5 1030,-19.5 1030,-19.5 1030,-13.5 1036,-7.5 1042,-7.5 1042,-7.5 1201,-7.5 1201,-7.5 1207,-7.5 1213,-13.5 1213,-19.5 1213,-19.5 1213,-39.5 1213,-39.5 1213,-45.5 1207,-51.5 1201,-51.5"/>
+<text text-anchor="start" x="1044" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">OpenAI Chat Model2</text>
+<text text-anchor="start" x="1076" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
+</g>
+<!-- n2 -->
+<g id="node2" class="node">
+<title>n2</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1425,-122.5C1425,-122.5 1276,-122.5 1276,-122.5 1270,-122.5 1264,-116.5 1264,-110.5 1264,-110.5 1264,-90.5 1264,-90.5 1264,-84.5 1270,-78.5 1276,-78.5 1276,-78.5 1425,-78.5 1425,-78.5 1431,-78.5 1437,-84.5 1437,-90.5 1437,-90.5 1437,-110.5 1437,-110.5 1437,-116.5 1431,-122.5 1425,-122.5"/>
+<text text-anchor="start" x="1278" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">JD Analyzer Agent1</text>
+<text text-anchor="start" x="1334.5" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+</g>
+<!-- n3 -->
+<g id="node3" class="node">
+<title>n3</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1615,-130C1615,-130 1496,-130 1496,-130 1490,-130 1484,-124 1484,-118 1484,-118 1484,-83 1484,-83 1484,-77 1490,-71 1496,-71 1496,-71 1615,-71 1615,-71 1621,-71 1627,-77 1627,-83 1627,-83 1627,-118 1627,-118 1627,-124 1621,-130 1615,-130"/>
+<text text-anchor="start" x="1498" y="-110" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Parse &amp; Format</text>
+<text text-anchor="start" x="1498" y="-95" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Requirements1</text>
+<text text-anchor="start" x="1542" y="-83.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n4 -->
+<g id="node4" class="node">
+<title>n4</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M2550,-86.5C2550,-86.5 2341,-86.5 2341,-86.5 2335,-86.5 2329,-80.5 2329,-74.5 2329,-74.5 2329,-54.5 2329,-54.5 2329,-48.5 2335,-42.5 2341,-42.5 2341,-42.5 2550,-42.5 2550,-42.5 2556,-42.5 2562,-48.5 2562,-54.5 2562,-54.5 2562,-74.5 2562,-74.5 2562,-80.5 2556,-86.5 2550,-86.5"/>
+<text text-anchor="start" x="2343" y="-66.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update Job_Requirements1</text>
+<text text-anchor="start" x="2406" y="-54.7" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n5 -->
+<g id="node5" class="node">
+<title>n5</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M176,-153.5C176,-153.5 12,-153.5 12,-153.5 6,-153.5 0,-147.5 0,-141.5 0,-141.5 0,-121.5 0,-121.5 0,-115.5 6,-109.5 12,-109.5 12,-109.5 176,-109.5 176,-109.5 182,-109.5 188,-115.5 188,-121.5 188,-121.5 188,-141.5 188,-141.5 188,-147.5 182,-153.5 176,-153.5"/>
+<text text-anchor="start" x="14" y="-133.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">On form submission1</text>
+<text text-anchor="start" x="60.5" y="-121.7" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">form Trigger</text>
+</g>
+<!-- n6 -->
+<g id="node6" class="node">
+<title>n6</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M387,-161C387,-161 247,-161 247,-161 241,-161 235,-155 235,-149 235,-149 235,-114 235,-114 235,-108 241,-102 247,-102 247,-102 387,-102 387,-102 393,-102 399,-108 399,-114 399,-114 399,-149 399,-149 399,-155 393,-161 387,-161"/>
+<text text-anchor="start" x="249" y="-141" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Generate job_id &amp;</text>
+<text text-anchor="start" x="249" y="-126" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">normalize form1</text>
+<text text-anchor="start" x="303.5" y="-114.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n7 -->
+<g id="node7" class="node">
+<title>n7</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1835,-122.5C1835,-122.5 1686,-122.5 1686,-122.5 1680,-122.5 1674,-116.5 1674,-110.5 1674,-110.5 1674,-90.5 1674,-90.5 1674,-84.5 1680,-78.5 1686,-78.5 1686,-78.5 1835,-78.5 1835,-78.5 1841,-78.5 1847,-84.5 1847,-90.5 1847,-90.5 1847,-110.5 1847,-110.5 1847,-116.5 1841,-122.5 1835,-122.5"/>
+<text text-anchor="start" x="1688" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">JD JSON parse ok?1</text>
+<text text-anchor="start" x="1757" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n8 -->
+<g id="node8" class="node">
+<title>n8</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M2080,-51.5C2080,-51.5 1906,-51.5 1906,-51.5 1900,-51.5 1894,-45.5 1894,-39.5 1894,-39.5 1894,-19.5 1894,-19.5 1894,-13.5 1900,-7.5 1906,-7.5 1906,-7.5 2080,-7.5 2080,-7.5 2086,-7.5 2092,-13.5 2092,-19.5 2092,-19.5 2092,-39.5 2092,-39.5 2092,-45.5 2086,-51.5 2080,-51.5"/>
+<text text-anchor="start" x="1908" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">JD JSON Repair Agent1</text>
+<text text-anchor="start" x="1977" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+</g>
+<!-- n9 -->
+<g id="node9" class="node">
+<title>n9</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2270,-59C2270,-59 2151,-59 2151,-59 2145,-59 2139,-53 2139,-47 2139,-47 2139,-12 2139,-12 2139,-6 2145,0 2151,0 2151,0 2270,0 2270,0 2276,0 2282,-6 2282,-12 2282,-12 2282,-47 2282,-47 2282,-53 2276,-59 2270,-59"/>
+<text text-anchor="start" x="2153" y="-39" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Parse Repaired</text>
+<text text-anchor="start" x="2153" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Requirements1</text>
+<text text-anchor="start" x="2197" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n10 -->
+<g id="node10" class="node">
+<title>n10</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M967,-122.5C967,-122.5 809,-122.5 809,-122.5 803,-122.5 797,-116.5 797,-110.5 797,-110.5 797,-90.5 797,-90.5 797,-84.5 803,-78.5 809,-78.5 809,-78.5 967,-78.5 967,-78.5 973,-78.5 979,-84.5 979,-90.5 979,-90.5 979,-110.5 979,-110.5 979,-116.5 973,-122.5 967,-122.5"/>
+<text text-anchor="start" x="811" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Extract JD PDF Text1</text>
+<text text-anchor="start" x="841.5" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">extract From File</text>
+</g>
+<!-- n11 -->
+<g id="node11" class="node">
+<title>n11</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1205,-122.5C1205,-122.5 1038,-122.5 1038,-122.5 1032,-122.5 1026,-116.5 1026,-110.5 1026,-110.5 1026,-90.5 1026,-90.5 1026,-84.5 1032,-78.5 1038,-78.5 1038,-78.5 1205,-78.5 1205,-78.5 1211,-78.5 1217,-84.5 1217,-90.5 1217,-90.5 1217,-110.5 1217,-110.5 1217,-116.5 1211,-122.5 1205,-122.5"/>
+<text text-anchor="start" x="1040" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Set JD text from PDF1</text>
+<text text-anchor="start" x="1108" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n12 -->
+<g id="node12" class="node">
+<title>n12</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M738,-122.5C738,-122.5 634,-122.5 634,-122.5 628,-122.5 622,-116.5 622,-110.5 622,-110.5 622,-90.5 622,-90.5 622,-84.5 628,-78.5 634,-78.5 634,-78.5 738,-78.5 738,-78.5 744,-78.5 750,-84.5 750,-90.5 750,-90.5 750,-110.5 750,-110.5 750,-116.5 744,-122.5 738,-122.5"/>
+<text text-anchor="start" x="636" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Has JD PDF?1</text>
+<text text-anchor="start" x="682.5" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n13 -->
+<g id="node13" class="node">
+<title>n13</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M944.5,-51.5C944.5,-51.5 831.5,-51.5 831.5,-51.5 825.5,-51.5 819.5,-45.5 819.5,-39.5 819.5,-39.5 819.5,-19.5 819.5,-19.5 819.5,-13.5 825.5,-7.5 831.5,-7.5 831.5,-7.5 944.5,-7.5 944.5,-7.5 950.5,-7.5 956.5,-13.5 956.5,-19.5 956.5,-19.5 956.5,-39.5 956.5,-39.5 956.5,-45.5 950.5,-51.5 944.5,-51.5"/>
+<text text-anchor="start" x="833.5" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Stop and Error</text>
+<text text-anchor="start" x="848" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">stop And Error</text>
+</g>
+</g>
+</svg>

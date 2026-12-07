@@ -1,0 +1,29 @@
+<svg width="426" height="144"
+ viewBox="0.00 0.00 425.40 143.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 118.2)">
+<title>workflow</title>
+<polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-118.2 400.2,-118.2 400.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="187.5" y="-69.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Recruiting error alerts</text>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge0" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M188.19,-29.5C201.3,-29.5 214.64,-29.5 227.38,-29.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="227.51,-32.06 234.81,-29.5 227.51,-26.95 227.51,-32.06"/>
+</g>
+<!-- n0 -->
+<g id="node0" class="node">
+<title>n0</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M176,-59C176,-59 12,-59 12,-59 6,-59 0,-53 0,-47 0,-47 0,-12 0,-12 0,-6 6,0 12,0 12,0 176,0 176,0 182,0 188,-6 188,-12 188,-12 188,-47 188,-47 188,-53 182,-59 176,-59"/>
+<text text-anchor="start" x="14" y="-39" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">A recruiting workflow</text>
+<text text-anchor="start" x="14" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">failed</text>
+<text text-anchor="start" x="59.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">error Trigger</text>
+</g>
+<!-- n1 -->
+<g id="node1" class="node">
+<title>n1</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M363,-51.5C363,-51.5 247,-51.5 247,-51.5 241,-51.5 235,-45.5 235,-39.5 235,-39.5 235,-19.5 235,-19.5 235,-13.5 241,-7.5 247,-7.5 247,-7.5 363,-7.5 363,-7.5 369,-7.5 375,-13.5 375,-19.5 375,-19.5 375,-39.5 375,-39.5 375,-45.5 369,-51.5 363,-51.5"/>
+<text text-anchor="start" x="249" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Email the error</text>
+<text text-anchor="start" x="289.5" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+</g>
+</g>
+</svg>

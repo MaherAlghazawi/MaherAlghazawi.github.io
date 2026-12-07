@@ -158,7 +158,7 @@
      </figure>
     </div>
    </div>
-   {% include workflow-image.html name="recruiting" width="7444" height="670" nodes="64" alt=page.workflow_64_alt %}
+   {% include project-workflows.html project="recruiting" %}
   </article>
 
   <article class="item" id="leads">
@@ -168,7 +168,7 @@
     <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">The sales team needed reachable business contacts across the six Gulf countries without manual searching.</span><span lang="ar">احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.</span></dd></div>
     <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I contributed to the internal CRM and built the REST integration that adds leads and checks for duplicate phone numbers.</span><span lang="ar">ساهمت في تطوير نظام CRM الداخلي وبنيت الربط عبر REST لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.</span></dd></div>
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.</span><span lang="ar">تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.</span></dd></div>
-    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en"><strong>7,700+ leads in the internal CRM</strong>, fed by six workflows.</span><span lang="ar"><strong>أكثر من 7,700 عميل محتمل في CRM الداخلي</strong> تغذّيه ستة مسارات عمل.</span></dd></div>
+    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en"><strong>7,700+ leads in the internal CRM</strong>. The project has seven separate workflows, including a LinkedIn Sales Navigator import.</span><span lang="ar"><strong>أكثر من 7,700 عميل محتمل في CRM الداخلي.</strong> يتكوّن المشروع من سبعة مسارات مستقلة، منها استيراد جهات اتصال من LinkedIn Sales Navigator.</span></dd></div>
    </dl>
    <ol class="route c-teal">
     <li><span lang="en">Scheduled run</span><span lang="ar">تشغيل مجدول</span></li>
@@ -189,7 +189,7 @@
     <li>مسار تنبيه خاص يرسل بريدًا للفريق عند فشل أي مرحلة.</li>
    </ul>
    <p class="project-links"><a href="https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup"><span lang="en">Read and run a deduplication example</span><span lang="ar">راجع وشغّل مثالًا لإزالة التكرار</span></a></p>
-   {% include workflow-image.html name="leadgen" width="9468" height="3646" nodes="82" alt=page.workflow_82_alt %}
+   {% include project-workflows.html project="leads" %}
   </article>
 
   <article class="item" id="content">
@@ -205,7 +205,7 @@
     <li><span lang="en">Email approval</span><span lang="ar">موافقة بالبريد</span></li>
     <li><span lang="en">Scheduled post</span><span lang="ar">نشر مجدول</span></li>
    </ol>
-   {% include workflow-image.html name="content" width="6380" height="1934" nodes="56" alt=page.workflow_56_alt %}
+   {% include project-workflows.html project="content" %}
   </article>
 
   <article class="item" id="whatsapp">
@@ -234,10 +234,10 @@
     <li><span lang="en">Stock check</span><span lang="ar">فحص المخزون</span></li>
     <li class="hub"><span lang="en">Sales or repair order</span><span lang="ar">طلب بيع أو صيانة</span></li>
    </ol>
-   {% include workflow-image.html name="odoo" width="3112" height="1402" nodes="41" alt=page.workflow_41_alt %}
+   {% include project-workflows.html project="odoo" %}
   </article>
 
-  <p class="note"><span lang="en">The route maps summarise each system. The n8n canvases are drawn from each workflow's real export (node names and connections); settings, credentials, client data and server addresses are left out. Walkthroughs are available on request.</span><span lang="ar">خطوط المحطات تلخّص كل نظام. ولوحات n8n مرسومة من التصدير الحقيقي لكل مسار عمل (أسماء العقد وروابطها)، من دون الإعدادات أو بيانات الدخول أو بيانات العملاء أو عناوين الخوادم. يمكن تقديم عرض تفصيلي عند الطلب.</span></p>
+  <p class="note"><span lang="en">The route maps summarise each system. Each dark diagram shows the nodes and connections from its n8n export. Node placement is adjusted for readability. Configuration and execution data are excluded.</span><span lang="ar">تلخّص خطوط المحطات النظام ككل. وتعرض المخططات الداكنة العقد وروابطها من تصدير كل مسار في n8n، مع ترتيبها لتسهيل القراءة وحذف الإعدادات وبيانات التنفيذ.</span></p>
  </div>
 </section>
 

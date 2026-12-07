@@ -1,0 +1,102 @@
+<svg width="995" height="230"
+ viewBox="0.00 0.00 994.40 229.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 204.2)">
+<title>workflow</title>
+<polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-204.2 969.2,-204.2 969.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="472" y="-155.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Lead&#45;generation failure alerts</text>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge0" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M165.01,-29.5C192.74,-29.5 223.41,-29.5 249.93,-29.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="249.99,-32.06 257.29,-29.5 249.99,-26.95 249.99,-32.06"/>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M379.66,-29.5C413.72,-29.5 456.84,-29.5 494.12,-29.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="494.2,-32.06 501.5,-29.5 494.2,-26.95 494.2,-32.06"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M655.71,-29.5C682.4,-29.5 712.71,-29.5 740.81,-29.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="740.99,-32.06 748.29,-29.5 740.99,-26.95 740.99,-32.06"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge3" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M160.12,-115.5C174.32,-115.5 189.43,-115.5 204.45,-115.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="204.52,-118.06 211.82,-115.5 204.52,-112.95 204.52,-118.06"/>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge4" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M425.18,-115.5C438.1,-115.5 451.33,-115.5 464.35,-115.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="464.68,-118.06 471.98,-115.5 464.68,-112.95 464.68,-118.06"/>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge5" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M685.35,-115.5C698.22,-115.5 711.41,-115.5 724.37,-115.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="724.68,-118.06 731.98,-115.5 724.68,-112.95 724.68,-118.06"/>
+</g>
+<!-- n0 -->
+<g id="node0" class="node">
+<title>n0</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M153,-51.5C153,-51.5 12,-51.5 12,-51.5 6,-51.5 0,-45.5 0,-39.5 0,-39.5 0,-19.5 0,-19.5 0,-13.5 6,-7.5 12,-7.5 12,-7.5 153,-7.5 153,-7.5 159,-7.5 165,-13.5 165,-19.5 165,-19.5 165,-39.5 165,-39.5 165,-45.5 159,-51.5 153,-51.5"/>
+<text text-anchor="start" x="14" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">On Workflow Error</text>
+<text text-anchor="start" x="48" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">error Trigger</text>
+</g>
+<!-- n1 -->
+<g id="node1" class="node">
+<title>n1</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M367.5,-51.5C367.5,-51.5 269.5,-51.5 269.5,-51.5 263.5,-51.5 257.5,-45.5 257.5,-39.5 257.5,-39.5 257.5,-19.5 257.5,-19.5 257.5,-13.5 263.5,-7.5 269.5,-7.5 269.5,-7.5 367.5,-7.5 367.5,-7.5 373.5,-7.5 379.5,-13.5 379.5,-19.5 379.5,-19.5 379.5,-39.5 379.5,-39.5 379.5,-45.5 373.5,-51.5 367.5,-51.5"/>
+<text text-anchor="start" x="271.5" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Format Alert</text>
+<text text-anchor="start" x="305" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n2 -->
+<g id="node2" class="node">
+<title>n2</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M643.5,-51.5C643.5,-51.5 513.5,-51.5 513.5,-51.5 507.5,-51.5 501.5,-45.5 501.5,-39.5 501.5,-39.5 501.5,-19.5 501.5,-19.5 501.5,-13.5 507.5,-7.5 513.5,-7.5 513.5,-7.5 643.5,-7.5 643.5,-7.5 649.5,-7.5 655.5,-13.5 655.5,-19.5 655.5,-19.5 655.5,-39.5 655.5,-39.5 655.5,-45.5 649.5,-51.5 643.5,-51.5"/>
+<text text-anchor="start" x="515.5" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send Alert Email</text>
+<text text-anchor="start" x="563" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+</g>
+<!-- n3 -->
+<g id="node3" class="node">
+<title>n3</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M915.5,-59C915.5,-59 760.5,-59 760.5,-59 754.5,-59 748.5,-53 748.5,-47 748.5,-47 748.5,-12 748.5,-12 748.5,-6 754.5,0 760.5,0 760.5,0 915.5,0 915.5,0 921.5,0 927.5,-6 927.5,-12 927.5,-12 927.5,-47 927.5,-47 927.5,-53 921.5,-59 915.5,-59"/>
+<text text-anchor="start" x="762.5" y="-39" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send Alert via SMTP</text>
+<text text-anchor="start" x="762.5" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">(backup)</text>
+<text text-anchor="start" x="807.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">email Send</text>
+</g>
+<!-- n4 -->
+<g id="node4" class="node">
+<title>n4</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M148,-137.5C148,-137.5 17,-137.5 17,-137.5 11,-137.5 5,-131.5 5,-125.5 5,-125.5 5,-105.5 5,-105.5 5,-99.5 11,-93.5 17,-93.5 17,-93.5 148,-93.5 148,-93.5 154,-93.5 160,-99.5 160,-105.5 160,-105.5 160,-125.5 160,-125.5 160,-131.5 154,-137.5 148,-137.5"/>
+<text text-anchor="start" x="19" y="-117.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Work days 11:30</text>
+<text text-anchor="start" x="37" y="-105.7" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">schedule Trigger</text>
+</g>
+<!-- n5 -->
+<g id="node5" class="node">
+<title>n5</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M413,-137.5C413,-137.5 224,-137.5 224,-137.5 218,-137.5 212,-131.5 212,-125.5 212,-125.5 212,-105.5 212,-105.5 212,-99.5 218,-93.5 224,-93.5 224,-93.5 413,-93.5 413,-93.5 419,-93.5 425,-99.5 425,-105.5 425,-105.5 425,-125.5 425,-125.5 425,-131.5 419,-137.5 413,-137.5"/>
+<text text-anchor="start" x="226" y="-117.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Check Gmail Connection</text>
+<text text-anchor="start" x="303" y="-105.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+</g>
+<!-- n6 -->
+<g id="node6" class="node">
+<title>n6</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M673,-137.5C673,-137.5 484,-137.5 484,-137.5 478,-137.5 472,-131.5 472,-125.5 472,-125.5 472,-105.5 472,-105.5 472,-99.5 478,-93.5 484,-93.5 484,-93.5 673,-93.5 673,-93.5 679,-93.5 685,-99.5 685,-105.5 685,-105.5 685,-125.5 685,-125.5 685,-131.5 679,-137.5 673,-137.5"/>
+<text text-anchor="start" x="486" y="-117.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build Gmail Broken Alert</text>
+<text text-anchor="start" x="565" y="-105.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n7 -->
+<g id="node7" class="node">
+<title>n7</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M932,-145C932,-145 744,-145 744,-145 738,-145 732,-139 732,-133 732,-133 732,-98 732,-98 732,-92 738,-86 744,-86 744,-86 932,-86 932,-86 938,-86 944,-92 944,-98 944,-98 944,-133 944,-133 944,-139 938,-145 932,-145"/>
+<text text-anchor="start" x="746" y="-125" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send Gmail Broken Alert</text>
+<text text-anchor="start" x="746" y="-110" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">(SMTP)</text>
+<text text-anchor="start" x="807.5" y="-98.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">email Send</text>
+</g>
+</g>
+</svg>

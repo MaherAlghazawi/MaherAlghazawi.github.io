@@ -1,6 +1,6 @@
 <figure class="workflow-image" id="{{ include.name }}-workflow-image">
  <a class="workflow-image-link" href="/assets/n8n/n8n-{{ include.name }}.svg" data-workflow-image>
-  <img src="/assets/n8n/n8n-{{ include.name }}.svg" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt }}" loading="lazy">
+  <img src="/assets/n8n/n8n-{{ include.name }}.svg" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt | escape }}" loading="lazy">
   <span class="workflow-open"><span lang="en">Open and zoom</span><span lang="ar">افتح الصورة وكبّرها</span></span>
  </a>
  <figcaption>

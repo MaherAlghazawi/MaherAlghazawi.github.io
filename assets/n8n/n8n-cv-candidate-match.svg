@@ -1,0 +1,235 @@
+<svg width="2831" height="339"
+ viewBox="0.00 0.00 2830.40 338.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 313.2)">
+<title>workflow</title>
+<polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-313.2 2805.2,-313.2 2805.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="1390" y="-264.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Match a new candidate to open jobs</text>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge0" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M225.25,-67C238.33,-67 251.6,-67 264.47,-67"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="264.7,-69.56 272,-67 264.7,-64.45 264.7,-69.56"/>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M455.07,-67C468.01,-67 481.42,-67 494.62,-67"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="494.63,-69.56 501.93,-67 494.63,-64.45 494.63,-69.56"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M701.08,-67C714.08,-67 727.35,-67 740.18,-67"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="740.38,-69.56 747.68,-67 740.38,-64.45 740.38,-69.56"/>
+</g>
+<!-- n3&#45;&gt;n8 -->
+<g id="edge3" class="edge">
+<title>n3&#45;&gt;n8</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M913.1,-67C930.33,-67 948.45,-67 965.45,-67"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="965.88,-69.56 973.18,-67 965.88,-64.45 965.88,-69.56"/>
+</g>
+<!-- n4&#45;&gt;n7 -->
+<g id="edge4" class="edge">
+<title>n4&#45;&gt;n7</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1370.1,-159.53C1383.47,-157.71 1396.94,-155.87 1409.58,-154.14"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1410.03,-156.66 1416.92,-153.14 1409.34,-151.59 1410.03,-156.66"/>
+</g>
+<!-- n5&#45;&gt;n4 -->
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n4</title>
+<path fill="none" stroke="#b4a3e6" stroke-width="1.6" stroke-dasharray="5,2" d="M1116.23,-212.93C1135.76,-207.84 1157.13,-202.27 1177.53,-196.96"/>
+<polygon fill="#b4a3e6" stroke="#b4a3e6" stroke-width="1.6" points="1178.29,-199.4 1184.71,-195.09 1177,-194.45 1178.29,-199.4"/>
+</g>
+<!-- n6&#45;&gt;n4 -->
+<g id="edge6" class="edge">
+<title>n6&#45;&gt;n4</title>
+<path fill="none" stroke="#b4a3e6" stroke-width="1.6" stroke-dasharray="5,2" d="M1124.13,-165.3C1136.88,-165.97 1150.21,-166.68 1163.42,-167.38"/>
+<polygon fill="#b4a3e6" stroke="#b4a3e6" stroke-width="1.6" points="1163.31,-169.93 1170.74,-167.77 1163.58,-164.83 1163.31,-169.93"/>
+</g>
+<!-- n7&#45;&gt;n8 -->
+<g id="edge8" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1416.91,-134.28C1339.08,-120.27 1202.79,-95.75 1118.01,-80.5"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1118.37,-77.97 1110.73,-79.19 1117.47,-82.99 1118.37,-77.97"/>
+</g>
+<!-- n7&#45;&gt;n9 -->
+<g id="edge7" class="edge">
+<title>n7&#45;&gt;n9</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1538.14,-145C1550.6,-145 1564.03,-145 1577.4,-145"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1577.52,-147.56 1584.82,-145 1577.52,-142.45 1577.52,-147.56"/>
+</g>
+<!-- n8&#45;&gt;n4 -->
+<g id="edge9" class="edge">
+<title>n8&#45;&gt;n4</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1086.6,-89.08C1111.24,-101.4 1142.69,-116.86 1171,-130 1183.83,-135.95 1197.69,-142.15 1210.86,-147.92"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1209.96,-150.32 1217.67,-150.9 1212,-145.64 1209.96,-150.32"/>
+</g>
+<!-- n9&#45;&gt;n10 -->
+<g id="edge10" class="edge">
+<title>n9&#45;&gt;n10</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1761.03,-145C1773.92,-145 1787.22,-145 1800.16,-145"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1800.43,-147.56 1807.73,-145 1800.43,-142.45 1800.43,-147.56"/>
+</g>
+<!-- n10&#45;&gt;n11 -->
+<g id="edge11" class="edge">
+<title>n10&#45;&gt;n11</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1973.05,-161.89C1986.38,-164.65 2000.26,-167.52 2013.79,-170.32"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2013.6,-172.89 2021.26,-171.87 2014.63,-167.89 2013.6,-172.89"/>
+</g>
+<!-- n10&#45;&gt;n12 -->
+<g id="edge12" class="edge">
+<title>n10&#45;&gt;n12</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1973.05,-134.64C1985.99,-132.99 1999.44,-131.29 2012.59,-129.61"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2012.93,-132.15 2019.85,-128.69 2012.29,-127.08 2012.93,-132.15"/>
+</g>
+<!-- n11&#45;&gt;n13 -->
+<g id="edge13" class="edge">
+<title>n11&#45;&gt;n13</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2160.41,-166.83C2170.29,-162.66 2180.49,-158.27 2190,-154 2207.2,-146.29 2225.79,-137.5 2242.45,-129.46"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2244,-131.54 2249.45,-126.06 2241.77,-126.94 2244,-131.54"/>
+</g>
+<!-- n12&#45;&gt;n13 -->
+<g id="edge14" class="edge">
+<title>n12&#45;&gt;n13</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2190.1,-111.74C2203.34,-110.75 2216.85,-109.75 2229.55,-108.8"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2229.84,-111.34 2236.93,-108.25 2229.46,-106.24 2229.84,-111.34"/>
+</g>
+<!-- n13&#45;&gt;n8 -->
+<g id="edge16" class="edge">
+<title>n13&#45;&gt;n8</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2236.97,-91.36C2221.77,-88.29 2205.31,-85.26 2190,-83 2058.18,-63.56 2024.75,-55 1891.5,-55 1476.5,-55 1476.5,-55 1476.5,-55 1350.67,-55 1204.37,-60.11 1117.96,-63.67"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1117.75,-61.12 1110.56,-63.97 1117.96,-66.22 1117.75,-61.12"/>
+</g>
+<!-- n13&#45;&gt;n14 -->
+<g id="edge15" class="edge">
+<title>n13&#45;&gt;n14</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2353.24,-99.84C2365.58,-98.94 2378.95,-97.97 2392.32,-96.99"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2392.65,-99.53 2399.75,-96.45 2392.28,-94.44 2392.65,-99.53"/>
+</g>
+<!-- n14&#45;&gt;n15 -->
+<g id="edge17" class="edge">
+<title>n14&#45;&gt;n15</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2569.56,-67.95C2585.53,-63.49 2602.37,-58.79 2618.5,-54.29"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="2619.5,-56.67 2625.85,-52.24 2618.13,-51.74 2619.5,-56.67"/>
+</g>
+<!-- n15&#45;&gt;n8 -->
+<g id="edge18" class="edge">
+<title>n15&#45;&gt;n8</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M2625.81,-21.7C2544.32,-12.57 2411.23,0 2296,0 1476.5,0 1476.5,0 1476.5,0 1349.59,0 1204.22,-28.39 1118.19,-48.21"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1117.36,-45.78 1110.82,-49.92 1118.51,-50.76 1117.36,-45.78"/>
+</g>
+<!-- n0 -->
+<g id="node0" class="node">
+<title>n0</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M213,-96.5C213,-96.5 12,-96.5 12,-96.5 6,-96.5 0,-90.5 0,-84.5 0,-84.5 0,-49.5 0,-49.5 0,-43.5 6,-37.5 12,-37.5 12,-37.5 213,-37.5 213,-37.5 219,-37.5 225,-43.5 225,-49.5 225,-49.5 225,-84.5 225,-84.5 225,-90.5 219,-96.5 213,-96.5"/>
+<text text-anchor="start" x="14" y="-76.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Candidate saved (from CV</text>
+<text text-anchor="start" x="14" y="-61.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">workflow)</text>
+<text text-anchor="start" x="43" y="-49.7" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">execute Workflow Trigger</text>
+</g>
+<!-- n1 -->
+<g id="node1" class="node">
+<title>n1</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M443,-89C443,-89 284,-89 284,-89 278,-89 272,-83 272,-77 272,-77 272,-57 272,-57 272,-51 278,-45 284,-45 284,-45 443,-45 443,-45 449,-45 455,-51 455,-57 455,-57 455,-77 455,-77 455,-83 449,-89 443,-89"/>
+<text text-anchor="start" x="286" y="-69" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Normalize candidate</text>
+<text text-anchor="start" x="350" y="-57.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n2 -->
+<g id="node2" class="node">
+<title>n2</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M689,-89C689,-89 514,-89 514,-89 508,-89 502,-83 502,-77 502,-77 502,-57 502,-57 502,-51 508,-45 514,-45 514,-45 689,-45 689,-45 695,-45 701,-51 701,-57 701,-57 701,-77 701,-77 701,-83 695,-89 689,-89"/>
+<text text-anchor="start" x="516" y="-69" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read job requirements</text>
+<text text-anchor="start" x="562" y="-57.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n3 -->
+<g id="node3" class="node">
+<title>n3</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M901,-89C901,-89 760,-89 760,-89 754,-89 748,-83 748,-77 748,-77 748,-57 748,-57 748,-51 754,-45 760,-45 760,-45 901,-45 901,-45 907,-45 913,-51 913,-57 913,-57 913,-77 913,-77 913,-83 907,-89 901,-89"/>
+<text text-anchor="start" x="762" y="-69" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Prefilter open jobs</text>
+<text text-anchor="start" x="817" y="-57.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n4 -->
+<g id="node4" class="node">
+<title>n4</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1358,-195C1358,-195 1183,-195 1183,-195 1177,-195 1171,-189 1171,-183 1171,-183 1171,-163 1171,-163 1171,-157 1177,-151 1183,-151 1183,-151 1358,-151 1358,-151 1364,-151 1370,-157 1370,-163 1370,-163 1370,-183 1370,-183 1370,-189 1364,-195 1358,-195"/>
+<text text-anchor="start" x="1185" y="-175" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Score candidate vs job</text>
+<text text-anchor="start" x="1254.5" y="-163.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+</g>
+<!-- n5 -->
+<g id="node5" class="node">
+<title>n5</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1104,-254C1104,-254 980,-254 980,-254 974,-254 968,-248 968,-242 968,-242 968,-222 968,-222 968,-216 974,-210 980,-210 980,-210 1104,-210 1104,-210 1110,-210 1116,-216 1116,-222 1116,-222 1116,-242 1116,-242 1116,-248 1110,-254 1104,-254"/>
+<text text-anchor="start" x="982" y="-234" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">OpenAI (match)</text>
+<text text-anchor="start" x="996.5" y="-222.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
+</g>
+<!-- n6 -->
+<g id="node6" class="node">
+<title>n6</title>
+<path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1112,-183C1112,-183 972,-183 972,-183 966,-183 960,-177 960,-171 960,-171 960,-151 960,-151 960,-145 966,-139 972,-139 972,-139 1112,-139 1112,-139 1118,-139 1124,-145 1124,-151 1124,-151 1124,-171 1124,-171 1124,-177 1118,-183 1112,-183"/>
+<text text-anchor="start" x="974" y="-163" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Match JSON</text>
+<text text-anchor="start" x="974" y="-151.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">output Parser Structured</text>
+</g>
+<!-- n7 -->
+<g id="node7" class="node">
+<title>n7</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1526,-167C1526,-167 1429,-167 1429,-167 1423,-167 1417,-161 1417,-155 1417,-155 1417,-135 1417,-135 1417,-129 1423,-123 1429,-123 1429,-123 1526,-123 1526,-123 1532,-123 1538,-129 1538,-135 1538,-135 1538,-155 1538,-155 1538,-161 1532,-167 1526,-167"/>
+<text text-anchor="start" x="1431" y="-147" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Got a score?</text>
+<text text-anchor="start" x="1474" y="-135.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n8 -->
+<g id="node8" class="node">
+<title>n8</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1098.5,-89C1098.5,-89 985.5,-89 985.5,-89 979.5,-89 973.5,-83 973.5,-77 973.5,-77 973.5,-57 973.5,-57 973.5,-51 979.5,-45 985.5,-45 985.5,-45 1098.5,-45 1098.5,-45 1104.5,-45 1110.5,-51 1110.5,-57 1110.5,-57 1110.5,-77 1110.5,-77 1110.5,-83 1104.5,-89 1098.5,-89"/>
+<text text-anchor="start" x="987.5" y="-69" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Loop over jobs</text>
+<text text-anchor="start" x="999.5" y="-57.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">split In Batches</text>
+</g>
+<!-- n9 -->
+<g id="node9" class="node">
+<title>n9</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M1749,-167C1749,-167 1597,-167 1597,-167 1591,-167 1585,-161 1585,-155 1585,-155 1585,-135 1585,-135 1585,-129 1591,-123 1597,-123 1597,-123 1749,-123 1749,-123 1755,-123 1761,-129 1761,-135 1761,-135 1761,-155 1761,-155 1761,-161 1755,-167 1749,-167"/>
+<text text-anchor="start" x="1599" y="-147" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Find existing match</text>
+<text text-anchor="start" x="1633.5" y="-135.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n10 -->
+<g id="node10" class="node">
+<title>n10</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1961,-167C1961,-167 1820,-167 1820,-167 1814,-167 1808,-161 1808,-155 1808,-155 1808,-135 1808,-135 1808,-129 1814,-123 1820,-123 1820,-123 1961,-123 1961,-123 1967,-123 1973,-129 1973,-135 1973,-135 1973,-155 1973,-155 1973,-161 1967,-167 1961,-167"/>
+<text text-anchor="start" x="1822" y="-147" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Already matched?</text>
+<text text-anchor="start" x="1887" y="-135.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n11 -->
+<g id="node11" class="node">
+<title>n11</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M2176.5,-211C2176.5,-211 2033.5,-211 2033.5,-211 2027.5,-211 2021.5,-205 2021.5,-199 2021.5,-199 2021.5,-179 2021.5,-179 2021.5,-173 2027.5,-167 2033.5,-167 2033.5,-167 2176.5,-167 2176.5,-167 2182.5,-167 2188.5,-173 2188.5,-179 2188.5,-179 2188.5,-199 2188.5,-199 2188.5,-205 2182.5,-211 2176.5,-211"/>
+<text text-anchor="start" x="2035.5" y="-191" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update match row</text>
+<text text-anchor="start" x="2065.5" y="-179.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n12 -->
+<g id="node12" class="node">
+<title>n12</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M2178,-140C2178,-140 2032,-140 2032,-140 2026,-140 2020,-134 2020,-128 2020,-128 2020,-108 2020,-108 2020,-102 2026,-96 2032,-96 2032,-96 2178,-96 2178,-96 2184,-96 2190,-102 2190,-108 2190,-108 2190,-128 2190,-128 2190,-134 2184,-140 2178,-140"/>
+<text text-anchor="start" x="2034" y="-120" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Append match row</text>
+<text text-anchor="start" x="2065.5" y="-108.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+</g>
+<!-- n13 -->
+<g id="node13" class="node">
+<title>n13</title>
+<path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M2341,-126C2341,-126 2249,-126 2249,-126 2243,-126 2237,-120 2237,-114 2237,-114 2237,-94 2237,-94 2237,-88 2243,-82 2249,-82 2249,-82 2341,-82 2341,-82 2347,-82 2353,-88 2353,-94 2353,-94 2353,-114 2353,-114 2353,-120 2347,-126 2341,-126"/>
+<text text-anchor="start" x="2251" y="-106" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Score 60+?</text>
+<text text-anchor="start" x="2291.5" y="-94.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+</g>
+<!-- n14 -->
+<g id="node14" class="node">
+<title>n14</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2567,-112C2567,-112 2412,-112 2412,-112 2406,-112 2400,-106 2400,-100 2400,-100 2400,-80 2400,-80 2400,-74 2406,-68 2412,-68 2412,-68 2567,-68 2567,-68 2573,-68 2579,-74 2579,-80 2579,-80 2579,-100 2579,-100 2579,-106 2573,-112 2567,-112"/>
+<text text-anchor="start" x="2414" y="-92" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Application payload</text>
+<text text-anchor="start" x="2480.5" y="-80.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+</g>
+<!-- n15 -->
+<g id="node15" class="node">
+<title>n15</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2768,-53C2768,-53 2638,-53 2638,-53 2632,-53 2626,-47 2626,-41 2626,-41 2626,-21 2626,-21 2626,-15 2632,-9 2638,-9 2638,-9 2768,-9 2768,-9 2774,-9 2780,-15 2780,-21 2780,-21 2780,-41 2780,-41 2780,-47 2774,-53 2768,-53"/>
+<text text-anchor="start" x="2640" y="-33" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Save application</text>
+<text text-anchor="start" x="2654" y="-21.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">execute Workflow</text>
+</g>
+</g>
+</svg>

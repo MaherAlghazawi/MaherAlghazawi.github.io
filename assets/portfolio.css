@@ -195,3 +195,13 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 .workflow-toolbar output{padding-inline:6px;font-size:15px;color:var(--mint);direction:ltr}
 #workflow-viewport{direction:ltr;overflow:auto;flex:1}
 #workflow-viewport img{max-width:none;max-height:none;height:auto}
+
+.project-workflows{margin-top:24px}
+.project-workflows h4{margin:0;color:var(--navy);font-size:20px}
+.project-workflow-list{list-style:none;padding:0;display:grid;gap:12px}
+.project-workflow{padding:14px 16px;margin-bottom:0;border:1px solid var(--line);border-radius:8px}
+.project-workflow h5{margin:0;font-size:17px;color:var(--navy)}
+.project-workflow p{margin-top:4px}
+.project-workflow .disclosure{margin-top:10px}
+.project-workflow .workflow-image{margin-top:0}
+.project-workflow .workflow-image-link img{max-height:300px;object-fit:contain}

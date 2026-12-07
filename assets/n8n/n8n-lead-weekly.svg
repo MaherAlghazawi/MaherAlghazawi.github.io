@@ -1,0 +1,106 @@
+<svg width="1789" height="129"
+ viewBox="0.00 0.00 1788.40 128.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 103.2)">
+<title>workflow</title>
+<polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-103.2 1763.2,-103.2 1763.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="869" y="-54.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Weekly lead&#45;generation report</text>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge0" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M194.32,-22C207.12,-22 220.33,-22 233.34,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="233.68,-24.56 240.98,-22 233.68,-19.45 233.68,-24.56"/>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M448.15,-22C460.94,-22 474.08,-22 487.04,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="487.34,-24.56 494.64,-22 487.34,-19.45 487.34,-24.56"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M710.08,-22C723.25,-22 736.56,-22 749.32,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="749.47,-24.56 756.77,-22 749.47,-19.45 749.47,-24.56"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M912.27,-22C924.88,-22 938.08,-22 951.08,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="951.4,-24.56 958.7,-22 951.4,-19.45 951.4,-24.56"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1136.2,-22C1149.08,-22 1162.37,-22 1175.35,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1175.64,-24.56 1182.94,-22 1175.64,-19.45 1175.64,-24.56"/>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1355.05,-22C1368.22,-22 1381.66,-22 1394.37,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1394.47,-24.56 1401.77,-22 1394.47,-19.45 1394.47,-24.56"/>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge6" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#8293a5" stroke-width="1.6" d="M1524.22,-22C1536.75,-22 1550.21,-22 1563.54,-22"/>
+<polygon fill="#8293a5" stroke="#8293a5" stroke-width="1.6" points="1563.63,-24.56 1570.93,-22 1563.63,-19.45 1563.63,-24.56"/>
+</g>
+<!-- n0 -->
+<g id="node0" class="node">
+<title>n0</title>
+<path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M182,-44C182,-44 12,-44 12,-44 6,-44 0,-38 0,-32 0,-32 0,-12 0,-12 0,-6 6,0 12,0 12,0 182,0 182,0 188,0 194,-6 194,-12 194,-12 194,-32 194,-32 194,-38 188,-44 182,-44"/>
+<text text-anchor="start" x="14" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Every Thursday 16:00</text>
+<text text-anchor="start" x="51.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">schedule Trigger</text>
+</g>
+<!-- n1 -->
+<g id="node1" class="node">
+<title>n1</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M436,-44C436,-44 253,-44 253,-44 247,-44 241,-38 241,-32 241,-32 241,-12 241,-12 241,-6 247,0 253,0 253,0 436,0 436,0 442,0 448,-6 448,-12 448,-12 448,-32 448,-32 448,-38 442,-44 436,-44"/>
+<text text-anchor="start" x="255" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read Lead Assignments</text>
+<text text-anchor="start" x="315.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n2 -->
+<g id="node2" class="node">
+<title>n2</title>
+<path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M698,-44C698,-44 507,-44 507,-44 501,-44 495,-38 495,-32 495,-32 495,-12 495,-12 495,-6 501,0 507,0 507,0 698,0 698,0 704,0 710,-6 710,-12 710,-12 710,-32 710,-32 710,-38 704,-44 698,-44"/>
+<text text-anchor="start" x="509" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Read Company Research</text>
+<text text-anchor="start" x="573.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">data Table</text>
+</g>
+<!-- n3 -->
+<g id="node3" class="node">
+<title>n3</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M900,-44C900,-44 769,-44 769,-44 763,-44 757,-38 757,-32 757,-32 757,-12 757,-12 757,-6 763,0 769,0 769,0 900,0 900,0 906,0 912,-6 912,-12 912,-12 912,-32 912,-32 912,-38 906,-44 900,-44"/>
+<text text-anchor="start" x="771" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">CRM Fetch Leads</text>
+<text text-anchor="start" x="798.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n4 -->
+<g id="node4" class="node">
+<title>n4</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1124,-44C1124,-44 971,-44 971,-44 965,-44 959,-38 959,-32 959,-32 959,-12 959,-12 959,-6 965,0 971,0 971,0 1124,0 1124,0 1130,0 1136,-6 1136,-12 1136,-12 1136,-32 1136,-32 1136,-38 1130,-44 1124,-44"/>
+<text text-anchor="start" x="973" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Apollo Credit Check</text>
+<text text-anchor="start" x="1011.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n5 -->
+<g id="node5" class="node">
+<title>n5</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1343,-44C1343,-44 1195,-44 1195,-44 1189,-44 1183,-38 1183,-32 1183,-32 1183,-12 1183,-12 1183,-6 1189,0 1195,0 1195,0 1343,0 1343,0 1349,0 1355,-6 1355,-12 1355,-12 1355,-32 1355,-32 1355,-38 1349,-44 1343,-44"/>
+<text text-anchor="start" x="1197" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Apollo Credit Cycle</text>
+<text text-anchor="start" x="1233" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+</g>
+<!-- n6 -->
+<g id="node6" class="node">
+<title>n6</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1512,-44C1512,-44 1414,-44 1414,-44 1408,-44 1402,-38 1402,-32 1402,-32 1402,-12 1402,-12 1402,-6 1408,0 1414,0 1414,0 1512,0 1512,0 1518,0 1524,-6 1524,-12 1524,-12 1524,-32 1524,-32 1524,-38 1518,-44 1512,-44"/>
+<text text-anchor="start" x="1416" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build Report</text>
+<text text-anchor="start" x="1449.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+</g>
+<!-- n7 -->
+<g id="node7" class="node">
+<title>n7</title>
+<path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1726,-44C1726,-44 1583,-44 1583,-44 1577,-44 1571,-38 1571,-32 1571,-32 1571,-12 1571,-12 1571,-6 1577,0 1583,0 1583,0 1726,0 1726,0 1732,0 1738,-6 1738,-12 1738,-12 1738,-32 1738,-32 1738,-38 1732,-44 1726,-44"/>
+<text text-anchor="start" x="1585" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send Report Email</text>
+<text text-anchor="start" x="1639" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+</g>
+</g>
+</svg>
