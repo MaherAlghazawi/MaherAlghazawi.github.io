@@ -205,3 +205,12 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 .project-workflow .disclosure{margin-top:10px}
 .project-workflow .workflow-image{margin-top:0}
 .project-workflow .workflow-image-link img{max-height:300px;object-fit:contain}
+
+.transport-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:12px}
+.transport-gallery .workflow-image{margin:0}
+.transport-gallery img{height:clamp(140px,20vw,220px);object-fit:contain}
+.transport-gallery .transport-caption{display:block}
+.transport-caption strong{display:block;color:var(--navy);margin-bottom:3px}
+@media (max-width:760px){
+ .transport-gallery{grid-template-columns:minmax(0,1fr)}
+}

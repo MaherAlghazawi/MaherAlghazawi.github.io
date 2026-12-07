@@ -1,0 +1,52 @@
+<article class="item" id="whatsapp">
+ <span class="tag">2P PR &amp; Digital Marketing · Botpress + Make</span>
+ <h3><span lang="en">Smart Transport Assistant on WhatsApp</span><span lang="ar">مساعد النقل الذكي على واتساب</span></h3>
+ <p lang="en">An Arabic WhatsApp assistant for registering drivers, managing trips and booking rides.</p>
+ <p lang="ar">مساعد عربي على واتساب لتسجيل السائقين وإدارة الرحلات وحجز المقاعد.</p>
+
+ <dl class="case-summary">
+  <div>
+   <dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt>
+   <dd><span lang="en">A transport operator needed one channel for driver applications, approvals and passenger booking requests.</span><span lang="ar">احتاج مشغّل النقل إلى قناة واحدة لاستقبال طلبات السائقين ومتابعة اعتمادهم ومعالجة حجوزات الركاب.</span></dd>
+  </div>
+  <div>
+   <dt><span lang="en">My role</span><span lang="ar">دوري</span></dt>
+   <dd><span lang="en">I built the Make integration for driver onboarding and approval, connecting the Botpress assistant to WhatsApp and Google Sheets.</span><span lang="ar">بنيت التكامل في Make لتسجيل السائقين ومتابعة اعتمادهم، وربطت مساعد Botpress بواتساب وجداول Google.</span></dd>
+  </div>
+  <div>
+   <dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt>
+   <dd><span lang="en">Botpress handles the conversation. Webhooks pass requests to the automation, and the assistant checks an approved driver's access code against the WhatsApp number.</span><span lang="ar">يدير Botpress المحادثة، وتنقل Webhooks الطلبات إلى الأتمتة. ويتحقّق المساعد من رمز السائق المعتمد بمطابقته مع رقم واتساب.</span></dd>
+  </div>
+  <div>
+   <dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt>
+   <dd><span lang="en">Drivers can register, receive an access code after approval and manage trips. Passengers can look up, book or cancel a ride from the same chat.</span><span lang="ar">يستطيع السائق التسجيل واستلام رمز دخول بعد الموافقة وإدارة رحلاته. ويستطيع الراكب البحث عن رحلة أو حجزها أو إلغاء حجزه من المحادثة نفسها.</span></dd>
+  </div>
+ </dl>
+
+ <ol class="route c-plum">
+  <li><span lang="en">WhatsApp chat</span><span lang="ar">محادثة واتساب</span></li>
+  <li class="hub"><span lang="en">Arabic menu in Botpress</span><span lang="ar">قائمة عربية في Botpress</span></li>
+  <li><span lang="en">Driver or passenger request</span><span lang="ar">طلب سائق أو راكب</span></li>
+  <li class="hub"><span lang="en">Approval or booking</span><span lang="ar">متابعة الاعتماد أو الحجز</span></li>
+  <li><span lang="en">Reply on WhatsApp</span><span lang="ar">الرد عبر واتساب</span></li>
+ </ol>
+
+ <div class="project-visuals" id="smart-transport-screenshots">
+  <h4><span lang="en">Inside the Botpress assistant</span><span lang="ar">داخل مساعد Botpress</span></h4>
+  <div class="transport-gallery">
+   {% for shot in site.data.transport_images %}
+   <figure class="workflow-image">
+    <a class="workflow-image-link" data-workflow-image href="/assets/img/smart-transport/{{ shot.file }}.webp">
+     <img src="/assets/thumb/smart-transport/{{ shot.file }}.webp" width="{{ shot.width }}" height="{{ shot.height }}" alt="{{ shot.title[page.lang] | escape }}" loading="lazy">
+     <span class="workflow-open"><span lang="en">Open and zoom</span><span lang="ar">افتح الصورة وكبّرها</span></span>
+    </a>
+    <figcaption class="transport-caption">
+     <strong><span lang="en">{{ shot.title.en | escape }}</span><span lang="ar">{{ shot.title.ar | escape }}</span></strong>
+     <span lang="en">{{ shot.description.en | escape }}</span><span lang="ar">{{ shot.description.ar | escape }}</span>
+    </figcaption>
+   </figure>
+   {% endfor %}
+  </div>
+ </div>
+ <div class="stack"><b><span lang="en">Stack</span><span lang="ar">التقنيات</span></b> Botpress, Make, WhatsApp Cloud API, Webhooks, Google Sheets.</div>
+</article>

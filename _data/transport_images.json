@@ -1,0 +1,42 @@
+[
+  {
+    "file": "menu",
+    "width": 1139,
+    "height": 655,
+    "title": {"en": "Main menu and routing", "ar": "القائمة الرئيسية وتوجيه المحادثة"},
+    "description": {
+      "en": "The menu routes each request to driver registration, approved-driver services, passenger booking or technical support.",
+      "ar": "توجّه القائمة كل طلب إلى تسجيل سائق، أو خدمات السائق المعتمد، أو حجز الراكب، أو الدعم الفني."
+    }
+  },
+  {
+    "file": "driver-registration",
+    "width": 1380,
+    "height": 335,
+    "title": {"en": "New-driver registration", "ar": "تسجيل السائق الجديد"},
+    "description": {
+      "en": "The bot checks whether the driver is already registered, collects the required driver and vehicle details, and sends the application for approval tracking.",
+      "ar": "يتحقّق المساعد من تسجيل السائق مسبقًا، ويجمع بيانات السائق والمركبة المطلوبة، ثم يرسل الطلب لمتابعة الموافقة."
+    }
+  },
+  {
+    "file": "approved-driver",
+    "width": 1519,
+    "height": 700,
+    "title": {"en": "Approved-driver services", "ar": "خدمات السائق المعتمد"},
+    "description": {
+      "en": "The workflow validates the access code against the driver's phone number. Approved drivers can create or review trips, check passenger bookings and request a cancellation.",
+      "ar": "يتحقّق المسار من رمز الدخول باستخدام رقم هاتف السائق. ويمكن للسائق المعتمد إنشاء رحلة أو مراجعة رحلاته والاطّلاع على حجوزات الركاب وطلب الإلغاء."
+    }
+  },
+  {
+    "file": "passenger-booking",
+    "width": 1600,
+    "height": 550,
+    "title": {"en": "Passenger booking", "ar": "حجز الراكب"},
+    "description": {
+      "en": "Passengers enter a departure point, destination and date to look for a trip. Separate branches handle booking, follow-up messages and cancellation.",
+      "ar": "يدخل الراكب نقطة الانطلاق والوجهة والتاريخ للبحث عن رحلة. وتتولى فروع منفصلة الحجز ورسائل المتابعة والإلغاء."
+    }
+  }
+]
