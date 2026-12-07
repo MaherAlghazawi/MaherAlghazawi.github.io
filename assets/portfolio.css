@@ -196,7 +196,7 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 #workflow-viewport{direction:ltr;overflow:auto;flex:1}
 #workflow-viewport img{max-width:none;max-height:none;height:auto}
 
-.project-workflows{margin-top:24px}
+.project-workflows{margin-top:24px;padding-block:16px 0}
 .project-workflows h4{margin:0;color:var(--navy);font-size:20px}
 .project-workflow-list{list-style:none;padding:0;display:grid;gap:12px}
 .project-workflow{padding:14px 16px;margin-bottom:0;border:1px solid var(--line);border-radius:8px}
