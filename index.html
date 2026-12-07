@@ -40,10 +40,13 @@ img{max-width:100%;display:block}
 /* hero */
 .hero{background:var(--navy);color:#fff;padding-block:clamp(40px,7vw,84px) clamp(36px,6vw,64px)}
 .hero .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px 44px;align-items:center}
-.hero img{width:clamp(120px,16vw,176px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid var(--mint)}
+.hero img{width:clamp(120px,16vw,176px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid var(--mint);grid-row:span 2}
+.hero .wrap{row-gap:16px}
+.hero .links a.primary{background:var(--mint);border-color:var(--mint);color:var(--deep);font-weight:600}
+.hero .links a.primary:hover{background:#a5e5db;border-color:#a5e5db}
 .hero h1{margin:0;font-weight:700;font-size:clamp(36px,5.4vw,60px);line-height:1.05;letter-spacing:-.015em}
 html[data-lang=ar] .hero h1{letter-spacing:0;line-height:1.2}
-.hero .role{margin:8px 0 16px;font-size:clamp(19px,2.2vw,24px);color:var(--mint);font-weight:500}
+.hero .role{margin:8px 0 0;font-size:clamp(19px,2.2vw,24px);color:var(--mint);font-weight:500}
 .hero p{margin:0;max-width:62ch;color:#d3e1e8}
 .hero .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .hero .links a{color:#fff;text-decoration:none;border:1px solid rgba(127,211,198,.55);border-radius:6px;padding:6px 14px;font-size:15.5px}
@@ -51,8 +54,15 @@ html[data-lang=ar] .hero h1{letter-spacing:0;line-height:1.2}
 .hero .where{margin-top:14px;font-size:15px;color:#a9c0cb}
 
 /* sections */
+#featured{background:var(--white)}
+.featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.featured-card{display:flex;flex-direction:column;gap:8px;padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.featured-card p{margin:0;color:var(--muted)}
+.featured-card strong{color:var(--teal)}
+.featured-card a{align-self:flex-start;margin-top:auto;padding-block:6px;font-weight:600}
+.featured-card a + a{margin-top:0}
 section{padding-block:clamp(44px,6vw,80px);border-top:1px solid var(--line)}
-section:nth-of-type(even){background:var(--white)}
+main > section:nth-of-type(odd){background:var(--white)}
 .head{max-width:70ch;margin-bottom:34px}
 h2{margin:0 0 10px;font-size:clamp(28px,3.4vw,38px);line-height:1.12;color:var(--navy);letter-spacing:-.01em}
 html[data-lang=ar] h2{letter-spacing:0;line-height:1.3}
@@ -76,7 +86,7 @@ h3{margin:0;font-size:22px;line-height:1.25;color:var(--navy)}
 .route li:first-child::before{inset-inline-start:50%}
 .route li:last-child::before{inset-inline-end:50%}
 .route li::after{content:"";position:absolute;top:1px;inset-inline-start:calc(50% - 11px);width:22px;height:22px;border-radius:50%;background:var(--paper);border:5px solid var(--c);box-sizing:border-box}
-section:nth-of-type(even) .route li::after{background:var(--white)}
+main > section:nth-of-type(odd) .route li::after{background:var(--white)}
 .route li.hub::after{background:var(--c) !important}
 .c-blue{--c:#1f6fb2}.c-teal{--c:var(--teal)}.c-amber{--c:var(--amber)}.c-plum{--c:var(--plum)}.c-navy{--c:var(--navy)}
 .note{font-size:14.5px;color:var(--muted);margin-top:18px}
@@ -119,7 +129,16 @@ dialog img{max-width:94vw;max-height:88vh;border-radius:6px}
 dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-size:15px;background:#fff;color:var(--deep);border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
 
 @media (max-width:760px){
-  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  html{scroll-padding-top:112px}
+  .hero{padding-block:26px 30px}
+  .hero .wrap{grid-template-columns:64px minmax(0,1fr);gap:14px}
+  .hero img{width:64px;border-width:2px;grid-row:auto}
+  .hero h1{font-size:clamp(25px,7vw,36px)}
+  .hero .role{font-size:16px;margin-top:3px}
+  .hero .summary{grid-column:1 / -1}
+  .hero .links{margin-top:16px}
+  .featured-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .featured-card{padding:16px}
   .two,footer .wrap{grid-template-columns:minmax(0,1fr)}
   .route{grid-auto-flow:row}
   .route li{text-align:start;padding:0 0 14px;padding-inline-start:40px}
@@ -127,7 +146,10 @@ dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-si
   .route li:first-child::before{top:11px;inset-inline:8px auto}
   .route li:last-child::before{bottom:auto;height:11px;inset-inline:8px auto}
   .route li::after{top:0;inset-inline-start:0}
-  .bar nav{display:none}
+  .bar .wrap{gap:4px 12px;padding-block:6px}
+  .bar nav{order:1;flex:0 0 100%;flex-wrap:nowrap;overflow-x:auto;gap:4px 16px;scrollbar-width:thin}
+  .bar nav a{white-space:nowrap;flex-shrink:0;padding:4px 2px}
+  .bar nav a:focus-visible{outline-offset:-2px}
 }
 @media (prefers-reduced-motion:reduce){.gallery img{transition:none}}
 </style>
@@ -137,7 +159,7 @@ dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-si
 <header class="bar">
  <div class="wrap">
   <b><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></b>
-  <nav aria-label="Sections">
+  <nav id="sections-nav" aria-label="Sections">
    <a href="#automation"><span lang="en">Automation</span><span lang="ar">الأتمتة</span></a>
    <a href="#products"><span lang="en">Products</span><span lang="ar">المنتجات</span></a>
    <a href="#hardware"><span lang="en">Hardware</span><span lang="ar">العتاد والروبوتات</span></a>
@@ -150,16 +172,18 @@ dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-si
 
 <div class="hero">
  <div class="wrap">
-  <img src="assets/img/maher-sq.jpg" alt="Maher Alghazawi" width="176" height="176">
+  <img src="assets/img/maher-sq.jpg" alt="" width="176" height="176">
   <div>
    <h1><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></h1>
    <div class="role"><span lang="en">AI &amp; Automation Engineer</span><span lang="ar">مهندس ذكاء اصطناعي وأتمتة</span></div>
-   <p lang="en">Builds AI agents, LLM applications and end-to-end automations that plug into the systems a business already runs: CRM, ERP, email, WhatsApp and Telegram. Also builds complete AI products, designs circuits and firmware for engineering graduation projects, and teaches AI to students and teams.</p>
-   <p lang="ar">يبني وكلاء ذكاء اصطناعي وتطبيقات قائمة على النماذج اللغوية وأنظمة أتمتة متكاملة تتصل بالأنظمة التي تعمل بها الشركة أصلًا: CRM وERP والبريد وواتساب وتيليجرام. ويبني أيضًا منتجات ذكاء اصطناعي كاملة، ويصمم الدارات والبرمجيات المدمجة لمشاريع تخرج طلاب الهندسة، ويدرّب الطلاب والفرق على الذكاء الاصطناعي.</p>
+  </div>
+  <div class="summary">
+   <p lang="en">I build AI agents and automate business workflows across CRM, ERP, email, WhatsApp and Telegram.</p>
+   <p lang="ar">أبني وكلاء ذكاء اصطناعي وأؤتمت إجراءات العمل عبر أنظمة CRM وERP والبريد الإلكتروني وواتساب وتيليجرام.</p>
    <div class="links">
-    <a href="https://linkedin.com/in/maher-alghazawi">LinkedIn</a>
+    <a class="primary" href="#featured"><span lang="en">View featured projects</span><span lang="ar">شاهد أبرز المشاريع</span></a>
+    <a href="https://linkedin.com/in/maher-alghazawi"><span lang="en">Contact me on LinkedIn</span><span lang="ar">تواصل معي على LinkedIn</span></a>
     <a href="https://github.com/MaherAlghazawi">GitHub</a>
-    <a href="https://mualimi-e5i.pages.dev"><span lang="en">Mualimi (live app)</span><span lang="ar">تطبيق مُعلّمي</span></a>
    </div>
    <div class="where"><span lang="en">Damascus, Syria. Open to remote work.</span><span lang="ar">دمشق، سوريا. متاح للعمل عن بُعد.</span></div>
   </div>
@@ -167,6 +191,35 @@ dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-si
 </div>
 
 <main>
+
+<section id="featured" aria-labelledby="featured-heading">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="featured-heading"><span lang="en">Featured projects</span><span lang="ar">مشاريع مختارة</span></h2>
+  </div>
+  <div class="featured-grid">
+   <article class="featured-card">
+    <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
+    <p lang="en">Processes CVs and helps the hiring team shortlist candidates. <strong>2,000+ CVs processed.</strong></p>
+    <p lang="ar">يعالج السير الذاتية ويساعد فريق التوظيف على فرز المرشحين. <strong>أكثر من 2,000 سيرة ذاتية عالجها النظام.</strong></p>
+    <a href="#recruiting"><span lang="en">Explore the recruiting workflow</span><span lang="ar">استكشف مسار التوظيف</span></a>
+   </article>
+   <article class="featured-card">
+    <h3><span lang="en">B2B lead generation</span><span lang="ar">توليد عملاء للشركات في الخليج</span></h3>
+    <p lang="en">Adds prospects from six Gulf countries to the sales team's CRM. <strong>7,700+ leads in the CRM.</strong></p>
+    <p lang="ar">يضيف إلى نظام المبيعات عملاء محتملين من ست دول خليجية. <strong>أكثر من 7,700 عميل محتمل في النظام.</strong></p>
+    <a href="#leads"><span lang="en">Explore the lead generation workflow</span><span lang="ar">استكشف مسار توليد العملاء</span></a>
+   </article>
+   <article class="featured-card">
+    <h3><span lang="en">Mualimi</span><span lang="ar">مُعلّمي</span></h3>
+    <p lang="en">An AI tutor for Syrian students with tools for teachers and parents.</p>
+    <p lang="ar">معلّم ذكي للطلاب السوريين، مع أدوات للمعلمين وأولياء الأمور.</p>
+    <a href="#mualimi"><span lang="en">See how Mualimi was built</span><span lang="ar">اطّلع على تفاصيل بناء مُعلّمي</span></a>
+    <a href="https://mualimi-e5i.pages.dev"><span lang="en">Try the web app</span><span lang="ar">جرّب التطبيق على الويب</span></a>
+   </article>
+  </div>
+ </div>
+</section>
 
 <!-- ===================== AUTOMATION ===================== -->
 <section id="automation">
@@ -181,6 +234,8 @@ dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-si
    <span class="tag">We Got Nerds, n8n</span>
    <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
    <div class="figure-num"><bdi dir="ltr">2,000+</bdi><small><span lang="en">CVs processed since February 2026, across 8 workflows</span><span lang="ar">سيرة ذاتية عالجها النظام منذ فبراير 2026، عبر 8 مسارات عمل</span></small></div>
+   <p lang="en"><strong>My role.</strong> I built n8n workflows for CV processing, candidate ranking and interview scheduling, with daily health checks and error alerts.</p>
+   <p lang="ar"><strong>دوري.</strong> بنيت مسارات n8n لمعالجة السير الذاتية وترتيب المرشحين وجدولة المقابلات، مع فحوص يومية وتنبيهات عند حدوث أخطاء.</p>
    <ol class="route c-blue">
     <li><span lang="en">CVs arrive</span><span lang="ar">استلام السير</span></li>
     <li class="hub"><span lang="en">AI parsing + OCR</span><span lang="ar">تحليل بالذكاء الاصطناعي وOCR</span></li>
@@ -210,6 +265,8 @@ dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-si
    <div class="figure-num"><bdi dir="ltr">7,700+</bdi><small><span lang="en">leads now in the in-house CRM, fed by 6 workflows</span><span lang="ar">عميل محتمل في نظام CRM الداخلي، تغذّيه 6 مسارات عمل</span></small></div>
    <p lang="en">The sales team gets a steady supply of decision makers it can actually call, without searching by hand. The system looks for them across the six Gulf countries and keeps going until it has a reachable Gulf mobile number.</p>
    <p lang="ar">يحصل فريق المبيعات على تدفق مستمر من صنّاع القرار الذين يمكن الاتصال بهم فعلًا، من دون بحث يدوي. يبحث النظام عنهم في دول الخليج الست، ولا يتوقف حتى يحصل على رقم جوال خليجي يمكن الوصول إليه.</p>
+   <p lang="en"><strong>My role.</strong> I contributed to the internal CRM and built the REST API integration that adds leads and checks for duplicate phone numbers.</p>
+   <p lang="ar"><strong>دوري.</strong> ساهمت في تطوير نظام CRM الداخلي، وبنيت الربط عبر REST API لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.</p>
    <ol class="route c-teal">
     <li><span lang="en">Scheduled run</span><span lang="ar">تشغيل مجدول</span></li>
     <li class="hub"><span lang="en">Apollo search, 6 GCC countries</span><span lang="ar">بحث Apollo في 6 دول خليجية</span></li>
@@ -297,6 +354,8 @@ dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-si
    <p class="sub"><a href="https://mualimi-e5i.pages.dev">mualimi-e5i.pages.dev</a></p>
    <p lang="en">AI tutoring app for grade 9 and grade 12 science students, with student, parent and teacher accounts. Live on the web, with a signed Android app.</p>
    <p lang="ar">تطبيق تعليمي بالذكاء الاصطناعي لطلاب الصف التاسع والبكالوريا العلمي، بحسابات للطالب وولي الأمر والمعلم. يعمل على الويب، ومعه تطبيق أندرويد موقّع.</p>
+   <p lang="en"><strong>My role.</strong> I built the Flutter app and implemented the AI features on the server with Supabase Edge Functions.</p>
+   <p lang="ar"><strong>دوري.</strong> بنيت تطبيق Flutter ونفّذت ميزات الذكاء الاصطناعي على الخادم باستخدام Supabase Edge Functions.</p>
    <ul lang="en">
     <li>Server-side AI in Supabase Edge Functions: a virtual teacher, question generation, automatic grading and reading of photographed problems.</li>
     <li>Assignments, exams and answer review, parent messages, weekly progress reports, rewards, notifications, text-to-speech and math rendering.</li>
@@ -536,6 +595,7 @@ dialog button{position:fixed;top:14px;inset-inline-end:18px;font:inherit;font-si
   var titles={en:'Maher Alghazawi: AI & Automation Engineer',ar:'ماهر الغزاوي: مهندس ذكاء اصطناعي وأتمتة'};
   function set(l){
     root.dataset.lang=l; root.lang=l; root.dir=(l==='ar'?'rtl':'ltr'); document.title=titles[l];
+    document.getElementById('sections-nav').setAttribute('aria-label',l==='ar'?'أقسام الموقع':'Sections');
     try{localStorage.setItem(KEY,l)}catch(e){}
   }
   var q=new URLSearchParams(location.search).get('lang'), saved=null;
