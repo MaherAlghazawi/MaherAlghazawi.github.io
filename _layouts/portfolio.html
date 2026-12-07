@@ -158,11 +158,7 @@
      </figure>
     </div>
    </div>
-   <details class="disclosure">
-    <summary><span lang="en">View full n8n workflow</span><span lang="ar">اعرض مسار n8n الكامل</span></summary>
-   <div class="canvas" tabindex="0" aria-label="{{ page.workflow_label }}"><img src="/assets/n8n/n8n-recruiting.svg" width="3722" alt="{{ page.workflow_64_alt }}" loading="lazy"></div>
-   <div class="canvas-cap"><span><span lang="en">The real n8n workflow: 64 nodes. Scroll to explore.</span><span lang="ar">مسار العمل الحقيقي في n8n، ويضم 64 عقدة. مرّر لاستكشافه.</span></span><a href="/assets/n8n/n8n-recruiting.svg" target="_blank" rel="noopener"><span lang="en">Open full size</span><span lang="ar">فتح بالحجم الكامل</span></a></div>
-   </details>
+   {% include workflow-image.html name="recruiting" width="7444" height="670" nodes="64" alt=page.workflow_64_alt %}
   </article>
 
   <article class="item" id="leads">
@@ -193,11 +189,7 @@
     <li>مسار تنبيه خاص يرسل بريدًا للفريق عند فشل أي مرحلة.</li>
    </ul>
    <p class="project-links"><a href="https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup"><span lang="en">Read and run a deduplication example</span><span lang="ar">راجع وشغّل مثالًا لإزالة التكرار</span></a></p>
-   <details class="disclosure">
-    <summary><span lang="en">View full n8n workflow</span><span lang="ar">اعرض مسار n8n الكامل</span></summary>
-   <div class="canvas" tabindex="0" aria-label="{{ page.workflow_label }}"><img src="/assets/n8n/n8n-leadgen.svg" width="4734" alt="{{ page.workflow_82_alt }}" loading="lazy"></div>
-   <div class="canvas-cap"><span><span lang="en">The real n8n workflow: 82 nodes. Scroll to explore.</span><span lang="ar">مسار العمل الحقيقي في n8n، ويضم 82 عقدة. مرّر لاستكشافه.</span></span><a href="/assets/n8n/n8n-leadgen.svg" target="_blank" rel="noopener"><span lang="en">Open full size</span><span lang="ar">فتح بالحجم الكامل</span></a></div>
-   </details>
+   {% include workflow-image.html name="leadgen" width="9468" height="3646" nodes="82" alt=page.workflow_82_alt %}
   </article>
 
   <article class="item" id="content">
@@ -213,11 +205,7 @@
     <li><span lang="en">Email approval</span><span lang="ar">موافقة بالبريد</span></li>
     <li><span lang="en">Scheduled post</span><span lang="ar">نشر مجدول</span></li>
    </ol>
-   <details class="disclosure">
-    <summary><span lang="en">View full n8n workflow</span><span lang="ar">اعرض مسار n8n الكامل</span></summary>
-   <div class="canvas" tabindex="0" aria-label="{{ page.workflow_label }}"><img src="/assets/n8n/n8n-content.svg" width="3190" alt="{{ page.workflow_56_alt }}" loading="lazy"></div>
-   <div class="canvas-cap"><span><span lang="en">The real n8n workflow: 56 nodes. Scroll to explore.</span><span lang="ar">مسار العمل الحقيقي في n8n، ويضم 56 عقدة. مرّر لاستكشافه.</span></span><a href="/assets/n8n/n8n-content.svg" target="_blank" rel="noopener"><span lang="en">Open full size</span><span lang="ar">فتح بالحجم الكامل</span></a></div>
-   </details>
+   {% include workflow-image.html name="content" width="6380" height="1934" nodes="56" alt=page.workflow_56_alt %}
   </article>
 
   <article class="item" id="whatsapp">
@@ -246,11 +234,7 @@
     <li><span lang="en">Stock check</span><span lang="ar">فحص المخزون</span></li>
     <li class="hub"><span lang="en">Sales or repair order</span><span lang="ar">طلب بيع أو صيانة</span></li>
    </ol>
-   <details class="disclosure">
-    <summary><span lang="en">View full n8n workflow</span><span lang="ar">اعرض مسار n8n الكامل</span></summary>
-   <div class="canvas" tabindex="0" aria-label="{{ page.workflow_label }}"><img src="/assets/n8n/n8n-odoo.svg" width="1556" alt="{{ page.workflow_41_alt }}" loading="lazy"></div>
-   <div class="canvas-cap"><span><span lang="en">The real n8n workflow: 41 nodes. Scroll to explore.</span><span lang="ar">مسار العمل الحقيقي في n8n، ويضم 41 عقدة. مرّر لاستكشافه.</span></span><a href="/assets/n8n/n8n-odoo.svg" target="_blank" rel="noopener"><span lang="en">Open full size</span><span lang="ar">فتح بالحجم الكامل</span></a></div>
-   </details>
+   {% include workflow-image.html name="odoo" width="3112" height="1402" nodes="41" alt=page.workflow_41_alt %}
   </article>
 
   <p class="note"><span lang="en">The route maps summarise each system. The n8n canvases are drawn from each workflow's real export (node names and connections); settings, credentials, client data and server addresses are left out. Walkthroughs are available on request.</span><span lang="ar">خطوط المحطات تلخّص كل نظام. ولوحات n8n مرسومة من التصدير الحقيقي لكل مسار عمل (أسماء العقد وروابطها)، من دون الإعدادات أو بيانات الدخول أو بيانات العملاء أو عناوين الخوادم. يمكن تقديم عرض تفصيلي عند الطلب.</span></p>
@@ -527,6 +511,20 @@
 <dialog id="viewer" aria-label="{{ page.image_viewer_label }}">
  <button type="button" id="close"><span lang="en">Close</span><span lang="ar">إغلاق</span></button>
  <img id="viewer-img" alt="">
+</dialog>
+
+<dialog id="workflow-viewer" aria-label="{{ page.workflow_viewer_label }}">
+ <div class="workflow-toolbar">
+  <button type="button" id="workflow-close" autofocus><span lang="en">Close</span><span lang="ar">إغلاق</span></button>
+  <button type="button" id="workflow-fit"><span lang="en">Fit</span><span lang="ar">ملاءمة الشاشة</span></button>
+  <button type="button" id="workflow-actual"><span lang="en">Actual size</span><span lang="ar">الحجم الفعلي</span></button>
+  <button type="button" id="workflow-smaller" aria-label="{{ page.workflow_zoom_out }}">−</button>
+  <button type="button" id="workflow-larger" aria-label="{{ page.workflow_zoom_in }}">+</button>
+  <output id="workflow-zoom"></output>
+ </div>
+ <div id="workflow-viewport" tabindex="0" role="region" aria-label="{{ page.workflow_label }}">
+  <img id="workflow-img" alt="">
+ </div>
 </dialog>
 
 </body>

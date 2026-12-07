@@ -1,0 +1,12 @@
+<figure class="workflow-image" id="{{ include.name }}-workflow-image">
+ <a class="workflow-image-link" href="/assets/n8n/n8n-{{ include.name }}.svg" data-workflow-image>
+  <img src="/assets/n8n/n8n-{{ include.name }}.svg" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt }}" loading="lazy">
+  <span class="workflow-open"><span lang="en">Open and zoom</span><span lang="ar">افتح الصورة وكبّرها</span></span>
+ </a>
+ <figcaption>
+  <span><span lang="en">Full n8n export · {{ include.nodes }} nodes</span><span lang="ar">المخطط الكامل من تصدير n8n · {{ include.nodes }} عقدة</span></span>
+  <a href="/assets/n8n/n8n-{{ include.name }}.webp" download>
+   <span lang="en">Download full image (WebP)</span><span lang="ar">نزّل الصورة الكاملة (WebP)</span>
+  </a>
+ </figcaption>
+</figure>

@@ -51,4 +51,59 @@
   dialog.addEventListener('click', (event) => {
     if (event.target === dialog) dialog.close();
   });
+
+  const workflowViewer = document.getElementById('workflow-viewer');
+  const viewport = document.getElementById('workflow-viewport');
+  const visual = document.getElementById('workflow-img');
+  const zoomOutput = document.getElementById('workflow-zoom');
+  let fullWidth, fullHeight, zoom;
+  let fitActive = false;
+
+  function setZoom(scale, keepCenter) {
+    const centerX = keepCenter ? (viewport.scrollLeft + viewport.clientWidth / 2) / zoom : 0;
+    const centerY = keepCenter ? (viewport.scrollTop + viewport.clientHeight / 2) / zoom : 0;
+    zoom = scale;
+    visual.style.width = (fullWidth * zoom) + 'px';
+    zoomOutput.value = Math.max(1, Math.round(zoom * 100)) + '%';
+    viewport.scrollTo(
+      centerX * zoom - viewport.clientWidth / 2,
+      centerY * zoom - viewport.clientHeight / 2
+    );
+  }
+
+  function fitWorkflow() {
+    fitActive = true;
+    setZoom(Math.min(1, viewport.clientWidth / fullWidth, viewport.clientHeight / fullHeight), false);
+  }
+
+  document.querySelectorAll('[data-workflow-image]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const preview = link.querySelector('img');
+      fullWidth = Number(preview.getAttribute('width'));
+      fullHeight = Number(preview.getAttribute('height'));
+      visual.alt = preview.alt;
+      visual.src = link.href;
+      workflowViewer.showModal();
+      fitWorkflow();
+    });
+  });
+  document.getElementById('workflow-fit').addEventListener('click', fitWorkflow);
+  document.getElementById('workflow-actual').addEventListener('click', () => {
+    fitActive = false;
+    setZoom(1, true);
+  });
+  document.getElementById('workflow-smaller').addEventListener('click', () => {
+    fitActive = false;
+    setZoom(Math.max(0.01, zoom / 1.5), true);
+  });
+  document.getElementById('workflow-larger').addEventListener('click', () => {
+    fitActive = false;
+    setZoom(Math.min(3, zoom * 1.5), true);
+  });
+  document.getElementById('workflow-close').addEventListener('click', () => workflowViewer.close());
+  window.addEventListener('resize', () => {
+    if (workflowViewer.open && fitActive) fitWorkflow();
+  });
 })();
