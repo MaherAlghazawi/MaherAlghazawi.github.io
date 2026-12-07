@@ -143,6 +143,21 @@
     <li>يتحول كل وصف وظيفي إلى متطلبات منظمة، ويُرتَّب المرشحون على مرحلتين: فلترة بالقواعد أولًا، ثم تقييم GPT مقابل المتطلبات.</li>
     <li>يتلقى المرشحون المختارون رسائل جدولة المقابلات تلقائيًا، ويكشف فحص يومي وتنبيهات الأخطاء أي تعطل صامت.</li>
    </ul>
+   <div id="recruiting-screenshots" class="project-visuals">
+    <h4><span lang="en">Inside the CV processing workflow</span><span lang="ar">داخل مسار معالجة السير الذاتية</span></h4>
+    <p lang="en">This workflow reads incoming CVs, uses OCR when a PDF lacks usable text, and structures the extracted information before handing the profile to job matching.</p>
+    <p lang="ar">يقرأ هذا المسار السير الذاتية الواردة، ويستخدم التعرّف الضوئي على الحروف (OCR) عند تعذّر استخراج النص من ملف PDF، ثم ينظّم البيانات ويُحيل الملف إلى مسار المطابقة مع الوظائف.</p>
+    <div class="gallery workflow-shots">
+     <figure>
+      <a href="/assets/img/projects/n8n-cv-detail-dark.webp"><img src="/assets/img/projects/n8n-cv-detail-dark.webp" width="780" height="291" alt="{{ page.cv_detail_alt }}" loading="lazy"></a>
+      <figcaption><span lang="en">Close-up of the OCR fallback and profile analysis.</span><span lang="ar">لقطة مقرّبة لمسار OCR وتحليل بيانات السيرة الذاتية.</span></figcaption>
+     </figure>
+     <figure>
+      <a href="/assets/img/projects/n8n-cv-overview-dark.webp"><img src="/assets/img/projects/n8n-cv-overview-dark.webp" width="884" height="118" alt="{{ page.cv_overview_alt }}" loading="lazy"></a>
+      <figcaption><span lang="en">Dark-mode capture of the full CV processing workflow in n8n.</span><span lang="ar">لقطة داكنة لمسار معالجة السير الذاتية كاملًا في n8n.</span></figcaption>
+     </figure>
+    </div>
+   </div>
    <details class="disclosure">
     <summary><span lang="en">View full n8n workflow</span><span lang="ar">اعرض مسار n8n الكامل</span></summary>
    <div class="canvas" tabindex="0" aria-label="{{ page.workflow_label }}"><img src="/assets/n8n/n8n-recruiting.svg" width="3722" alt="{{ page.workflow_64_alt }}" loading="lazy"></div>
@@ -259,7 +274,18 @@
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Keep the AI calls on the server so the web and Android apps can use the same backend without embedding API credentials.</span><span lang="ar">وضعت طلبات الذكاء الاصطناعي على الخادم حتى يستخدم تطبيقا الويب وأندرويد الخلفية نفسها دون تضمين مفاتيح API في التطبيق.</span></dd></div>
     <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en">Live web app and signed Android build, with student, parent and teacher accounts.</span><span lang="ar">تطبيق ويب منشور ونسخة أندرويد موقّعة، مع حسابات للطالب وولي الأمر والمعلم.</span></dd></div>
    </dl>
-   <p class="project-links"><a href="https://mualimi-e5i.pages.dev/"><span lang="en">Open the published app</span><span lang="ar">افتح التطبيق المنشور</span></a></p>
+   <div class="project-visuals mualimi-preview">
+    <div class="gallery">
+     <figure>
+      <a href="/assets/img/projects/mualimi-live-welcome.webp"><img src="/assets/thumb/mualimi-live-welcome.webp" width="320" height="693" alt="{{ page.mualimi_welcome_alt }}" loading="lazy"></a>
+      <figcaption><span lang="en">Welcome screen from the published app.</span><span lang="ar">شاشة الترحيب من التطبيق المنشور.</span></figcaption>
+     </figure>
+    </div>
+    <div>
+     <h4><span lang="en">Published app</span><span lang="ar">التطبيق المنشور</span></h4>
+     <p class="project-links"><a href="https://mualimi-e5i.pages.dev/"><span lang="en">Open the published app</span><span lang="ar">افتح التطبيق المنشور</span></a></p>
+    </div>
+   </div>
    <div class="demo">
     <h4><span lang="en">A study session in three screens</span><span lang="ar">جلسة دراسية في ثلاث لقطات</span></h4>
     <p class="note"><span lang="en">Screens from the interactive prototype, with sample data. The live app opens separately.</span><span lang="ar">لقطات من النموذج التفاعلي ببيانات تجريبية. يفتح التطبيق المنشور عبر الرابط أعلاه.</span></p>
@@ -318,10 +344,19 @@
    <span class="tag"><span lang="en">Bronze medal, ARC9 Syria 2024</span><span lang="ar">الميدالية البرونزية، ARC9 سوريا 2024</span></span>
    <h3><span lang="en">Warehouse management robot</span><span lang="ar">روبوت إدارة المستودعات</span></h3>
    <p class="sub"><span lang="en">Team Machine Profs, team of 2, April 2024</span><span lang="ar">فريق Machine Profs، فريق من شخصين، نيسان 2024</span></p>
-   <p lang="en">A four-wheel robot with a servo arm and a cargo bay that sorts and counts stock. A camera with Python and OpenCV identifies products by QR code, and a fire detector triggers an alarm and a water pump. Arduino firmware drives the motors, servos and sensors, and a C# Windows Forms app controls the robot from a PC. Won 3rd place in the Robotics Projects category of the Syria Annual Robotic Competition.</p>
-   <p lang="ar">روبوت بأربع عجلات مع ذراع سيرفو وحجرة حمولة، يفرز المخزون ويعدّه. تتعرف كاميرا تعمل بـ Python وOpenCV على المنتجات عبر رمز QR، ويطلق كاشف حريق إنذارًا ومضخة ماء. برمجيات Arduino تتحكم بالمحركات والسيرفو والحساسات، وتطبيق C# Windows Forms يتحكم بالروبوت من الحاسوب. حصل على المركز الثالث في فئة المشاريع الروبوتية في المسابقة السورية السنوية للروبوت.</p>
+   <div class="project-visuals robot-preview">
+    <div class="gallery">
+     <figure>
+      <a href="/assets/img/arc-1.jpg"><img src="/assets/thumb/arc-1.webp" width="660" height="371" alt="{{ page.warehouse_arm_alt }}" loading="lazy"></a>
+      <figcaption><span lang="en">The competition robot and its servo arm.</span><span lang="ar">الروبوت الذي شارك في المسابقة وذراعه.</span></figcaption>
+     </figure>
+    </div>
+    <div>
+     <p lang="en">A four-wheel robot with a servo arm and a cargo bay that sorts and counts stock. A camera with Python and OpenCV identifies products by QR code, and a fire detector triggers an alarm and a water pump. Arduino firmware drives the motors, servos and sensors, and a C# Windows Forms app controls the robot from a PC. Won 3rd place in the Robotics Projects category of the Syria Annual Robotic Competition.</p>
+     <p lang="ar">روبوت بأربع عجلات مع ذراع سيرفو وحجرة حمولة، يفرز المخزون ويعدّه. تتعرف كاميرا تعمل بـ Python وOpenCV على المنتجات عبر رمز QR، ويطلق كاشف حريق إنذارًا ومضخة ماء. برمجيات Arduino تتحكم بالمحركات والسيرفو والحساسات، وتطبيق C# Windows Forms يتحكم بالروبوت من الحاسوب. حصل على المركز الثالث في فئة المشاريع الروبوتية في المسابقة السورية السنوية للروبوت.</p>
+    </div>
+   </div>
    <div class="gallery">
-    <figure><a href="/assets/img/arc-1.jpg"><img src="/assets/thumb/arc-1.webp" alt="{{ page.warehouse_arm_alt }}" loading="lazy"></a></figure>
     <figure><a href="/assets/img/arc-2.jpg"><img src="/assets/thumb/arc-2.webp" alt="{{ page.warehouse_control_alt }}" loading="lazy"></a></figure>
     <figure><a href="/assets/img/arc-3.jpg"><img src="/assets/thumb/arc-3.webp" alt="{{ page.warehouse_software_alt }}" loading="lazy"></a></figure>
     <figure><a href="/assets/img/arc-poster.jpg"><img class="contain" src="/assets/thumb/arc-poster.webp" alt="{{ page.warehouse_poster_alt }}" loading="lazy"></a><figcaption><span lang="en">Competition poster</span><span lang="ar">ملصق المشروع في المسابقة</span></figcaption></figure>
