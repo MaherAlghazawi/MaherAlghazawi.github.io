@@ -4,17 +4,18 @@
   <span lang="en">Workflows</span><span lang="ar">مسارات العمل</span>
  </h4>
  <ol class="project-workflow-list">
- {% for workflow in project_workflows %}
-  {% assign image_alt = workflow.title[page.lang] %}
-  <li class="project-workflow">
-   <h5><span lang="en">{{ workflow.title.en | escape }}</span><span lang="ar">{{ workflow.title.ar | escape }}</span></h5>
-   <p lang="en">{{ workflow.summary.en | escape }}</p>
-   <p lang="ar">{{ workflow.summary.ar | escape }}</p>
-   <details class="disclosure"{% if forloop.first %} open{% endif %}>
-    <summary><span lang="en">Workflow image · {{ workflow.nodes }} nodes</span><span lang="ar">صورة المسار · {{ workflow.nodes }} عقدة</span></summary>
-    {% include workflow-image.html name=workflow.file width=workflow.width height=workflow.height nodes=workflow.nodes alt=image_alt %}
-   </details>
-  </li>
+ {% for workflow in project_workflows limit:1 %}
+  {% include project-workflow-item.html workflow=workflow expanded=true %}
  {% endfor %}
  </ol>
+ {% if project_workflows.size > 1 %}
+ <details class="disclosure workflow-group">
+  <summary><span lang="en">More workflows ({{ project_workflows.size | minus: 1 }})</span><span lang="ar">بقية مسارات العمل ({{ project_workflows.size | minus: 1 }})</span></summary>
+  <ol class="project-workflow-list" start="2">
+   {% for workflow in project_workflows offset:1 %}
+    {% include project-workflow-item.html workflow=workflow %}
+   {% endfor %}
+  </ol>
+ </details>
+ {% endif %}
 </section>

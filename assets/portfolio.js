@@ -1,4 +1,15 @@
 (function () {
+  const root = document.documentElement;
+  const toggle = document.getElementById('theme-toggle');
+  toggle.hidden = false;
+  toggle.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+  toggle.addEventListener('click', () => {
+    const dark = root.dataset.theme !== 'dark';
+    root.dataset.theme = dark ? 'dark' : 'light';
+    toggle.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('portfolio-theme', root.dataset.theme); } catch {}
+  });
+
   const language = document.documentElement.lang;
   const url = new URL(location.href);
   const legacyLanguage = url.searchParams.get('lang');

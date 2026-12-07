@@ -1,0 +1,10 @@
+  {% assign image_alt = include.workflow.title[page.lang] %}
+  <li class="project-workflow">
+   <h5><span lang="en">{{ include.workflow.title.en | escape }}</span><span lang="ar">{{ include.workflow.title.ar | escape }}</span></h5>
+   <p lang="en">{{ include.workflow.summary.en | escape }}</p>
+   <p lang="ar">{{ include.workflow.summary.ar | escape }}</p>
+   <details class="disclosure"{% if include.expanded %} open{% endif %}>
+    <summary><span lang="en">Workflow image · {{ include.workflow.nodes }} nodes</span><span lang="ar">صورة المسار · {{ include.workflow.nodes }} عقدة</span></summary>
+    {% include workflow-image.html name=include.workflow.file width=include.workflow.width height=include.workflow.height nodes=include.workflow.nodes alt=image_alt %}
+   </details>
+  </li>
