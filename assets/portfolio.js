@@ -11,20 +11,20 @@
   });
 
   const language = document.documentElement.lang;
+  const languageLink = document.getElementById('language-link');
   const url = new URL(location.href);
   const legacyLanguage = url.searchParams.get('lang');
 
   if (legacyLanguage === 'ar' || legacyLanguage === 'en') {
     url.searchParams.delete('lang');
     if (legacyLanguage !== language) {
-      url.pathname = legacyLanguage === 'ar' ? '/ar/' : '/';
+      url.pathname = new URL(languageLink.href).pathname;
       location.replace(url);
       return;
     }
     history.replaceState(history.state, '', url);
   }
 
-  const languageLink = document.getElementById('language-link');
   function followFragment() {
     languageLink.hash = location.hash;
     if (!location.hash) return;

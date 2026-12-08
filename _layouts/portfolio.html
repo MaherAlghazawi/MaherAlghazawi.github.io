@@ -15,10 +15,14 @@
 <meta property="og:locale:alternate" content="{{ page.alternate_og_locale }}">
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description }}">
-{% if page.recruiting_case %}
+{% if page.case_project == "recruiting" %}
 <meta property="og:image" content="https://maheralghazawi.github.io/assets/img/projects/n8n-cv-detail-dark.webp">
 <meta property="og:image:width" content="780">
 <meta property="og:image:height" content="291">
+{% elsif page.case_project == "odoo" %}
+<meta property="og:image" content="https://maheralghazawi.github.io/assets/n8n/editor/odoo.webp">
+<meta property="og:image:width" content="1051">
+<meta property="og:image:height" content="430">
 {% else %}
 <meta property="og:image" content="https://maheralghazawi.github.io/assets/img/share-{{ page.lang }}.png">
 <meta property="og:image:width" content="1200">
@@ -31,7 +35,7 @@ try {
   document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') === 'light' ? 'light' : 'dark';
 } catch {}
 </script>
-<script src="/assets/portfolio.js" defer></script>
+<script src="/assets/portfolio.js?v={{ site.time | date: '%s' }}" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -42,7 +46,7 @@ try {
 <a class="skip-link" href="#main-content"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
 
 {% assign portfolio_path = "" %}
-{% if page.recruiting_case %}
+{% if page.case_project %}
  {% assign portfolio_path = "/" %}
  {% if page.lang == "ar" %}{% assign portfolio_path = "/ar/" %}{% endif %}
 {% endif %}
@@ -63,11 +67,15 @@ try {
 </header>
 
 <main id="main-content" tabindex="-1">
-{% if page.recruiting_case %}
- <section class="recruiting-case-page">
+{% if page.case_project %}
+ <section class="case-page">
   <div class="wrap">
    <p><a href="{{ portfolio_path }}#featured"><span lang="en">Back to selected work</span><span lang="ar">العودة إلى أبرز الأعمال</span></a></p>
-   {% include recruiting-case.html %}
+   {% if page.case_project == "odoo" %}
+    {% include odoo-case.html %}
+   {% else %}
+    {% include recruiting-case.html %}
+   {% endif %}
   </div>
  </section>
 {% else %}
@@ -124,7 +132,7 @@ try {
      <h3><span lang="en">Odoo sales and service automation</span><span lang="ar">أتمتة المبيعات وخدمة العملاء عبر Odoo</span></h3>
      <p lang="en">A custom Python REST API connects Odoo to workflows for sales, repairs and customer follow-up.</p>
      <p lang="ar">واجهة REST مبنية بلغة Python تربط Odoo بمسارات المبيعات والصيانة ومتابعة العملاء.</p>
-     <a href="#odoo"><span lang="en">Explore the Odoo integration</span><span lang="ar">استكشف تكامل Odoo</span></a>
+     <a href="{% if page.lang == 'ar' %}/ar{% endif %}/projects/odoo-automation/"><span lang="en">Read the Odoo case study</span><span lang="ar">اقرأ دراسة حالة Odoo</span></a>
     </div>
    </article>
    <article class="featured-card">
@@ -202,26 +210,7 @@ try {
 
   {% include smart-transport.html %}
 
-  <article class="item" id="odoo">
-   <span class="tag"><span lang="en">Freelance project</span><span lang="ar">مشروع حر</span></span>
-   <h3><span lang="en">Odoo ERP sales and service automation</span><span lang="ar">أتمتة المبيعات وخدمة العملاء عبر Odoo ERP</span></h3>
-   <p lang="en">For a printer and ink retailer, I connected n8n to Odoo through a custom Python REST API module. GPT-4o agents handle customer and business enquiries, while scheduled and event-driven branches handle reminders and purchase-order alerts.</p>
-   <p lang="ar">ربطت n8n بنظام Odoo لمتجر طابعات وأحبار عبر وحدة Python مخصّصة بواجهة REST API. يتعامل وكلاء GPT-4o مع استفسارات الأفراد والشركات، وتتولّى فروع مجدولة أو مرتبطة بأحداث إرسال التذكيرات وتنبيهات أوامر الشراء.</p>
-   <dl class="case-summary">
-    <div><dt><span lang="en">Customer service on WhatsApp</span><span lang="ar">خدمة العملاء عبر واتساب</span></dt><dd><span lang="en">Looks up products and stock, creates a sales order after customer confirmation, and opens repair requests.</span><span lang="ar">يبحث عن المنتجات ويتحقّق من المخزون، وينشئ طلب بيع بعد تأكيد العميل، ويفتح طلبات الصيانة.</span></dd></div>
-    <div><dt><span lang="en">Business requests by email</span><span lang="ar">طلبات الشركات عبر البريد</span></dt><dd><span lang="en">Identifies relevant inbound emails, looks up the requested products, and sends a confirmation email with a link to review the order.</span><span lang="ar">يفرز رسائل الشركات الواردة، ويبحث عن المنتجات المطلوبة، ويرسل رسالة تأكيد تتضمّن رابطًا لمراجعة الطلب.</span></dd></div>
-    <div><dt><span lang="en">Ink refill reminders</span><span lang="ar">تذكيرات إعادة تعبئة الحبر</span></dt><dd><span lang="en">Checks eligible customers on a schedule and sends refill reminders through WhatsApp.</span><span lang="ar">يراجع العملاء المستحقين للتذكير وفق جدول زمني ويرسل تذكيرات إعادة تعبئة الحبر عبر واتساب.</span></dd></div>
-    <div><dt><span lang="en">Purchase-order alerts</span><span lang="ar">تنبيهات أوامر الشراء</span></dt><dd><span lang="en">Receives events from Odoo and notifies the administrator on WhatsApp when a purchase order is created.</span><span lang="ar">يستقبل الأحداث من Odoo ويُخطر المسؤول عبر واتساب عند إنشاء أمر شراء.</span></dd></div>
-   </dl>
-   <ol role="list" class="route c-navy">
-    <li><span lang="en">Customer message</span><span lang="ar">رسالة العميل</span></li>
-    <li class="hub"><span lang="en">GPT-4o agent</span><span lang="ar">وكيل GPT-4o</span></li>
-    <li><span lang="en">Odoo API module</span><span lang="ar">وحدة Odoo API</span></li>
-    <li><span lang="en">Stock check</span><span lang="ar">فحص المخزون</span></li>
-    <li class="hub"><span lang="en">Sales or repair order</span><span lang="ar">طلب بيع أو صيانة</span></li>
-   </ol>
-   {% include project-workflows.html project="odoo" %}
-  </article>
+  {% include odoo-case.html %}
 
   <p class="note"><span lang="en">Screenshots show the dark-mode editor with the workflow groups expanded. Vector diagrams are based on n8n exports and can be enlarged to read node names. Internal details are obscured where they appear.</span><span lang="ar">تُظهر اللقطات محرّر n8n بالوضع الداكن بعد توسيع مجموعات العقد. ويمكن تكبير المخططات المستندة إلى ملفات التصدير لقراءة أسماء العقد. حُجبت التفاصيل الداخلية في المواضع التي تظهر فيها.</span></p>
  </div>
@@ -537,6 +526,7 @@ try {
   <button type="button" id="workflow-larger" aria-label="{{ page.workflow_zoom_in }}">+</button>
   <output id="workflow-zoom"></output>
  </div>
+ <p class="workflow-touch-hint"><span lang="en">Zoom in, then swipe to move around the image.</span><span lang="ar">كبّر الصورة ثم اسحب للتنقّل داخلها.</span></p>
  <div id="workflow-viewport" tabindex="0" role="region" aria-label="{{ page.workflow_label }}">
   <img id="workflow-img" alt="">
  </div>

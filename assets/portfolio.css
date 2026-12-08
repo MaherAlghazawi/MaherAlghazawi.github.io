@@ -164,6 +164,10 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
   .bar nav a:focus-visible{outline-offset:-2px}
 }
 @media (max-width:760px){
+  html{scroll-padding-top:12px}
+  .bar{position:static}
+  .bar nav a{display:inline-flex;align-items:center;min-height:44px}
+  .theme-toggle,.lang{display:inline-flex;align-items:center;min-height:44px}
   .hero{padding-block:36px 40px}
   .hero .wrap{grid-template-columns:minmax(0,1fr) clamp(60px,19vw,108px);gap:16px;align-items:start}
   .hero-portrait{width:100%;margin-block-start:5px;border-radius:13px;box-shadow:0 0 0 5px #7fd3c614}
@@ -190,7 +194,8 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 .experience-grid article{border-inline-start:3px solid var(--teal);padding-inline-start:14px}
 .experience-grid p{margin:8px 0 0;color:var(--muted)}
 .experience-links{display:flex;flex-wrap:wrap;gap:9px 18px;margin-top:24px;font-weight:600}
-.recruiting-case-page h1{margin:8px 0 16px;color:var(--heading);font-size:clamp(34px,5vw,56px);line-height:1.15}
+.case-page h1{margin:8px 0 16px;color:var(--heading);font-size:clamp(34px,5vw,56px);line-height:1.15}
+.case-page .case-subheading{margin-block:28px 12px;font-size:clamp(22px,3vw,30px)}
 .case-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:16px 0;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .case-summary > div{background:var(--white);padding:12px 16px}
 .case-summary dt{font-weight:700;color:var(--heading)}
@@ -236,12 +241,18 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 .workflow-image figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;margin-top:8px;color:var(--muted);font-size:15px}
 #workflow-viewer{background:#1f2326;color:#fff;width:96vw;height:92vh;max-width:none;max-height:none;border:1px solid #59636b;border-radius:8px}
 #workflow-viewer[open]{display:flex;flex-direction:column}
+html:has(#workflow-viewer[open]){overflow:hidden}
 .workflow-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:8px;background:var(--deep)}
-.workflow-toolbar button{min-height:37px;padding:4px 10px;border:1px solid #748892;border-radius:5px;background:var(--deep);color:#fff;font:inherit;cursor:pointer}
+.workflow-toolbar button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid #748892;border-radius:5px;background:var(--deep);color:#fff;font:inherit;cursor:pointer}
 .workflow-toolbar button:hover{background:var(--navy)}
 .workflow-toolbar output{padding-inline:6px;font-size:15px;color:var(--mint);direction:ltr}
-#workflow-viewport{direction:ltr;overflow:auto;flex:1}
+.workflow-touch-hint{display:none;margin:0;padding:0 10px 8px;background:var(--deep);color:#c1d5dd;font-size:14px}
+#workflow-viewport{direction:ltr;overflow:auto;overscroll-behavior:contain;flex:1;min-height:0}
 #workflow-viewport img{max-width:none;max-height:none;height:auto}
+@media (pointer:coarse){
+ #workflow-viewer{height:92dvh}
+ .workflow-touch-hint{display:block}
+}
 
 .project-workflows{margin-top:24px;padding-block:16px 0}
 .project-workflows :is(h2,h4){margin:0;color:var(--heading);font-size:20px}
@@ -276,8 +287,8 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 .footer-links a{overflow-wrap:anywhere}
 
 @media (max-width:480px){
-  html{scroll-padding-top:12px}
-  .bar{position:static}
+  .bar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 6px}
+  .bar nav a{justify-content:center;text-align:center}
   .hero .wrap{grid-template-columns:minmax(0,1fr) 68px}
   .hero .summary,.hero .links,.hero .where{grid-column:1 / -1}
   .hero-copy{display:contents}

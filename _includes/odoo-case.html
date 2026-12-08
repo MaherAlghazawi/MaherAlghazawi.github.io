@@ -1,0 +1,36 @@
+{% assign odoo_heading = "h3" %}
+{% assign odoo_workflow_heading = "h4" %}
+{% if page.case_project == "odoo" %}
+ {% assign odoo_heading = "h1" %}
+ {% assign odoo_workflow_heading = "h2" %}
+{% endif %}
+  <article class="item" id="odoo">
+   <span class="tag"><span lang="en">Freelance project</span><span lang="ar">مشروع حر</span></span>
+   <{{ odoo_heading }}><span lang="en">Odoo ERP sales and service automation</span><span lang="ar">أتمتة المبيعات وخدمة العملاء عبر Odoo ERP</span></{{ odoo_heading }}>
+   <p lang="en">For a printer and ink retailer, I connected n8n to Odoo through a custom Python REST API module. GPT-4o agents handle customer and business enquiries, while scheduled and event-driven branches handle reminders and purchase-order alerts.</p>
+   <p lang="ar">ربطت n8n بنظام Odoo لمتجر طابعات وأحبار عبر وحدة Python مخصّصة بواجهة REST API. يتعامل وكلاء GPT-4o مع استفسارات الأفراد والشركات، وتتولّى فروع مجدولة أو مرتبطة بأحداث إرسال التذكيرات وتنبيهات أوامر الشراء.</p>
+   {% if page.case_project == "odoo" %}
+   <dl class="case-summary">
+    <div><dt><span lang="en">Business need</span><span lang="ar">حاجة العمل</span></dt><dd><span lang="en">The retailer needed to handle product enquiries, orders and repairs across WhatsApp and email using the sales and inventory data already in Odoo.</span><span lang="ar">احتاج متجر الطابعات والأحبار إلى معالجة استفسارات المنتجات والطلبات والصيانة عبر واتساب والبريد، والاستفادة من بيانات المبيعات والمخزون الموجودة في Odoo.</span></dd></div>
+    <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I wrote the Python REST API module and connected it to n8n so the workflows could look up products and stock, create sales orders and open repair requests in Odoo.</span><span lang="ar">طوّرت وحدة REST API بلغة Python وربطتها بـ n8n لاسترجاع بيانات المنتجات والمخزون وإنشاء أوامر البيع وفتح طلبات الصيانة في Odoo.</span></dd></div>
+   </dl>
+   <h2 class="case-subheading" id="odoo-branches-heading"><span lang="en">The four automation branches</span><span lang="ar">فروع الأتمتة الأربعة</span></h2>
+   {% endif %}
+   <dl class="case-summary" id="odoo-branches">
+    <div><dt><span lang="en">Customer service on WhatsApp</span><span lang="ar">خدمة العملاء عبر واتساب</span></dt><dd><span lang="en">Looks up products and stock, creates a sales order after customer confirmation, and opens repair requests.</span><span lang="ar">يبحث عن المنتجات ويتحقّق من المخزون، وينشئ طلب بيع بعد تأكيد العميل، ويفتح طلبات الصيانة.</span></dd></div>
+    <div><dt><span lang="en">Business requests by email</span><span lang="ar">طلبات الشركات عبر البريد</span></dt><dd><span lang="en">Identifies relevant inbound emails, looks up the requested products, and sends a confirmation email with a link to review the order.</span><span lang="ar">يفرز رسائل الشركات الواردة، ويبحث عن المنتجات المطلوبة، ويرسل رسالة تأكيد تتضمّن رابطًا لمراجعة الطلب.</span></dd></div>
+    <div><dt><span lang="en">Ink refill reminders</span><span lang="ar">تذكيرات إعادة تعبئة الحبر</span></dt><dd><span lang="en">Checks eligible customers on a schedule and sends refill reminders through WhatsApp.</span><span lang="ar">يراجع العملاء المستحقين للتذكير وفق جدول زمني ويرسل تذكيرات إعادة تعبئة الحبر عبر واتساب.</span></dd></div>
+    <div><dt><span lang="en">Purchase-order alerts</span><span lang="ar">تنبيهات أوامر الشراء</span></dt><dd><span lang="en">Receives events from Odoo and notifies the administrator on WhatsApp when a purchase order is created.</span><span lang="ar">يستقبل الأحداث من Odoo ويُخطر المسؤول عبر واتساب عند إنشاء أمر شراء.</span></dd></div>
+   </dl>
+   {% if page.case_project == "odoo" %}
+   <h2 class="case-subheading"><span lang="en">From WhatsApp to Odoo</span><span lang="ar">من واتساب إلى Odoo</span></h2>
+   {% endif %}
+   <ol role="list" class="route c-navy">
+    <li><span lang="en">Customer message</span><span lang="ar">رسالة العميل</span></li>
+    <li class="hub"><span lang="en">GPT-4o agent</span><span lang="ar">وكيل GPT-4o</span></li>
+    <li><span lang="en">Odoo API module</span><span lang="ar">وحدة Odoo API</span></li>
+    <li><span lang="en">Stock check</span><span lang="ar">فحص المخزون</span></li>
+    <li class="hub"><span lang="en">Sales or repair order</span><span lang="ar">طلب بيع أو صيانة</span></li>
+   </ol>
+   {% include project-workflows.html project="odoo" heading=odoo_workflow_heading %}
+  </article>
