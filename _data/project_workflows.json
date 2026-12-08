@@ -300,12 +300,12 @@
       "height": 1047,
       "nodes": 42,
       "title": {
-        "en": "WhatsApp sales and support assistant",
-        "ar": "مساعد المبيعات والدعم عبر واتساب"
+        "en": "Sales and service workflow with four branches",
+        "ar": "مسار المبيعات وخدمة العملاء بأربعة فروع"
       },
       "summary": {
-        "en": "Handles customer messages, B2B email and scheduled reminders. It consults Odoo for stock and customer records, supports sales and repair orders and routes purchase-order notifications and exceptions.",
-        "ar": "يتعامل مع رسائل العملاء وبريد الشركات والتذكيرات المجدولة. يستعلم من Odoo عن المخزون وسجلات العملاء، ويدعم طلبات البيع والصيانة، ويرسل إشعارات أوامر الشراء والحالات الاستثنائية."
+        "en": "One n8n workflow connects WhatsApp customer service, B2B email handling, scheduled ink reminders, and Odoo purchase-order notifications.",
+        "ar": "مسار n8n واحد يربط خدمة العملاء عبر واتساب، ومعالجة بريد الشركات، وتذكيرات الحبر المجدولة، وإشعارات أوامر الشراء من Odoo."
       },
       "capture": {
         "width": 1051,

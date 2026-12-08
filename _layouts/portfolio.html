@@ -221,9 +221,15 @@ try {
 
   <article class="item" id="odoo">
    <span class="tag"><span lang="en">Freelance project</span><span lang="ar">مشروع حر</span></span>
-   <h3><span lang="en">Odoo ERP + WhatsApp sales assistant</span><span lang="ar">مساعد مبيعات على واتساب مربوط بـ Odoo ERP</span></h3>
-   <p lang="en">An AI sales and service assistant for a printer and ink retailer: a GPT-4o agent on WhatsApp checks stock and opens sales and repair orders in Odoo, through a custom Python REST API module (12 endpoints).</p>
-   <p lang="ar">مساعد مبيعات وخدمة بالذكاء الاصطناعي لمتجر طابعات وأحبار: وكيل GPT-4o على واتساب يتحقق من المخزون ويفتح طلبات البيع والصيانة في Odoo، عبر وحدة REST API مخصصة بلغة Python (12 نقطة وصول).</p>
+   <h3><span lang="en">Odoo ERP sales and service automation</span><span lang="ar">أتمتة المبيعات وخدمة العملاء عبر Odoo ERP</span></h3>
+   <p lang="en">For a printer and ink retailer, I connected n8n to Odoo through a custom Python REST API module. GPT-4o agents handle customer and business enquiries, while scheduled and event-driven branches handle reminders and purchase-order alerts.</p>
+   <p lang="ar">ربطت n8n بنظام Odoo لمتجر طابعات وأحبار عبر وحدة Python مخصّصة بواجهة REST API. يتعامل وكلاء GPT-4o مع استفسارات الأفراد والشركات، وتتولّى فروع مجدولة أو مرتبطة بأحداث إرسال التذكيرات وتنبيهات أوامر الشراء.</p>
+   <dl class="case-summary">
+    <div><dt><span lang="en">Customer service on WhatsApp</span><span lang="ar">خدمة العملاء عبر واتساب</span></dt><dd><span lang="en">Looks up products and stock, creates a sales order after customer confirmation, and opens repair requests.</span><span lang="ar">يبحث عن المنتجات ويتحقّق من المخزون، وينشئ طلب بيع بعد تأكيد العميل، ويفتح طلبات الصيانة.</span></dd></div>
+    <div><dt><span lang="en">Business requests by email</span><span lang="ar">طلبات الشركات عبر البريد</span></dt><dd><span lang="en">Identifies relevant inbound emails, looks up the requested products, and sends a confirmation email with a link to review the order.</span><span lang="ar">يفرز رسائل الشركات الواردة، ويبحث عن المنتجات المطلوبة، ويرسل رسالة تأكيد تتضمّن رابطًا لمراجعة الطلب.</span></dd></div>
+    <div><dt><span lang="en">Ink refill reminders</span><span lang="ar">تذكيرات إعادة تعبئة الحبر</span></dt><dd><span lang="en">Checks eligible customers on a schedule and sends refill reminders through WhatsApp.</span><span lang="ar">يراجع العملاء المستحقين للتذكير وفق جدول زمني ويرسل تذكيرات إعادة تعبئة الحبر عبر واتساب.</span></dd></div>
+    <div><dt><span lang="en">Purchase-order alerts</span><span lang="ar">تنبيهات أوامر الشراء</span></dt><dd><span lang="en">Receives events from Odoo and notifies the administrator on WhatsApp when a purchase order is created.</span><span lang="ar">يستقبل الأحداث من Odoo ويُخطر المسؤول عبر واتساب عند إنشاء أمر شراء.</span></dd></div>
+   </dl>
    <ol role="list" class="route c-navy">
     <li><span lang="en">Customer message</span><span lang="ar">رسالة العميل</span></li>
     <li class="hub"><span lang="en">GPT-4o agent</span><span lang="ar">وكيل GPT-4o</span></li>
