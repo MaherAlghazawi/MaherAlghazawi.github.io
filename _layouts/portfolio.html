@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang }}" dir="{{ page.direction }}" data-lang="{{ page.lang }}">
+<html lang="{{ page.lang }}" dir="{{ page.direction }}" data-lang="{{ page.lang }}" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -28,7 +28,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script>
 try {
-  if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+  document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') === 'light' ? 'light' : 'dark';
 } catch {}
 </script>
 <script src="/assets/portfolio.js" defer></script>
@@ -54,6 +54,7 @@ try {
    <a href="{{ portfolio_path }}#automation"><span lang="en">Automation</span><span lang="ar">الأتمتة</span></a>
    <a href="{{ portfolio_path }}#products"><span lang="en">Applications</span><span lang="ar">التطبيقات</span></a>
    <a href="{{ portfolio_path }}#experience"><span lang="en">Experience</span><span lang="ar">الخبرة</span></a>
+   <a href="{{ portfolio_path }}#teaching"><span lang="en">Training</span><span lang="ar">التدريب</span></a>
    <a href="#contact"><span lang="en">Contact</span><span lang="ar">التواصل</span></a>
   </nav>
   <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden><span lang="en">Dark mode</span><span lang="ar">الوضع الداكن</span></button>
@@ -73,19 +74,26 @@ try {
 <div class="hero">
  <div class="wrap">
   <div class="hero-copy">
-   <h1><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></h1>
-   <p class="role"><span lang="en">AI &amp; Automation Engineer</span><span lang="ar">مهندس ذكاء اصطناعي وأتمتة</span></p>
+   <p class="hero-name"><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></p>
+   <h1><span lang="en">AI &amp; Automation Engineer</span><span lang="ar">مهندس ذكاء اصطناعي وأتمتة</span></h1>
    <div class="summary">
-    <p lang="en">I build AI agents and connect business systems. My work spans recruiting, sales automation and AI-powered education.</p>
-    <p lang="ar">أبني وكلاء ذكاء اصطناعي وأربط أنظمة الشركات. تشمل أعمالي أتمتة التوظيف والمبيعات وتطبيقات تعليمية مدعومة بالذكاء الاصطناعي.</p>
+    <p lang="en">I build <strong>AI-powered apps</strong> and automate business workflows. I use AI agents, n8n and APIs to connect systems across recruiting, sales and customer service.</p>
+    <p lang="ar">أبني <strong>تطبيقات مدعومة بالذكاء الاصطناعي</strong> وأؤتمت إجراءات الشركات. أستخدم الوكلاء الذكيين وn8n وواجهات API لربط أنظمة التوظيف والمبيعات وخدمة العملاء.</p>
    </div>
    <div class="links">
     <a class="primary" href="#featured"><span lang="en">Explore my work</span><span lang="ar">استكشف أعمالي</span></a>
     <a href="https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
+    <a class="hero-contact" href="#contact"><span lang="en">Get in touch</span><span lang="ar">تواصل معي</span></a>
    </div>
    <p class="where"><span lang="en">Damascus, Syria · Open to remote work</span><span lang="ar">دمشق، سوريا · متاح للعمل عن بُعد</span></p>
   </div>
-  <img class="hero-portrait" src="/assets/thumb/maher-sq.webp" alt="" width="176" height="176">
+  <div class="hero-visual">
+   <div class="hero-network" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+   <img class="hero-portrait" src="/assets/thumb/maher-sq.webp" alt="" width="176" height="176">
+  </div>
+  <ul class="hero-stack" role="list" dir="ltr">
+   <li>Arduino</li><li>n8n</li><li>Python</li><li>LLMs</li><li>Chatbots</li><li>RAG</li><li>API Integrations</li>
+  </ul>
  </div>
 </div>
 
@@ -104,7 +112,19 @@ try {
      <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
      <p lang="en">Eight n8n workflows process CVs, rank candidates and coordinate interviews.</p>
      <p lang="ar">ثمانية مسارات في n8n لمعالجة السير الذاتية وترتيب المرشحين وتنسيق المقابلات.</p>
-     <a href="#recruiting"><span lang="en">Explore the recruiting system</span><span lang="ar">استكشف نظام التوظيف</span></a>
+     <a href="{% if page.lang == 'ar' %}/ar{% endif %}/projects/ai-recruiting/"><span lang="en">Read the recruiting case study</span><span lang="ar">اقرأ دراسة حالة التوظيف</span></a>
+    </div>
+   </article>
+   <article class="featured-card">
+    <div class="featured-media featured-media--odoo">
+     <img src="/assets/n8n/editor/odoo.webp" width="1051" height="430" alt="" loading="lazy">
+    </div>
+    <div class="featured-copy">
+     <p class="featured-stack">n8n · Odoo · Python</p>
+     <h3><span lang="en">Odoo sales and service automation</span><span lang="ar">أتمتة المبيعات وخدمة العملاء عبر Odoo</span></h3>
+     <p lang="en">A custom Python REST API connects Odoo to workflows for sales, repairs and customer follow-up.</p>
+     <p lang="ar">واجهة REST مبنية بلغة Python تربط Odoo بمسارات المبيعات والصيانة ومتابعة العملاء.</p>
+     <a href="#odoo"><span lang="en">Explore the Odoo integration</span><span lang="ar">استكشف تكامل Odoo</span></a>
     </div>
    </article>
    <article class="featured-card">
@@ -117,18 +137,6 @@ try {
      <p lang="en">An AI tutor aligned with the Syrian curriculum, with separate spaces for students, teachers and parents.</p>
      <p lang="ar">معلّم ذكي يتوافق مع المنهاج السوري، بواجهات للطلاب والمعلمين وأولياء الأمور.</p>
      <a href="#mualimi"><span lang="en">Explore Mualimi</span><span lang="ar">استكشف تطبيق مُعلّمي</span></a>
-    </div>
-   </article>
-   <article class="featured-card">
-    <div class="featured-media featured-media--transport">
-     <img src="/assets/thumb/smart-transport/menu.webp" width="700" height="403" alt="" loading="lazy">
-    </div>
-    <div class="featured-copy">
-     <p class="featured-stack">Botpress · Make · WhatsApp</p>
-     <h3><span lang="en">Smart Transport Assistant</span><span lang="ar">مساعد النقل الذكي</span></h3>
-     <p lang="en">An Arabic WhatsApp assistant for registering drivers and booking rides.</p>
-     <p lang="ar">مساعد عربي على واتساب لتسجيل السائقين وحجز الرحلات.</p>
-     <a href="#whatsapp"><span lang="en">Explore the transport assistant</span><span lang="ar">استكشف مساعد النقل</span></a>
     </div>
    </article>
   </div>

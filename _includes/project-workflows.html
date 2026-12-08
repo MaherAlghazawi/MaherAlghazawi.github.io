@@ -1,4 +1,6 @@
 {% assign workflow_heading = include.heading | default: "h4" %}
+{% assign workflow_item_heading = "h5" %}
+{% if workflow_heading == "h2" %}{% assign workflow_item_heading = "h3" %}{% endif %}
 {% assign project_workflows = site.data.project_workflows[include.project] %}
 <section class="project-workflows" id="{{ include.project }}-workflows" aria-labelledby="{{ include.project }}-workflows-heading">
  <{{ workflow_heading }} id="{{ include.project }}-workflows-heading">
@@ -6,7 +8,7 @@
  </{{ workflow_heading }}>
  <ol role="list" class="project-workflow-list">
  {% for workflow in project_workflows %}
-  {% include project-workflow-item.html workflow=workflow expanded=forloop.first %}
+  {% include project-workflow-item.html workflow=workflow expanded=forloop.first heading=workflow_item_heading %}
  {% endfor %}
  </ol>
 </section>

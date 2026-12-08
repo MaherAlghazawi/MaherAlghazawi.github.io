@@ -1,7 +1,7 @@
 {% assign flow = include.workflow %}
 {% assign workflow_title = flow.title[page.lang] %}
 <li class="project-workflow" id="workflow-{{ flow.file }}">
- <h5><span lang="en">{{ flow.title.en | escape }}</span><span lang="ar">{{ flow.title.ar | escape }}</span></h5>
+ <{{ include.heading }}><span lang="en">{{ flow.title.en | escape }}</span><span lang="ar">{{ flow.title.ar | escape }}</span></{{ include.heading }}>
  <p lang="en">{{ flow.summary.en | escape }}</p>
  <p lang="ar">{{ flow.summary.ar | escape }}</p>
  <details class="disclosure"{% if include.expanded %} open{% endif %}>
