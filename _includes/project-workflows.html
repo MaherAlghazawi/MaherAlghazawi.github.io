@@ -1,21 +1,11 @@
 {% assign project_workflows = site.data.project_workflows[include.project] %}
 <section class="project-workflows" id="{{ include.project }}-workflows" aria-labelledby="{{ include.project }}-workflows-heading">
  <h4 id="{{ include.project }}-workflows-heading">
-  <span lang="en">Workflows</span><span lang="ar">مسارات العمل</span>
+  <span lang="en">Workflows ({{ project_workflows.size }})</span><span lang="ar">مسارات العمل ({{ project_workflows.size }})</span>
  </h4>
  <ol role="list" class="project-workflow-list">
- {% for workflow in project_workflows limit:1 %}
-  {% include project-workflow-item.html workflow=workflow expanded=true %}
+ {% for workflow in project_workflows %}
+  {% include project-workflow-item.html workflow=workflow expanded=forloop.first %}
  {% endfor %}
  </ol>
- {% if project_workflows.size > 1 %}
- <details class="disclosure workflow-group">
-  <summary><span lang="en">More workflows ({{ project_workflows.size | minus: 1 }})</span><span lang="ar">بقية مسارات العمل ({{ project_workflows.size | minus: 1 }})</span></summary>
-  <ol role="list" class="project-workflow-list" start="2">
-   {% for workflow in project_workflows offset:1 %}
-    {% include project-workflow-item.html workflow=workflow expanded=false %}
-   {% endfor %}
-  </ol>
- </details>
- {% endif %}
 </section>

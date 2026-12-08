@@ -12,6 +12,10 @@
       "summary": {
         "en": "A new upload or a scheduled run starts the workflow. It extracts CV text, falls back to OCR for scanned files, removes duplicates and hands the structured candidate profile to job matching.",
         "ar": "يبدأ عند رفع سيرة ذاتية أو عند تشغيل مجدول. يستخرج النص ويستخدم OCR للملفات الممسوحة، ويعالج التكرار، ثم يسلّم ملف المرشح المنظّم إلى مسار المطابقة."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 152
       }
     },
     {
@@ -26,6 +30,10 @@
       "summary": {
         "en": "A submitted form supplies the job description as text or a PDF. The workflow extracts the requirements, validates the result and stores a structured job record for matching.",
         "ar": "يستقبل نص الوصف الوظيفي أو ملف PDF من نموذج تقديم الوظيفة. يستخرج المتطلبات ويتحقّق من النتيجة، ثم يحفظ سجلًا منظّمًا تستخدمه مسارات المطابقة."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 220
       }
     },
     {
@@ -40,6 +48,10 @@
       "summary": {
         "en": "A job-sheet update triggers matching against the existing candidate pool. It filters candidates with rules, scores the shortlist with AI, and sends qualifying matches to the application workflow.",
         "ar": "يبدأ عند تحديث جدول الوظائف. يفلتر المرشحين الموجودين بالقواعد ويقيّم القائمة المختصرة بالذكاء الاصطناعي، ثم يرسل المطابقات المؤهلة إلى مسار حفظ الطلبات."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 184
       }
     },
     {
@@ -54,6 +66,10 @@
       "summary": {
         "en": "When CV processing saves a candidate, this workflow loads open jobs, filters by requirements and records relevant matches. Qualifying results go to the shared application workflow.",
         "ar": "عند حفظ مرشح جديد، يقرأ الوظائف الشاغرة ويفلترها وفق المتطلبات ويسجّل المطابقات. تُرسل النتائج المؤهلة إلى مسار حفظ الطلبات المشترك."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 248
       }
     },
     {
@@ -68,6 +84,10 @@
       "summary": {
         "en": "Receives a qualifying result from either matching workflow. It creates or updates the application record and sends an alert for a strong match.",
         "ar": "يتلقّى نتيجة مؤهلة من أحد مسارَي المطابقة. ينشئ سجل طلب التوظيف أو يحدّثه، ويرسل تنبيهًا عند وجود مطابقة قوية."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 296
       }
     },
     {
@@ -82,6 +102,10 @@
       "summary": {
         "en": "On a schedule, the workflow finds shortlisted applications that still need interviews, creates or updates the interview record and sends a scheduling email.",
         "ar": "يبحث دوريًا عن طلبات القائمة المختصرة التي تحتاج إلى مقابلة، وينشئ سجل المقابلة أو يحدّثه، ثم يرسل بريدًا لترتيب الموعد."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 384
       }
     },
     {
@@ -96,6 +120,10 @@
       "summary": {
         "en": "Reads workflow logs, job requirements and application records each day. It reports issues that may not surface as a failed execution.",
         "ar": "يراجع يوميًا سجلات التشغيل ومتطلبات الوظائف وطلبات التوظيف، ويرسل تقريرًا عن المشكلات التي قد لا تظهر كأخطاء تنفيذ."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 200
       }
     },
     {
@@ -110,6 +138,10 @@
       "summary": {
         "en": "A workflow failure triggers an email alert, so the team can investigate the recruiting process that failed.",
         "ar": "يرسل تنبيهًا بالبريد عند فشل تنفيذ أحد المسارات، ليتمكّن الفريق من معرفة مرحلة التوظيف التي تعطّلت."
+      },
+      "capture": {
+        "width": 470,
+        "height": 178
       }
     }
   ],
@@ -126,6 +158,10 @@
       "summary": {
         "en": "A scheduled Apollo search finds new decision makers. The workflow checks the CRM for duplicates, manages the credit budget and adds qualified contacts to the shared sales pool.",
         "ar": "يبحث دوريًا في Apollo عن صنّاع قرار جدد، ويتحقّق من التكرار في CRM ويدير رصيد البحث، ثم يضيف جهات الاتصال المؤهلة إلى مجموعة المبيعات المشتركة."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 456
       }
     },
     {
@@ -140,6 +176,10 @@
       "summary": {
         "en": "A scheduled run selects CRM contacts that need phone enrichment, requests matches from Apollo, checks for conflicts and updates the records with usable numbers.",
         "ar": "يختار دوريًا سجلات CRM التي تحتاج إلى استكمال أرقامها، ويطلب المطابقة عبر Apollo ويتحقق من تعارض الأرقام، ثم يحدّث السجلات بالأرقام الصالحة."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 314
       }
     },
     {
@@ -154,6 +194,10 @@
       "summary": {
         "en": "Rechecks companies selected from previous runs, finds additional decision makers and updates the research history. Contacts with usable Gulf mobile numbers are moved into the sales pool.",
         "ar": "يعيد البحث في شركات اختيرت من التشغيلات السابقة، ويبحث عن صنّاع قرار إضافيين ويحدّث سجل البحث. وينقل جهات الاتصال ذات الأرقام الخليجية الصالحة إلى مجموعة المبيعات."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 298
       }
     },
     {
@@ -168,6 +212,10 @@
       "summary": {
         "en": "Runs manually or on a schedule, reads contacts in pages, filters out known records and saves new contacts alongside run logs.",
         "ar": "يعمل يدويًا أو وفق جدول زمني، ويجلب جهات الاتصال على دفعات، ويستبعد السجلات المعروفة ويحفظ جهات الاتصال الجديدة مع سجلات التشغيل."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 220
       }
     },
     {
@@ -182,6 +230,10 @@
       "summary": {
         "en": "Combines CRM data with lead and company research records. It sends a daily email summary of activity and Apollo credit usage.",
         "ar": "يجمع بيانات CRM مع سجلات العملاء المحتملين والبحث عن الشركات، ويرسل ملخصًا يوميًا بالبريد عن النشاط واستخدام رصيد Apollo."
+      },
+      "capture": {
+        "width": 1051,
+        "height": 362
       }
     },
     {
@@ -196,6 +248,10 @@
       "summary": {
         "en": "Each week, it consolidates the CRM and research records and emails a summary of lead-generation activity and credit usage.",
         "ar": "يجمع أسبوعيًا سجلات CRM والبحث عن الشركات، ويرسل ملخصًا بالبريد عن نشاط توليد العملاء واستخدام الرصيد."
+      },
+      "capture": {
+        "width": 1051,
+        "height": 364
       }
     },
     {
@@ -210,6 +266,10 @@
       "summary": {
         "en": "Sends an alert when a workflow fails. A scheduled email connectivity check and a backup SMTP route help keep alerts available if the primary connection fails.",
         "ar": "يرسل تنبيهًا عند تعطل أحد المسارات. ويتحقق دوريًا من اتصال البريد ويستخدم مسار SMTP احتياطيًا عند تعذّر الإرسال عبر الاتصال الأساسي."
+      },
+      "capture": {
+        "width": 490,
+        "height": 605
       }
     }
   ],
@@ -226,6 +286,10 @@
       "summary": {
         "en": "A brief or feedback from a form starts the workflow. It drafts copy and a visual, stores revisions and routes the material through human approval before publication.",
         "ar": "يبدأ بملخّص أو ملاحظات واردة من نموذج. يُعدّ النص والصورة ويحفظ المراجعات، ثم يمرّر المحتوى للموافقة البشرية قبل النشر."
+      },
+      "capture": {
+        "width": 1084,
+        "height": 358
       }
     }
   ],
@@ -242,6 +306,10 @@
       "summary": {
         "en": "Handles customer messages, B2B email and scheduled reminders. It consults Odoo for stock and customer records, supports sales and repair orders and routes purchase-order notifications and exceptions.",
         "ar": "يتعامل مع رسائل العملاء وبريد الشركات والتذكيرات المجدولة. يستعلم من Odoo عن المخزون وسجلات العملاء، ويدعم طلبات البيع والصيانة، ويرسل إشعارات أوامر الشراء والحالات الاستثنائية."
+      },
+      "capture": {
+        "width": 1051,
+        "height": 430
       }
     }
   ]

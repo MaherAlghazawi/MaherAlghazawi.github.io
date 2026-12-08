@@ -1,10 +1,23 @@
-  {% assign image_alt = include.workflow.title[page.lang] %}
-  <li class="project-workflow">
-   <h5><span lang="en">{{ include.workflow.title.en | escape }}</span><span lang="ar">{{ include.workflow.title.ar | escape }}</span></h5>
-   <p lang="en">{{ include.workflow.summary.en | escape }}</p>
-   <p lang="ar">{{ include.workflow.summary.ar | escape }}</p>
-   <details class="disclosure"{% if include.expanded %} open{% endif %}>
-    <summary><span lang="en">Workflow diagram · {{ include.workflow.nodes }} nodes</span><span lang="ar">مخطط المسار · {{ include.workflow.nodes }} عقدة</span></summary>
-    {% include workflow-image.html name=include.workflow.file width=include.workflow.width height=include.workflow.height nodes=include.workflow.nodes alt=image_alt %}
-   </details>
-  </li>
+{% assign flow = include.workflow %}
+{% assign workflow_title = flow.title[page.lang] %}
+<li class="project-workflow" id="workflow-{{ flow.file }}">
+ <h5><span lang="en">{{ flow.title.en | escape }}</span><span lang="ar">{{ flow.title.ar | escape }}</span></h5>
+ <p lang="en">{{ flow.summary.en | escape }}</p>
+ <p lang="ar">{{ flow.summary.ar | escape }}</p>
+ <details class="disclosure"{% if include.expanded %} open{% endif %}>
+  <summary><span lang="en">Dark-mode editor screenshot</span><span lang="ar">لقطة محرّر n8n بالوضع الداكن</span></summary>
+  <figure class="workflow-image editor-capture">
+   <a class="workflow-image-link" data-workflow-image href="/assets/n8n/editor/{{ flow.file }}.webp">
+    <img src="/assets/n8n/editor/{{ flow.file }}.webp" width="{{ flow.capture.width }}" height="{{ flow.capture.height }}" alt="{{ workflow_title | escape }}" loading="lazy">
+    <span class="workflow-open"><span lang="en">Open and zoom</span><span lang="ar">افتح الصورة وكبّرها</span></span>
+   </a>
+   <figcaption>
+    <a href="/assets/n8n/editor/{{ flow.file }}.webp" download><span lang="en">Download editor screenshot</span><span lang="ar">نزّل لقطة المحرّر</span></a>
+   </figcaption>
+  </figure>
+ </details>
+ <details class="disclosure workflow-diagram">
+  <summary><span lang="en">Vector diagram for reading node labels</span><span lang="ar">مخطط قابل للتكبير لقراءة أسماء العقد</span></summary>
+  {% include workflow-image.html name=flow.file width=flow.width height=flow.height nodes=flow.nodes alt=workflow_title %}
+ </details>
+</li>

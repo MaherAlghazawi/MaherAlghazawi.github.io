@@ -6,14 +6,14 @@ A bilingual portfolio of production automations, AI products and robotics projec
 
 ## Project evidence
 
-- **Production automation** · [Recruiting](https://maheralghazawi.github.io/#recruiting-workflows), [lead generation](https://maheralghazawi.github.io/#leads-workflows), [social content](https://maheralghazawi.github.io/#content-workflows) and [Odoo sales support](https://maheralghazawi.github.io/#odoo-workflows). These four case studies document 17 n8n workflows in total.
+- **Production automation** · [Recruiting](https://maheralghazawi.github.io/#recruiting-workflows), [lead generation](https://maheralghazawi.github.io/#leads-workflows), [social content](https://maheralghazawi.github.io/#content-workflows) and [Odoo sales support](https://maheralghazawi.github.io/#odoo-workflows). The portfolio includes 17 dark-mode editor screenshots, bilingual descriptions, and vector diagrams across the four projects.
 - **Smart Transport Assistant** · [Botpress screenshots](https://maheralghazawi.github.io/#smart-transport-screenshots) show the routing menu, driver registration, approved-driver services and passenger booking.
 - **Mualimi** · [Product walkthrough](https://maheralghazawi.github.io/#mualimi) with a screenshot from the published app and separately labelled prototype images.
 - **Robotics** · [Warehouse management robot](https://maheralghazawi.github.io/#arc9), awarded bronze at ARC9 Syria.
 
 [![OCR and candidate-profile analysis in the dark n8n editor](assets/img/projects/n8n-cv-detail-dark.webp)](https://maheralghazawi.github.io/#recruiting-screenshots)
 
-The n8n diagrams are based on workflow exports and arranged for legibility. The case studies omit credentials, configuration values and execution data.
+The screenshots show the n8n editor with workflow groups expanded. The export-based vector diagrams can be enlarged to read node labels. Internal URL and configuration details are obscured where they appear in the editor.
 
 ## Site structure
 
@@ -24,7 +24,7 @@ The n8n diagrams are based on workflow exports and arranged for legibility. The 
 | [_includes/](_includes/) | Reusable case-study and image components |
 | [_data/project_workflows.json](_data/project_workflows.json) | Workflow titles, descriptions and image metadata in both languages |
 | [_data/transport_images.json](_data/transport_images.json) | Bilingual Botpress image captions |
-| [assets/n8n/](assets/n8n/) | Zoomable SVG diagrams and downloadable WebP images |
+| [assets/n8n/](assets/n8n/) | Zoomable SVG diagrams, editor screenshots and downloadable WebP images |
 
 ## Preview locally
 

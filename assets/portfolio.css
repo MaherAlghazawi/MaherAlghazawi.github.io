@@ -261,3 +261,6 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
   .hero-portrait{grid-area:1 / 2 / span 2}
   .hero .summary,.hero .links,.hero .where{margin:0}
 }
+
+.project-workflow .editor-capture .workflow-image-link img{max-height:360px;object-fit:contain}
+.project-workflow .editor-capture .workflow-image-link{background:#171717}
