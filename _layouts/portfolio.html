@@ -6,18 +6,24 @@
 <title>{{ page.title }}</title>
 <meta name="description" content="{{ page.description }}">
 <link rel="canonical" href="https://maheralghazawi.github.io{{ page.permalink }}">
-<link rel="alternate" hreflang="en" href="https://maheralghazawi.github.io/">
-<link rel="alternate" hreflang="ar" href="https://maheralghazawi.github.io/ar/">
-<link rel="alternate" hreflang="x-default" href="https://maheralghazawi.github.io/">
+<link rel="alternate" hreflang="en" href="https://maheralghazawi.github.io{{ page.case_en_path | default: "/" }}">
+<link rel="alternate" hreflang="ar" href="https://maheralghazawi.github.io{{ page.case_ar_path | default: "/ar/" }}">
+<link rel="alternate" hreflang="x-default" href="https://maheralghazawi.github.io{{ page.case_en_path | default: "/" }}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://maheralghazawi.github.io{{ page.permalink }}">
 <meta property="og:locale" content="{{ page.og_locale }}">
 <meta property="og:locale:alternate" content="{{ page.alternate_og_locale }}">
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description }}">
+{% if page.recruiting_case %}
+<meta property="og:image" content="https://maheralghazawi.github.io/assets/img/projects/n8n-cv-detail-dark.webp">
+<meta property="og:image:width" content="780">
+<meta property="og:image:height" content="291">
+{% else %}
 <meta property="og:image" content="https://maheralghazawi.github.io/assets/img/share-{{ page.lang }}.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+{% endif %}
 <meta property="og:image:alt" content="{{ page.title }}">
 <meta name="twitter:card" content="summary_large_image">
 <script>
@@ -35,14 +41,19 @@ try {
 <body>
 <a class="skip-link" href="#main-content"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
 
+{% assign portfolio_path = "" %}
+{% if page.recruiting_case %}
+ {% assign portfolio_path = "/" %}
+ {% if page.lang == "ar" %}{% assign portfolio_path = "/ar/" %}{% endif %}
+{% endif %}
 <header class="bar">
  <div class="wrap">
   <b><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></b>
   <nav aria-label="{{ page.nav_label }}">
-   <a href="#featured"><span lang="en">Work</span><span lang="ar">الأعمال</span></a>
-   <a href="#automation"><span lang="en">Automation</span><span lang="ar">الأتمتة</span></a>
-   <a href="#products"><span lang="en">Applications</span><span lang="ar">التطبيقات</span></a>
-   <a href="#experience"><span lang="en">Experience</span><span lang="ar">الخبرة</span></a>
+   <a href="{{ portfolio_path }}#featured"><span lang="en">Work</span><span lang="ar">الأعمال</span></a>
+   <a href="{{ portfolio_path }}#automation"><span lang="en">Automation</span><span lang="ar">الأتمتة</span></a>
+   <a href="{{ portfolio_path }}#products"><span lang="en">Applications</span><span lang="ar">التطبيقات</span></a>
+   <a href="{{ portfolio_path }}#experience"><span lang="en">Experience</span><span lang="ar">الخبرة</span></a>
    <a href="#contact"><span lang="en">Contact</span><span lang="ar">التواصل</span></a>
   </nav>
   <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden><span lang="en">Dark mode</span><span lang="ar">الوضع الداكن</span></button>
@@ -51,6 +62,14 @@ try {
 </header>
 
 <main id="main-content" tabindex="-1">
+{% if page.recruiting_case %}
+ <section class="recruiting-case-page">
+  <div class="wrap">
+   <p><a href="{{ portfolio_path }}#featured"><span lang="en">Back to selected work</span><span lang="ar">العودة إلى أبرز الأعمال</span></a></p>
+   {% include recruiting-case.html %}
+  </div>
+ </section>
+{% else %}
 <div class="hero">
  <div class="wrap">
   <div class="hero-copy">
@@ -125,51 +144,7 @@ try {
    <p lang="ar">مشاريع في التوظيف والمبيعات والعمليات، مبنية باستخدام n8n وMake وواجهات برمجية مخصصة.</p>
   </div>
 
-  <article class="item" id="recruiting">
-   <span class="tag">We Got Nerds, n8n</span>
-   <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
-   <dl class="case-summary">
-    <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">CVs arrived from several channels, with scanned PDFs and duplicate applications.</span><span lang="ar">كانت السير الذاتية تصل من عدة قنوات، ومنها ملفات ممسوحة ضوئيًا وطلبات مكرّرة.</span></dd></div>
-    <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I built n8n workflows for CV processing, ranking and interview scheduling, with daily health checks and error alerts.</span><span lang="ar">بنيت مسارات n8n لمعالجة السير الذاتية وترتيب المرشحين وجدولة المقابلات، مع فحوص يومية وتنبيهات أخطاء.</span></dd></div>
-    <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Use OCR for scans and check job requirements with rules before sending candidates through GPT scoring.</span><span lang="ar">استخدمت OCR لقراءة الملفات الممسوحة، وطبّقت قواعد متطلبات الوظيفة قبل إرسال المرشحين إلى مرحلة تقييم GPT.</span></dd></div>
-    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en"><strong>2,000+ CVs processed</strong> since February 2026, as reported in my résumé. The team receives structured profiles, and shortlisted candidates receive scheduling emails automatically.</span><span lang="ar"><strong>أكثر من 2,000 سيرة ذاتية عالجها النظام</strong> منذ شباط 2026، بحسب الأرقام الواردة في سيرتي الذاتية. يتسلّم الفريق ملفات مرشحين منظّمة، وتصل رسائل تنسيق المقابلات تلقائيًا إلى المرشحين المختارين.</span></dd></div>
-   </dl>
-   <ol role="list" class="route c-blue">
-    <li><span lang="en">CVs arrive</span><span lang="ar">استلام السير</span></li>
-    <li class="hub"><span lang="en">AI parsing + OCR</span><span lang="ar">تحليل بالذكاء الاصطناعي وOCR</span></li>
-    <li><span lang="en">Merge duplicates</span><span lang="ar">دمج المكرر</span></li>
-    <li><span lang="en">Job requirements</span><span lang="ar">متطلبات الوظيفة</span></li>
-    <li><span lang="en">Rule prefilter</span><span lang="ar">فلترة بالقواعد</span></li>
-    <li class="hub"><span lang="en">GPT scoring</span><span lang="ar">تقييم GPT</span></li>
-    <li><span lang="en">Interview invite</span><span lang="ar">دعوة للمقابلة</span></li>
-   </ol>
-   <ul lang="en">
-    <li>CVs arrive from Google Drive, the company website and a job platform; an OpenAI agent turns each one into a structured profile, with OCR for scanned PDFs, and merges duplicate applications.</li>
-    <li>Job descriptions become structured requirements, and candidates are ranked in two stages: a rule-based prefilter, then GPT scoring against the requirements.</li>
-    <li>Shortlisted candidates trigger interview-scheduling emails; a daily health check and error alerts catch silent failures.</li>
-   </ul>
-   <ul lang="ar">
-    <li>تصل السير الذاتية من Google Drive وموقع الشركة ومنصة توظيف، فيحوّل وكيل OpenAI كل سيرة إلى ملف منظم، مع OCR للملفات الممسوحة ضوئيًا، ويدمج الطلبات المكررة.</li>
-    <li>يتحول كل وصف وظيفي إلى متطلبات منظمة، ويُرتَّب المرشحون على مرحلتين: فلترة بالقواعد أولًا، ثم تقييم GPT مقابل المتطلبات.</li>
-    <li>يتلقى المرشحون المختارون رسائل جدولة المقابلات تلقائيًا، ويكشف فحص يومي وتنبيهات الأخطاء أي تعطل صامت.</li>
-   </ul>
-   <div id="recruiting-screenshots" class="project-visuals">
-    <h4><span lang="en">Inside the CV processing workflow</span><span lang="ar">داخل مسار معالجة السير الذاتية</span></h4>
-    <p lang="en">This workflow reads incoming CVs, uses OCR when a PDF lacks usable text, and structures the extracted information before handing the profile to job matching.</p>
-    <p lang="ar">يقرأ هذا المسار السير الذاتية الواردة، ويستخدم التعرّف الضوئي على الحروف (OCR) عند تعذّر استخراج النص من ملف PDF، ثم ينظّم البيانات ويُحيل الملف إلى مسار المطابقة مع الوظائف.</p>
-    <div class="gallery workflow-shots">
-     <figure>
-      <a href="/assets/img/projects/n8n-cv-detail-dark.webp"><img src="/assets/img/projects/n8n-cv-detail-dark.webp" width="780" height="291" alt="{{ page.cv_detail_alt }}" loading="lazy"></a>
-      <figcaption><span lang="en">Close-up of the OCR fallback and profile analysis.</span><span lang="ar">لقطة مقرّبة لمسار OCR وتحليل بيانات السيرة الذاتية.</span></figcaption>
-     </figure>
-     <figure>
-      <a href="/assets/img/projects/n8n-cv-overview-dark.webp"><img src="/assets/img/projects/n8n-cv-overview-dark.webp" width="884" height="118" alt="{{ page.cv_overview_alt }}" loading="lazy"></a>
-      <figcaption><span lang="en">Dark-mode capture of the full CV processing workflow in n8n.</span><span lang="ar">لقطة داكنة لمسار معالجة السير الذاتية كاملًا في n8n.</span></figcaption>
-     </figure>
-    </div>
-   </div>
-   {% include project-workflows.html project="recruiting" %}
-  </article>
+  {% include recruiting-case.html %}
 
   <article class="item" id="leads">
    <span class="tag">We Got Nerds, n8n</span>
@@ -517,6 +492,7 @@ try {
  </div>
 </section>
 
+{% endif %}
 </main>
 
 <footer id="contact">
