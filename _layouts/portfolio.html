@@ -39,11 +39,10 @@ try {
  <div class="wrap">
   <b><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></b>
   <nav aria-label="{{ page.nav_label }}">
+   <a href="#featured"><span lang="en">Work</span><span lang="ar">الأعمال</span></a>
    <a href="#automation"><span lang="en">Automation</span><span lang="ar">الأتمتة</span></a>
-   <a href="#products"><span lang="en">Products</span><span lang="ar">المنتجات</span></a>
-   <a href="#hardware"><span lang="en">Hardware</span><span lang="ar">العتاد والروبوتات</span></a>
-   <a href="#teaching"><span lang="en">Teaching</span><span lang="ar">التدريب</span></a>
-   <a href="#proof"><span lang="en">Awards</span><span lang="ar">الجوائز</span></a>
+   <a href="#products"><span lang="en">Applications</span><span lang="ar">التطبيقات</span></a>
+   <a href="#experience"><span lang="en">Experience</span><span lang="ar">الخبرة</span></a>
    <a href="#contact"><span lang="en">Contact</span><span lang="ar">التواصل</span></a>
   </nav>
   <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden><span lang="en">Dark mode</span><span lang="ar">الوضع الداكن</span></button>
@@ -54,61 +53,65 @@ try {
 <main id="main-content" tabindex="-1">
 <div class="hero">
  <div class="wrap">
-  <img src="/assets/thumb/maher-sq.webp" alt="" width="176" height="176">
-  <div>
+  <div class="hero-copy">
    <h1><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></h1>
-   <div class="role"><span lang="en">AI &amp; Automation Engineer</span><span lang="ar">مهندس ذكاء اصطناعي وأتمتة</span></div>
-  </div>
-  <div class="summary">
-   <p lang="en">I build AI agents and automate business workflows across CRM, ERP, email, WhatsApp and Telegram.</p>
-   <p lang="ar">أبني وكلاء ذكاء اصطناعي وأؤتمت إجراءات العمل عبر أنظمة CRM وERP والبريد الإلكتروني وواتساب وتيليجرام.</p>
-   <div class="links">
-    <a class="primary" href="#featured"><span lang="en">View featured projects</span><span lang="ar">شاهد أبرز المشاريع</span></a>
-    <a href="https://linkedin.com/in/maher-alghazawi"><span lang="en">Contact me on LinkedIn</span><span lang="ar">تواصل معي على LinkedIn</span></a>
-    <a href="https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view"><span lang="en">View résumé (PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
+   <p class="role"><span lang="en">AI &amp; Automation Engineer</span><span lang="ar">مهندس ذكاء اصطناعي وأتمتة</span></p>
+   <div class="summary">
+    <p lang="en">I build AI agents and connect business systems. My work spans recruiting, sales automation and AI-powered education.</p>
+    <p lang="ar">أبني وكلاء ذكاء اصطناعي وأربط أنظمة الشركات. تشمل أعمالي أتمتة التوظيف والمبيعات وتطبيقات تعليمية مدعومة بالذكاء الاصطناعي.</p>
    </div>
-   <div class="where"><span lang="en">Damascus, Syria. Open to remote work.</span><span lang="ar">دمشق، سوريا. متاح للعمل عن بُعد.</span></div>
+   <div class="links">
+    <a class="primary" href="#featured"><span lang="en">Explore my work</span><span lang="ar">استكشف أعمالي</span></a>
+    <a href="https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
+   </div>
+   <p class="where"><span lang="en">Damascus, Syria · Open to remote work</span><span lang="ar">دمشق، سوريا · متاح للعمل عن بُعد</span></p>
   </div>
+  <img class="hero-portrait" src="/assets/thumb/maher-sq.webp" alt="" width="176" height="176">
  </div>
 </div>
-
 
 <section id="featured" aria-labelledby="featured-heading">
  <div class="wrap">
   <div class="head">
-   <h2 id="featured-heading"><span lang="en">Featured projects</span><span lang="ar">مشاريع مختارة</span></h2>
+   <h2 id="featured-heading"><span lang="en">Selected work</span><span lang="ar">أبرز الأعمال</span></h2>
   </div>
   <div class="featured-grid">
    <article class="featured-card">
-    <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
-    <p lang="en">Processes CVs and helps the hiring team shortlist candidates. <strong>2,000+ CVs processed.</strong></p>
-    <p lang="ar">يعالج السير الذاتية ويساعد فريق التوظيف على فرز المرشحين. <strong>أكثر من 2,000 سيرة ذاتية عالجها النظام.</strong></p>
-    <a href="#recruiting"><span lang="en">Explore the recruiting workflow</span><span lang="ar">استكشف مسار التوظيف</span></a>
+    <div class="featured-media featured-media--recruiting">
+     <img src="/assets/img/projects/n8n-cv-detail-dark.webp" width="780" height="291" alt="" loading="lazy">
+    </div>
+    <div class="featured-copy">
+     <p class="featured-stack">n8n · OpenAI · OCR</p>
+     <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
+     <p lang="en">Eight n8n workflows process CVs, rank candidates and coordinate interviews.</p>
+     <p lang="ar">ثمانية مسارات في n8n لمعالجة السير الذاتية وترتيب المرشحين وتنسيق المقابلات.</p>
+     <a href="#recruiting"><span lang="en">Explore the recruiting system</span><span lang="ar">استكشف نظام التوظيف</span></a>
+    </div>
    </article>
    <article class="featured-card">
-    <h3><span lang="en">B2B lead generation</span><span lang="ar">توليد عملاء للشركات في الخليج</span></h3>
-    <p lang="en">Adds prospects from six Gulf countries to the sales team's CRM. <strong>7,700+ leads in the CRM.</strong></p>
-    <p lang="ar">يضيف إلى نظام المبيعات عملاء محتملين من ست دول خليجية. <strong>أكثر من 7,700 عميل محتمل في النظام.</strong></p>
-    <a href="#leads"><span lang="en">Explore the lead generation workflow</span><span lang="ar">استكشف مسار توليد العملاء</span></a>
+    <div class="featured-media featured-media--mualimi">
+     <img src="/assets/thumb/mualimi-live-welcome.webp" width="320" height="693" alt="" loading="lazy">
+    </div>
+    <div class="featured-copy">
+     <p class="featured-stack">Flutter · Supabase</p>
+     <h3><span lang="en">Mualimi</span><span lang="ar">مُعلّمي</span></h3>
+     <p lang="en">An AI tutor aligned with the Syrian curriculum, with separate spaces for students, teachers and parents.</p>
+     <p lang="ar">معلّم ذكي يتوافق مع المنهاج السوري، بواجهات للطلاب والمعلمين وأولياء الأمور.</p>
+     <a href="#mualimi"><span lang="en">Explore Mualimi</span><span lang="ar">استكشف تطبيق مُعلّمي</span></a>
+    </div>
    </article>
    <article class="featured-card">
-    <h3><span lang="en">Mualimi</span><span lang="ar">مُعلّمي</span></h3>
-    <p lang="en">An AI tutor for Syrian students with tools for teachers and parents.</p>
-    <p lang="ar">معلّم ذكي للطلاب السوريين، مع أدوات للمعلمين وأولياء الأمور.</p>
-    <a href="#mualimi"><span lang="en">See how Mualimi was built</span><span lang="ar">اطّلع على تفاصيل بناء مُعلّمي</span></a>
-    <a href="https://mualimi-e5i.pages.dev"><span lang="en">Open the web app</span><span lang="ar">افتح التطبيق على الويب</span></a>
+    <div class="featured-media featured-media--transport">
+     <img src="/assets/thumb/smart-transport/menu.webp" width="700" height="403" alt="" loading="lazy">
+    </div>
+    <div class="featured-copy">
+     <p class="featured-stack">Botpress · Make · WhatsApp</p>
+     <h3><span lang="en">Smart Transport Assistant</span><span lang="ar">مساعد النقل الذكي</span></h3>
+     <p lang="en">An Arabic WhatsApp assistant for registering drivers and booking rides.</p>
+     <p lang="ar">مساعد عربي على واتساب لتسجيل السائقين وحجز الرحلات.</p>
+     <a href="#whatsapp"><span lang="en">Explore the transport assistant</span><span lang="ar">استكشف مساعد النقل</span></a>
+    </div>
    </article>
-  </div>
- </div>
-</section>
-
-<section id="experience">
- <div class="wrap">
-  <div class="head"><h2><span lang="en">Experience</span><span lang="ar">الخبرة العملية</span></h2></div>
-  <div class="experience-grid">
-   <article><h3>We Got Nerds</h3><p lang="en">Built and monitored n8n workflows for recruiting, B2B lead generation and content approvals. Contributed to the internal CRM integration.</p><p lang="ar">بنيت وراقبت مسارات n8n للتوظيف وتوليد العملاء وموافقات المحتوى، وساهمت في ربط نظام CRM الداخلي.</p></article>
-   <article><h3>2P PR &amp; Digital Marketing</h3><p lang="en">Built a Make workflow that connected a WhatsApp assistant to driver registration and approval.</p><p lang="ar">بنيت مسارًا في Make يربط مساعد واتساب بتسجيل السائقين ومتابعة الموافقات.</p></article>
-   <article><h3><span lang="en">Freelance</span><span lang="ar">العمل الحر</span></h3><p lang="en">Integrated a WhatsApp sales assistant with Odoo. Teach practical AI and coding part-time, since 2022.</p><p lang="ar">ربطت مساعد مبيعات على واتساب بنظام Odoo. وأدرّب على الذكاء الاصطناعي والبرمجة بدوام جزئي منذ 2022.</p></article>
   </div>
  </div>
 </section>
@@ -117,9 +120,9 @@ try {
 <section id="automation">
  <div class="wrap">
   <div class="head">
-   <h2><span lang="en">Automation systems in production</span><span lang="ar">أنظمة أتمتة تعمل في بيئة حقيقية</span></h2>
-   <p lang="en">Built in n8n at We Got Nerds, in Make at 2P PR &amp; Digital Marketing, and as freelance work. Each line is one system and each stop is one step it takes.</p>
-   <p lang="ar">بُنيت في n8n لدى We Got Nerds، وفي Make لدى 2P PR &amp; Digital Marketing، وضمن العمل الحر. كل خط يمثّل نظامًا، وكل محطة خطوة يقوم بها.</p>
+   <h2><span lang="en">Workflow automation and integrations</span><span lang="ar">أتمتة إجراءات العمل وتكامل الأنظمة</span></h2>
+   <p lang="en">Recruiting, sales and operations projects built with n8n, Make and custom APIs.</p>
+   <p lang="ar">مشاريع في التوظيف والمبيعات والعمليات، مبنية باستخدام n8n وMake وواجهات برمجية مخصصة.</p>
   </div>
 
   <article class="item" id="recruiting">
@@ -129,9 +132,9 @@ try {
     <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">CVs arrived from several channels, with scanned PDFs and duplicate applications.</span><span lang="ar">كانت السير الذاتية تصل من عدة قنوات، ومنها ملفات ممسوحة ضوئيًا وطلبات مكرّرة.</span></dd></div>
     <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I built n8n workflows for CV processing, ranking and interview scheduling, with daily health checks and error alerts.</span><span lang="ar">بنيت مسارات n8n لمعالجة السير الذاتية وترتيب المرشحين وجدولة المقابلات، مع فحوص يومية وتنبيهات أخطاء.</span></dd></div>
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Use OCR for scans and check job requirements with rules before sending candidates through GPT scoring.</span><span lang="ar">استخدمت OCR لقراءة الملفات الممسوحة، وطبّقت قواعد متطلبات الوظيفة قبل إرسال المرشحين إلى مرحلة تقييم GPT.</span></dd></div>
-    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en"><strong>2,000+ CVs processed</strong> since February 2026 across eight workflows. The team receives structured profiles, and shortlisted candidates receive scheduling emails automatically.</span><span lang="ar"><strong>أكثر من 2,000 سيرة ذاتية عالجها النظام</strong> منذ شباط 2026 عبر ثمانية مسارات. يتسلّم الفريق ملفات مرشحين منظّمة، وتصل رسائل تنسيق المقابلات تلقائيًا إلى المرشحين المختارين.</span></dd></div>
+    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en"><strong>2,000+ CVs processed</strong> since February 2026, as reported in my résumé. The team receives structured profiles, and shortlisted candidates receive scheduling emails automatically.</span><span lang="ar"><strong>أكثر من 2,000 سيرة ذاتية عالجها النظام</strong> منذ شباط 2026، بحسب الأرقام الواردة في سيرتي الذاتية. يتسلّم الفريق ملفات مرشحين منظّمة، وتصل رسائل تنسيق المقابلات تلقائيًا إلى المرشحين المختارين.</span></dd></div>
    </dl>
-   <ol class="route c-blue">
+   <ol role="list" class="route c-blue">
     <li><span lang="en">CVs arrive</span><span lang="ar">استلام السير</span></li>
     <li class="hub"><span lang="en">AI parsing + OCR</span><span lang="ar">تحليل بالذكاء الاصطناعي وOCR</span></li>
     <li><span lang="en">Merge duplicates</span><span lang="ar">دمج المكرر</span></li>
@@ -175,9 +178,9 @@ try {
     <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">The sales team needed reachable business contacts across the six Gulf countries without manual searching.</span><span lang="ar">احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.</span></dd></div>
     <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I contributed to the internal CRM and built the REST integration that adds leads and checks for duplicate phone numbers.</span><span lang="ar">ساهمت في تطوير نظام CRM الداخلي وبنيت الربط عبر REST لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.</span></dd></div>
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.</span><span lang="ar">تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.</span></dd></div>
-    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en"><strong>7,700+ leads in the internal CRM</strong>. The project has seven separate workflows, including a LinkedIn Sales Navigator import.</span><span lang="ar"><strong>أكثر من 7,700 عميل محتمل في CRM الداخلي.</strong> يتكوّن المشروع من سبعة مسارات مستقلة، منها استيراد جهات اتصال من LinkedIn Sales Navigator.</span></dd></div>
+    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en">The internal CRM held <strong>7,700+ leads</strong> at the time reported in my résumé. Six workflows support the core automation. The catalogue also includes a separate LinkedIn Sales Navigator import.</span><span lang="ar">بلغ إجمالي العملاء المحتملين في CRM الداخلي <strong>أكثر من 7,700</strong> وقت إعداد السيرة الذاتية. تدعم ستة مسارات الأتمتة الأساسية، ويعرض الفهرس أيضًا مسارًا مستقلًا للاستيراد من LinkedIn Sales Navigator.</span></dd></div>
    </dl>
-   <ol class="route c-teal">
+   <ol role="list" class="route c-teal">
     <li><span lang="en">Scheduled run</span><span lang="ar">تشغيل مجدول</span></li>
     <li class="hub"><span lang="en">Apollo search, 6 GCC countries</span><span lang="ar">بحث Apollo في 6 دول خليجية</span></li>
     <li><span lang="en">Skip known leads</span><span lang="ar">تجاوز العملاء المعروفين</span></li>
@@ -195,16 +198,15 @@ try {
     <li>ساهمت في تطوير نظام CRM الداخلي وكتبت ربطه عبر REST API: يدخل العملاء الجدد مجموعة مشتركة، ويُفحص كل رقم هاتف مقابل العملاء الآخرين أولًا.</li>
     <li>مسار تنبيه خاص يرسل بريدًا للفريق عند فشل أي مرحلة.</li>
    </ul>
-   <p class="project-links"><a href="https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup"><span lang="en">Read and run a deduplication example</span><span lang="ar">راجع وشغّل مثالًا لإزالة التكرار</span></a></p>
    {% include project-workflows.html project="leads" %}
   </article>
 
   <article class="item" id="content">
    <span class="tag">We Got Nerds, n8n</span>
    <h3><span lang="en">Social media content engine</span><span lang="ar">محرك محتوى لوسائل التواصل</span></h3>
-   <p lang="en">Turns a short brief into ready-to-publish posts for a business or a personal brand. Nothing is published until a person approves it by email.</p>
-   <p lang="ar">يحوّل وصفًا قصيرًا إلى منشورات جاهزة للنشر لشركة أو لعلامة شخصية. لا يُنشر شيء قبل أن يوافق عليه شخص عبر البريد.</p>
-   <ol class="route c-amber">
+   <p lang="en">Turns a short brief into ready-to-publish posts for a business or a personal brand. A reviewer approves each post by email before it enters the publishing schedule.</p>
+   <p lang="ar">يحوّل وصفًا قصيرًا إلى منشورات جاهزة للنشر لشركة أو لعلامة شخصية. يراجع شخص كل منشور ويعتمده عبر البريد قبل جدولته للنشر.</p>
+   <ol role="list" class="route c-amber">
     <li><span lang="en">Short brief</span><span lang="ar">وصف قصير</span></li>
     <li class="hub"><span lang="en">Captions per platform (OpenAI)</span><span lang="ar">نصوص لكل منصة (OpenAI)</span></li>
     <li class="hub"><span lang="en">Visual design (Gemini)</span><span lang="ar">تصميم الصورة (Gemini)</span></li>
@@ -222,7 +224,7 @@ try {
    <h3><span lang="en">Odoo ERP + WhatsApp sales assistant</span><span lang="ar">مساعد مبيعات على واتساب مربوط بـ Odoo ERP</span></h3>
    <p lang="en">An AI sales and service assistant for a printer and ink retailer: a GPT-4o agent on WhatsApp checks stock and opens sales and repair orders in Odoo, through a custom Python REST API module (12 endpoints).</p>
    <p lang="ar">مساعد مبيعات وخدمة بالذكاء الاصطناعي لمتجر طابعات وأحبار: وكيل GPT-4o على واتساب يتحقق من المخزون ويفتح طلبات البيع والصيانة في Odoo، عبر وحدة REST API مخصصة بلغة Python (12 نقطة وصول).</p>
-   <ol class="route c-navy">
+   <ol role="list" class="route c-navy">
     <li><span lang="en">Customer message</span><span lang="ar">رسالة العميل</span></li>
     <li class="hub"><span lang="en">GPT-4o agent</span><span lang="ar">وكيل GPT-4o</span></li>
     <li><span lang="en">Odoo API module</span><span lang="ar">وحدة Odoo API</span></li>
@@ -240,9 +242,9 @@ try {
 <section id="products">
  <div class="wrap">
   <div class="head">
-   <h2><span lang="en">AI products</span><span lang="ar">منتجات ذكاء اصطناعي</span></h2>
-   <p lang="en">Complete products, designed, built and run end to end.</p>
-   <p lang="ar">منتجات كاملة، من التصميم والبناء إلى التشغيل.</p>
+   <h2><span lang="en">Applications and tools</span><span lang="ar">التطبيقات والأدوات</span></h2>
+   <p lang="en">AI-assisted learning, a Telegram study platform and a personal Google Workspace integration.</p>
+   <p lang="ar">تطبيق للتعلّم بالذكاء الاصطناعي، ومنصة دراسية على تيليجرام، وتكامل شخصي مع Google Workspace.</p>
   </div>
 
   <article class="item" id="mualimi">
@@ -292,21 +294,42 @@ try {
   </article>
 
   <article class="item" id="telegram">
-   <h3><span lang="en">Teacher study platform on Telegram + mobile app</span><span lang="ar">منصة دراسية للمعلمين على تيليجرام مع تطبيق جوال</span></h3>
-   <p class="sub"><a href="https://t.me/MajdPhilosophyBot">t.me/MajdPhilosophyBot</a>, <span lang="en">release 3.7.0</span><span lang="ar">الإصدار 3.7.0</span></p>
-   <ul lang="en">
-    <li>Arabic study platform inside Telegram: lessons, subscriptions with one-tap payment approval, student registration, an auto-graded quiz bank, admin alerts and a statistics dashboard.</li>
-    <li>Companion mobile app in React Native (Expo) on a versioned REST API (/api/v1, OpenAPI spec), with Telegram and Google sign-in and one logic layer shared by bot and app.</li>
-    <li>Points, streaks and badges computed from real student activity; 14 database migrations, automated tests, pre-deploy checks and scheduled backups.</li>
-   </ul>
-   <ul lang="ar">
-    <li>منصة دراسية عربية داخل تيليجرام: دروس، واشتراكات بموافقة دفع بلمسة واحدة، وتسجيل الطلاب، وبنك أسئلة يُصحَّح تلقائيًا، وتنبيهات للمشرف، ولوحة إحصاءات.</li>
-    <li>تطبيق جوال مرافق بـ React Native (Expo) على REST API بإصدارات (/api/v1 مع مواصفة OpenAPI)، ودخول عبر تيليجرام وGoogle، وطبقة منطق واحدة مشتركة بين البوت والتطبيق.</li>
-    <li>نقاط وسلاسل أيام وشارات محسوبة من نشاط الطلاب الحقيقي؛ و14 ترحيلًا لقاعدة البيانات، واختبارات آلية، وفحوص قبل النشر، ونسخ احتياطي مجدول.</li>
-   </ul>
-   <div class="stack"><b><span lang="en">Stack</span><span lang="ar">التقنيات</span></b> TypeScript, Cloudflare Workers, Cloudflare D1, Telegram Bot API, React Native, Expo.</div>
+   <span class="tag">TypeScript · Cloudflare Workers</span>
+   <h3><span lang="en">Telegram study platform and Android app</span><span lang="ar">منصة دراسية على تيليجرام مع تطبيق أندرويد</span></h3>
+   <dl class="case-summary">
+    <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">Students need one place for lessons and practice, and teachers need an easier way to manage access and answer support requests.</span><span lang="ar">يحتاج الطلاب إلى مكان واحد للدروس والتدريب، ويحتاج المعلم إلى طريقة أسهل لإدارة الاشتراكات والرد على طلبات الدعم.</span></dd></div>
+    <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I built the Telegram bot, the API for its companion Android app, and a web dashboard for teachers.</span><span lang="ar">بنيت بوت تيليجرام والواجهة البرمجية لتطبيق أندرويد المرافق، ولوحة إدارة ويب للمعلمين.</span></dd></div>
+    <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">The bot and app share the same logic for quizzes, registration and support. I documented the versioned REST API in OpenAPI.</span><span lang="ar">يستخدم البوت والتطبيق المنطق البرمجي نفسه للاختبارات والتسجيل والدعم. ووثّقت واجهة REST ذات الإصدارات بمواصفة OpenAPI.</span></dd></div>
+    <div><dt><span lang="en">What it supports</span><span lang="ar">ما الذي يدعمه</span></dt><dd><span lang="en">Students can access lessons, take auto-graded quizzes and submit payment receipts. Teachers can review receipts, manage subscriptions and answer support requests from the web dashboard.</span><span lang="ar">يستطيع الطلاب الوصول إلى الدروس وإجراء اختبارات تُصحَّح تلقائيًا ورفع إيصالات الدفع. ويستطيع المعلم مراجعة الإيصالات وإدارة الاشتراكات والرد على طلبات الدعم من لوحة الويب.</span></dd></div>
+   </dl>
+   <p class="project-links"><a href="https://t.me/MajdPhilosophyBot"><span lang="en">Open the Telegram bot</span><span lang="ar">افتح البوت على تيليجرام</span></a></p>
+   <div class="stack"><b><span lang="en">Stack</span><span lang="ar">التقنيات</span></b> TypeScript, Cloudflare Workers, Cloudflare D1, Telegram Bot API, React Native (Expo), OpenAPI.</div>
   </article>
 
+  <article class="item" id="google-mcp">
+   <span class="tag"><span lang="en">Personal tool</span><span lang="ar">أداة شخصية</span></span>
+   <h3>Claude Google MCP</h3>
+   <p lang="en">A local integration that lets Claude work with my Gmail, Google Calendar and Google Drive when I request a task. It runs on my computer and uses Google OAuth to access my own account.</p>
+   <p lang="ar">تكامل محلي يتيح لـ Claude العمل مع Gmail وتقويم Google وGoogle Drive عند طلب تنفيذ مهمة. يعمل على حاسوبي ويستخدم Google OAuth للوصول إلى حسابي.</p>
+   <p class="project-links"><a href="/claude-google-mcp.html#{{ page.lang }}"><span lang="en">About the integration</span><span lang="ar">عن التكامل</span></a></p>
+  </article>
+
+ </div>
+</section>
+
+<section id="experience">
+ <div class="wrap">
+  <div class="head"><h2><span lang="en">Experience</span><span lang="ar">الخبرة العملية</span></h2></div>
+  <div class="experience-grid">
+   <article><h3>We Got Nerds</h3><p class="sub"><span lang="en">October 2025–present</span><span lang="ar">تشرين الأول 2025–الآن</span></p><p lang="en">Built and monitored n8n workflows for recruiting, B2B lead generation and content approvals. Contributed to the internal CRM integration.</p><p lang="ar">بنيت وراقبت مسارات n8n للتوظيف وتوليد العملاء وموافقات المحتوى، وساهمت في ربط نظام CRM الداخلي.</p></article>
+   <article><h3>2P PR &amp; Digital Marketing</h3><p class="sub"><span lang="en">June–October 2025</span><span lang="ar">حزيران–تشرين الأول 2025</span></p><p lang="en">Built a Make workflow that connected a WhatsApp assistant to driver registration and approval.</p><p lang="ar">بنيت مسارًا في Make يربط مساعد واتساب بتسجيل السائقين ومتابعة الموافقات.</p></article>
+   <article><h3><span lang="en">Freelance</span><span lang="ar">العمل الحر</span></h3><p lang="en">Integrated a WhatsApp sales assistant with Odoo. Teach practical AI and coding part-time, since 2022.</p><p lang="ar">ربطت مساعد مبيعات على واتساب بنظام Odoo. وأدرّب على الذكاء الاصطناعي والبرمجة بدوام جزئي منذ 2022.</p></article>
+  </div>
+  <div class="experience-links">
+   <a href="#hardware"><span lang="en">Robotics</span><span lang="ar">الروبوتات</span></a>
+   <a href="#teaching"><span lang="en">Teaching</span><span lang="ar">التدريب</span></a>
+   <a href="#proof"><span lang="en">Credentials</span><span lang="ar">الشهادات</span></a>
+  </div>
  </div>
 </section>
 
@@ -378,7 +401,7 @@ try {
    <span class="tag"><span lang="en">Mentor, circuit designer and firmware developer, 2022–2026</span><span lang="ar">مشرف ومصمم دارات ومطور برمجيات مدمجة، 2022–2026</span></span>
    <h3><span lang="en">Mentoring nine graduation projects</span><span lang="ar">الإشراف على تسعة مشاريع تخرج</span></h3>
    <p lang="en">Designed the circuits, wrote the Arduino firmware and mentored the teams.</p>
-   <p lang="ar">صمّم الدارات، وكتب برمجيات Arduino، وأشرف على الفرق.</p>
+   <p lang="ar">صمّمت الدارات، وكتبت برمجيات Arduino، وأشرفت على الفرق.</p>
    <ul class="list-cols" lang="en">
     <li>Smart greenhouse</li><li>Smart nature reserve</li><li>Smart mosque</li><li>Smart school</li><li>Smart car</li><li>Train station</li><li>Navigation aid for blind users</li><li>Patient-care bed</li><li>Sign-language glove</li>
    </ul>
@@ -429,8 +452,8 @@ try {
  <div class="wrap">
   <div class="head">
    <h2><span lang="en">Awards, certificates and education</span><span lang="ar">الجوائز والشهادات والتعليم</span></h2>
-   <p lang="en">Online certificates link to the issuer's own verification page.</p>
-   <p lang="ar">الشهادات الإلكترونية مرتبطة بصفحة التحقق لدى الجهة المانحة.</p>
+   <p lang="en">Certificates with a public verification page link directly to the issuer.</p>
+   <p lang="ar">ترتبط الشهادات التي لها صفحة تحقق عامة بموقع الجهة المانحة مباشرةً.</p>
   </div>
 
   <div class="two proof-grid">
@@ -460,12 +483,12 @@ try {
    </div>
   </div>
   <details class="disclosure">
-    <summary><span lang="en">All other certificates and training</span><span lang="ar">جميع الشهادات والدورات الأخرى</span></summary>
+    <summary><span lang="en">Other certificates and training</span><span lang="ar">شهادات ودورات أخرى</span></summary>
     <ul class="certs">
      <li><div>Prompt Engineering for ChatGPT<br><span>Vanderbilt University (Coursera), <span lang="en">Jul 2025</span><span lang="ar">تموز 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for ChatGPT" href="https://www.coursera.org/account/accomplishments/verify/P5TCLPOBQHPX"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
      <li><div>Generative AI Essentials<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI Essentials" href="https://www.coursera.org/account/accomplishments/verify/J1LX0NT3ITGF"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
      <li><div>Prompt Engineering for Generative AI<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for Generative AI" href="https://www.coursera.org/account/accomplishments/verify/0X0J0ZP0UV9N"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Step into RPA<br><span>UiPath (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Step into RPA" href="https://www.coursera.org/account/accomplishments/verify/DLORUZFIYUIC"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Step into RPA<br><span>UiPath (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div></li>
      <li><div>Artificial Intelligence Essentials V2<br><span>IBM (Credly badge), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Artificial Intelligence Essentials V2" href="https://www.credly.com/badges/a2aab53a-5893-4924-84a8-cca8643673bb"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
      <li><div>AI For Everyone<br><span>DeepLearning.AI (Coursera), <span lang="en">May 2025</span><span lang="ar">أيار 2025</span></span></div><a aria-label="{{ page.verify_label }} AI For Everyone" href="https://coursera.org/verify/GDNXUUDQCIJV"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
      <li><div>Generative AI for Everyone<br><span>DeepLearning.AI (Coursera), <span lang="en">May 2025</span><span lang="ar">أيار 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI for Everyone" href="https://www.coursera.org/account/accomplishments/verify/W5CG9YWQY06U"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
