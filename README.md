@@ -2,16 +2,16 @@
 
 A bilingual portfolio of production automations, AI products and robotics projects. The case studies document the problem, my role, an engineering decision and the result.
 
-[English portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال بالعربية](https://maheralghazawi.github.io/ar/) · [Résumé (English PDF)](https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view)
+[English portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال بالعربية](https://maheralghazawi.github.io/ar/) · [All projects](https://maheralghazawi.github.io/projects/) · [Résumé (English PDF)](https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view)
 
 ## Project evidence
 
-- **Production automation** · [Recruiting](https://maheralghazawi.github.io/#recruiting-workflows), [lead generation](https://maheralghazawi.github.io/#leads-workflows), [social content](https://maheralghazawi.github.io/#content-workflows) and [Odoo sales support](https://maheralghazawi.github.io/#odoo-workflows). The portfolio includes 17 dark-mode editor screenshots, bilingual descriptions, and vector diagrams across the four projects.
-- **Smart Transport Assistant** · [Botpress screenshots](https://maheralghazawi.github.io/#smart-transport-screenshots) show the routing menu, driver registration, approved-driver services and passenger booking.
-- **Mualimi** · [Product walkthrough](https://maheralghazawi.github.io/#mualimi) with a screenshot from the published app and separately labelled prototype images.
-- **Robotics** · [Warehouse management robot](https://maheralghazawi.github.io/#arc9), awarded bronze at ARC9 Syria.
+- **Production automation** · [Recruiting](https://maheralghazawi.github.io/projects/ai-recruiting/#recruiting-workflows), [GCC lead generation](https://maheralghazawi.github.io/projects/gcc-lead-generation/#leads-workflows), [social content](https://maheralghazawi.github.io/projects/content-automation/#content-workflows) and [Odoo sales support](https://maheralghazawi.github.io/projects/odoo-automation/#odoo-workflows). The portfolio includes 17 dark-mode editor screenshots, bilingual descriptions, and vector diagrams across the four projects.
+- **Smart Transport Assistant** · [Botpress screenshots](https://maheralghazawi.github.io/projects/smart-transport/#smart-transport-screenshots) show the routing menu, driver registration, approved-driver services and passenger booking.
+- **Mualimi** · [Product walkthrough](https://maheralghazawi.github.io/projects/mualimi/) with a screenshot from the published app and separately labelled prototype images.
+- **Robotics** · [Warehouse management robot](https://maheralghazawi.github.io/projects/robotics/#arc9), awarded bronze at ARC9 Syria.
 
-[![OCR and candidate-profile analysis in the dark n8n editor](assets/img/projects/n8n-cv-detail-dark.webp)](https://maheralghazawi.github.io/#recruiting-screenshots)
+[![OCR and candidate-profile analysis in the dark n8n editor](assets/img/projects/n8n-cv-detail-dark.webp)](https://maheralghazawi.github.io/projects/ai-recruiting/#recruiting-screenshots)
 
 The screenshots show the n8n editor with workflow groups expanded. The export-based vector diagrams can be enlarged to read node labels. Internal URL and configuration details are obscured where they appear in the editor.
 
@@ -20,8 +20,10 @@ The screenshots show the n8n editor with workflow groups expanded. The export-ba
 | Path | Purpose |
 | --- | --- |
 | [index.html](index.html) and [ar/index.html](ar/index.html) | English and Arabic entry points and page metadata |
+| [projects/](projects/) and [ar/projects/](ar/projects/) | Project catalog and individual case-study pages |
 | [_layouts/portfolio.html](_layouts/portfolio.html) | Shared portfolio layout and project copy |
 | [_includes/](_includes/) | Reusable case-study and image components |
+| [_data/project_catalog.json](_data/project_catalog.json) | Project categories, links and legacy anchors |
 | [_data/project_workflows.json](_data/project_workflows.json) | Workflow titles, descriptions and image metadata in both languages |
 | [_data/transport_images.json](_data/transport_images.json) | Bilingual Botpress image captions |
 | [assets/n8n/](assets/n8n/) | Zoomable SVG diagrams, editor screenshots and downloadable WebP images |

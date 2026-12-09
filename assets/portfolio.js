@@ -25,12 +25,20 @@
     history.replaceState(history.state, '', url);
   }
 
+  const projectRedirects = document.getElementById('project-redirects');
+  const projectLinks = projectRedirects ? JSON.parse(projectRedirects.textContent) : null;
+
   function followFragment() {
     languageLink.hash = location.hash;
     if (!location.hash) return;
+    const anchor = location.hash.slice(1);
+    if (projectLinks && Object.hasOwn(projectLinks, anchor)) {
+      location.replace(projectLinks[anchor]);
+      return;
+    }
 
     // Reveal archived projects when following an existing deep link.
-    const target = document.getElementById(location.hash.slice(1));
+    const target = document.getElementById(anchor);
     let parent = target?.parentElement;
     let opened = false;
     while (parent) {

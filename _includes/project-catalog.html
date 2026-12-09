@@ -1,0 +1,30 @@
+<section class="case-page">
+ <div class="wrap">
+  <div class="head">
+   <h1><span lang="en">All projects</span><span lang="ar">جميع المشاريع</span></h1>
+  </div>
+  <nav class="experience-links" aria-label="{% if page.lang == 'ar' %}فئات المشاريع{% else %}Project categories{% endif %}">
+   {% for group in site.data.project_catalog %}
+    <a href="#{{ group.id }}">{{ group.title[page.lang] | escape }}</a>
+   {% endfor %}
+  </nav>
+  {% for group in site.data.project_catalog %}
+  <section class="catalog-group" id="{{ group.id }}" aria-labelledby="{{ group.id }}-heading">
+   <h2 class="case-subheading" id="{{ group.id }}-heading">{{ group.title[page.lang] | escape }}</h2>
+   <ul class="catalog-list" role="list">
+    {% for project in group.projects %}
+     {% if project.external_path %}
+      {% assign project_url = project.external_path | append: '#' | append: page.lang %}
+     {% else %}
+      {% assign project_url = project_index_path | append: project.slug | append: '/' %}
+     {% endif %}
+     <li class="catalog-card">
+      <h3><a href="{{ project_url }}">{{ project.title[page.lang] | escape }}</a></h3>
+      <p>{{ project.summary[page.lang] | escape }}</p>
+     </li>
+    {% endfor %}
+   </ul>
+  </section>
+  {% endfor %}
+ </div>
+</section>

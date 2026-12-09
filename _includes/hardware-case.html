@@ -1,0 +1,80 @@
+<article id="hardware">
+  <div class="head">
+   <h1><span lang="en">Robotics and hardware</span><span lang="ar">الروبوتات والعتاد</span></h1>
+   <p lang="en">Robotics competition work, embedded software and engineering mentorship.</p>
+   <p lang="ar">مشاريع مسابقات الروبوتات، والبرمجيات المدمجة، والإشراف الهندسي.</p>
+  </div>
+
+  <article class="item" id="arc9">
+   <span class="tag"><span lang="en">Bronze medal, ARC9 Syria 2024</span><span lang="ar">الميدالية البرونزية، ARC9 سوريا 2024</span></span>
+   <h2 class="case-subheading"><span lang="en">Warehouse management robot</span><span lang="ar">روبوت إدارة المستودعات</span></h2>
+   <p class="sub"><span lang="en">Team Machine Profs, team of 2, April 2024</span><span lang="ar">فريق Machine Profs، فريق من شخصين، نيسان 2024</span></p>
+   <div class="project-visuals robot-preview">
+    <div class="gallery">
+     <figure>
+      <a href="/assets/img/arc-1.jpg"><img src="/assets/thumb/arc-1.webp" width="660" height="371" alt="{{ page.warehouse_arm_alt }}" loading="lazy"></a>
+      <figcaption><span lang="en">The competition robot and its servo arm.</span><span lang="ar">الروبوت الذي شارك في المسابقة وذراعه.</span></figcaption>
+     </figure>
+    </div>
+    <div>
+     <p lang="en">A four-wheel robot with a servo arm and a cargo bay that sorts and counts stock. A camera with Python and OpenCV identifies products by QR code, and a fire detector triggers an alarm and a water pump. Arduino firmware drives the motors, servos and sensors, and a C# Windows Forms app controls the robot from a PC. Won 3rd place in the Robotics Projects category of the Syria Annual Robotic Competition.</p>
+     <p lang="ar">روبوت بأربع عجلات مع ذراع سيرفو وحجرة حمولة، يفرز المخزون ويعدّه. تتعرف كاميرا تعمل بـ Python وOpenCV على المنتجات عبر رمز QR، ويطلق كاشف حريق إنذارًا ومضخة ماء. برمجيات Arduino تتحكم بالمحركات والسيرفو والحساسات، وتطبيق C# Windows Forms يتحكم بالروبوت من الحاسوب. حصل على المركز الثالث في فئة المشاريع الروبوتية في المسابقة السورية السنوية للروبوت.</p>
+    </div>
+   </div>
+   <div class="gallery">
+    <figure><a href="/assets/img/arc-2.jpg"><img src="/assets/thumb/arc-2.webp" alt="{{ page.warehouse_control_alt }}" loading="lazy"></a></figure>
+    <figure><a href="/assets/img/arc-3.jpg"><img src="/assets/thumb/arc-3.webp" alt="{{ page.warehouse_software_alt }}" loading="lazy"></a></figure>
+    <figure><a href="/assets/img/arc-poster.jpg"><img class="contain" src="/assets/thumb/arc-poster.webp" alt="{{ page.warehouse_poster_alt }}" loading="lazy"></a><figcaption><span lang="en">Competition poster</span><span lang="ar">ملصق المشروع في المسابقة</span></figcaption></figure>
+   </div>
+   <div class="stack"><b><span lang="en">Stack</span><span lang="ar">التقنيات</span></b> Raspberry Pi, Arduino (C/C++), Python, OpenCV, cvzone, C# Windows Forms.</div>
+  </article>
+
+  <details class="disclosure">
+    <summary><span lang="en">More robotics and student projects</span><span lang="ar">المزيد من مشاريع الروبوتات والطلاب</span></summary>
+  <article class="item" id="sdsar">
+   <span class="tag"><span lang="en">Mentor and firmware developer, 2025–2026</span><span lang="ar">مشرف ومطور البرمجيات المدمجة، 2025–2026</span></span>
+   <h2 class="case-subheading"><span lang="en">SD-SAR rescue-drone payload (ESP32)</span><span lang="ar">حمولة طائرة الإنقاذ SD-SAR (ESP32)</span></h2>
+   <ul lang="en">
+    <li>ESP32 firmware that runs its own Wi-Fi access point and serves an Arabic web control panel: live status, pump, searchlight, payload arm and drop, and an emergency stop.</li>
+    <li>Two independent payloads, a first-aid kit and a flotation device, with a safety interlock that never moves both at once.</li>
+    <li>Water-level and light sensors; the searchlight turns on by itself in the dark. Circuit designed in Fritzing with MOSFET drivers and flyback diodes.</li>
+   </ul>
+   <ul lang="ar">
+    <li>برمجيات ESP32 تشغّل نقطة Wi-Fi خاصة بها وتقدّم لوحة تحكم ويب بالعربية: الحالة المباشرة، والمضخة، والكشاف، وتسليح الحمولة وإسقاطها، وزر إيقاف طارئ.</li>
+    <li>حمولتان مستقلتان، حقيبة إسعاف أولي وطوق نجاة، مع قفل أمان يمنع تحريكهما معًا.</li>
+    <li>حساس لمستوى الماء وآخر للضوء، ويعمل الكشاف تلقائيًا في الظلام. الدارة مصممة في Fritzing مع مشغلات MOSFET وثنائيات حماية.</li>
+   </ul>
+   <div class="gallery">
+    <figure><a href="/assets/img/sdsar-drone.jpg"><img src="/assets/thumb/sdsar-drone.webp" alt="{{ page.drone_alt }}" loading="lazy"></a></figure>
+    <figure><a href="/assets/img/sdsar-circuit.jpg"><img class="contain" src="/assets/thumb/sdsar-circuit.webp" alt="{{ page.drone_circuit_alt }}" loading="lazy"></a><figcaption><span lang="en">Payload circuit (Fritzing)</span><span lang="ar">دارة الحمولة (Fritzing)</span></figcaption></figure>
+   </div>
+  </article>
+
+  <article class="item" id="wheelchair">
+   <span class="tag"><span lang="en">Diploma graduation project, 2022</span><span lang="ar">مشروع تخرج الدبلوم، 2022</span></span>
+   <h2 class="case-subheading"><span lang="en">Head-gesture wheelchair for quadriplegic patients</span><span lang="ar">كرسي متحرك بحركة الرأس لمرضى الشلل الرباعي</span></h2>
+   <p lang="en">An MPU6050 motion sensor reads the user's head tilt and the Arduino steers two DC motors with PWM; an ultrasonic sensor warns of obstacles with a buzzer. Team of 4.</p>
+   <p lang="ar">يقرأ حساس الحركة MPU6050 ميلان رأس المستخدم، ويوجّه Arduino محركين بتقنية PWM، ويحذّر حساس فوق صوتي من العوائق بصافرة. فريق من 4 أشخاص.</p>
+   <div class="gallery">
+    <figure><a href="/assets/img/wheelchair.jpg"><img src="/assets/thumb/wheelchair.webp" alt="{{ page.wheelchair_alt }}" loading="lazy"></a></figure>
+   </div>
+  </article>
+
+  <article class="item" id="students">
+   <span class="tag"><span lang="en">Mentor, circuit designer and firmware developer, 2022–2026</span><span lang="ar">مشرف ومصمم دارات ومطور برمجيات مدمجة، 2022–2026</span></span>
+   <h2 class="case-subheading"><span lang="en">Mentoring nine graduation projects</span><span lang="ar">الإشراف على تسعة مشاريع تخرج</span></h2>
+   <p lang="en">Designed the circuits, wrote the Arduino firmware and mentored the teams.</p>
+   <p lang="ar">صمّمت الدارات، وكتبت برمجيات Arduino، وأشرفت على الفرق.</p>
+   <ul class="list-cols" lang="en">
+    <li>Smart greenhouse</li><li>Smart nature reserve</li><li>Smart mosque</li><li>Smart school</li><li>Smart car</li><li>Train station</li><li>Navigation aid for blind users</li><li>Patient-care bed</li><li>Sign-language glove</li>
+   </ul>
+   <ul class="list-cols" lang="ar">
+    <li>البيت البلاستيكي الذكي</li><li>المحمية الذكية</li><li>المسجد الذكي</li><li>المدرسة الذكية</li><li>السيارة الذكية</li><li>محطة القطار</li><li>مساعد حركة للمكفوفين</li><li>سرير خدمة المصابين</li><li>قفاز يترجم لغة الإشارة</li>
+   </ul>
+   <div class="gallery">
+    <figure><a href="/assets/img/greenhouse-1.jpg"><img src="/assets/thumb/greenhouse-1.webp" alt="{{ page.greenhouse_alt }}" loading="lazy"></a><figcaption><span lang="en">Smart greenhouse prototype</span><span lang="ar">نموذج البيت البلاستيكي الذكي</span></figcaption></figure>
+    <figure><a href="/assets/img/reserve-build.jpg"><img src="/assets/thumb/reserve-build.webp" alt="{{ page.reserve_alt }}" loading="lazy"></a><figcaption><span lang="en">Smart nature reserve prototype</span><span lang="ar">نموذج المحمية الذكية</span></figcaption></figure>
+   </div>
+  </article>
+   </details>
+</article>

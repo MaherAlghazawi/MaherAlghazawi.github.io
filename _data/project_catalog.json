@@ -1,0 +1,168 @@
+[
+  {
+    "id": "automation",
+    "title": {
+      "en": "Automation and integrations",
+      "ar": "الأتمتة وتكامل الأنظمة"
+    },
+    "projects": [
+      {
+        "slug": "ai-recruiting",
+        "title": {
+          "en": "AI recruiting pipeline",
+          "ar": "نظام توظيف بالذكاء الاصطناعي"
+        },
+        "summary": {
+          "en": "Eight n8n workflows for CV processing, matching and interview coordination.",
+          "ar": "ثمانية مسارات n8n لمعالجة السير الذاتية والمطابقة وتنسيق المقابلات."
+        },
+        "anchors": [
+          "recruiting",
+          "recruiting-screenshots"
+        ],
+        "workflow_group": "recruiting"
+      },
+      {
+        "slug": "gcc-lead-generation",
+        "title": {
+          "en": "GCC B2B lead generation",
+          "ar": "توليد العملاء المحتملين لسوق الخليج"
+        },
+        "summary": {
+          "en": "CRM integration, duplicate checks and reporting across six Gulf countries.",
+          "ar": "تكامل CRM وفحص التكرار والتقارير في ست دول خليجية."
+        },
+        "anchors": [
+          "leads"
+        ],
+        "workflow_group": "leads"
+      },
+      {
+        "slug": "odoo-automation",
+        "title": {
+          "en": "Odoo sales and service automation",
+          "ar": "أتمتة المبيعات وخدمة العملاء عبر Odoo"
+        },
+        "summary": {
+          "en": "A Python REST API links four automation branches to Odoo ERP.",
+          "ar": "واجهة Python REST API تربط أربعة فروع للأتمتة بنظام Odoo ERP."
+        },
+        "anchors": [
+          "odoo",
+          "odoo-branches"
+        ],
+        "workflow_group": "odoo"
+      },
+      {
+        "slug": "content-automation",
+        "title": {
+          "en": "Social media content engine",
+          "ar": "محرك محتوى لوسائل التواصل"
+        },
+        "summary": {
+          "en": "Drafts platform-specific content and routes it through approval before publishing.",
+          "ar": "يعدّ محتوى لكل منصة ويمرّره للمراجعة والموافقة قبل النشر."
+        },
+        "anchors": [
+          "content"
+        ],
+        "workflow_group": "content"
+      },
+      {
+        "slug": "smart-transport",
+        "title": {
+          "en": "Smart Transport Assistant",
+          "ar": "مساعد النقل الذكي"
+        },
+        "summary": {
+          "en": "An Arabic WhatsApp assistant for driver registration and passenger booking.",
+          "ar": "مساعد عربي على واتساب لتسجيل السائقين وحجز الرحلات."
+        },
+        "anchors": [
+          "whatsapp",
+          "smart-transport-screenshots"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "products",
+    "title": {
+      "en": "Applications and tools",
+      "ar": "التطبيقات والأدوات"
+    },
+    "projects": [
+      {
+        "slug": "mualimi",
+        "title": {
+          "en": "Mualimi AI tutor",
+          "ar": "مُعلّمي للتعلّم بالذكاء الاصطناعي"
+        },
+        "summary": {
+          "en": "A curriculum-aligned learning app for students, teachers, and parents.",
+          "ar": "تطبيق متوافق مع المنهاج السوري للطلاب والمعلمين وأولياء الأمور."
+        },
+        "anchors": [
+          "mualimi",
+          "tutor-ai"
+        ]
+      },
+      {
+        "slug": "telegram-study-platform",
+        "title": {
+          "en": "Telegram study platform",
+          "ar": "منصة دراسية على تيليجرام"
+        },
+        "summary": {
+          "en": "A bot, Android app, and teacher dashboard built around a shared API.",
+          "ar": "بوت وتطبيق أندرويد ولوحة للمعلمين تعمل عبر واجهة برمجية مشتركة."
+        },
+        "anchors": [
+          "telegram"
+        ]
+      },
+      {
+        "slug": "",
+        "title": {
+          "en": "Claude Google MCP",
+          "ar": "Claude Google MCP"
+        },
+        "summary": {
+          "en": "A local Claude integration with Gmail, Calendar, and Drive.",
+          "ar": "تكامل محلي بين Claude وGmail وتقويم Google وDrive."
+        },
+        "anchors": [
+          "google-mcp"
+        ],
+        "external_path": "/claude-google-mcp.html"
+      }
+    ]
+  },
+  {
+    "id": "robotics",
+    "title": {
+      "en": "Robotics and hardware",
+      "ar": "الروبوتات والعتاد"
+    },
+    "projects": [
+      {
+        "slug": "robotics",
+        "title": {
+          "en": "Robotics competition and student projects",
+          "ar": "مشاريع مسابقات الروبوتات والطلاب"
+        },
+        "summary": {
+          "en": "The award-winning warehouse robot, embedded prototypes, and student projects I mentored.",
+          "ar": "روبوت المستودعات الفائز بجائزة، ونماذج الأنظمة المدمجة، ومشاريع الطلاب التي أشرفت عليها."
+        },
+        "anchors": [
+          "hardware",
+          "arc9",
+          "sdsar",
+          "wheelchair",
+          "students"
+        ]
+      }
+    ]
+  }
+]

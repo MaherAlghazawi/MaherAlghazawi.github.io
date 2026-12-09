@@ -1,0 +1,30 @@
+  <article class="item" id="leads">
+   <span class="tag">We Got Nerds, n8n</span>
+   <h1><span lang="en">B2B lead generation for the GCC market</span><span lang="ar">نظام توليد عملاء B2B لسوق الخليج</span></h1>
+   <dl class="case-summary">
+    <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">The sales team needed reachable business contacts across the six Gulf countries without manual searching.</span><span lang="ar">احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.</span></dd></div>
+    <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I contributed to the internal CRM and built the REST integration that adds leads and checks for duplicate phone numbers.</span><span lang="ar">ساهمت في تطوير نظام CRM الداخلي وبنيت الربط عبر REST لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.</span></dd></div>
+    <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.</span><span lang="ar">تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.</span></dd></div>
+    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en">The internal CRM held <strong>7,700+ lead records in total</strong> at the time reported in my résumé. The automation contributed by adding leads through the REST integration, checking for duplicates, and generating reports.</span><span lang="ar">بلغ إجمالي السجلات في CRM الداخلي <strong>أكثر من 7,700 سجلّ لعملاء محتملين</strong> وقت إعداد السيرة الذاتية. ساهمت الأتمتة في إضافة السجلات عبر تكامل REST، وفحص التكرار، وإعداد التقارير.</span></dd></div>
+   </dl>
+   <ol role="list" class="route c-teal">
+    <li><span lang="en">Scheduled run</span><span lang="ar">تشغيل مجدول</span></li>
+    <li class="hub"><span lang="en">Apollo search, 6 GCC countries</span><span lang="ar">بحث Apollo في 6 دول خليجية</span></li>
+    <li><span lang="en">Skip known leads</span><span lang="ar">تجاوز العملاء المعروفين</span></li>
+    <li><span lang="en">Find a Gulf mobile number</span><span lang="ar">العثور على رقم جوّال خليجي</span></li>
+    <li class="hub"><span lang="en">Save to CRM</span><span lang="ar">الحفظ في CRM</span></li>
+    <li><span lang="en">Daily + weekly report</span><span lang="ar">تقرير يومي وأسبوعي</span></li>
+   </ol>
+   <ul lang="en">
+    <li>Leads already in the CRM are skipped before any Apollo credits are spent; a daily credit budget and low-credit warnings keep costs under control.</li>
+    <li>Contributed to the in-house CRM and wrote its integration through a REST API: new leads enter a shared pool, and each phone number is checked against other leads first.</li>
+    <li>A failure-alert workflow emails the team when any stage fails.</li>
+   </ul>
+   <ul lang="ar">
+    <li>يتجاوز النظام العملاء الموجودين في CRM قبل صرف أي رصيد من Apollo، وتضبط ميزانية يومية وتنبيهات انخفاض الرصيد التكلفة.</li>
+    <li>ساهمت في تطوير نظام CRM الداخلي وكتبت ربطه عبر REST API: يدخل العملاء الجدد مجموعة مشتركة، ويُفحص كل رقم هاتف مقابل العملاء الآخرين أولًا.</li>
+    <li>مسار تنبيه خاص يرسل بريدًا للفريق عند فشل أي مرحلة.</li>
+   </ul>
+   <p class="note"><span lang="en">Six workflows support the core automation. The seventh covers the separate LinkedIn Sales Navigator import.</span><span lang="ar">تدعم ستة مسارات الأتمتة الأساسية، ويغطّي المسار السابع الاستيراد المستقل من LinkedIn Sales Navigator.</span></p>
+   {% include project-workflows.html project="leads" heading="h2" %}
+  </article>

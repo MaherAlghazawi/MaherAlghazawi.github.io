@@ -1,0 +1,25 @@
+{
+ "automation": "{{ project_index_path }}#automation",
+ "products": "{{ project_index_path }}#products"
+ {%- for group in site.data.project_catalog -%}
+  {%- for project in group.projects -%}
+   {%- assign project_url = project_index_path | append: project.slug | append: '/' -%}
+   {%- for anchor in project.anchors -%}
+    ,{{ anchor | jsonify }}:
+    {%- if project.external_path -%}
+     {{ project.external_path | append: '#' | append: page.lang | jsonify }}
+    {%- else -%}
+     {{ project_url | append: '#' | append: anchor | jsonify }}
+    {%- endif -%}
+   {%- endfor -%}
+   {%- if project.workflow_group -%}
+    ,{{ project.workflow_group | append: '-workflows-heading' | jsonify }}:{{ project_url | append: '#' | append: project.workflow_group | append: '-workflows-heading' | jsonify }}
+    ,{{ project.workflow_group | append: '-workflows' | jsonify }}:{{ project_url | append: '#' | append: project.workflow_group | append: '-workflows' | jsonify }}
+    {%- for workflow in site.data.project_workflows[project.workflow_group] -%}
+     ,{{ workflow.file | prepend: 'workflow-' | jsonify }}:{{ project_url | append: '#workflow-' | append: workflow.file | jsonify }}
+     ,{{ workflow.file | append: '-workflow-image' | jsonify }}:{{ project_url | append: '#' | append: workflow.file | append: '-workflow-image' | jsonify }}
+    {%- endfor -%}
+   {%- endif -%}
+  {%- endfor -%}
+ {%- endfor -%}
+}
