@@ -61,7 +61,10 @@ try {
    <a href="{{ portfolio_path }}#teaching"><span lang="en">Training</span><span lang="ar">التدريب</span></a>
    <a href="#contact"><span lang="en">Contact</span><span lang="ar">التواصل</span></a>
   </nav>
-  <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" hidden><span lang="en">Dark mode</span><span lang="ar">الوضع الداكن</span></button>
+  <button type="button" class="theme-toggle" id="theme-toggle" aria-label="{% if page.lang == 'ar' %}الوضع الداكن{% else %}Dark mode{% endif %}" aria-pressed="false" hidden>
+   <span class="theme-icon theme-icon--sun" aria-hidden="true">☀︎</span>
+   <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+  </button>
   <a class="lang" id="language-link" href="{{ page.alternate_path }}" lang="{{ page.alternate_lang }}" hreflang="{{ page.alternate_lang }}">{{ page.alternate_label }}</a>
  </div>
 </header>

@@ -167,7 +167,7 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
   html{scroll-padding-top:12px}
   .bar{position:static}
   .bar nav a{display:inline-flex;align-items:center;min-height:44px}
-  .theme-toggle,.lang{display:inline-flex;align-items:center;min-height:44px}
+  .lang{display:inline-flex;align-items:center;min-height:44px}
   .hero{padding-block:36px 40px}
   .hero .wrap{grid-template-columns:minmax(0,1fr) clamp(60px,19vw,108px);gap:16px;align-items:start}
   .hero-portrait{width:100%;margin-block-start:5px;border-radius:13px;box-shadow:0 0 0 5px #7fd3c614}
@@ -280,8 +280,12 @@ html:has(#workflow-viewer[open]){overflow:hidden}
   --deep:#0d2533; --blue:#78bad9; --amber:#e2af61; --plum:#bd9ede;
 }
 .bar,.hero,footer,.workflow-toolbar{--focus:var(--mint)}
-.theme-toggle{font:inherit;font-size:15px;line-height:1.5;border:1px solid #76949e;background:transparent;color:#fff;border-radius:6px;padding:5px 10px;cursor:pointer}
-.theme-toggle[aria-pressed=true]{border-color:var(--mint);background:var(--mint);color:var(--deep)}
+.theme-toggle{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:1px solid #76949e;background:transparent;color:var(--mint);border-radius:8px;cursor:pointer}
+.theme-toggle[hidden]{display:none}
+.theme-toggle:hover{background:#7fd3c61c;border-color:var(--mint)}
+.theme-icon{font:700 22px/1 system-ui,sans-serif}
+.theme-icon--sun,.theme-toggle[aria-pressed=true] .theme-icon--moon{display:none}
+.theme-toggle[aria-pressed=true] .theme-icon--sun{display:block}
 .lang:hover{color:var(--deep)}
 .skip-link{color:var(--ink)}
 .footer-links a{overflow-wrap:anywhere}
