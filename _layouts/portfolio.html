@@ -80,6 +80,9 @@ try {
    {% if site.data.project_workflows[page.case_project] %}
     <p class="note"><span lang="en">Editor screenshots show the n8n workflows in dark mode. Open the vector diagrams for readable node labels. Internal configuration details are obscured where they appear.</span><span lang="ar">تُظهر لقطات المحرّر مسارات n8n بالوضع الداكن. افتح المخططات القابلة للتكبير لقراءة أسماء العقد. حُجبت تفاصيل الإعدادات الداخلية في المواضع التي تظهر فيها.</span></p>
    {% endif %}
+   {% if site.data.contact.project_prompts[page.case_project] %}
+    {% include project-contact.html %}
+   {% endif %}
   </div>
  </section>
 {% elsif page.project_index %}
@@ -96,7 +99,7 @@ try {
    </div>
    <div class="links">
     <a class="primary" href="#featured"><span lang="en">Explore my work</span><span lang="ar">استكشف أعمالي</span></a>
-    <a href="https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
+    <a href="{{ site.data.contact.resume_url }}"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
     <a class="hero-contact" href="#contact"><span lang="en">Get in touch</span><span lang="ar">تواصل معي</span></a>
    </div>
    <p class="where"><span lang="en">Damascus, Syria · Open to remote work</span><span lang="ar">دمشق، سوريا · متاح للعمل عن بُعد</span></p>
@@ -277,7 +280,7 @@ try {
    <p lang="en">I’m open to remote AI engineering and automation roles. You can also reach out about a freelance automation project.</p>
    <p lang="ar">أنا متاح للعمل عن بُعد في هندسة الذكاء الاصطناعي والأتمتة. يمكنكم التواصل معي أيضًا بشأن مشروع أتمتة مستقل.</p>
    <ul class="footer-links">
-    <li><a href="https://linkedin.com/in/maher-alghazawi"><span lang="en">Discuss an automation project on LinkedIn</span><span lang="ar">ناقش مشروع أتمتة معي عبر LinkedIn</span></a></li>
+    <li><a href="{{ site.data.contact.linkedin_url }}"><span lang="en">Discuss an automation project on LinkedIn</span><span lang="ar">ناقش مشروع أتمتة معي عبر LinkedIn</span></a></li>
     <li><a href="mailto:maheralghazawi701@gmail.com"><bdi dir="ltr">maheralghazawi701@gmail.com</bdi></a></li>
     <li><a href="https://wa.me/963998393701"><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a></li>
     <li><a href="tel:+963998393701"><span lang="en">Call</span><span lang="ar">اتصال</span> <bdi dir="ltr">+963 998 393 701</bdi></a></li>

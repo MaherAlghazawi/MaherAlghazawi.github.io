@@ -1,0 +1,18 @@
+{
+  "resume_url": "https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view",
+  "linkedin_url": "https://www.linkedin.com/in/maher-alghazawi/",
+  "project_prompts": {
+    "leads": {
+      "en": "Need to connect lead sources to your CRM and reduce duplicate records? Let’s discuss how to automate that workflow.",
+      "ar": "هل تحتاج إلى ربط مصادر العملاء بنظام CRM وتقليل السجلات المكرّرة؟ لنتحدث عن كيفية أتمتة هذه العملية."
+    },
+    "recruiting": {
+      "en": "Want to automate CV intake, candidate matching, or interview scheduling? Let’s discuss which steps would help your recruiting team most.",
+      "ar": "هل تريد أتمتة استقبال السير الذاتية أو مطابقة المرشحين أو تنسيق المقابلات؟ لنتحدث عن الخطوات التي ستفيد فريق التوظيف لديك أكثر."
+    },
+    "mualimi": {
+      "en": "Building an AI learning app? Let’s discuss how it could support students, teachers, and parents.",
+      "ar": "هل تعمل على تطبيق تعليمي بالذكاء الاصطناعي؟ لنتحدث عن كيفية دعم الطلاب والمعلمين وأولياء الأمور من خلاله."
+    }
+  }
+}
