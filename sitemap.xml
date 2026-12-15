@@ -1,0 +1,22 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- assign portfolio_pages = site.pages | where: "layout", "portfolio" | sort: "permalink" %}
+{%- for p in portfolio_pages %}
+{%- if p.lang == "ar" %}
+ {%- assign en_path = p.case_en_path | default: p.alternate_path %}
+ {%- assign ar_path = p.permalink %}
+{%- else %}
+ {%- assign en_path = p.permalink %}
+ {%- assign ar_path = p.case_ar_path | default: p.alternate_path %}
+{%- endif %}
+ <url>
+  <loc>https://maheralghazawi.github.io{{ p.permalink }}</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://maheralghazawi.github.io{{ en_path }}"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://maheralghazawi.github.io{{ ar_path }}"/>
+ </url>
+{%- endfor %}
+</urlset>
