@@ -42,9 +42,12 @@ try {
 <script src="/assets/portfolio.js?v={{ site.time | date: '%s' }}" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/portfolio.css?v={{ site.time | date: '%s' }}">
-<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#0d2533">
 </head>
 <body>
 <a class="skip-link" href="#main-content"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
@@ -55,7 +58,7 @@ try {
 {% assign project_index_path = locale_prefix | append: "/projects/" %}
 <header class="bar">
  <div class="wrap">
-  <b><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></b>
+  <a class="brand" href="{{ portfolio_path }}"><svg class="brand-mark" viewBox="0 0 177 100" aria-hidden="true" focusable="false"><path fill="#fbfeff" d="M0 100V0H22L52 48.3871 82 0H107L52 88.7097 21 38.7097V100Z"/><path fill="#8ce1d5" d="M53 100 115 0 177 100H152L115 40.3226 78 100Z"/><circle cx="115" cy="85" r="11" fill="#8ce1d5"/></svg><b><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></b></a>
   <nav aria-label="{{ page.nav_label }}">
    <a href="{{ portfolio_path }}#featured"><span lang="en">Work</span><span lang="ar">الأعمال</span></a>
    <a href="{{ project_index_path }}"{% if page.project_index %} aria-current="page"{% endif %}><span lang="en">All projects</span><span lang="ar">جميع المشاريع</span></a>
