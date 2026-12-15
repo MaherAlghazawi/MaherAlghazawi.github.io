@@ -2,7 +2,7 @@
 
 A bilingual portfolio of production automations, AI products and robotics projects. The case studies document the problem, my role, an engineering decision and the result.
 
-[English portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال بالعربية](https://maheralghazawi.github.io/ar/) · [All projects](https://maheralghazawi.github.io/projects/) · [Résumé (English PDF)](https://drive.google.com/file/d/1vUmjALp-WrLHRudwolFB6mHiBnZzfhHM/view)
+[English portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال بالعربية](https://maheralghazawi.github.io/ar/) · [All projects](https://maheralghazawi.github.io/projects/) · [Résumé (English PDF)](https://maheralghazawi.github.io/maher-alghazawi-cv.pdf)
 
 ## Project evidence
 

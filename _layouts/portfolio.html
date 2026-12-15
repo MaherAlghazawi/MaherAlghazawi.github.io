@@ -48,6 +48,27 @@ try {
 <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0d2533">
+{% unless page.case_project or page.project_index %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://maheralghazawi.github.io/#person",
+  "name": "Maher Alghazawi",
+  "alternateName": "ماهر الغزاوي",
+  "jobTitle": "AI & Automation Engineer",
+  "description": {{ page.description | jsonify }},
+  "url": "https://maheralghazawi.github.io{{ page.permalink }}",
+  "image": "https://maheralghazawi.github.io/assets/thumb/maher-portrait.webp",
+  "email": "mailto:{{ site.data.contact.email }}",
+  "telephone": "{{ site.data.contact.phone_tel }}",
+  "address": {"@type": "PostalAddress", "addressLocality": "Damascus", "addressCountry": "SY"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Damascus University"},
+  "knowsAbout": ["AI agents", "Workflow automation", "n8n", "Python", "Large language models", "Retrieval-augmented generation", "API integrations", "Robotics"],
+  "sameAs": [{{ site.data.contact.linkedin_url | jsonify }}, {{ site.data.contact.github_url | jsonify }}]
+}
+</script>
+{% endunless %}
 </head>
 <body>
 <a class="skip-link" href="#main-content"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
