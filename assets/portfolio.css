@@ -50,7 +50,7 @@ img{max-width:100%;display:block}
   border-radius:20px;border:1px solid #7fd3c69c;box-shadow:0 0 0 7px #7fd3c614,0 20px 48px #0b223180
 }
 .hero-name{margin:0 0 10px;color:var(--mint);font-size:clamp(16px,2vw,22px);font-weight:600;letter-spacing:.025em}
-.hero h1{margin:0;font-weight:700;font-size:clamp(36px,4.8vw,62px);line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+.hero h1{margin:0;font-weight:700;font-size:clamp(32px,3.7vw,48px);line-height:1.12;letter-spacing:-.03em;text-wrap:balance}
 html[data-lang=ar] .hero h1{letter-spacing:0;line-height:1.2}
 html[data-lang=ar] .hero-name{letter-spacing:0}
 .hero .summary{margin-top:16px}
@@ -66,6 +66,15 @@ html[data-lang=ar] .hero-name{letter-spacing:0}
 .hero .links .primary:hover{background:#a5e5db;border-color:#a5e5db}
 .hero .links .hero-contact{border-color:transparent;text-decoration:underline;text-underline-offset:4px}
 .hero .where{margin:16px 0 0;font-size:15px;color:#c1d5dd}
+.hero-proof{
+  grid-column:1 / -1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:0;padding:0;list-style:none;
+  background:#7fd3c638;border:1px solid #7fd3c638;border-radius:10px;overflow:hidden
+}
+.hero-proof li{background:#0d2533cc}
+.hero-proof a{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;color:#d9ecee;text-decoration:none;font-size:14px;line-height:1.45}
+.hero-proof a:hover{background:#ffffff12;color:#fff}
+.hero-proof b{color:var(--mint);font-size:clamp(24px,2.6vw,32px);line-height:1.1;font-weight:700}
+@media (max-width:760px){.hero-proof{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-proof a{padding:12px}}
 .hero-stack{
   grid-column:1 / -1;justify-self:start;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
   gap:4px 14px;list-style:none;margin:0;padding:10px 16px;border:1px solid #7fd3c65e;border-radius:9px;
@@ -156,7 +165,12 @@ footer{background:var(--deep);color:#c9d8df;padding-block:44px}
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 56px}
 footer a{color:var(--mint)}
 footer a:hover{color:#fff}
-footer h2{color:#fff;font-size:24px;margin-bottom:12px}
+footer h2{color:#fff;font-size:clamp(24px,3vw,32px);margin-bottom:12px;text-wrap:balance}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.contact-actions a{display:inline-flex;align-items:center;min-height:44px;padding:7px 18px;border:1px solid #80a8b1;border-radius:8px;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+.contact-actions a:hover{background:#ffffff1a;color:#fff}
+.contact-actions .contact-primary{background:var(--mint);border-color:var(--mint);color:var(--deep)}
+.contact-actions .contact-primary:hover{background:#a5e5db;border-color:#a5e5db;color:var(--deep)}
 footer p{margin:0 0 10px;font-size:15.5px}
 footer .small{font-size:14px;color:#93abb7}
 
@@ -319,8 +333,8 @@ html:has(#workflow-viewer[open]){overflow:hidden}
   .hero .summary,.hero .links,.hero .where{grid-column:1 / -1}
   .hero-copy{display:contents}
   .hero-name{grid-area:1 / 1;margin:0}
-  .hero h1{grid-area:2 / 1}
-  .hero-visual{grid-area:1 / 2 / span 2}
+  .hero h1{grid-area:2 / 1 / auto / -1;font-size:27px}
+  .hero-visual{grid-area:1 / 2}
   .hero .summary,.hero .links,.hero .where{margin:0}
   .hero-stack{justify-self:stretch;gap:4px 12px;padding:8px 10px}
   .hero-stack li + li::before{display:none}

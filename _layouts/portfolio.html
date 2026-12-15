@@ -91,23 +91,29 @@ try {
 <div class="hero">
  <div class="wrap">
   <div class="hero-copy">
-   <p class="hero-name"><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></p>
-   <h1><span lang="en">AI &amp; Automation Engineer</span><span lang="ar">مهندس ذكاء اصطناعي وأتمتة</span></h1>
+   <p class="hero-name"><span lang="en">Maher Alghazawi · AI &amp; Automation Engineer</span><span lang="ar">ماهر الغزاوي · مهندس ذكاء اصطناعي وأتمتة</span></p>
+   <h1><span lang="en">I build AI agents and automations that take repetitive work off your team.</span><span lang="ar">أبني وكلاء ذكاء اصطناعي وأنظمة أتمتة تُريح فريقك من العمل المتكرر.</span></h1>
    <div class="summary">
-    <p lang="en">I build <strong>AI-powered apps</strong> and automate business workflows. I use AI agents, n8n and APIs to connect systems across recruiting, sales and customer service.</p>
-    <p lang="ar">أبني <strong>تطبيقات مدعومة بالذكاء الاصطناعي</strong> وأؤتمت إجراءات الشركات. أستخدم الوكلاء الذكيين وn8n وواجهات API لربط أنظمة التوظيف والمبيعات وخدمة العملاء.</p>
+    <p lang="en">I use AI agents, n8n and APIs to connect the tools your recruiting, sales and customer-service teams already use. I also build <strong>AI-powered apps</strong> like Mualimi.</p>
+    <p lang="ar">أستخدم الوكلاء الذكيين وn8n وواجهات API لربط الأدوات التي تستخدمها فرق التوظيف والمبيعات وخدمة العملاء لديك. وأبني أيضًا <strong>تطبيقات مدعومة بالذكاء الاصطناعي</strong> مثل مُعلّمي.</p>
    </div>
    <div class="links">
-    <a class="primary" href="#featured"><span lang="en">Explore my work</span><span lang="ar">استكشف أعمالي</span></a>
-    <a href="{{ site.data.contact.resume_url }}"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
-    <a class="hero-contact" href="#contact"><span lang="en">Get in touch</span><span lang="ar">تواصل معي</span></a>
+    <a class="primary" href="#contact"><span lang="en">Start a project</span><span lang="ar">ابدأ مشروعًا</span></a>
+    <a href="#featured"><span lang="en">See my work</span><span lang="ar">شاهد أعمالي</span></a>
+    <a class="hero-contact" href="{{ site.data.contact.resume_url }}"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
    </div>
-   <p class="where"><span lang="en">Damascus, Syria · Open to remote work</span><span lang="ar">دمشق، سوريا · متاح للعمل عن بُعد</span></p>
+   <p class="where"><span lang="en">Damascus, Syria · Available for remote projects</span><span lang="ar">دمشق، سوريا · متاح لمشاريع عن بُعد</span></p>
   </div>
   <div class="hero-visual">
    <div class="hero-network" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
    <img class="hero-portrait" src="/assets/thumb/maher-portrait.webp" alt="{% if page.lang == 'ar' %}صورة ماهر الغزاوي{% else %}Portrait of Maher Alghazawi{% endif %}" width="176" height="176">
   </div>
+  <ul class="hero-proof" role="list">
+   <li><a href="{{ locale_prefix }}/projects/ai-recruiting/"><b dir="ltr">2,000+</b><span lang="en">CVs processed by my recruiting pipeline</span><span lang="ar">سيرة ذاتية عالجها نظام التوظيف الذي بنيته</span></a></li>
+   <li><a href="{{ locale_prefix }}/projects/ai-recruiting/#recruiting-workflows"><b dir="ltr">8</b><span lang="en">n8n workflows working as one recruiting system</span><span lang="ar">مسارات n8n تعمل نظامَ توظيف واحدًا</span></a></li>
+   <li><a href="{{ locale_prefix }}/projects/gcc-lead-generation/"><b dir="ltr">6</b><span lang="en">Gulf countries covered by a lead-generation system</span><span lang="ar">دول خليجية يغطيها نظام توليد العملاء</span></a></li>
+   <li><a href="{{ locale_prefix }}/projects/robotics/#arc9"><b><span lang="en">Bronze</span><span lang="ar">برونزية</span></b><span lang="en">ARC9 Syria robotics competition, 2024</span><span lang="ar">مسابقة ARC9 سوريا للروبوتات، 2024</span></a></li>
+  </ul>
   <ul class="hero-stack" role="list" dir="ltr">
    <li>Arduino</li><li>n8n</li><li>Python</li><li>LLMs</li><li>Chatbots</li><li>RAG</li><li>API Integrations</li>
   </ul>
@@ -276,16 +282,20 @@ try {
 <footer id="contact">
  <div class="wrap">
   <div>
-   <h2><span lang="en">Get in touch</span><span lang="ar">للتواصل</span></h2>
-   <p lang="en">I’m open to remote AI engineering and automation roles. You can also reach out about a freelance automation project.</p>
-   <p lang="ar">أنا متاح للعمل عن بُعد في هندسة الذكاء الاصطناعي والأتمتة. يمكنكم التواصل معي أيضًا بشأن مشروع أتمتة مستقل.</p>
+   <h2><span lang="en">Is repetitive work eating your team’s time?</span><span lang="ar">هل يستهلك العمل المتكرر وقت فريقك؟</span></h2>
+   <p lang="en">Tell me what the process is and which tools you use. I’ll reply with how I would automate it.</p>
+   <p lang="ar">أخبرني ما هي العملية وما الأدوات التي تستخدمها، وسأرد عليك بالطريقة التي أقترحها لأتمتتها.</p>
+   <div class="contact-actions">
+    <a class="contact-primary" href="mailto:{{ site.data.contact.email }}?subject={{ site.data.contact.email_subject[page.lang] }}"><span lang="en">Email me</span><span lang="ar">راسلني بالبريد</span></a>
+    <a href="{{ site.data.contact.whatsapp_url }}?text={{ site.data.contact.whatsapp_text[page.lang] }}"><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a>
+    <a href="{{ site.data.contact.linkedin_url }}">LinkedIn</a>
+   </div>
    <ul class="footer-links">
-    <li><a href="{{ site.data.contact.linkedin_url }}"><span lang="en">Discuss an automation project on LinkedIn</span><span lang="ar">ناقش مشروع أتمتة معي عبر LinkedIn</span></a></li>
-    <li><a href="mailto:maheralghazawi701@gmail.com"><bdi dir="ltr">maheralghazawi701@gmail.com</bdi></a></li>
-    <li><a href="https://wa.me/963998393701"><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a></li>
-    <li><a href="tel:+963998393701"><span lang="en">Call</span><span lang="ar">اتصال</span> <bdi dir="ltr">+963 998 393 701</bdi></a></li>
-    <li><a href="https://github.com/MaherAlghazawi">GitHub</a></li>
+    <li><a href="mailto:{{ site.data.contact.email }}"><bdi dir="ltr">{{ site.data.contact.email }}</bdi></a></li>
+    <li><a href="tel:{{ site.data.contact.phone_tel }}"><span lang="en">Call</span><span lang="ar">اتصال</span> <bdi dir="ltr">{{ site.data.contact.phone_display }}</bdi></a></li>
+    <li><a href="{{ site.data.contact.github_url }}">GitHub</a></li>
    </ul>
+   <p class="small"><span lang="en">Hiring for a remote AI or automation role?</span><span lang="ar">تبحث عن مهندس ذكاء اصطناعي وأتمتة للعمل عن بُعد؟</span> <a href="{{ site.data.contact.resume_url }}"><span lang="en">Read my résumé (English PDF)</span><span lang="ar">اطّلع على سيرتي الذاتية بالإنجليزية</span></a></p>
   </div>
   <div id="claude-google-mcp">
    <p class="small"><a href="/claude-google-mcp.html#{{ page.lang }}">Claude Google MCP</a> · <a href="/privacy.html"><span lang="en">Privacy policy</span><span lang="ar">سياسة الخصوصية</span></a></p>
