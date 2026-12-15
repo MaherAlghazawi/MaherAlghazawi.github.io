@@ -10,6 +10,22 @@
     try { localStorage.setItem('portfolio-theme', root.dataset.theme); } catch {}
   });
 
+  const menu = document.querySelector('.nav-extra');
+  if (menu) {
+    document.addEventListener('click', event => {
+      if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+    });
+    document.addEventListener('focusin', event => {
+      if (!menu.contains(event.target)) menu.open = false;
+    });
+    menu.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+  }
+
   const language = document.documentElement.lang;
   const languageLink = document.getElementById('language-link');
   const url = new URL(location.href);
@@ -75,24 +91,63 @@
   const viewport = document.getElementById('workflow-viewport');
   const visual = document.getElementById('workflow-img');
   const zoomOutput = document.getElementById('workflow-zoom');
-  let fullWidth, fullHeight, zoom;
-  let fitActive = false;
+  const panel = document.getElementById('workflow-canvas');
+  const marker = document.getElementById('workflow-focus');
+  const stages = document.getElementById('workflow-stages');
+  const stageOutput = document.getElementById('workflow-stage');
+  const previous = document.getElementById('workflow-prev');
+  const next = document.getElementById('workflow-next');
+  let fullWidth, fullHeight, zoom, stops, current, mode;
 
-  function setZoom(scale, keepCenter) {
-    const centerX = keepCenter ? (viewport.scrollLeft + viewport.clientWidth / 2) / zoom : 0;
-    const centerY = keepCenter ? (viewport.scrollTop + viewport.clientHeight / 2) / zoom : 0;
+  function setZoom(scale, x, y) {
     zoom = scale;
-    visual.style.width = (fullWidth * zoom) + 'px';
+    panel.style.width = (fullWidth * zoom) + 'px';
+    panel.style.height = (fullHeight * zoom) + 'px';
     zoomOutput.value = Math.max(1, Math.round(zoom * 100)) + '%';
     viewport.scrollTo(
-      centerX * zoom - viewport.clientWidth / 2,
-      centerY * zoom - viewport.clientHeight / 2
+      x * zoom - viewport.clientWidth / 2,
+      y * zoom - viewport.clientHeight / 2
     );
   }
 
   function fitWorkflow() {
-    fitActive = true;
-    setZoom(Math.min(1, viewport.clientWidth / fullWidth, viewport.clientHeight / fullHeight), false);
+    mode = 'fit';
+    marker.hidden = true;
+    stageOutput.value = language === 'ar' ? 'المخطط الكامل' : 'Full diagram';
+    previous.disabled = true;
+    next.disabled = false;
+    current = -1;
+    setZoom(Math.min(1, viewport.clientWidth / fullWidth, viewport.clientHeight / fullHeight), 0, 0);
+  }
+
+  function goToStage(index) {
+    if (!stops[index]) return;
+    mode = 'stage';
+    current = index;
+    const stop = stops[index];
+    stageOutput.value = (index + 1) + ' / ' + stops.length + ' · ' + stop[language];
+    previous.disabled = index === 0;
+    next.disabled = index === stops.length - 1;
+    // The trigger can be in the middle of a diagram with parallel branches.
+    marker.style.left = (100 * stop.x / fullWidth) + '%';
+    marker.style.top = (100 * stop.y / fullHeight) + '%';
+    marker.style.width = (100 * stop.w / fullWidth) + '%';
+    marker.style.height = (100 * stop.h / fullHeight) + '%';
+    marker.hidden = false;
+    setZoom(1, stop.x, stop.y);
+  }
+
+  function zoomAroundCenter(value) {
+    if (mode === 'fit' && stops.length) {
+      goToStage(0);
+      if (value <= 1) return;
+    }
+    const centerX = fullWidth * zoom <= viewport.clientWidth ? fullWidth / 2 : (viewport.scrollLeft + viewport.clientWidth / 2) / zoom;
+    const centerY = fullHeight * zoom <= viewport.clientHeight ? fullHeight / 2 : (viewport.scrollTop + viewport.clientHeight / 2) / zoom;
+    mode = 'manual';
+    const minimum = Math.min(1, viewport.clientWidth / fullWidth, viewport.clientHeight / fullHeight);
+    if (value < 1 && value <= minimum) fitWorkflow();
+    else setZoom(Math.min(3, value), centerX, centerY);
   }
 
   document.querySelectorAll('[data-workflow-image]').forEach((link) => {
@@ -104,25 +159,26 @@
       fullHeight = Number(preview.getAttribute('height'));
       visual.alt = preview.alt;
       visual.src = link.href;
+      stops = JSON.parse(link.dataset.stages || '[]');
+      stages.hidden = !stops.length;
       workflowViewer.showModal();
-      fitWorkflow();
+      if (stops.length) goToStage(0);
+      else fitWorkflow();
     });
   });
+  document.getElementById('workflow-start').addEventListener('click', () => goToStage(0));
+  previous.addEventListener('click', () => goToStage(current - 1));
+  next.addEventListener('click', () => goToStage(current + 1));
   document.getElementById('workflow-fit').addEventListener('click', fitWorkflow);
-  document.getElementById('workflow-actual').addEventListener('click', () => {
-    fitActive = false;
-    setZoom(1, true);
-  });
+  document.getElementById('workflow-actual').addEventListener('click', () => zoomAroundCenter(1));
   document.getElementById('workflow-smaller').addEventListener('click', () => {
-    fitActive = false;
-    setZoom(Math.max(0.01, zoom / 1.5), true);
+    if (mode !== 'fit') zoomAroundCenter(zoom / 1.5);
   });
-  document.getElementById('workflow-larger').addEventListener('click', () => {
-    fitActive = false;
-    setZoom(Math.min(3, zoom * 1.5), true);
-  });
+  document.getElementById('workflow-larger').addEventListener('click', () => zoomAroundCenter(zoom * 1.5));
   document.getElementById('workflow-close').addEventListener('click', () => workflowViewer.close());
   window.addEventListener('resize', () => {
-    if (workflowViewer.open && fitActive) fitWorkflow();
+    if (!workflowViewer.open) return;
+    if (mode === 'fit') fitWorkflow();
+    else if (mode === 'stage') goToStage(current);
   });
 })();

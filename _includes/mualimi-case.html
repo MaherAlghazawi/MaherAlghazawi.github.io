@@ -1,10 +1,11 @@
   <article class="item" id="mualimi">
    <h1><span lang="en">Mualimi: AI tutor for Syrian students</span><span lang="ar">مُعلّمي: معلم ذكي للطلاب السوريين</span></h1>
+   <p class="case-outcome"><span lang="en">Students can photograph a problem, work through an explanation and practise with quizzes that the app grades automatically.</span><span lang="ar">يستطيع الطالب تصوير مسألة، وقراءة شرحها خطوة بخطوة، ثم التدرّب باختبارات يصحّحها التطبيق تلقائيًا.</span></p>
    <dl class="case-summary">
     <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">Grade 9 and grade 12 science students need practice and explanations aligned with the Syrian curriculum.</span><span lang="ar">يحتاج طلاب الصف التاسع والبكالوريا العلمي إلى تمارين وشروح وفق المنهاج السوري.</span></dd></div>
     <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I built the Flutter app and implemented AI features with Supabase Edge Functions.</span><span lang="ar">بنيت تطبيق Flutter ونفّذت ميزات الذكاء الاصطناعي باستخدام Supabase Edge Functions.</span></dd></div>
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Keep the AI calls on the server so the web and Android apps can use the same backend without embedding API credentials.</span><span lang="ar">وضعت طلبات الذكاء الاصطناعي على الخادم حتى يستخدم تطبيقا الويب وأندرويد الخلفية نفسها دون تضمين مفاتيح API في التطبيق.</span></dd></div>
-    <div><dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt><dd><span lang="en">Live web app and signed Android build, with student, parent and teacher accounts.</span><span lang="ar">تطبيق ويب منشور ونسخة أندرويد موقّعة، مع حسابات للطالب وولي الأمر والمعلم.</span></dd></div>
+    <div><dt><span lang="en">Available now</span><span lang="ar">المتاح الآن</span></dt><dd><span lang="en"><a href="https://mualimi-e5i.pages.dev/">Try the live web app</a>. I also built a signed Android version. The product supports student, parent and teacher accounts.</span><span lang="ar"><a href="https://mualimi-e5i.pages.dev/">جرّب تطبيق الويب المنشور</a>. أعددتُ أيضًا نسخة أندرويد موقّعة. يدعم التطبيق حسابات الطلاب والأهل والمعلّمين.</span></dd></div>
    </dl>
    <div class="project-visuals mualimi-preview">
     <div class="gallery">
@@ -20,6 +21,11 @@
    </div>
    <div class="demo">
     <h2 class="case-subheading"><span lang="en">A study session in three screens</span><span lang="ar">جلسة دراسية في ثلاث لقطات</span></h2>
+   <div class="case-example">
+    <strong><span lang="en">Sample study session</span><span lang="ar">مثال على جلسة دراسية</span></strong>
+    <p lang="en">A student asks, “How do I factor x² − 9?” The tutor shows how the difference of two squares gives (x − 3)(x + 3). The student tries x² − 16 and checks the answer.</p>
+    <p lang="ar">يسأل طالب «كيف أحلّل <bdi dir="ltr">x² − 9</bdi> إلى عوامل؟» يشرح المعلّم أن المقدار فرق بين مربّعين، فيصبح <bdi dir="ltr">(x − 3)(x + 3)</bdi>. يجرّب الطالب بعدها تحليل <bdi dir="ltr">x² − 16</bdi> ويراجع إجابته.</p>
+   </div>
     <p class="note"><span lang="en">Screens from the interactive prototype, with sample data. The live app opens separately.</span><span lang="ar">لقطات من النموذج التفاعلي ببيانات تجريبية. يفتح التطبيق المنشور عبر الرابط أعلاه.</span></p>
     <div class="gallery phones">
      <figure><a href="/assets/img/mualimi-student-home.jpg"><img src="/assets/thumb/mualimi-student-home.webp" alt="{{ page.demo_home_alt }}" loading="lazy"></a><figcaption><span lang="en">1. Start from the student dashboard.</span><span lang="ar">١. ابدأ من لوحة الطالب.</span></figcaption></figure>

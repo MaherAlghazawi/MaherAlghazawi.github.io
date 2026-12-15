@@ -1,3 +1,8 @@
+/* Preload critical faces and avoid replacing the fallback after first paint. */
+@font-face{font-family:"DM Sans";src:url("/assets/fonts/dm-sans.woff2") format("woff2");font-weight:100 900;font-display:optional}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("/assets/fonts/plex-arabic-400.woff2") format("woff2");font-weight:400;font-display:optional;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("/assets/fonts/plex-arabic-600.woff2") format("woff2");font-weight:600;font-display:optional;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("/assets/fonts/plex-arabic-700.woff2") format("woff2");font-weight:700;font-display:optional;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
 /* The cover palette also frames the portfolio, project cards, and workflow diagrams. */
 :root{
   --navy:#14354a; --deep:#0d2533; --teal:#2b7a6f; --mint:#7fd3c6; --cover-glow:#1b4a66;
@@ -9,7 +14,7 @@
 html{scroll-padding-top:84px}
 body{margin:0;background:var(--paper);color:var(--ink);
   font:17px/1.6 "DM Sans","IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
-html[data-lang=ar] body{font-family:"IBM Plex Sans Arabic","DM Sans",system-ui,sans-serif;line-height:1.75}
+html[data-lang=ar] body{font-family:"IBM Plex Sans Arabic","DM Sans",Arial,sans-serif;line-height:1.75}
 html[data-lang=en] body [lang=ar]:not(#language-link), html[data-lang=ar] body [lang=en]:not(#language-link){display:none !important}
 a{color:var(--teal);text-underline-offset:3px}
 a:hover{color:var(--heading)}
@@ -191,12 +196,11 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 }
 @media (max-width:760px){
   html{scroll-padding-top:12px}
-  .bar{position:static}
-  .bar nav{flex-wrap:nowrap;gap:0 10px;font-size:14px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
-  .bar nav::-webkit-scrollbar{display:none}
+  .bar{position:relative}
+  .bar nav{flex-wrap:nowrap;gap:0 10px;font-size:14px;justify-content:space-between}
   .bar nav a{display:inline-flex;align-items:center;min-height:44px;padding-inline:0}
   .lang{display:inline-flex;align-items:center;min-height:44px}
-  .hero{padding-block:36px 40px}
+  .hero{padding-block:26px 34px}
   .hero .wrap{grid-template-columns:minmax(0,1fr) clamp(60px,19vw,108px);gap:16px;align-items:start}
   .hero-portrait{width:100%;margin-block-start:5px;border-radius:13px;box-shadow:0 0 0 5px #7fd3c614}
   .hero-network{display:none}
@@ -284,8 +288,8 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 #workflow-viewer[open]{display:flex;flex-direction:column}
 html:has(#workflow-viewer[open]){overflow:hidden}
 .workflow-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:8px;background:var(--deep)}
-.workflow-toolbar button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid #748892;border-radius:5px;background:var(--deep);color:#fff;font:inherit;cursor:pointer}
-.workflow-toolbar button:hover{background:var(--navy)}
+.workflow-toolbar button,#workflow-stages button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid #748892;border-radius:5px;background:var(--deep);color:#fff;font:inherit;cursor:pointer}
+.workflow-toolbar button:hover,#workflow-stages button:hover{background:var(--navy)}
 .workflow-toolbar output{padding-inline:6px;font-size:15px;color:var(--mint);direction:ltr}
 .workflow-touch-hint{display:none;margin:0;padding:0 10px 8px;background:var(--deep);color:#c1d5dd;font-size:14px}
 #workflow-viewport{direction:ltr;overflow:auto;overscroll-behavior:contain;flex:1;min-height:0}
@@ -322,7 +326,7 @@ html:has(#workflow-viewer[open]){overflow:hidden}
 }
 .bar,.hero,footer,.workflow-toolbar{--focus:var(--mint)}
 .theme-toggle{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:1px solid #76949e;background:transparent;color:var(--mint);border-radius:8px;cursor:pointer}
-.theme-toggle[hidden]{display:none}
+.theme-toggle[hidden]{display:inline-grid;visibility:hidden}
 .theme-toggle:hover{background:#7fd3c61c;border-color:var(--mint)}
 .theme-icon{font:700 22px/1 system-ui,sans-serif}
 .theme-icon--sun,.theme-toggle[aria-pressed=true] .theme-icon--moon{display:none}
@@ -332,11 +336,12 @@ html:has(#workflow-viewer[open]){overflow:hidden}
 .footer-links a{overflow-wrap:anywhere}
 
 @media (max-width:480px){
-  .hero .wrap{grid-template-columns:minmax(0,1fr) 68px}
+  .hero{padding-block:19px 28px}
+  .hero .wrap{grid-template-columns:minmax(0,1fr) 68px;gap:12px;align-items:center}
   .hero .summary,.hero .links,.hero .where{grid-column:1 / -1}
   .hero-copy{display:contents}
   .hero-name{grid-area:1 / 1;margin:0}
-  .hero h1{grid-area:2 / 1 / auto / -1;font-size:27px}
+  .hero h1{grid-area:2 / 1 / auto / -1;font-size:clamp(23px,7vw,30px)}
   .hero-visual{grid-area:1 / 2}
   .hero .summary,.hero .links,.hero .where{margin:0}
   .hero-stack{justify-self:stretch;gap:4px 12px;padding:8px 10px}
@@ -345,3 +350,59 @@ html:has(#workflow-viewer[open]){overflow:hidden}
 
 .project-workflow .editor-capture .workflow-image-link img{max-height:360px;object-fit:contain}
 .project-workflow .editor-capture .workflow-image-link{background:#171717}
+
+/* A compact native disclosure keeps all essentials visible without horizontal scrolling. */
+.nav-extra{display:none}
+@media (max-width:520px){
+  .bar .wrap{gap:1px 8px;padding-block:6px 0}
+  .bar .brand{gap:7px;font-size:clamp(14px,4.2vw,17px)}
+  .brand-mark{width:34px;height:20px}
+  .bar .lang{font-size:14px;padding-inline:9px}
+  .bar nav{gap:0;border-top:1px solid #7fd3c62e;margin-top:4px;font-size:15px}
+  .bar nav>a:not(:first-of-type):not(:last-of-type){display:none}
+  .bar nav>a,.nav-extra summary{justify-content:center;flex:1}
+  .nav-extra{display:block;position:relative;flex:1}
+  .nav-extra summary{list-style:none;display:flex;align-items:center;gap:9px;min-height:44px;cursor:pointer}
+  .nav-extra summary::-webkit-details-marker{display:none}
+  .nav-extra summary::after{content:"";width:6px;height:6px;border:solid var(--mint);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+  .nav-extra[open] summary::after{transform:translateY(2px) rotate(225deg)}
+  .nav-extra div{display:grid;position:absolute;inset-inline-end:0;top:100%;padding:4px 16px;min-width:190px;background:var(--deep);border:1px solid #7fd3c680;border-radius:8px;box-shadow:0 12px 28px #08162166}
+  .nav-extra a+a{border-top:1px solid #7fd3c630}
+  .hero .links{gap:4px 8px}
+  .hero .links a{padding-inline:12px}
+  .hero .links .hero-contact{padding-inline:0;flex-basis:100%}
+}
+@media (max-width:360px){
+  .bar .wrap{padding-inline:12px;column-gap:6px}
+  .bar .brand{gap:5px}
+  .bar .lang{padding-inline:7px}
+  .hero-name{font-size:15px;line-height:1.55}
+  .hero .wrap{row-gap:10px}
+  .hero .summary p{line-height:1.55}
+}
+.case-page .case-outcome{font-size:clamp(18px,2vw,22px);font-weight:600;line-height:1.55;color:var(--emphasis);margin:14px 0 22px;max-width:65ch}
+.case-example{border-inline-start:3px solid var(--teal);padding-inline-start:16px;margin-block:22px;max-width:72ch}
+.case-example p{margin:4px 0}
+#workflow-stages:not([hidden]){display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 8px 8px;background:var(--deep);--focus:var(--mint)}
+#workflow-stages button:disabled{opacity:.55;cursor:default}
+#workflow-stage{color:var(--mint);padding-inline:6px;font-size:15px;overflow-wrap:anywhere}
+#workflow-viewport{display:flex;flex-direction:column}
+#workflow-canvas{margin:auto;position:relative;flex:none}
+#workflow-canvas img{width:100%;height:100%}
+#workflow-focus{position:absolute;transform:translate(-50%,-50%);pointer-events:none;outline:3px solid #8ce1d5;outline-offset:4px;border-radius:12px;box-shadow:0 0 15px 3px #8ce1d56b}
+@media(max-width:600px){
+  .workflow-toolbar,#workflow-stages:not([hidden]){font-size:14px;gap:4px}
+  .workflow-toolbar button,#workflow-stages button{padding:3px 6px}
+  .workflow-toolbar output{font-size:14px;padding-inline:0}
+  #workflow-stage{flex-basis:100%;font-size:14px}
+}
+@media(max-height:500px){
+  .workflow-touch-hint{display:none}
+  #workflow-stages:not([hidden]){padding-bottom:4px}
+  .workflow-toolbar{padding-block:4px}
+}
+@media (max-width:760px){
+  .case-page{padding-block-start:26px}
+  .project-back{margin-block:0 14px}
+  .case-page h1{font-size:clamp(29px,8.5vw,36px);line-height:1.24}
+}

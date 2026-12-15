@@ -15,23 +15,13 @@
 <meta property="og:locale:alternate" content="{{ page.alternate_og_locale }}">
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.description }}">
-{% if page.case_project == "recruiting" %}
-<meta property="og:image" content="https://maheralghazawi.github.io/assets/img/projects/n8n-cv-detail-dark.webp">
-<meta property="og:image:width" content="780">
-<meta property="og:image:height" content="291">
-{% elsif page.case_project == "leads" %}
-<meta property="og:image" content="https://maheralghazawi.github.io/assets/n8n/editor/leadgen.webp">
-<meta property="og:image:width" content="1084">
-<meta property="og:image:height" content="456">
-{% elsif page.case_project == "odoo" %}
-<meta property="og:image" content="https://maheralghazawi.github.io/assets/n8n/editor/odoo.webp">
-<meta property="og:image:width" content="1051">
-<meta property="og:image:height" content="430">
+{% if page.case_project %}
+<meta property="og:image" content="https://maheralghazawi.github.io/assets/img/share/{{ page.case_project }}-{{ page.lang }}.jpg">
 {% else %}
 <meta property="og:image" content="https://maheralghazawi.github.io/assets/img/share-{{ page.lang }}.png">
+{% endif %}
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-{% endif %}
 <meta property="og:image:alt" content="{{ page.title }}">
 <meta name="twitter:card" content="summary_large_image">
 <script>
@@ -40,9 +30,11 @@ try {
 } catch {}
 </script>
 <script src="/assets/portfolio.js?v={{ site.time | date: '%s' }}" defer></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+{% if page.lang == "ar" %}
+<link rel="preload" href="/assets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+{% endif %}
 <link rel="stylesheet" href="/assets/portfolio.css?v={{ site.time | date: '%s' }}">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="64x64">
@@ -82,10 +74,12 @@ try {
   <a class="brand" href="{{ portfolio_path }}"><svg class="brand-mark" viewBox="0 0 177 100" aria-hidden="true" focusable="false"><path fill="#fbfeff" d="M0 100V0H22L52 48.3871 82 0H107L52 88.7097 21 38.7097V100Z"/><path fill="#8ce1d5" d="M53 100 115 0 177 100H152L115 40.3226 78 100Z"/><circle cx="115" cy="85" r="11" fill="#8ce1d5"/></svg><b><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></b></a>
   <nav aria-label="{{ page.nav_label }}">
    <a href="{{ portfolio_path }}#featured"><span lang="en">Work</span><span lang="ar">الأعمال</span></a>
-   <a href="{{ project_index_path }}"{% if page.project_index %} aria-current="page"{% endif %}><span lang="en">All projects</span><span lang="ar">جميع المشاريع</span></a>
-   <a href="{{ portfolio_path }}#experience"><span lang="en">Experience</span><span lang="ar">الخبرة</span></a>
-   <a href="{{ portfolio_path }}#teaching"><span lang="en">Training</span><span lang="ar">التدريب</span></a>
+   {% include menu-links.html %}
    <a href="#contact"><span lang="en">Contact</span><span lang="ar">التواصل</span></a>
+   <details class="nav-extra">
+    <summary><span lang="en">More</span><span lang="ar">المزيد</span></summary>
+    <div>{% include menu-links.html %}</div>
+   </details>
   </nav>
   <button type="button" class="theme-toggle" id="theme-toggle" aria-label="{% if page.lang == 'ar' %}الوضع الداكن{% else %}Dark mode{% endif %}" aria-pressed="false" hidden>
    <span class="theme-icon theme-icon--sun" aria-hidden="true">☼</span>
@@ -116,25 +110,25 @@ try {
  <div class="wrap">
   <div class="hero-copy">
    <p class="hero-name"><span lang="en">Maher Alghazawi · AI &amp; Automation Engineer</span><span lang="ar">ماهر الغزاوي · مهندس ذكاء اصطناعي وأتمتة</span></p>
-   <h1><span lang="en">I build AI agents and automations that take repetitive work off your team.</span><span lang="ar">أبني وكلاء ذكاء اصطناعي وأنظمة أتمتة تُريح فريقك من العمل المتكرر.</span></h1>
+   <h1><span lang="en">I build AI agents and automate workflows for recruiting, sales and customer support.</span><span lang="ar">أبني وكلاء ذكاء اصطناعي وأؤتمت مهام التوظيف والمبيعات وخدمة العملاء.</span></h1>
    <div class="summary">
-    <p lang="en">I use AI agents, n8n and APIs to connect the tools your recruiting, sales and customer-service teams already use. I also build <strong>AI-powered apps</strong> like Mualimi.</p>
-    <p lang="ar">أستخدم الوكلاء الذكيين وn8n وواجهات API لربط الأدوات التي تستخدمها فرق التوظيف والمبيعات وخدمة العملاء لديك. وأبني أيضًا <strong>تطبيقات مدعومة بالذكاء الاصطناعي</strong> مثل مُعلّمي.</p>
+    <p lang="en">I connect your team’s tools with n8n, Python and APIs. My recruiting pipeline has processed <strong>over 2,000 CVs</strong> since February 2026.</p>
+    <p lang="ar">أربط أدوات فريقك باستخدام <bdi dir="ltr">n8n</bdi> و<bdi dir="ltr">Python</bdi> وواجهات <bdi dir="ltr">API</bdi>. عالج نظام التوظيف الذي بنيته <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية</strong> منذ شباط 2026.</p>
    </div>
    <div class="links">
     <a class="primary" href="#contact"><span lang="en">Start a project</span><span lang="ar">ابدأ مشروعًا</span></a>
     <a href="#featured"><span lang="en">See my work</span><span lang="ar">شاهد أعمالي</span></a>
     <a class="hero-contact" href="{{ site.data.contact.resume_url }}"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
    </div>
-   <p class="where"><span lang="en">Damascus, Syria · Available for remote projects</span><span lang="ar">دمشق، سوريا · متاح لمشاريع عن بُعد</span></p>
+   <p class="where"><span lang="en">Damascus, Syria · Open to remote engineering roles and freelance projects</span><span lang="ar">دمشق، سوريا · متاح لوظائف عن بُعد ومشاريع مستقلة</span></p>
   </div>
   <div class="hero-visual">
    <div class="hero-network" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-   <img class="hero-portrait" src="/assets/thumb/maher-portrait.webp" alt="{% if page.lang == 'ar' %}صورة ماهر الغزاوي{% else %}Portrait of Maher Alghazawi{% endif %}" width="176" height="176">
+   <img class="hero-portrait" src="/assets/thumb/maher-portrait.webp?v=2" srcset="/assets/thumb/maher-portrait-sm.webp 160w, /assets/thumb/maher-portrait.webp?v=2 512w" sizes="(max-width: 480px) 68px, (max-width: 760px) 108px, 222px" fetchpriority="high" alt="{% if page.lang == 'ar' %}صورة ماهر الغزاوي{% else %}Portrait of Maher Alghazawi{% endif %}" width="512" height="512">
   </div>
   <ul class="hero-proof" role="list">
    <li><a href="{{ locale_prefix }}/projects/ai-recruiting/"><b dir="ltr">2,000+</b><span lang="en">CVs processed by my recruiting pipeline</span><span lang="ar">سيرة ذاتية عالجها نظام التوظيف الذي بنيته</span></a></li>
-   <li><a href="{{ locale_prefix }}/projects/ai-recruiting/#recruiting-workflows"><b dir="ltr">8</b><span lang="en">n8n workflows working as one recruiting system</span><span lang="ar">مسارات n8n تعمل نظامَ توظيف واحدًا</span></a></li>
+   <li><a href="{{ locale_prefix }}/projects/ai-recruiting/#recruiting-workflows"><b dir="ltr">8</b><span lang="en">n8n workflows working as one recruiting system</span><span lang="ar">مسارات في <bdi dir="ltr">n8n</bdi> تعمل معًا ضمن نظام توظيف واحد</span></a></li>
    <li><a href="{{ locale_prefix }}/projects/gcc-lead-generation/"><b dir="ltr">6</b><span lang="en">Gulf countries covered by a lead-generation system</span><span lang="ar">دول خليجية يغطيها نظام توليد العملاء</span></a></li>
    <li><a href="{{ locale_prefix }}/projects/robotics/#arc9"><b><span lang="en">Bronze</span><span lang="ar">برونزية</span></b><span lang="en">ARC9 Syria robotics competition, 2024</span><span lang="ar">مسابقة ARC9 سوريا للروبوتات، 2024</span></a></li>
   </ul>
@@ -276,8 +270,8 @@ try {
     <summary><span lang="en">Other certificates and training</span><span lang="ar">شهادات ودورات أخرى</span></summary>
     <ul class="certs">
      <li><div>Prompt Engineering for ChatGPT<br><span>Vanderbilt University (Coursera), <span lang="en">Jul 2025</span><span lang="ar">تموز 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for ChatGPT" href="https://www.coursera.org/account/accomplishments/verify/P5TCLPOBQHPX"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Generative AI Essentials<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI Essentials" href="https://www.coursera.org/account/accomplishments/verify/J1LX0NT3ITGF"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Prompt Engineering for Generative AI<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for Generative AI" href="https://www.coursera.org/account/accomplishments/verify/0X0J0ZP0UV9N"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Generative AI Essentials: From Fundamentals to Real-World Applications<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI Essentials: From Fundamentals to Real-World Applications" href="https://www.coursera.org/account/accomplishments/verify/J1LX0NT3ITGF"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Prompt Engineering for Generative AI: Build Better AI Prompts<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for Generative AI: Build Better AI Prompts" href="https://www.coursera.org/account/accomplishments/verify/0X0J0ZP0UV9N"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
      <li><div>Step into RPA<br><span>UiPath (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div></li>
      <li><div>Artificial Intelligence Essentials V2<br><span>IBM (Credly badge), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Artificial Intelligence Essentials V2" href="https://www.credly.com/badges/a2aab53a-5893-4924-84a8-cca8643673bb"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
      <li><div>AI For Everyone<br><span>DeepLearning.AI (Coursera), <span lang="en">May 2025</span><span lang="ar">أيار 2025</span></span></div><a aria-label="{{ page.verify_label }} AI For Everyone" href="https://coursera.org/verify/GDNXUUDQCIJV"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
@@ -307,8 +301,8 @@ try {
  <div class="wrap">
   <div>
    <h2><span lang="en">Is repetitive work eating your team’s time?</span><span lang="ar">هل يستهلك العمل المتكرر وقت فريقك؟</span></h2>
-   <p lang="en">Tell me what the process is and which tools you use. I’ll reply with how I would automate it.</p>
-   <p lang="ar">أخبرني ما هي العملية وما الأدوات التي تستخدمها، وسأرد عليك بالطريقة التي أقترحها لأتمتتها.</p>
+   <p lang="en">Tell me which task you want to automate and what tools you use. For example, “I want WhatsApp orders to go into Odoo without creating duplicates.”</p>
+   <p lang="ar">صف لي المهمة التي تريد أتمتتها والأدوات التي تستخدمها. مثال على ذلك «أريد نقل طلبات واتساب إلى Odoo دون تكرار».</p>
    <div class="contact-actions">
     <a class="contact-primary" href="mailto:{{ site.data.contact.email }}?subject={{ site.data.contact.email_subject[page.lang] }}"><span lang="en">Email me</span><span lang="ar">راسلني بالبريد</span></a>
     <a href="{{ site.data.contact.whatsapp_url }}?text={{ site.data.contact.whatsapp_text[page.lang] }}"><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a>
@@ -322,7 +316,7 @@ try {
    <p class="small"><span lang="en">Hiring for a remote AI or automation role?</span><span lang="ar">تبحث عن مهندس ذكاء اصطناعي وأتمتة للعمل عن بُعد؟</span> <a href="{{ site.data.contact.resume_url }}"><span lang="en">Read my résumé (English PDF)</span><span lang="ar">اطّلع على سيرتي الذاتية بالإنجليزية</span></a></p>
   </div>
   <div id="claude-google-mcp">
-   <p class="small"><a href="/claude-google-mcp.html#{{ page.lang }}">Claude Google MCP</a> · <a href="/privacy.html"><span lang="en">Privacy policy</span><span lang="ar">سياسة الخصوصية</span></a></p>
+   <p class="small"><a href="/claude-google-mcp.html#{{ page.lang }}">Claude Google MCP</a> · <a href="/privacy.html"><span lang="en">Privacy policy for Claude Google MCP</span><span lang="ar">سياسة خصوصية أداة <bdi dir="ltr">Claude Google MCP</bdi> بالإنجليزية</span></a></p>
   </div>
  </div>
 </footer>
@@ -341,9 +335,18 @@ try {
   <button type="button" id="workflow-larger" aria-label="{{ page.workflow_zoom_in }}">+</button>
   <output id="workflow-zoom"></output>
  </div>
- <p class="workflow-touch-hint"><span lang="en">Zoom in, then swipe to move around the image.</span><span lang="ar">كبّر الصورة ثم اسحب للتنقّل داخلها.</span></p>
+ <div id="workflow-stages" hidden>
+  <button type="button" id="workflow-start"><span lang="en">Start at the first step</span><span lang="ar">ابدأ من أول خطوة</span></button>
+  <button type="button" id="workflow-prev"><span lang="en">Previous</span><span lang="ar">السابق</span></button>
+  <button type="button" id="workflow-next"><span lang="en">Next</span><span lang="ar">التالي</span></button>
+  <output id="workflow-stage" dir="ltr" aria-live="polite"></output>
+ </div>
+ <p class="workflow-touch-hint"><span lang="en">Swipe to explore the image. Use + or − to adjust the zoom.</span><span lang="ar">اسحب لاستكشاف الصورة، واستخدم زري التكبير والتصغير لضبط العرض.</span></p>
  <div id="workflow-viewport" tabindex="0" role="region" aria-label="{{ page.workflow_label }}">
-  <img id="workflow-img" alt="">
+  <div id="workflow-canvas">
+   <img id="workflow-img" alt="">
+   <span id="workflow-focus" aria-hidden="true" hidden></span>
+  </div>
  </div>
 </dialog>
 

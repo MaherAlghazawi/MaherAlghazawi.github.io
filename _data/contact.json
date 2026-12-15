@@ -26,6 +26,10 @@
     "mualimi": {
       "en": "Building an AI learning app? Let’s discuss how it could support students, teachers, and parents.",
       "ar": "هل تعمل على تطبيق تعليمي بالذكاء الاصطناعي؟ لنتحدث عن كيفية دعم الطلاب والمعلمين وأولياء الأمور من خلاله."
+    },
+    "odoo": {
+      "en": "Which steps do you want to connect to Odoo? Tell me where orders arrive and how your team checks stock or follows up on repairs.",
+      "ar": "ما الخطوات التي تريد ربطها بنظام Odoo؟ أخبرني أين تستقبل الطلبات وكيف يتحقق فريقك من المخزون أو يتابع طلبات الصيانة."
     }
   }
 }

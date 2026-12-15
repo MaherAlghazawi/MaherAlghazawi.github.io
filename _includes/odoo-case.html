@@ -7,13 +7,17 @@
   <article class="item" id="odoo">
    <span class="tag"><span lang="en">Freelance project</span><span lang="ar">مشروع حر</span></span>
    <{{ odoo_heading }}><span lang="en">Odoo ERP sales and service automation</span><span lang="ar">أتمتة المبيعات وخدمة العملاء عبر Odoo ERP</span></{{ odoo_heading }}>
-   <p lang="en">For a printer and ink retailer, I connected n8n to Odoo through a custom Python REST API module. GPT-4o agents handle customer and business enquiries, while scheduled and event-driven branches handle reminders and purchase-order alerts.</p>
-   <p lang="ar">ربطت n8n بنظام Odoo لمتجر طابعات وأحبار عبر وحدة Python مخصّصة بواجهة REST API. يتعامل وكلاء GPT-4o مع استفسارات الأفراد والشركات، وتتولّى فروع مجدولة أو مرتبطة بأحداث إرسال التذكيرات وتنبيهات أوامر الشراء.</p>
+   <p class="case-outcome"><span lang="en">A printer and ink retailer can check stock, take confirmed orders and open repair requests in Odoo from WhatsApp. GPT-4o agents also handle business enquiries by email.</span><span lang="ar">يستطيع متجر الطابعات والأحبار التحقق من المخزون وتسجيل الطلبات المؤكدة وفتح طلبات الصيانة في <bdi dir="ltr">Odoo</bdi> عبر واتساب. ويتولّى وكلاء <bdi dir="ltr">GPT-4o</bdi> أيضًا استفسارات الشركات بالبريد.</span></p>
    {% if page.case_project == "odoo" %}
    <dl class="case-summary">
     <div><dt><span lang="en">Business need</span><span lang="ar">حاجة العمل</span></dt><dd><span lang="en">The retailer needed to handle product enquiries, orders and repairs across WhatsApp and email using the sales and inventory data already in Odoo.</span><span lang="ar">احتاج متجر الطابعات والأحبار إلى معالجة استفسارات المنتجات والطلبات والصيانة عبر واتساب والبريد، والاستفادة من بيانات المبيعات والمخزون الموجودة في Odoo.</span></dd></div>
     <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I wrote the Python REST API module and connected it to n8n so the workflows could look up products and stock, create sales orders and open repair requests in Odoo.</span><span lang="ar">طوّرت وحدة REST API بلغة Python وربطتها بـ n8n لاسترجاع بيانات المنتجات والمخزون وإنشاء أوامر البيع وفتح طلبات الصيانة في Odoo.</span></dd></div>
    </dl>
+   <div class="case-example">
+    <strong><span lang="en">A WhatsApp order</span><span lang="ar">مثال على طلب عبر واتساب</span></strong>
+    <p lang="en">A customer asks for two ink cartridges and shares the printer model. The assistant looks up the matching product and available stock in Odoo. It creates a sales order for two units once the customer confirms.</p>
+    <p lang="ar">يسأل عميل عن عبوتَي حبر ويذكر طراز الطابعة. يبحث المساعد عن المنتج المطابق ويتحقق من الكمية المتاحة في <bdi dir="ltr">Odoo</bdi>. وعندما يؤكد العميل الطلب، ينشئ المساعد أمر بيع بالكمية المطلوبة.</p>
+   </div>
    <h2 class="case-subheading" id="odoo-branches-heading"><span lang="en">The four automation branches</span><span lang="ar">فروع الأتمتة الأربعة</span></h2>
    {% endif %}
    <dl class="case-summary" id="odoo-branches">
