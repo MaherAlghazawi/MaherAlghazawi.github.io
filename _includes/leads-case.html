@@ -2,6 +2,23 @@
    <span class="tag">We Got Nerds, n8n</span>
    <h1><span lang="en">B2B lead generation for the GCC market</span><span lang="ar">نظام توليد عملاء B2B لسوق الخليج</span></h1>
    <p class="case-outcome"><span lang="en">The sales team can find contacts across six Gulf countries. The workflow checks the CRM for existing leads before spending Apollo credits.</span><span lang="ar">يصل فريق المبيعات إلى جهات اتصال في دول الخليج الست. يتحقّق المسار من وجود العميل في نظام <bdi dir="ltr">CRM</bdi> قبل استهلاك رصيد <bdi dir="ltr">Apollo</bdi>.</span></p>
+   <details class="practice" id="dedup-demo">
+    <summary><span lang="en">Try the duplicate check</span><span lang="ar">جرّب منع التكرار</span></summary>
+    <div class="practice-inner">
+     <p><span lang="en">Four synthetic entries arrive. DEMO0100 is already in the CRM. Which entry should be added? This example runs here without contacting a service.</span><span lang="ar">تصل أربعة سجلات تجريبية. المعرّف DEMO0100 موجود مسبقًا في قاعدة العملاء. أيّها سيُضاف؟ تعمل التجربة على جهازك دون الاتصال بأي خدمة.</span></p>
+     
+     <ul class="demo-list" id="lead-list" dir="ltr">
+      <li><code>Demo-0100</code><span></span></li>
+      <li><code>demo 0101</code><span></span></li>
+      <li><code>DEMO-0101</code><span></span></li>
+      <li><code>unverified</code><span></span></li>
+     </ul>
+     <div class="actions" hidden><button type="button" id="lead-next"></button><button type="button" id="lead-reset"></button></div>
+     <p class="try-status" id="lead-result" role="status"></p>
+     <noscript><span lang="en">The first run adds DEMO0101. Replaying the same batch adds nothing.</span><span lang="ar">تضيف الدفعة الأولى DEMO0101 وحده. لا يُضاف أي سجل عند تكرارها.</span></noscript>
+     <p class="practice-links"><a href="https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup"><span lang="en">View the Node.js sample</span><span lang="ar">عرض الشيفرة على GitHub</span></a> <a download href="/examples/lead-dedup/workflow.json"><span lang="en">Get the n8n example</span><span lang="ar">تنزيل مثال n8n</span></a></p>
+    </div>
+   </details>
    <dl class="case-summary">
     <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">The sales team needed reachable business contacts across the six Gulf countries without manual searching.</span><span lang="ar">احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.</span></dd></div>
     <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I contributed to the internal CRM and built the REST integration that adds leads and checks for duplicate phone numbers.</span><span lang="ar">ساهمت في تطوير نظام CRM الداخلي وبنيت الربط عبر REST لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.</span></dd></div>

@@ -29,6 +29,95 @@
   const language = document.documentElement.lang;
   const languageLink = document.getElementById('language-link');
   const url = new URL(location.href);
+  // Keep the focus sequence consistent with the header at both breakpoints.
+  const stacked = window.matchMedia('(max-width: 980px)');
+  const nav = document.querySelector('.bar nav');
+  function placeMenu() {
+    const active = document.activeElement;
+    if (stacked.matches) languageLink.after(nav);
+    else toggle.before(nav);
+    if (nav.contains(active)) active.focus({preventScroll: true});
+  }
+  placeMenu();
+  stacked.addEventListener('change', placeMenu);
+
+  const local = (en, ar) => language === 'ar' ? ar : en;
+  const demo = document.getElementById('dedup-demo');
+  if (demo) {
+    const rows = [...demo.querySelectorAll('li')];
+    const start = document.getElementById('lead-next');
+    const reset = document.getElementById('lead-reset');
+    const status = document.getElementById('lead-result');
+    let saved, runs;
+    const init = () => {
+      saved = new Set(['DEMO0100']);
+      runs = 0;
+      status.textContent = '';
+      for (const row of rows) row.querySelector('span').textContent = '';
+      start.textContent = local('Check four records', 'افحص السجلات الأربعة');
+      reset.textContent = local('Reset', 'إعادة');
+    };
+    init();
+    reset.addEventListener('click', init);
+    start.addEventListener('click', () => {
+      const known = new Set(saved);
+      for (const row of rows) {
+        const key = row.querySelector('code').textContent.toUpperCase().replace(/[\s-]/g, '');
+        const result = row.querySelector('span');
+        result.dir = document.documentElement.dir;
+        if (!/^DEMO\d{4}$/.test(key)) result.textContent = local('Invalid identifier', 'معرّف غير صالح');
+        else if (known.has(key)) result.textContent = local('Already saved', 'محفوظ مسبقًا');
+        else if (saved.has(key)) result.textContent = local('Repeat in this batch', 'مكرّر في الدفعة');
+        else {
+          saved.add(key);
+          result.textContent = local('Added', 'تمت الإضافة');
+        }
+      }
+      runs++;
+      status.textContent = local('Run ' + runs + ' · New records added: ', 'التشغيل ' + runs + ' · عدد السجلات الجديدة ') + (saved.size - known.size);
+      start.textContent = local('Run the same batch again', 'أعد تشغيل الدفعة نفسها');
+    });
+    demo.querySelector('.actions').hidden = false;
+  }
+  const question = document.getElementById('practice-equation');
+  if (question) {
+    question.querySelector('.actions').hidden = false;
+    question.querySelectorAll('[data-choice]').forEach(button => button.addEventListener('click', () => {
+      document.getElementById('equation-answer').textContent = button.dataset.choice === 'b'
+        ? local('Correct. The middle terms cancel and 4 × 4 gives 16.', 'إجابة صحيحة. يختفي الحدّان الأوسطان عند الجمع وحاصل ضرب ٤ في ٤ هو ١٦.')
+        : local('Try again. The factors need opposite signs and the same number.', 'حاول مرة أخرى. ابحث عن العدد نفسه بإشارتين متعاكستين.');
+    }));
+  }
+  const quiz = document.getElementById('quiz-demo');
+  if (quiz) {
+    const status = document.getElementById('score-output');
+    const pending = status.textContent;
+    quiz.querySelector('.actions').hidden = false;
+    quiz.querySelectorAll('[data-score]').forEach(button => button.addEventListener('click', () => {
+      const score = button.dataset.score;
+      status.textContent = score === 'reset' ? pending : score === '1'
+        ? local('2 of 2 points · 100% final · Both answers graded', 'نقطتان من نقطتين، النتيجة النهائية ١٠٠٪، اكتمل التصحيح')
+        : local('1 of 2 points · 50% final · Both answers graded', 'نقطة من نقطتين، النتيجة النهائية ٥٠٪، اكتمل التصحيح');
+    }));
+  }
+
+  // Local event hooks only. No identifiers, storage or outbound analytics requests.
+  function signal(action, target) {
+    document.dispatchEvent(new CustomEvent('portfolio:interaction', {
+      detail: {action, target, language}
+    }));
+  }
+  document.addEventListener('click', event => {
+    const a = event.target.closest('a[href]');
+    if (!a) return;
+    if (a.protocol === 'mailto:') signal('contact', 'email');
+    else if (a.protocol === 'tel:') signal('contact', 'phone');
+    else if (a.hostname === 'wa.me') signal('contact', 'whatsapp');
+    else if (a.pathname.endsWith('.pdf')) signal('resume', 'pdf');
+    else if (a.pathname.includes('lead-dedup')) signal('example', 'crm');
+    else if (a.origin === location.origin && a.pathname !== location.pathname && /^\/(ar\/)?projects\/[a-z-]+\/$/.test(a.pathname)) signal('project', a.pathname.split('/').at(-2));
+  });
+
   const legacyLanguage = url.searchParams.get('lang');
 
   if (legacyLanguage === 'ar' || legacyLanguage === 'en') {
@@ -55,6 +144,7 @@
 
     // Reveal archived projects when following an existing deep link.
     const target = document.getElementById(anchor);
+    if (target?.matches("details.practice")) target.open = true;
     let parent = target?.parentElement;
     let opened = false;
     while (parent) {
@@ -98,6 +188,20 @@
   const previous = document.getElementById('workflow-prev');
   const next = document.getElementById('workflow-next');
   let fullWidth, fullHeight, zoom, stops, current, mode;
+
+  const compact = document.getElementById('workflow-compact');
+  function setCompact(value) {
+    workflowViewer.classList.toggle('compact', value);
+    compact.setAttribute('aria-expanded', String(!value));
+    compact.textContent = value ? local('Show steps', 'عرض الخطوات') : local('Hide steps', 'إخفاء الخطوات');
+  }
+  compact.addEventListener('click', () => {
+    setCompact(!workflowViewer.classList.contains('compact'));
+    if (mode === 'fit') fitWorkflow();
+    else if (mode === 'stage') goToStage(current);
+  });
+  workflowViewer.addEventListener('close', () => setCompact(false));
+  stacked.addEventListener('change', () => { if (!stacked.matches) setCompact(false); });
 
   function setZoom(scale, x, y) {
     zoom = scale;
@@ -161,6 +265,8 @@
       visual.src = link.href;
       stops = JSON.parse(link.dataset.stages || '[]');
       stages.hidden = !stops.length;
+      compact.hidden = !stops.length;
+      setCompact(false);
       workflowViewer.showModal();
       if (stops.length) goToStage(0);
       else fitWorkflow();

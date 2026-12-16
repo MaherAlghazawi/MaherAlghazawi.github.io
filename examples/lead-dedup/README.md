@@ -13,3 +13,16 @@ The example inserts one contact on the first run and none after replaying the ba
 يستخدم المثال معرّفات اتصال اصطناعية لشرح تجاوز السجلات المعروفة قبل استدعاء خدمة إثراء مدفوعة. يتحقق من السجلات المحفوظة والتكرار داخل الدفعة نفسها ويرفض المعرّفات غير الصالحة. يعمل محليًا دون طلبات شبكة.
 
 شغّل الأمر أعلاه من جذر المستودع باستخدام Node.js 20 أو أحدث. تُضاف جهة اتصال واحدة في التشغيل الأول، ولا يُنشأ سجل جديد عند إعادة تشغيل الدفعة بعد حفظها. يحتاج التطبيق الفعلي إلى التحقق من رقم الهاتف حسب البلد وقيد فريد في قاعدة البيانات للتعامل مع عمليات الكتابة المتزامنة. [الكود](index.mjs)
+
+## Run the n8n example
+
+[Try the browser demo](https://maheralghazawi.github.io/projects/gcc-lead-generation/#dedup-demo) or download [workflow.json](./workflow.json) and use **Import from File** in n8n. Click **Execute workflow** and inspect the last node. No credentials or external services are used. Both runs take place in memory during the same execution. Starting it again restores the initial data.
+
+| Step | Added | Skipped |
+| --- | --- | --- |
+| First pass | DEMO0101 | One existing contact, one repeat and one invalid key |
+| Replay after saving | None | Three known identifiers and one invalid key |
+
+## تجربة n8n
+
+[جرّب المثال في المتصفح](https://maheralghazawi.github.io/ar/projects/gcc-lead-generation/#dedup-demo) أو نزّل [ملف المسار](./workflow.json) واستورده من ملف في n8n. شغّل المسار يدويًا وافتح نتيجة الخطوة الأخيرة. تُضاف جهة واحدة في المرة الأولى، ولا تُضاف أي جهة عند إعادة الدفعة بعد الحفظ. تتم المحاكاة في الذاكرة ضمن تشغيل واحد، وتبدأ ببيانات جديدة في كل تشغيل مستقل.
