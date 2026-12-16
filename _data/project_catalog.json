@@ -120,21 +120,6 @@
         "anchors": [
           "telegram"
         ]
-      },
-      {
-        "slug": "",
-        "title": {
-          "en": "Claude Google MCP",
-          "ar": "Claude Google MCP"
-        },
-        "summary": {
-          "en": "A local Claude integration with Gmail, Calendar, and Drive.",
-          "ar": "تكامل محلي بين Claude وGmail وتقويم Google وDrive."
-        },
-        "anchors": [
-          "google-mcp"
-        ],
-        "external_path": "/claude-google-mcp.html"
       }
     ]
   },

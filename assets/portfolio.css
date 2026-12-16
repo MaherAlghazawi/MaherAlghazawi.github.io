@@ -6,6 +6,7 @@
 /* The cover palette also frames the portfolio, project cards, and workflow diagrams. */
 :root{
   --navy:#14354a; --deep:#0d2533; --teal:#2b7a6f; --mint:#7fd3c6; --cover-glow:#1b4a66;
+  color-scheme:light;
   --paper:#f5f8f9; --white:#ffffff; --ink:#1b2a33; --muted:#566e7b; --line:#d5e0e5;
   --heading:var(--navy); --focus:var(--teal); --emphasis:#1c5d54;
   --amber:#c98a1b; --plum:#6b4f8a; --blue:#1f6fb2;
@@ -325,6 +326,7 @@ html:has(#workflow-viewer[open]){overflow:hidden}
   --deep:#0d2533; --blue:#78bad9; --amber:#e2af61; --plum:#bd9ede;
 }
 .bar,.hero,footer,.workflow-toolbar{--focus:var(--mint)}
+:root[data-theme=light] :is(.bar,footer,#workflow-viewer){--focus:var(--teal)}
 .theme-toggle{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:1px solid #76949e;background:transparent;color:var(--mint);border-radius:8px;cursor:pointer}
 .theme-toggle[hidden]{display:inline-grid;visibility:hidden}
 .theme-toggle:hover{background:#7fd3c61c;border-color:var(--mint)}
@@ -439,3 +441,48 @@ html:has(#workflow-viewer[open]){overflow:hidden}
   .hero h1,.case-page h1{overflow-wrap:anywhere}
 }
 @media(max-width:520px){.hero h1{font-size:clamp(1.4375rem,7vw,1.875rem)}}
+
+/* Theme the page controls and text around the original workflow images. */
+:root[data-theme=light] :is(.bar,footer,.nav-extra div,#workflow-viewer,.workflow-image-link){
+  background:var(--white);color:var(--ink);border-color:var(--line)
+}
+:root[data-theme=light] :is(.bar .brand,.bar nav a,footer h2,.contact-actions a){color:var(--heading)}
+:root[data-theme=light] :is(.bar .brand:hover,.bar nav a:hover,footer a:not(.contact-actions a),.theme-toggle){
+  color:var(--emphasis)
+}
+:root[data-theme=light] .brand-mark path:first-child{fill:var(--heading)}
+:root[data-theme=light] .brand-mark :is(path:nth-child(2),circle){fill:var(--teal)}
+:root[data-theme=light] .nav-extra summary::after{border-color:var(--teal)}
+:root[data-theme=light] :is(footer,.bar nav,.nav-extra a+a){border-color:var(--line)}
+:root[data-theme=light] footer{border-top:1px solid var(--line)}
+:root[data-theme=light] footer .small{color:var(--muted)}
+:root[data-theme=light] .contact-actions a:hover{background:var(--paper)}
+:root[data-theme=light] .contact-actions .contact-primary{color:var(--deep)}
+:root[data-theme=light] .contact-actions .contact-primary:hover{background:#a5e5db}
+.workflow-image-link img,#workflow-viewport{background:#1f2326}
+:root[data-theme=light] .workflow-image-link{border:1px solid var(--line)}
+:root[data-theme=light] .workflow-image-link:hover{color:var(--emphasis)}
+:root[data-theme=light] :is(.workflow-toolbar,.workflow-touch-hint,#workflow-stages:not([hidden])){
+  background:var(--white);color:var(--muted);--focus:var(--teal)
+}
+:root[data-theme=light] :is(.workflow-toolbar button,#workflow-stages button,#viewer button){
+  background:var(--paper);color:var(--ink);border:1px solid #748892
+}
+:root[data-theme=dark] #viewer button{background:var(--white);color:var(--ink);border:1px solid var(--line)}
+:root[data-theme=light] :is(.workflow-toolbar button,#workflow-stages button):hover{background:#e5efef}
+:root[data-theme=light] :is(.workflow-toolbar output,#workflow-stage){color:var(--emphasis)}
+:root[data-theme=light] .hero{
+  --focus:var(--teal);
+  background:radial-gradient(ellipse at 50% 25%,#fff,#edf7f6 60%,#e0edf1);color:var(--heading)
+}
+:root[data-theme=light] .hero :is(.hero-name,.summary strong,.hero-proof b){color:var(--emphasis)}
+:root[data-theme=light] .hero :is(.summary p,.where,.hero-stack,.hero-proof a){color:var(--ink)}
+:root[data-theme=light] .hero :is(.hero-stack,.hero-proof){background:#d4e5e8;border-color:#accbd0}
+:root[data-theme=light] .hero :is(.hero-proof li,.hero-network span){background:var(--white)}
+:root[data-theme=light] .hero .hero-network{color:#2b7a6f6e}
+:root[data-theme=light] .hero .hero-proof a:hover{background:#e5efef}
+:root[data-theme=light] .hero .links a{color:var(--heading);border-color:#68868d}
+:root[data-theme=light] .hero .links a:hover{background:#e5efef}
+:root[data-theme=light] .hero .links .primary{background:var(--emphasis);border-color:var(--emphasis);color:#fff}
+:root[data-theme=light] .hero .links .primary:hover{background:var(--teal);border-color:var(--teal)}
+:root[data-theme=light] .hero .links .hero-contact{border-color:transparent}
