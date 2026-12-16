@@ -3,8 +3,8 @@
    <h1><span lang="en">Telegram study platform and Android app</span><span lang="ar">منصة دراسية على تيليجرام مع تطبيق أندرويد</span></h1>
    <p class="case-outcome"><span lang="en">Students take auto-graded quizzes in Telegram or the Android app. Teachers manage access, review receipts and answer support requests from one dashboard.</span><span lang="ar">يُجري الطلاب اختبارات تُصحَّح تلقائيًا على تيليجرام أو تطبيق أندرويد، ويدير المعلّم الاشتراكات ويراجع الإيصالات ويردّ على طلبات الدعم من لوحة واحدة.</span></p>
    <p class="project-links">
-    <a lang="en" href="https://github.com/MaherAlghazawi/teacher-study-platform">View code and documentation</a>
-    <a lang="ar" href="https://github.com/MaherAlghazawi/teacher-study-platform/blob/main/README.ar.md">عرض الشيفرة والتوثيق</a>
+    <a lang="en" href="https://github.com/MaherAlghazawi/teacher-study-platform">Run the public TypeScript sample</a>
+    <a lang="ar" href="https://github.com/MaherAlghazawi/teacher-study-platform/blob/main/README.ar.md">شغّل عينة TypeScript العامة</a>
     <a href="https://t.me/MajdPhilosophyBot"><span lang="en">Open the Telegram bot</span><span lang="ar">افتح البوت على تيليجرام</span></a>
    </p>
    <dl class="case-summary">
@@ -13,6 +13,14 @@
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">The bot and app share the same logic for quizzes, registration and support. I documented the versioned REST API in OpenAPI.</span><span lang="ar">يستخدم البوت والتطبيق المنطق البرمجي نفسه للاختبارات والتسجيل والدعم. ووثّقت واجهة REST ذات الإصدارات بمواصفة OpenAPI.</span></dd></div>
     <div><dt><span lang="en">Shared quiz scoring</span><span lang="ar">تصحيح موحّد للاختبارات</span></dt><dd><span lang="en">When a student submits answers in the Android app, the API calls the same grading logic the bot uses. Both interfaces apply the same rules to the answers.</span><span lang="ar">عندما يرسل الطالب إجاباته من تطبيق أندرويد، تستدعي الواجهة البرمجية منطق التصحيح نفسه الذي يستخدمه البوت. بذلك تُطبّق القواعد نفسها في الواجهتين.</span></dd></div>
    </dl>
+   <div class="project-visuals" id="teacher-dashboard">
+    <h2 class="case-subheading"><span lang="en">Teacher dashboard sign-in</span><span lang="ar">واجهة تسجيل دخول المعلّم</span></h2>
+    <p class="note"><span lang="en">The original teacher interface, captured in a local preview with empty sign-in fields.</span><span lang="ar">الواجهة الأصلية للمعلمين، مصوّرة من معاينة محلية بحقول دخول فارغة.</span></p>
+    <div class="gallery">
+     <figure><a href="/assets/img/projects/teacher-sign-in-desktop.webp"><img src="/assets/thumb/teacher-sign-in-desktop.webp" width="640" height="411" alt="{% if page.lang == 'ar' %}واجهة تسجيل دخول المعلّم على الكمبيوتر بالوضع الداكن{% else %}Teacher sign-in on desktop in dark mode{% endif %}" loading="lazy"></a></figure>
+     <figure><a href="/assets/img/projects/teacher-sign-in-mobile.webp"><img src="/assets/thumb/teacher-sign-in-mobile.webp" width="390" height="760" alt="{% if page.lang == 'ar' %}واجهة تسجيل دخول المعلّم على الهاتف بالوضع الفاتح{% else %}Teacher sign-in on mobile in light mode{% endif %}" loading="lazy"></a></figure>
+    </div>
+   </div>
    <details class="practice" id="quiz-demo">
     <summary><span lang="en">See how a pending answer affects the score</span><span lang="ar">جرّب تقييم إجابة قيد التصحيح</span></summary>
     <div class="practice-inner">

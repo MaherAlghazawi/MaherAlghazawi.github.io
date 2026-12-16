@@ -7,6 +7,21 @@
     },
     "projects": [
       {
+        "slug": "gcc-lead-generation",
+        "title": {
+          "en": "GCC B2B lead generation",
+          "ar": "توليد العملاء المحتملين لسوق الخليج"
+        },
+        "summary": {
+          "en": "CRM integration, duplicate checks and reporting across six Gulf countries.",
+          "ar": "تكامل CRM وفحص التكرار والتقارير في ست دول خليجية."
+        },
+        "anchors": [
+          "leads"
+        ],
+        "workflow_group": "leads"
+      },
+      {
         "slug": "ai-recruiting",
         "title": {
           "en": "AI recruiting pipeline",
@@ -21,21 +36,6 @@
           "recruiting-screenshots"
         ],
         "workflow_group": "recruiting"
-      },
-      {
-        "slug": "gcc-lead-generation",
-        "title": {
-          "en": "GCC B2B lead generation",
-          "ar": "توليد العملاء المحتملين لسوق الخليج"
-        },
-        "summary": {
-          "en": "CRM integration, duplicate checks and reporting across six Gulf countries.",
-          "ar": "تكامل CRM وفحص التكرار والتقارير في ست دول خليجية."
-        },
-        "anchors": [
-          "leads"
-        ],
-        "workflow_group": "leads"
       },
       {
         "slug": "odoo-automation",
@@ -88,8 +88,8 @@
   {
     "id": "products",
     "title": {
-      "en": "Applications and tools",
-      "ar": "التطبيقات والأدوات"
+      "en": "AI and learning applications",
+      "ar": "تطبيقات الذكاء الاصطناعي والتعليم"
     },
     "projects": [
       {

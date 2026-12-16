@@ -100,7 +100,7 @@ try {
  <div class="wrap">
   <a class="brand" href="{{ portfolio_path }}"><svg class="brand-mark" viewBox="0 0 177 100" aria-hidden="true" focusable="false"><path fill="#fbfeff" d="M0 100V0H22L52 48.3871 82 0H107L52 88.7097 21 38.7097V100Z"/><path fill="#8ce1d5" d="M53 100 115 0 177 100H152L115 40.3226 78 100Z"/><circle cx="115" cy="85" r="11" fill="#8ce1d5"/></svg><b><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></b></a>
   <nav aria-label="{{ page.nav_label }}">
-   <a href="{{ portfolio_path }}#featured"><span lang="en">Work</span><span lang="ar">الأعمال</span></a>
+   <a href="{{ portfolio_path }}#featured"><span lang="en">Selected work</span><span lang="ar">أبرز الأعمال</span></a>
    {% include menu-links.html %}
    <a href="#contact"><span lang="en">Contact</span><span lang="ar">التواصل</span></a>
    <details class="nav-extra">
@@ -137,15 +137,15 @@ try {
  <div class="wrap">
   <div class="hero-copy">
    <p class="hero-name"><span lang="en">Maher Alghazawi · AI &amp; Automation Engineer</span><span lang="ar">ماهر الغزاوي · مهندس ذكاء اصطناعي وأتمتة</span></p>
-   <h1><span lang="en">I build AI agents and automate workflows for recruiting, sales and customer support.</span><span lang="ar">أبني وكلاء ذكاء اصطناعي وأؤتمت مهام التوظيف والمبيعات وخدمة العملاء.</span></h1>
+   <h1><span lang="en">I build AI-powered apps and automate workflows for sales, recruiting, and customer support.</span><span lang="ar">أبني تطبيقات ذكاء اصطناعي وأؤتمت عمليات المبيعات والتوظيف وخدمة العملاء.</span></h1>
    <div class="summary">
-    <p lang="en">I connect your team’s tools with n8n, Python and APIs. My recruiting pipeline has processed <strong>over 2,000 CVs</strong> since February 2026.</p>
-    <p lang="ar">أربط أدوات فريقك باستخدام <bdi dir="ltr">n8n</bdi> و<bdi dir="ltr">Python</bdi> وواجهات <bdi dir="ltr">API</bdi>. عالج نظام التوظيف الذي بنيته <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية</strong> منذ شباط 2026.</p>
+    <p lang="en">I connect your team’s tools with n8n, Python, and REST APIs, from data intake and validation to reporting and follow-up.</p>
+    <p lang="ar">أربط أدوات فريقك باستخدام <bdi dir="ltr">n8n</bdi> و<bdi dir="ltr">Python</bdi> وواجهات <bdi dir="ltr">REST</bdi>، من استقبال البيانات والتحقق منها إلى التقارير والمتابعة.</p>
    </div>
    <div class="links">
-    <a class="primary" href="#contact"><span lang="en">Start a project</span><span lang="ar">ابدأ مشروعًا</span></a>
+    <a class="primary" href="#contact"><span lang="en">Discuss a project</span><span lang="ar">ناقش مشروعًا</span></a>
     <a href="#featured"><span lang="en">See my work</span><span lang="ar">شاهد أعمالي</span></a>
-    <a class="hero-contact" href="{{ site.data.contact.resume_url }}"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية بالإنجليزية</span></a>
+    <a class="hero-contact" href="{{ site.data.contact.resume_url }}"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية (PDF بالإنجليزية)</span></a>
    </div>
    <p class="where"><span lang="en">Damascus, Syria · Open to remote engineering roles and freelance projects</span><span lang="ar">دمشق، سوريا · متاح لوظائف عن بُعد ومشاريع مستقلة</span></p>
   </div>
@@ -154,13 +154,13 @@ try {
    <img class="hero-portrait" src="/assets/thumb/maher-portrait.webp?v=2" srcset="/assets/thumb/maher-portrait-sm.webp 160w, /assets/thumb/maher-portrait.webp?v=2 512w" sizes="(max-width: 480px) 68px, (max-width: 760px) 108px, 222px" fetchpriority="high" alt="{% if page.lang == 'ar' %}صورة ماهر الغزاوي{% else %}Portrait of Maher Alghazawi{% endif %}" width="512" height="512">
   </div>
   <ul class="hero-proof" role="list">
-   <li><a href="{{ locale_prefix }}/projects/ai-recruiting/"><b dir="ltr">2,000+</b><span lang="en">CVs processed by my recruiting pipeline</span><span lang="ar">سيرة ذاتية عالجها نظام التوظيف الذي بنيته</span></a></li>
-   <li><a href="{{ locale_prefix }}/projects/ai-recruiting/#recruiting-workflows"><b dir="ltr">8</b><span lang="en">n8n workflows working as one recruiting system</span><span lang="ar">مسارات في <bdi dir="ltr">n8n</bdi> تعمل معًا ضمن نظام توظيف واحد</span></a></li>
-   <li><a href="{{ locale_prefix }}/projects/gcc-lead-generation/"><b dir="ltr">6</b><span lang="en">Gulf countries covered by a lead-generation system</span><span lang="ar">دول خليجية يغطيها نظام توليد العملاء</span></a></li>
-   <li><a href="{{ locale_prefix }}/projects/robotics/#arc9"><b><span lang="en">Bronze</span><span lang="ar">برونزية</span></b><span lang="en">ARC9 Syria robotics competition, 2024</span><span lang="ar">مسابقة ARC9 سوريا للروبوتات، 2024</span></a></li>
+   <li><a href="{{ project_index_path }}gcc-lead-generation/"><b dir="ltr">6</b><span lang="en">Gulf countries covered by the lead-generation system</span><span lang="ar">دول خليجية يغطيها نظام توليد العملاء</span></a></li>
+   <li><a href="{{ project_index_path }}ai-recruiting/"><b dir="ltr">2,000+</b><span lang="en">CVs processed since February 2026 across eight connected n8n workflows</span><span lang="ar">سيرة ذاتية عالجها النظام منذ فبراير 2026 عبر ثمانية مسارات مترابطة في <bdi dir="ltr">n8n</bdi></span></a></li>
+   <li><a href="{{ project_index_path }}mualimi/"><b><span lang="en">Mualimi</span><span lang="ar">مُعلّمي</span></b><span lang="en">Published AI tutor for the Syrian curriculum</span><span lang="ar">تطبيق تعليمي منشور وفق المنهاج السوري</span></a></li>
+   <li><a href="{{ project_index_path }}robotics/#arc9"><b><span lang="en">Bronze</span><span lang="ar">برونزية</span></b><span lang="en">ARC9 Syria robotics competition, 2024</span><span lang="ar">مسابقة ARC9 سوريا للروبوتات، 2024</span></a></li>
   </ul>
   <ul class="hero-stack" role="list" dir="ltr">
-   <li>n8n</li><li>Python</li><li>REST APIs</li><li>AI Agents</li><li>LLMs</li><li>RAG</li><li>Arduino</li>
+   <li>n8n</li><li>Python</li><li>REST APIs</li><li>Applied AI</li>
   </ul>
  </div>
 </div>
@@ -172,27 +172,27 @@ try {
   </div>
   <div class="featured-grid">
    <article class="featured-card">
-    <div class="featured-media featured-media--recruiting">
-     <img src="/assets/img/projects/n8n-cv-detail-dark.webp" width="780" height="291" alt="" loading="lazy">
-    </div>
-    <div class="featured-copy">
-     <p class="featured-stack">n8n · OpenAI · OCR</p>
-     <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
-     <p lang="en">CVs arrived from several channels. I built eight n8n workflows to process CVs, match candidates with roles, and coordinate interviews.</p>
-     <p lang="ar">كانت السير الذاتية تصل من عدة قنوات. بنيت ثمانية مسارات n8n لمعالجتها ومطابقة المرشحين وتنسيق المقابلات.</p>
-     <a href="{{ project_index_path }}ai-recruiting/"><span lang="en">Read the recruiting case study</span><span lang="ar">اقرأ دراسة حالة التوظيف</span></a>
-    </div>
-   </article>
-   <article class="featured-card">
     <div class="featured-media featured-media--leads">
      <img src="/assets/n8n/editor/leadgen.webp" width="1084" height="456" alt="" loading="lazy">
     </div>
     <div class="featured-copy">
      <p class="featured-stack">n8n · Apollo · CRM REST API</p>
      <h3><span lang="en">GCC B2B lead generation</span><span lang="ar">توليد العملاء المحتملين لسوق الخليج</span></h3>
-     <p lang="en">Sales needed contacts across six Gulf countries. I built the CRM integration to add leads, prevent duplicates, and support daily reporting.</p>
-     <p lang="ar">احتاج فريق المبيعات إلى جهات اتصال في ست دول خليجية. بنيت تكامل CRM لإضافة السجلات ومنع التكرار ودعم التقارير اليومية.</p>
+     <p lang="en">I connected Apollo to an internal CRM for lead discovery across six Gulf countries. The integration checks for duplicates before using credits and supports daily and weekly reports.</p>
+     <p lang="ar">ربطت Apollo بنظام CRM عبر ست دول خليجية. يتحقّق المسار من السجلات الموجودة قبل استهلاك الأرصدة، ويدعم التقارير اليومية والأسبوعية.</p>
      <a href="{{ project_index_path }}gcc-lead-generation/"><span lang="en">Read the lead generation case study</span><span lang="ar">اقرأ دراسة حالة توليد العملاء</span></a>
+    </div>
+   </article>
+   <article class="featured-card">
+    <div class="featured-media featured-media--recruiting">
+     <img src="/assets/img/projects/n8n-cv-detail-dark.webp" width="780" height="291" alt="" loading="lazy">
+    </div>
+    <div class="featured-copy">
+     <p class="featured-stack">n8n · OpenAI · OCR</p>
+     <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
+     <p lang="en">Eight n8n workflows collect CVs, read scanned documents with OCR, and support candidate matching and interview coordination.</p>
+     <p lang="ar">ثمانية مسارات في n8n تجمع السير الذاتية، وتعالج الملفات الممسوحة، وتدعم مطابقة المرشحين وتنسيق المقابلات.</p>
+     <a href="{{ project_index_path }}ai-recruiting/"><span lang="en">Read the recruiting case study</span><span lang="ar">اقرأ دراسة حالة التوظيف</span></a>
     </div>
    </article>
    <article class="featured-card">
@@ -202,8 +202,8 @@ try {
     <div class="featured-copy">
      <p class="featured-stack">Flutter · Supabase</p>
      <h3><span lang="en">Mualimi</span><span lang="ar">مُعلّمي</span></h3>
-     <p lang="en">Students needed practice aligned with the Syrian curriculum. I built and published an AI tutor with student, parent, and teacher accounts.</p>
-     <p lang="ar">احتاج الطلاب إلى تدريب وفق المنهاج السوري. بنيت ونشرت معلّمًا ذكيًا بحسابات للطلاب وأولياء الأمور والمعلمين.</p>
+     <p lang="en">I built and published an AI tutor for grades 9 and 12 science in Syria, with separate student, parent, and teacher accounts.</p>
+     <p lang="ar">بنيت ونشرت معلّمًا ذكيًا للصف التاسع والثالث الثانوي العلمي في سوريا، بحسابات للطلاب وأولياء الأمور والمعلمين.</p>
      <a href="{{ project_index_path }}mualimi/"><span lang="en">Explore Mualimi</span><span lang="ar">استكشف تطبيق مُعلّمي</span></a>
     </div>
    </article>
@@ -216,9 +216,9 @@ try {
  <div class="wrap">
   <div class="head"><h2><span lang="en">Experience</span><span lang="ar">الخبرة العملية</span></h2></div>
   <div class="experience-grid">
-   <article><h3>We Got Nerds</h3><p class="sub"><span lang="en">October 2025–present</span><span lang="ar">تشرين الأول 2025–الآن</span></p><p lang="en">Built and monitored n8n workflows for recruiting, B2B lead generation and content approvals. Contributed to the internal CRM integration.</p><p lang="ar">بنيت وراقبت مسارات n8n للتوظيف وتوليد العملاء وموافقات المحتوى، وساهمت في ربط نظام CRM الداخلي.</p></article>
-   <article><h3>2P PR &amp; Digital Marketing</h3><p class="sub"><span lang="en">June–October 2025</span><span lang="ar">حزيران–تشرين الأول 2025</span></p><p lang="en">Built a Make workflow that connected a WhatsApp assistant to driver registration and approval.</p><p lang="ar">بنيت مسارًا في Make يربط مساعد واتساب بتسجيل السائقين ومتابعة الموافقات.</p></article>
-   <article><h3><span lang="en">Freelance</span><span lang="ar">العمل الحر</span></h3><p lang="en">Integrated a WhatsApp sales assistant with Odoo. Teach practical AI and coding part-time, since 2022.</p><p lang="ar">ربطت مساعد مبيعات على واتساب بنظام Odoo. وأدرّب على الذكاء الاصطناعي والبرمجة بدوام جزئي منذ 2022.</p></article>
+   <article><h3>We Got Nerds</h3><p class="sub"><span lang="en">AI &amp; Automation Specialist · October 2025–present</span><span lang="ar">أخصائي ذكاء اصطناعي وأتمتة · أكتوبر 2025–الآن</span></p><p lang="en">Built and monitored <a href="{{ project_index_path }}ai-recruiting/">recruiting workflows</a>, the <a href="{{ project_index_path }}gcc-lead-generation/">GCC lead integration</a>, and <a href="{{ project_index_path }}content-automation/">content approvals</a>.</p><p lang="ar">بنيت وراقبت <a href="{{ project_index_path }}ai-recruiting/">مسارات التوظيف</a> و<a href="{{ project_index_path }}gcc-lead-generation/">تكامل عملاء الخليج</a> و<a href="{{ project_index_path }}content-automation/">موافقات المحتوى</a>.</p></article>
+   <article><h3>2P PR &amp; Digital Marketing</h3><p class="sub"><span lang="en">June–October 2025</span><span lang="ar">يونيو–أكتوبر 2025</span></p><p lang="en">Built the <a href="{{ project_index_path }}smart-transport/">driver onboarding and approval integration</a> for an Arabic WhatsApp transport assistant.</p><p lang="ar">بنيت <a href="{{ project_index_path }}smart-transport/">تكامل تسجيل السائقين ومتابعة اعتمادهم</a> لمساعد نقل عربي عبر واتساب.</p></article>
+   <article><h3><span lang="en">Freelance</span><span lang="ar">العمل الحر</span></h3><p class="sub"><span lang="en">Technical Mentor &amp; AI Trainer · Part-time since October 2022</span><span lang="ar">مرشد تقني ومدرّب ذكاء اصطناعي · بدوام جزئي منذ أكتوبر 2022</span></p><p lang="en">Teach AI and programming and mentor project teams. Also built a freelance <a href="{{ project_index_path }}odoo-automation/">WhatsApp sales and service integration for Odoo</a>.</p><p lang="ar">أدرّب على الذكاء الاصطناعي والبرمجة وأرشد فرق المشاريع. ونفّذت أيضًا <a href="{{ project_index_path }}odoo-automation/">تكاملًا مستقلًا للمبيعات والخدمة عبر واتساب وOdoo</a>.</p></article>
   </div>
   <div class="experience-links">
    <a href="{{ project_index_path }}robotics/"><span lang="en">Robotics</span><span lang="ar">الروبوتات</span></a>
@@ -327,9 +327,9 @@ try {
 <footer id="contact">
  <div class="wrap">
   <div>
-   <h2><span lang="en">Is repetitive work eating your team’s time?</span><span lang="ar">هل يستهلك العمل المتكرر وقت فريقك؟</span></h2>
-   <p lang="en">Tell me which task you want to automate and what tools you use. For example, “I want WhatsApp orders to go into Odoo without creating duplicates.”</p>
-   <p lang="ar">صف لي المهمة التي تريد أتمتتها والأدوات التي تستخدمها. مثال على ذلك «أريد نقل طلبات واتساب إلى Odoo دون تكرار».</p>
+   <h2><span lang="en">What would you like to automate?</span><span lang="ar">ما العملية التي تريد أتمتتها؟</span></h2>
+   <p lang="en">Tell me about the workflow, the tools you use, and what you want the system to do.</p>
+   <p lang="ar">أخبرني بالعملية التي تريد أتمتتها والأدوات التي تستخدمها والنتيجة التي تحتاج إليها.</p>
    <div class="contact-actions">
     <a class="contact-primary" href="mailto:{{ site.data.contact.email }}?subject={{ site.data.contact.email_subject[page.lang] }}"><span lang="en">Email me</span><span lang="ar">راسلني بالبريد</span></a>
     <a href="{{ site.data.contact.whatsapp_url }}?text={{ site.data.contact.whatsapp_text[page.lang] }}"><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a>
