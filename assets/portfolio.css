@@ -86,7 +86,7 @@ html[data-lang=ar] .hero-name{letter-spacing:0}
 .hero-stack{
   grid-column:1 / -1;justify-self:start;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
   gap:4px 14px;list-style:none;margin:0;padding:10px 16px;border:1px solid #7fd3c65e;border-radius:9px;
-  background:#0d2533b3;color:#d9ecee;font:600 clamp(12px,1.3vw,14px)/1.6 ui-monospace,monospace
+  background:#0d2533b3;color:#d9ecee;font:600 clamp(13px,1.3vw,14px)/1.6 ui-monospace,monospace
 }
 .hero-stack li{white-space:nowrap}
 .hero-stack li + li::before{content:"";display:inline-block;width:4px;height:4px;margin:0 12px 2px 0;background:var(--mint);border-radius:50%}
@@ -154,7 +154,7 @@ main > section:nth-of-type(odd) .route li::after{background:var(--white)}
 .gallery.phones{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .gallery figure{margin:0}
 .gallery a{display:block;border-radius:8px;overflow:hidden;background:#e8eef1;border:1px solid var(--line)}
-.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .25s}
+.gallery img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .25s}
 .gallery.phones img{aspect-ratio:560/1160;object-fit:cover}
 .gallery img.contain{object-fit:contain;background:#fff}
 .gallery a:hover img{transform:scale(1.03)}
@@ -406,3 +406,6 @@ html:has(#workflow-viewer[open]){overflow:hidden}
   .project-back{margin-block:0 14px}
   .case-page h1{font-size:clamp(29px,8.5vw,36px);line-height:1.24}
 }
+/* Larger tap areas for small text links without changing the layout */
+.certs a,.footer-links a,.experience-links a,.bar .brand{display:inline-block;padding-block:10px;margin-block:-10px}
+.bar .brand{display:inline-flex}

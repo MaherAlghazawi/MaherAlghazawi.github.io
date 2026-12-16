@@ -60,6 +60,33 @@ try {
   "sameAs": [{{ site.data.contact.linkedin_url | jsonify }}, {{ site.data.contact.github_url | jsonify }}]
 }
 </script>
+{% else %}
+{% assign ld_prefix = "" %}{% if page.lang == "ar" %}{% assign ld_prefix = "/ar" %}{% endif %}
+{% assign ld_name = page.title | split: " | " | first %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": {% if page.case_project %}"CreativeWork"{% else %}"CollectionPage"{% endif %},
+      "name": {{ ld_name | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "https://maheralghazawi.github.io{{ page.permalink }}",
+      "inLanguage": "{{ page.lang }}",
+      {% if page.case_project %}"image": "https://maheralghazawi.github.io/assets/img/share/{{ page.case_project }}-{{ page.lang }}.jpg",
+      {% endif %}"author": {"@type": "Person", "@id": "https://maheralghazawi.github.io/#person", "name": "Maher Alghazawi", "url": "https://maheralghazawi.github.io/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": {% if page.lang == "ar" %}"ماهر الغزاوي"{% else %}"Maher Alghazawi"{% endif %}, "item": "https://maheralghazawi.github.io{{ ld_prefix }}/"},
+        {"@type": "ListItem", "position": 2, "name": {% if page.lang == "ar" %}"المشاريع"{% else %}"Projects"{% endif %}, "item": "https://maheralghazawi.github.io{{ ld_prefix }}/projects/"}{% if page.case_project %},
+        {"@type": "ListItem", "position": 3, "name": {{ ld_name | jsonify }}, "item": "https://maheralghazawi.github.io{{ page.permalink }}"}{% endif %}
+      ]
+    }
+  ]
+}
+</script>
 {% endunless %}
 </head>
 <body>
@@ -248,8 +275,8 @@ try {
      <li><div><span lang="en">3rd place nationally (Syria), Codeavour 5.0 International AI competition, as team trainer</span><span lang="ar">المركز الثالث على مستوى سوريا، مسابقة Codeavour 5.0 الدولية للذكاء الاصطناعي، بصفة مدرب الفريق</span><br><span>2023–24</span></div></li>
     </ul>
     <div class="gallery award-gallery">
-   <figure><a href="/assets/img/cert-arc9.jpg"><img class="contain" src="/assets/thumb/cert-arc9.webp" alt="{{ page.award_arc9_alt }}" loading="lazy"></a><figcaption><span lang="en">ARC9 Syria, bronze medal, Apr 2024</span><span lang="ar">ARC9 سوريا، الميدالية البرونزية، نيسان 2024</span></figcaption></figure>
-   <figure><a href="/assets/img/cert-codeavour.jpg"><img class="contain" src="/assets/thumb/cert-codeavour.webp" alt="{{ page.award_codeavour_alt }}" loading="lazy"></a><figcaption><span lang="en">Codeavour 5.0, accredited trainer, May 2024</span><span lang="ar">Codeavour 5.0، مدرب معتمد، أيار 2024</span></figcaption></figure>
+   <figure><a href="/assets/img/cert-arc9.jpg"><img class="contain" src="/assets/thumb/cert-arc9.webp" width="660" height="510" alt="{{ page.award_arc9_alt }}" loading="lazy"></a><figcaption><span lang="en">ARC9 Syria, bronze medal, Apr 2024</span><span lang="ar">ARC9 سوريا، الميدالية البرونزية، نيسان 2024</span></figcaption></figure>
+   <figure><a href="/assets/img/cert-codeavour.jpg"><img class="contain" src="/assets/thumb/cert-codeavour.webp" width="660" height="476" alt="{{ page.award_codeavour_alt }}" loading="lazy"></a><figcaption><span lang="en">Codeavour 5.0, accredited trainer, May 2024</span><span lang="ar">Codeavour 5.0، مدرب معتمد، أيار 2024</span></figcaption></figure>
     </div>
    </div>
    <div>
@@ -278,8 +305,8 @@ try {
      <li><div>Generative AI for Everyone<br><span>DeepLearning.AI (Coursera), <span lang="en">May 2025</span><span lang="ar">أيار 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI for Everyone" href="https://www.coursera.org/account/accomplishments/verify/W5CG9YWQY06U"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
     </ul>
     <div class="gallery award-gallery">
-   <figure><a href="/assets/img/cert-edraak.jpg"><img class="contain" src="/assets/thumb/cert-edraak.webp" alt="{{ page.award_edraak_alt }}" loading="lazy"></a><figcaption><span lang="en">Edraak, Train-the-Trainer, May 2024</span><span lang="ar">إدراك، تدريب المدربين، أيار 2024</span></figcaption></figure>
-   <figure><a href="/assets/img/cert-icdl.jpg"><img class="contain" src="/assets/thumb/cert-icdl.webp" alt="{{ page.award_icdl_alt }}" loading="lazy"></a><figcaption><span lang="en">ICDL Base, Jun 2025</span><span lang="ar">ICDL Base، حزيران 2025</span></figcaption></figure>
+   <figure><a href="/assets/img/cert-edraak.jpg"><img class="contain" src="/assets/thumb/cert-edraak.webp" width="660" height="468" alt="{{ page.award_edraak_alt }}" loading="lazy"></a><figcaption><span lang="en">Edraak, Train-the-Trainer, May 2024</span><span lang="ar">إدراك، تدريب المدربين، أيار 2024</span></figcaption></figure>
+   <figure><a href="/assets/img/cert-icdl.jpg"><img class="contain" src="/assets/thumb/cert-icdl.webp" width="660" height="466" alt="{{ page.award_icdl_alt }}" loading="lazy"></a><figcaption><span lang="en">ICDL Base, Jun 2025</span><span lang="ar">ICDL Base، حزيران 2025</span></figcaption></figure>
     </div>
     <h3 style="margin-top:30px"><span lang="en">Other training</span><span lang="ar">تدريبات أخرى</span></h3>
     <ul class="certs">
