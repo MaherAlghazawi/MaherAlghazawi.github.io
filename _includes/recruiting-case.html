@@ -14,6 +14,13 @@
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Use OCR for scans and check job requirements with rules before sending candidates through GPT scoring.</span><span lang="ar">استخدمت OCR لقراءة الملفات الممسوحة، وطبّقت قواعد متطلبات الوظيفة قبل إرسال المرشحين إلى مرحلة تقييم GPT.</span></dd></div>
     <div><dt><span lang="en">Before the invitation</span><span lang="ar">قبل إرسال الدعوة</span></dt><dd><span lang="en">The team can compare each candidate’s profile and match score with the job requirements. The scheduling workflow emails candidates on the shortlist.</span><span lang="ar">يمكن لفريق التوظيف مراجعة ملف المرشّح ودرجة مطابقته لمتطلبات الوظيفة. يرسل مسار الجدولة رسالة لتنسيق المقابلة مع كل مرشّح على القائمة المختصرة.</span></dd></div>
    </dl>
+   <details class="practice" id="ocr-example">
+    <summary><span lang="en">What if a scan is unreadable?</span><span lang="ar">ماذا يحدث عند تعذّر قراءة السيرة؟</span></summary>
+    <div class="practice-inner">
+     <p><span lang="en">Illustrative test using a fictional record, CV-014. No applicant data is shown.</span><span lang="ar">مثال توضيحي لسجل افتراضي يحمل الرمز CV-014، دون استخدام بيانات متقدمين.</span></p>
+     <ol><li><span lang="en">A scanned PDF has no selectable text, so the document needs OCR.</span><span lang="ar">يصل ملف ممسوح ضوئيًا دون نص قابل للتحديد، فيحتاج إلى قراءة ضوئية.</span></li><li><span lang="en">The scan yields a name and a job title but no readable contact address.</span><span lang="ar">تظهر نتيجة القراءة الاسم والمسمّى الوظيفي، بينما يتعذّر تمييز عنوان التواصل.</span></li><li><span lang="en">In this example, a reviewer checks the original before any invitation is sent. The missing address stays empty.</span><span lang="ar">في هذا المثال يراجع الموظف الأصل قبل إرسال أي دعوة، ويُترك العنوان الناقص فارغًا.</span></li></ol>
+    </div>
+   </details>
    <ol role="list" class="route c-blue">
     <li><span lang="en">CVs arrive</span><span lang="ar">استلام السير</span></li>
     <li class="hub"><span lang="en">AI parsing + OCR</span><span lang="ar">تحليل بالذكاء الاصطناعي وOCR</span></li>

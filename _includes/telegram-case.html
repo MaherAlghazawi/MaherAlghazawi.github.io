@@ -13,5 +13,14 @@
     <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">The bot and app share the same logic for quizzes, registration and support. I documented the versioned REST API in OpenAPI.</span><span lang="ar">يستخدم البوت والتطبيق المنطق البرمجي نفسه للاختبارات والتسجيل والدعم. ووثّقت واجهة REST ذات الإصدارات بمواصفة OpenAPI.</span></dd></div>
     <div><dt><span lang="en">Shared quiz scoring</span><span lang="ar">تصحيح موحّد للاختبارات</span></dt><dd><span lang="en">When a student submits answers in the Android app, the API calls the same grading logic the bot uses. Both interfaces apply the same rules to the answers.</span><span lang="ar">عندما يرسل الطالب إجاباته من تطبيق أندرويد، تستدعي الواجهة البرمجية منطق التصحيح نفسه الذي يستخدمه البوت. بذلك تُطبّق القواعد نفسها في الواجهتين.</span></dd></div>
    </dl>
+   <details class="practice" id="quiz-demo">
+    <summary><span lang="en">See how a pending answer affects the score</span><span lang="ar">جرّب تقييم إجابة قيد التصحيح</span></summary>
+    <div class="practice-inner">
+     <p><span lang="en">In this sample, a student earns one point on a two-question quiz. The second answer is still pending. The same calculation is available in the public TypeScript sample.</span><span lang="ar">في هذا المثال نال الطالب نقطة في اختبار من سؤالين. الإجابة الثانية قيد المراجعة. يمكنك الاطلاع على طريقة الحساب نفسها في عيّنة الشيفرة المنشورة.</span></p>
+     
+     <p class="try-status" role="status" id="score-output"><span lang="en">1 of 2 points · 50% so far · 1 answer pending</span><span lang="ar">نقطة من نقطتين، النتيجة المؤقتة ٥٠٪، وإجابة واحدة قيد التصحيح</span></p>
+     <div class="actions" hidden><button type="button" data-score="1"><span lang="en">Award the point</span><span lang="ar">احتساب النقطة</span></button><button type="button" data-score="0"><span lang="en">No point</span><span lang="ar">دون نقطة</span></button><button type="button" data-score="reset"><span lang="en">Reset</span><span lang="ar">إعادة</span></button></div>
+    </div>
+   </details>
    <div class="stack"><b><span lang="en">Stack</span><span lang="ar">التقنيات</span></b> TypeScript, Cloudflare Workers, Cloudflare D1, Telegram Bot API, React Native (Expo), OpenAPI.</div>
   </article>

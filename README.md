@@ -4,6 +4,10 @@ A bilingual portfolio of production automations, AI products and robotics projec
 
 [English portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال بالعربية](https://maheralghazawi.github.io/ar/) · [All projects](https://maheralghazawi.github.io/projects/) · [Résumé (English PDF)](https://maheralghazawi.github.io/maher-alghazawi-cv.pdf)
 
+## Try a workflow
+
+[Check a synthetic batch](https://maheralghazawi.github.io/projects/gcc-lead-generation/#dedup-demo) · [Node.js example and importable n8n workflow](examples/lead-dedup/) · [جرّب منع التكرار بالعربية](https://maheralghazawi.github.io/ar/projects/gcc-lead-generation/#dedup-demo)
+
 ## Project evidence
 
 - **Production automation** · [Recruiting](https://maheralghazawi.github.io/projects/ai-recruiting/#recruiting-workflows), [GCC lead generation](https://maheralghazawi.github.io/projects/gcc-lead-generation/#leads-workflows), [social content](https://maheralghazawi.github.io/projects/content-automation/#content-workflows) and [Odoo sales support](https://maheralghazawi.github.io/projects/odoo-automation/#odoo-workflows). The portfolio includes 17 dark-mode editor screenshots, bilingual descriptions, and vector diagrams across the four projects.

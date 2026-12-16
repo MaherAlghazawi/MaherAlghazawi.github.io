@@ -1,0 +1,72 @@
+{
+  "name": "CRM duplicate check and replay · Synthetic demo",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d451e19c-6e63-4942-a836-fd93fd6d84db",
+      "name": "Manual start"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "return [{json: {saved: ['DEMO0100'], batch: [\n  { id: 'existing', contact: 'Demo-0100' },\n  { id: 'new', contact: ' demo 0101 ' },\n  { id: 'same batch', contact: 'DEMO-0101' },\n  { id: 'invalid', contact: 'unverified' },\n]}}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        0
+      ],
+      "name": "Load synthetic batch",
+      "id": "89c098cc-936d-4cbe-983c-321ab80adcc5"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "function contactKey(value) {\n  if (typeof value !== 'string') return null;\n  const key = value.trim().toUpperCase().replace(/[\\s-]/g, '');\n  return /^DEMO\\d{4}$/.test(key) ? key : null;\n}\n\nfunction partitionLeads(incoming, savedContacts) {\n  const seen = new Set(savedContacts.map(contactKey).filter(Boolean));\n  const insert = [];\n  const skipped = [];\n\n  for (const lead of incoming) {\n    const key = contactKey(lead.contact);\n    if (!key || seen.has(key)) {\n      skipped.push({ id: lead.id, reason: key ? 'duplicate' : 'invalid contact key' });\n      continue;\n    }\n    seen.add(key);\n    insert.push({ id: lead.id, contact: key });\n  }\n  return { insert, skipped };\n}\n\n\nconst { saved, batch } = $input.first().json;\nconst firstRun = partitionLeads(batch, saved);\nconst secondRun = partitionLeads(batch, [...saved, ...firstRun.insert.map(row => row.contact)]);\nreturn [{json: {firstRun, secondRun}}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        520,
+        0
+      ],
+      "name": "Check keys and replay",
+      "id": "653ffd13-0d25-469a-9b64-af3be2550122"
+    }
+  ],
+  "connections": {
+    "Manual start": {
+      "main": [
+        [
+          {
+            "node": "Load synthetic batch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load synthetic batch": {
+      "main": [
+        [
+          {
+            "node": "Check keys and replay",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

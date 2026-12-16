@@ -13,6 +13,13 @@
     <div><dt><span lang="en">Business need</span><span lang="ar">حاجة العمل</span></dt><dd><span lang="en">The retailer needed to handle product enquiries, orders and repairs across WhatsApp and email using the sales and inventory data already in Odoo.</span><span lang="ar">احتاج متجر الطابعات والأحبار إلى معالجة استفسارات المنتجات والطلبات والصيانة عبر واتساب والبريد، والاستفادة من بيانات المبيعات والمخزون الموجودة في Odoo.</span></dd></div>
     <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I wrote the Python REST API module and connected it to n8n so the workflows could look up products and stock, create sales orders and open repair requests in Odoo.</span><span lang="ar">طوّرت وحدة REST API بلغة Python وربطتها بـ n8n لاسترجاع بيانات المنتجات والمخزون وإنشاء أوامر البيع وفتح طلبات الصيانة في Odoo.</span></dd></div>
    </dl>
+   <details class="practice" id="stock-example">
+    <summary><span lang="en">Try a low-stock scenario</span><span lang="ar">مثال عند نقص المخزون</span></summary>
+    <div class="practice-inner">
+     <p><span lang="en">Illustrative order for two ink cartridges. The stock check returns one.</span><span lang="ar">طلب تجريبي لخرطوشتَي حبر. يبيّن فحص المخزون أن المتاح خرطوشة واحدة.</span></p>
+     <ol><li><span lang="en">Show the available quantity before the shopper confirms.</span><span lang="ar">اعرض الكمية المتاحة قبل تأكيد العميل.</span></li><li><span lang="en">Offer one cartridge now or refer the request to sales.</span><span lang="ar">اعرض شراء واحدة الآن أو إحالة الطلب إلى المبيعات.</span></li><li><span lang="en">Wait for a new confirmation. Keep the original order unsubmitted.</span><span lang="ar">انتظر موافقة العميل على تعديل الطلب قبل تسجيله في النظام.</span></li></ol>
+    </div>
+   </details>
    <div class="case-example">
     <strong><span lang="en">A WhatsApp order</span><span lang="ar">مثال على طلب عبر واتساب</span></strong>
     <p lang="en">A customer asks for two ink cartridges and shares the printer model. The assistant looks up the matching product and available stock in Odoo. It creates a sales order for two units once the customer confirms.</p>
