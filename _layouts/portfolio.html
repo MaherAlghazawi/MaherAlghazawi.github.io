@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title }}</title>
-<meta name="description" content="{{ page.description }}">
+<title>{{ page.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="https://maheralghazawi.github.io{{ page.permalink }}">
 <link rel="alternate" hreflang="en" href="https://maheralghazawi.github.io{{ page.case_en_path | default: "/" }}">
 <link rel="alternate" hreflang="ar" href="https://maheralghazawi.github.io{{ page.case_ar_path | default: "/ar/" }}">
@@ -13,8 +13,8 @@
 <meta property="og:url" content="https://maheralghazawi.github.io{{ page.permalink }}">
 <meta property="og:locale" content="{{ page.og_locale }}">
 <meta property="og:locale:alternate" content="{{ page.alternate_og_locale }}">
-<meta property="og:title" content="{{ page.title }}">
-<meta property="og:description" content="{{ page.description }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
 {% if page.case_project %}
 <meta property="og:image" content="https://maheralghazawi.github.io/assets/img/share/{{ page.case_project }}-{{ page.lang }}.jpg">
 {% else %}
@@ -22,7 +22,7 @@
 {% endif %}
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ page.title }}">
+<meta property="og:image:alt" content="{{ page.title | escape }}">
 <meta name="twitter:card" content="summary_large_image">
 <script>
 try {
@@ -44,20 +44,40 @@ try {
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://maheralghazawi.github.io/#person",
-  "name": "Maher Alghazawi",
-  "alternateName": "ماهر الغزاوي",
-  "jobTitle": "AI & Automation Engineer",
-  "description": {{ page.description | jsonify }},
-  "url": "https://maheralghazawi.github.io{{ page.permalink }}",
-  "image": "https://maheralghazawi.github.io/assets/thumb/maher-portrait.webp",
-  "email": "mailto:{{ site.data.contact.email }}",
-  "telephone": "{{ site.data.contact.phone_tel }}",
-  "address": {"@type": "PostalAddress", "addressLocality": "Damascus", "addressCountry": "SY"},
-  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Damascus University"},
-  "knowsAbout": ["AI agents", "Workflow automation", "n8n", "Python", "Large language models", "Retrieval-augmented generation", "API integrations", "Robotics"],
-  "sameAs": [{{ site.data.contact.linkedin_url | jsonify }}, {{ site.data.contact.github_url | jsonify }}]
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://maheralghazawi.github.io/#website",
+      "url": "https://maheralghazawi.github.io/",
+      "name": "Maher Alghazawi",
+      "alternateName": "ماهر الغزاوي",
+      "inLanguage": ["en", "ar"]
+    },
+    {
+      "@type": "ProfilePage",
+      "url": "https://maheralghazawi.github.io{{ page.permalink }}",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "inLanguage": "{{ page.lang }}",
+      "dateModified": "{{ page.last_modified_at }}",
+      "isPartOf": {"@id": "https://maheralghazawi.github.io/#website"},
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://maheralghazawi.github.io/#person",
+        "name": "Maher Alghazawi",
+        "alternateName": "ماهر الغزاوي",
+        "jobTitle": "AI & Automation Engineer",
+        "url": "https://maheralghazawi.github.io/",
+        "image": "https://maheralghazawi.github.io/assets/thumb/maher-portrait.webp",
+        "email": "mailto:{{ site.data.contact.email }}",
+        "telephone": "{{ site.data.contact.phone_tel }}",
+        "address": {"@type": "PostalAddress", "addressLocality": "Damascus", "addressCountry": "SY"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Damascus University"},
+        "knowsAbout": ["AI agents", "Workflow automation", "n8n", "Python", "Large language models", "Retrieval-augmented generation", "API integrations", "Robotics"],
+        "sameAs": [{{ site.data.contact.linkedin_url | jsonify }}, {{ site.data.contact.github_url | jsonify }}, {{ site.data.contact.krown_url | jsonify }}]
+      }
+    }
+  ]
 }
 </script>
 {% else %}
@@ -73,6 +93,7 @@ try {
       "description": {{ page.description | jsonify }},
       "url": "https://maheralghazawi.github.io{{ page.permalink }}",
       "inLanguage": "{{ page.lang }}",
+      {% if page.last_modified_at %}"dateModified": "{{ page.last_modified_at }}",{% endif %}
       {% if page.case_project %}"image": "https://maheralghazawi.github.io/assets/img/share/{{ page.case_project }}-{{ page.lang }}.jpg",
       {% endif %}"author": {"@type": "Person", "@id": "https://maheralghazawi.github.io/#person", "name": "Maher Alghazawi", "url": "https://maheralghazawi.github.io/"}
     },
@@ -90,7 +111,7 @@ try {
 {% endunless %}
 </head>
 <body>
-<a class="skip-link" href="#main-content"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
+<a class="skip-link" href="#main-content"><span>{% if page.lang == "en" %}Skip to content{% else %}انتقل إلى المحتوى{% endif %}</span></a>
 
 {% assign locale_prefix = "" %}
 {% if page.lang == "ar" %}{% assign locale_prefix = "/ar" %}{% endif %}
@@ -98,13 +119,13 @@ try {
 {% assign project_index_path = locale_prefix | append: "/projects/" %}
 <header class="bar">
  <div class="wrap">
-  <a class="brand" href="{{ portfolio_path }}"><svg class="brand-mark" viewBox="0 0 177 100" aria-hidden="true" focusable="false"><path fill="#fbfeff" d="M0 100V0H22L52 48.3871 82 0H107L52 88.7097 21 38.7097V100Z"/><path fill="#8ce1d5" d="M53 100 115 0 177 100H152L115 40.3226 78 100Z"/><circle cx="115" cy="85" r="11" fill="#8ce1d5"/></svg><b><span lang="en">Maher Alghazawi</span><span lang="ar">ماهر الغزاوي</span></b></a>
+  <a class="brand" href="{{ portfolio_path }}"><svg class="brand-mark" viewBox="0 0 177 100" aria-hidden="true" focusable="false"><path fill="#fbfeff" d="M0 100V0H22L52 48.3871 82 0H107L52 88.7097 21 38.7097V100Z"/><path fill="#8ce1d5" d="M53 100 115 0 177 100H152L115 40.3226 78 100Z"/><circle cx="115" cy="85" r="11" fill="#8ce1d5"/></svg><b><span>{% if page.lang == "en" %}Maher Alghazawi{% else %}ماهر الغزاوي{% endif %}</span></b></a>
   <nav aria-label="{{ page.nav_label }}">
-   <a href="{{ portfolio_path }}#featured"><span lang="en">Selected work</span><span lang="ar">أبرز الأعمال</span></a>
+   <a href="{{ portfolio_path }}#featured"><span>{% if page.lang == "en" %}Selected work{% else %}أبرز الأعمال{% endif %}</span></a>
    {% include menu-links.html %}
-   <a href="#contact"><span lang="en">Contact</span><span lang="ar">التواصل</span></a>
+   <a href="#contact"><span>{% if page.lang == "en" %}Contact{% else %}التواصل{% endif %}</span></a>
    <details class="nav-extra">
-    <summary><span lang="en">More</span><span lang="ar">المزيد</span></summary>
+    <summary><span>{% if page.lang == "en" %}More{% else %}المزيد{% endif %}</span></summary>
     <div>{% include menu-links.html %}</div>
    </details>
   </nav>
@@ -120,10 +141,10 @@ try {
 {% if page.case_project %}
  <section class="case-page">
   <div class="wrap">
-   <p class="project-back"><a href="{{ project_index_path }}"><span lang="en">All projects</span><span lang="ar">جميع المشاريع</span></a></p>
+   <p class="project-back"><a href="{{ project_index_path }}"><span>{% if page.lang == "en" %}All projects{% else %}جميع المشاريع{% endif %}</span></a></p>
    {% include {{ page.project_include }} %}
    {% if site.data.project_workflows[page.case_project] %}
-    <p class="note"><span lang="en">Editor screenshots show the n8n workflows in dark mode. Open the vector diagrams for readable node labels. Internal configuration details are obscured where they appear.</span><span lang="ar">تُظهر لقطات المحرّر مسارات n8n بالوضع الداكن. افتح المخططات القابلة للتكبير لقراءة أسماء العقد. حُجبت تفاصيل الإعدادات الداخلية في المواضع التي تظهر فيها.</span></p>
+    <p class="note"><span>{% if page.lang == "en" %}Editor screenshots show the n8n workflows in dark mode. Open the vector diagrams for readable node labels. Internal configuration details are obscured where they appear.{% else %}تُظهر لقطات المحرّر مسارات n8n بالوضع الداكن. افتح المخططات القابلة للتكبير لقراءة أسماء العقد. حُجبت تفاصيل الإعدادات الداخلية في المواضع التي تظهر فيها.{% endif %}</span></p>
    {% endif %}
    {% if site.data.contact.project_prompts[page.case_project] %}
     {% include project-contact.html %}
@@ -136,28 +157,31 @@ try {
 <div class="hero">
  <div class="wrap">
   <div class="hero-copy">
-   <p class="hero-name"><span lang="en">Maher Alghazawi · AI &amp; Automation Engineer</span><span lang="ar">ماهر الغزاوي · مهندس ذكاء اصطناعي وأتمتة</span></p>
-   <h1><span lang="en">I build AI-powered apps and automate workflows for sales, recruiting, and customer support.</span><span lang="ar">أبني تطبيقات ذكاء اصطناعي وأؤتمت عمليات المبيعات والتوظيف وخدمة العملاء.</span></h1>
+   <p class="hero-name">{% if page.lang == "en" %}AI &amp; Automation Engineer{% else %}مهندس ذكاء اصطناعي وأتمتة{% endif %}</p>
+   <h1>{% if page.lang == "en" %}Maher Alghazawi{% else %}ماهر الغزاوي{% endif %}</h1>
    <div class="summary">
-    <p lang="en">I connect your team’s tools with n8n, Python, and REST APIs, from data intake and validation to reporting and follow-up.</p>
-    <p lang="ar">أربط أدوات فريقك باستخدام <bdi dir="ltr">n8n</bdi> و<bdi dir="ltr">Python</bdi> وواجهات <bdi dir="ltr">REST</bdi>، من استقبال البيانات والتحقق منها إلى التقارير والمتابعة.</p>
+    {% if page.lang == "en" %}
+    <p>I build AI-powered apps and automate sales, recruiting, and customer support workflows with n8n, Python, and REST APIs.</p>
+    {% else %}
+    <p>أبني تطبيقات ذكاء اصطناعي وأؤتمت عمليات المبيعات والتوظيف وخدمة العملاء باستخدام <bdi dir="ltr">n8n</bdi> و<bdi dir="ltr">Python</bdi> وواجهات <bdi dir="ltr">REST</bdi>.</p>
+    {% endif %}
    </div>
    <div class="links">
-    <a class="primary" href="#contact"><span lang="en">Discuss a project</span><span lang="ar">ناقش مشروعًا</span></a>
-    <a href="#featured"><span lang="en">See my work</span><span lang="ar">شاهد أعمالي</span></a>
-    <a class="hero-contact" href="{{ site.data.contact.resume_url }}"><span lang="en">Résumé (English PDF)</span><span lang="ar">السيرة الذاتية (PDF بالإنجليزية)</span></a>
+    <a class="primary" href="#contact"><span>{% if page.lang == "en" %}Discuss a project{% else %}ناقش مشروعًا{% endif %}</span></a>
+    <a href="#featured"><span>{% if page.lang == "en" %}See my work{% else %}شاهد أعمالي{% endif %}</span></a>
+    <a class="hero-contact" href="{{ site.data.contact.resume_url }}"><span>{% if page.lang == "en" %}Résumé (English PDF){% else %}السيرة الذاتية (PDF بالإنجليزية){% endif %}</span></a>
    </div>
-   <p class="where"><span lang="en">Damascus, Syria · Open to remote engineering roles and freelance projects</span><span lang="ar">دمشق، سوريا · متاح لوظائف عن بُعد ومشاريع مستقلة</span></p>
+   <p class="where"><span>{% if page.lang == "en" %}Damascus, Syria · Open to remote engineering roles and freelance projects{% else %}دمشق، سوريا · متاح لوظائف عن بُعد ومشاريع مستقلة{% endif %}</span></p>
   </div>
   <div class="hero-visual">
    <div class="hero-network" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
    <img class="hero-portrait" src="/assets/thumb/maher-portrait.webp?v=2" srcset="/assets/thumb/maher-portrait-sm.webp 160w, /assets/thumb/maher-portrait.webp?v=2 512w" sizes="(max-width: 480px) 68px, (max-width: 760px) 108px, 222px" fetchpriority="high" alt="{% if page.lang == 'ar' %}صورة ماهر الغزاوي{% else %}Portrait of Maher Alghazawi{% endif %}" width="512" height="512">
   </div>
   <ul class="hero-proof" role="list">
-   <li><a href="{{ project_index_path }}gcc-lead-generation/"><b dir="ltr">6</b><span lang="en">Gulf countries covered by the lead-generation system</span><span lang="ar">دول خليجية يغطيها نظام توليد العملاء</span></a></li>
-   <li><a href="{{ project_index_path }}ai-recruiting/"><b dir="ltr">2,000+</b><span lang="en">CVs processed since February 2026 across eight connected n8n workflows</span><span lang="ar">سيرة ذاتية عالجها النظام منذ فبراير 2026 عبر ثمانية مسارات مترابطة في <bdi dir="ltr">n8n</bdi></span></a></li>
-   <li><a href="{{ project_index_path }}mualimi/"><b><span lang="en">Mualimi</span><span lang="ar">مُعلّمي</span></b><span lang="en">Published AI tutor for the Syrian curriculum</span><span lang="ar">تطبيق تعليمي منشور وفق المنهاج السوري</span></a></li>
-   <li><a href="{{ project_index_path }}robotics/#arc9"><b><span lang="en">Bronze</span><span lang="ar">برونزية</span></b><span lang="en">ARC9 Syria robotics competition, 2024</span><span lang="ar">مسابقة ARC9 سوريا للروبوتات، 2024</span></a></li>
+   <li><a href="{{ project_index_path }}gcc-lead-generation/"><b dir="ltr">6</b><span>{% if page.lang == "en" %}Gulf countries covered by the lead-generation system{% else %}دول خليجية يغطيها نظام توليد العملاء{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}ai-recruiting/"><b dir="ltr">2,000+</b><span>{% if page.lang == "en" %}CVs processed since February 2026 across eight connected n8n workflows{% else %}سيرة ذاتية عالجها النظام منذ فبراير 2026 عبر ثمانية مسارات مترابطة في <bdi dir="ltr">n8n</bdi>{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}mualimi/"><b><span>{% if page.lang == "en" %}Mualimi{% else %}مُعلّمي{% endif %}</span></b><span>{% if page.lang == "en" %}Published AI tutor for the Syrian curriculum{% else %}تطبيق تعليمي منشور وفق المنهاج السوري{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}robotics/#arc9"><b><span>{% if page.lang == "en" %}Bronze{% else %}برونزية{% endif %}</span></b><span>{% if page.lang == "en" %}ARC9 Syria robotics competition, 2024{% else %}مسابقة ARC9 سوريا للروبوتات، 2024{% endif %}</span></a></li>
   </ul>
   <ul class="hero-stack" role="list" dir="ltr">
    <li>n8n</li><li>Python</li><li>REST APIs</li><li>Applied AI</li>
@@ -168,7 +192,7 @@ try {
 <section id="featured" aria-labelledby="featured-heading">
  <div class="wrap">
   <div class="head">
-   <h2 id="featured-heading"><span lang="en">Selected work</span><span lang="ar">أبرز الأعمال</span></h2>
+   <h2 id="featured-heading"><span>{% if page.lang == "en" %}Selected work{% else %}أبرز الأعمال{% endif %}</span></h2>
   </div>
   <div class="featured-grid">
    <article class="featured-card">
@@ -177,10 +201,9 @@ try {
     </div>
     <div class="featured-copy">
      <p class="featured-stack">n8n · Apollo · CRM REST API</p>
-     <h3><span lang="en">GCC B2B lead generation</span><span lang="ar">توليد العملاء المحتملين لسوق الخليج</span></h3>
-     <p lang="en">I connected Apollo to an internal CRM for lead discovery across six Gulf countries. The integration checks for duplicates before using credits and supports daily and weekly reports.</p>
-     <p lang="ar">ربطت Apollo بنظام CRM عبر ست دول خليجية. يتحقّق المسار من السجلات الموجودة قبل استهلاك الأرصدة، ويدعم التقارير اليومية والأسبوعية.</p>
-     <a href="{{ project_index_path }}gcc-lead-generation/"><span lang="en">Read the lead generation case study</span><span lang="ar">اقرأ دراسة حالة توليد العملاء</span></a>
+     <h3><span>{% if page.lang == "en" %}GCC B2B lead generation{% else %}توليد العملاء المحتملين لسوق الخليج{% endif %}</span></h3>
+     <p>{% if page.lang == "en" %}I connected Apollo to an internal CRM for lead discovery across six Gulf countries. The integration checks for duplicates before using credits and supports daily and weekly reports.{% else %}ربطت Apollo بنظام CRM عبر ست دول خليجية. يتحقّق المسار من السجلات الموجودة قبل استهلاك الأرصدة، ويدعم التقارير اليومية والأسبوعية.{% endif %}</p>
+     <a href="{{ project_index_path }}gcc-lead-generation/"><span>{% if page.lang == "en" %}Read the lead generation case study{% else %}اقرأ دراسة حالة توليد العملاء{% endif %}</span></a>
     </div>
    </article>
    <article class="featured-card">
@@ -189,10 +212,9 @@ try {
     </div>
     <div class="featured-copy">
      <p class="featured-stack">n8n · OpenAI · OCR</p>
-     <h3><span lang="en">AI recruiting pipeline</span><span lang="ar">نظام توظيف بالذكاء الاصطناعي</span></h3>
-     <p lang="en">Eight n8n workflows collect CVs, read scanned documents with OCR, and support candidate matching and interview coordination.</p>
-     <p lang="ar">ثمانية مسارات في n8n تجمع السير الذاتية، وتعالج الملفات الممسوحة، وتدعم مطابقة المرشحين وتنسيق المقابلات.</p>
-     <a href="{{ project_index_path }}ai-recruiting/"><span lang="en">Read the recruiting case study</span><span lang="ar">اقرأ دراسة حالة التوظيف</span></a>
+     <h3><span>{% if page.lang == "en" %}AI recruiting pipeline{% else %}نظام توظيف بالذكاء الاصطناعي{% endif %}</span></h3>
+     <p>{% if page.lang == "en" %}Eight n8n workflows collect CVs, read scanned documents with OCR, and support candidate matching and interview coordination.{% else %}ثمانية مسارات في n8n تجمع السير الذاتية، وتعالج الملفات الممسوحة، وتدعم مطابقة المرشحين وتنسيق المقابلات.{% endif %}</p>
+     <a href="{{ project_index_path }}ai-recruiting/"><span>{% if page.lang == "en" %}Read the recruiting case study{% else %}اقرأ دراسة حالة التوظيف{% endif %}</span></a>
     </div>
    </article>
    <article class="featured-card">
@@ -201,29 +223,28 @@ try {
     </div>
     <div class="featured-copy">
      <p class="featured-stack">Flutter · Supabase</p>
-     <h3><span lang="en">Mualimi</span><span lang="ar">مُعلّمي</span></h3>
-     <p lang="en">I built and published an AI tutor for grades 9 and 12 science in Syria, with separate student, parent, and teacher accounts.</p>
-     <p lang="ar">بنيت ونشرت معلّمًا ذكيًا للصف التاسع والثالث الثانوي العلمي في سوريا، بحسابات للطلاب وأولياء الأمور والمعلمين.</p>
-     <a href="{{ project_index_path }}mualimi/"><span lang="en">Explore Mualimi</span><span lang="ar">استكشف تطبيق مُعلّمي</span></a>
+     <h3><span>{% if page.lang == "en" %}Mualimi{% else %}مُعلّمي{% endif %}</span></h3>
+     <p>{% if page.lang == "en" %}I built and published an AI tutor for grades 9 and 12 science in Syria, with separate student, parent, and teacher accounts.{% else %}بنيت ونشرت معلّمًا ذكيًا للصف التاسع والثالث الثانوي العلمي في سوريا، بحسابات للطلاب وأولياء الأمور والمعلمين.{% endif %}</p>
+     <a href="{{ project_index_path }}mualimi/"><span>{% if page.lang == "en" %}Explore Mualimi{% else %}استكشف تطبيق مُعلّمي{% endif %}</span></a>
     </div>
    </article>
   </div>
-  <p class="all-projects-link"><a href="{{ project_index_path }}"><span lang="en">View all projects</span><span lang="ar">عرض جميع المشاريع</span></a></p>
+  <p class="all-projects-link"><a href="{{ project_index_path }}"><span>{% if page.lang == "en" %}View all projects{% else %}عرض جميع المشاريع{% endif %}</span></a></p>
  </div>
 </section>
 
 <section id="experience">
  <div class="wrap">
-  <div class="head"><h2><span lang="en">Experience</span><span lang="ar">الخبرة العملية</span></h2></div>
+  <div class="head"><h2><span>{% if page.lang == "en" %}Experience{% else %}الخبرة العملية{% endif %}</span></h2></div>
   <div class="experience-grid">
-   <article><h3>We Got Nerds</h3><p class="sub"><span lang="en">AI &amp; Automation Specialist · October 2025–present</span><span lang="ar">أخصائي ذكاء اصطناعي وأتمتة · أكتوبر 2025–الآن</span></p><p lang="en">Built and monitored <a href="{{ project_index_path }}ai-recruiting/">recruiting workflows</a>, the <a href="{{ project_index_path }}gcc-lead-generation/">GCC lead integration</a>, and <a href="{{ project_index_path }}content-automation/">content approvals</a>.</p><p lang="ar">بنيت وراقبت <a href="{{ project_index_path }}ai-recruiting/">مسارات التوظيف</a> و<a href="{{ project_index_path }}gcc-lead-generation/">تكامل عملاء الخليج</a> و<a href="{{ project_index_path }}content-automation/">موافقات المحتوى</a>.</p></article>
-   <article><h3>2P PR &amp; Digital Marketing</h3><p class="sub"><span lang="en">June–October 2025</span><span lang="ar">يونيو–أكتوبر 2025</span></p><p lang="en">Built the <a href="{{ project_index_path }}smart-transport/">driver onboarding and approval integration</a> for an Arabic WhatsApp transport assistant.</p><p lang="ar">بنيت <a href="{{ project_index_path }}smart-transport/">تكامل تسجيل السائقين ومتابعة اعتمادهم</a> لمساعد نقل عربي عبر واتساب.</p></article>
-   <article><h3><span lang="en">Freelance</span><span lang="ar">العمل الحر</span></h3><p class="sub"><span lang="en">Technical Mentor &amp; AI Trainer · Part-time since October 2022</span><span lang="ar">مرشد تقني ومدرّب ذكاء اصطناعي · بدوام جزئي منذ أكتوبر 2022</span></p><p lang="en">Teach AI and programming and mentor project teams. Also built a freelance <a href="{{ project_index_path }}odoo-automation/">WhatsApp sales and service integration for Odoo</a>.</p><p lang="ar">أدرّب على الذكاء الاصطناعي والبرمجة وأرشد فرق المشاريع. ونفّذت أيضًا <a href="{{ project_index_path }}odoo-automation/">تكاملًا مستقلًا للمبيعات والخدمة عبر واتساب وOdoo</a>.</p></article>
+   <article><h3>We Got Nerds</h3><p class="sub"><span>{% if page.lang == "en" %}AI &amp; Automation Specialist · October 2025–present{% else %}أخصائي ذكاء اصطناعي وأتمتة · أكتوبر 2025–الآن{% endif %}</span></p><p>{% if page.lang == "en" %}Built and monitored <a href="{{ project_index_path }}ai-recruiting/">recruiting workflows</a>, the <a href="{{ project_index_path }}gcc-lead-generation/">GCC lead integration</a>, and <a href="{{ project_index_path }}content-automation/">content approvals</a>.{% else %}بنيت وراقبت <a href="{{ project_index_path }}ai-recruiting/">مسارات التوظيف</a> و<a href="{{ project_index_path }}gcc-lead-generation/">تكامل عملاء الخليج</a> و<a href="{{ project_index_path }}content-automation/">موافقات المحتوى</a>.{% endif %}</p></article>
+   <article><h3>2P PR &amp; Digital Marketing</h3><p class="sub"><span>{% if page.lang == "en" %}June–October 2025{% else %}يونيو–أكتوبر 2025{% endif %}</span></p><p>{% if page.lang == "en" %}Built the <a href="{{ project_index_path }}smart-transport/">driver onboarding and approval integration</a> for an Arabic WhatsApp transport assistant.{% else %}بنيت <a href="{{ project_index_path }}smart-transport/">تكامل تسجيل السائقين ومتابعة اعتمادهم</a> لمساعد نقل عربي عبر واتساب.{% endif %}</p></article>
+   <article><h3><span>{% if page.lang == "en" %}Freelance{% else %}العمل الحر{% endif %}</span></h3><p class="sub"><span>{% if page.lang == "en" %}Technical Mentor &amp; AI Trainer · Part-time since October 2022{% else %}مرشد تقني ومدرّب ذكاء اصطناعي · بدوام جزئي منذ أكتوبر 2022{% endif %}</span></p><p>{% if page.lang == "en" %}Teach AI and programming and mentor project teams. Also built a freelance <a href="{{ project_index_path }}odoo-automation/">WhatsApp sales and service integration for Odoo</a>.{% else %}أدرّب على الذكاء الاصطناعي والبرمجة وأرشد فرق المشاريع. ونفّذت أيضًا <a href="{{ project_index_path }}odoo-automation/">تكاملًا مستقلًا للمبيعات والخدمة عبر واتساب وOdoo</a>.{% endif %}</p></article>
   </div>
   <div class="experience-links">
-   <a href="{{ project_index_path }}robotics/"><span lang="en">Robotics</span><span lang="ar">الروبوتات</span></a>
-   <a href="#teaching"><span lang="en">Teaching</span><span lang="ar">التدريب</span></a>
-   <a href="#proof"><span lang="en">Credentials</span><span lang="ar">الشهادات</span></a>
+   <a href="{{ project_index_path }}robotics/"><span>{% if page.lang == "en" %}Robotics{% else %}الروبوتات{% endif %}</span></a>
+   <a href="#teaching"><span>{% if page.lang == "en" %}Teaching{% else %}التدريب{% endif %}</span></a>
+   <a href="#proof"><span>{% if page.lang == "en" %}Credentials{% else %}الشهادات{% endif %}</span></a>
   </div>
  </div>
 </section>
@@ -232,33 +253,28 @@ try {
 <section id="teaching">
  <div class="wrap">
   <div class="head">
-   <h2><span lang="en">Teaching and training</span><span lang="ar">التدريب والتعليم</span></h2>
-   <p lang="en">Freelance, part-time, since 2022.</p>
-   <p lang="ar">عمل حر بدوام جزئي منذ 2022.</p>
+   <h2><span>{% if page.lang == "en" %}Teaching and training{% else %}التدريب والتعليم{% endif %}</span></h2>
+   <p>{% if page.lang == "en" %}Freelance, part-time, since 2022.{% else %}عمل حر بدوام جزئي منذ 2022.{% endif %}</p>
   </div>
   <div class="two">
    <article class="item" id="codeavour">
-    <h3><span lang="en">Codeavour 5.0 International</span><span lang="ar">مسابقة Codeavour 5.0 الدولية</span></h3>
+    <h3><span>{% if page.lang == "en" %}Codeavour 5.0 International{% else %}مسابقة Codeavour 5.0 الدولية{% endif %}</span></h3>
     <p class="sub">2023–24</p>
-    <p lang="en">Trained student teams on AI computer-vision projects for skin and plant disease detection; one team won 3rd place nationally in Syria. Earned Codeavour's Accredited Training of Trainers certificate.</p>
-    <p lang="ar">درّبت فرق الطلاب على مشاريع رؤية حاسوبية بالذكاء الاصطناعي لكشف الأمراض الجلدية وأمراض النبات، وحصل أحد الفرق على المركز الثالث على مستوى سوريا. نلت شهادة مدرب معتمد من Codeavour.</p>
+    <p>{% if page.lang == "en" %}Trained student teams on AI computer-vision projects for skin and plant disease detection; one team won 3rd place nationally in Syria. Earned Codeavour's Accredited Training of Trainers certificate.{% else %}درّبت فرق الطلاب على مشاريع رؤية حاسوبية بالذكاء الاصطناعي لكشف الأمراض الجلدية وأمراض النبات، وحصل أحد الفرق على المركز الثالث على مستوى سوريا. نلت شهادة مدرب معتمد من Codeavour.{% endif %}</p>
     <div class="gallery">
-     <figure><a href="/assets/img/cert-codeavour.jpg"><img class="contain" src="/assets/thumb/cert-codeavour.webp" width="660" height="476" alt="{{ page.award_codeavour_alt }}" loading="lazy"></a><figcaption><span lang="en">Codeavour 5.0, accredited trainer, May 2024</span><span lang="ar">Codeavour 5.0، مدرب معتمد، أيار 2024</span></figcaption></figure>
+     <figure><a href="/assets/img/cert-codeavour.jpg"><img class="contain" src="/assets/thumb/cert-codeavour.webp" width="660" height="476" alt="{{ page.award_codeavour_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Codeavour 5.0, accredited trainer, May 2024{% else %}Codeavour 5.0، مدرب معتمد، أيار 2024{% endif %}</span></figcaption></figure>
     </div>
    </article>
    <article class="item" id="pictoblox">
-    <h3><span lang="en">AI and coding for ages 7–17</span><span lang="ar">الذكاء الاصطناعي والبرمجة للأعمار 7–17</span></h3>
-    <p lang="en">I taught Python, Scratch and AI to learners aged 7–17 through hands-on PictoBlox projects, including vision classifiers and a hand-tracking game.</p>
-    <p lang="ar">درّبت طلابًا بين 7 و17 عامًا على Python وScratch والذكاء الاصطناعي عبر مشاريع عملية في PictoBlox، منها مصنّفات صور ولعبة بتتبّع اليد.</p>
+    <h3><span>{% if page.lang == "en" %}AI and coding for ages 7–17{% else %}الذكاء الاصطناعي والبرمجة للأعمار 7–17{% endif %}</span></h3>
+    <p>{% if page.lang == "en" %}I taught Python, Scratch and AI to learners aged 7–17 through hands-on PictoBlox projects, including vision classifiers and a hand-tracking game.{% else %}درّبت طلابًا بين 7 و17 عامًا على Python وScratch والذكاء الاصطناعي عبر مشاريع عملية في PictoBlox، منها مصنّفات صور ولعبة بتتبّع اليد.{% endif %}</p>
    </article>
    <article class="item" id="workshops">
-    <h3><span lang="en">Generative AI workshops</span><span lang="ar">ورش الذكاء الاصطناعي التوليدي</span></h3>
-    <p class="sub"><span lang="en">Since 2024</span><span lang="ar">منذ 2024</span></p>
-    <p lang="en">Hands-on workshops on Generative AI, prompt engineering, AI tools and no-code automation for individuals and teams.</p>
-    <p lang="ar">ورش عملية في الذكاء الاصطناعي التوليدي، وهندسة الموجّهات، والأتمتة من دون برمجة للأفراد والفرق.</p>
-    <p lang="en"><strong>Sample exercise.</strong> Run a CRM batch twice, explain why the second run adds no records, and identify where the workflow checks for duplicates.</p>
-    <p lang="ar"><strong>تمرين تطبيقي.</strong> شغّل دفعة سجلات تجريبية مرتين، واشرح سبب عدم إضافة سجلات في الجولة الثانية، وحدد موضع التحقق من التكرار.</p>
-    <p><a href="{{ project_index_path }}gcc-lead-generation/#dedup-demo"><span lang="en">Try the exercise</span><span lang="ar">جرّب التمرين</span></a></p>
+    <h3><span>{% if page.lang == "en" %}Generative AI workshops{% else %}ورش الذكاء الاصطناعي التوليدي{% endif %}</span></h3>
+    <p class="sub"><span>{% if page.lang == "en" %}Since 2024{% else %}منذ 2024{% endif %}</span></p>
+    <p>{% if page.lang == "en" %}Hands-on workshops on Generative AI, prompt engineering, AI tools and no-code automation for individuals and teams.{% else %}ورش عملية في الذكاء الاصطناعي التوليدي، وهندسة الموجّهات، والأتمتة من دون برمجة للأفراد والفرق.{% endif %}</p>
+    <p>{% if page.lang == "en" %}<strong>Sample exercise.</strong> Run a CRM batch twice, explain why the second run adds no records, and identify where the workflow checks for duplicates.{% else %}<strong>تمرين تطبيقي.</strong> شغّل دفعة سجلات تجريبية مرتين، واشرح سبب عدم إضافة سجلات في الجولة الثانية، وحدد موضع التحقق من التكرار.{% endif %}</p>
+    <p><a href="{{ project_index_path }}gcc-lead-generation/#dedup-demo"><span>{% if page.lang == "en" %}Try the exercise{% else %}جرّب التمرين{% endif %}</span></a></p>
    </article>
   </div>
  </div>
@@ -268,56 +284,55 @@ try {
 <section id="proof">
  <div class="wrap">
   <div class="head">
-   <h2><span lang="en">Awards, certificates and education</span><span lang="ar">الجوائز والشهادات والتعليم</span></h2>
-   <p lang="en">Certificates with a public verification page link directly to the issuer.</p>
-   <p lang="ar">ترتبط الشهادات التي لها صفحة تحقق عامة بموقع الجهة المانحة مباشرةً.</p>
+   <h2><span>{% if page.lang == "en" %}Awards, certificates and education{% else %}الجوائز والشهادات والتعليم{% endif %}</span></h2>
+   <p>{% if page.lang == "en" %}Certificates with a public verification page link directly to the issuer.{% else %}ترتبط الشهادات التي لها صفحة تحقق عامة بموقع الجهة المانحة مباشرةً.{% endif %}</p>
   </div>
 
   <div class="two proof-grid">
    <div>
-    <h3><span lang="en">Awards</span><span lang="ar">الجوائز</span></h3>
+    <h3><span>{% if page.lang == "en" %}Awards{% else %}الجوائز{% endif %}</span></h3>
     <ul class="certs">
-     <li><div><span lang="en">Bronze medal (3rd place), ARC9 Syria Annual Robotic Competition, Robotics Projects category</span><span lang="ar">الميدالية البرونزية (المركز الثالث)، المسابقة السورية السنوية للروبوت ARC9، فئة المشاريع الروبوتية</span><br><span><span lang="en">Apr 2024</span><span lang="ar">نيسان 2024</span></span></div></li>
-     <li><div><span lang="en">3rd place nationally (Syria), Codeavour 5.0 International AI competition, as team trainer</span><span lang="ar">المركز الثالث على مستوى سوريا، مسابقة Codeavour 5.0 الدولية للذكاء الاصطناعي، بصفة مدرب الفريق</span><br><span>2023–24</span></div></li>
+     <li><div><span>{% if page.lang == "en" %}Bronze medal (3rd place), ARC9 Syria Annual Robotic Competition, Robotics Projects category{% else %}الميدالية البرونزية (المركز الثالث)، المسابقة السورية السنوية للروبوت ARC9، فئة المشاريع الروبوتية{% endif %}</span><br><span><span>{% if page.lang == "en" %}Apr 2024{% else %}نيسان 2024{% endif %}</span></span></div></li>
+     <li><div><span>{% if page.lang == "en" %}3rd place nationally (Syria), Codeavour 5.0 International AI competition, as team trainer{% else %}المركز الثالث على مستوى سوريا، مسابقة Codeavour 5.0 الدولية للذكاء الاصطناعي، بصفة مدرب الفريق{% endif %}</span><br><span>2023–24</span></div></li>
     </ul>
     <div class="gallery award-gallery">
-   <figure><a href="/assets/img/cert-arc9.jpg"><img class="contain" src="/assets/thumb/cert-arc9.webp" width="660" height="510" alt="{{ page.award_arc9_alt }}" loading="lazy"></a><figcaption><span lang="en">ARC9 Syria, bronze medal, Apr 2024</span><span lang="ar">ARC9 سوريا، الميدالية البرونزية، نيسان 2024</span></figcaption></figure>
+   <figure><a href="/assets/img/cert-arc9.jpg"><img class="contain" src="/assets/thumb/cert-arc9.webp" width="660" height="510" alt="{{ page.award_arc9_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}ARC9 Syria, bronze medal, Apr 2024{% else %}ARC9 سوريا، الميدالية البرونزية، نيسان 2024{% endif %}</span></figcaption></figure>
     </div>
    </div>
    <div>
-    <h3><span lang="en">Selected certificates</span><span lang="ar">شهادات مختارة</span></h3>
+    <h3><span>{% if page.lang == "en" %}Selected certificates{% else %}شهادات مختارة{% endif %}</span></h3>
     <ul class="certs">
-     <li><div>ChatGPT Prompt Engineering for Developers<br><span>DeepLearning.AI &amp; OpenAI, <span lang="en">Oct 2025</span><span lang="ar">تشرين الأول 2025</span></span></div><a aria-label="{{ page.verify_label }} ChatGPT Prompt Engineering for Developers" href="https://learn.deeplearning.ai/accomplishments/169eaae6-44a1-41cf-add4-507e568f395f"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Generative AI with Large Language Models<br><span>DeepLearning.AI &amp; AWS (Coursera), <span lang="en">Aug 2025</span><span lang="ar">آب 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI with Large Language Models" href="https://www.coursera.org/account/accomplishments/verify/YTFQUHB2MJ53"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Introduction to Retrieval Augmented Generation (RAG)<br><span>Coursera, <span lang="en">Aug 2025</span><span lang="ar">آب 2025</span></span></div><a aria-label="{{ page.verify_label }} Introduction to Retrieval Augmented Generation (RAG)" href="https://www.coursera.org/account/accomplishments/verify/YQDU7RAW4VCP"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>ChatGPT Prompt Engineering for Developers<br><span>DeepLearning.AI &amp; OpenAI, <span>{% if page.lang == "en" %}Oct 2025{% else %}تشرين الأول 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} ChatGPT Prompt Engineering for Developers" href="https://learn.deeplearning.ai/accomplishments/169eaae6-44a1-41cf-add4-507e568f395f"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
+     <li><div>Generative AI with Large Language Models<br><span>DeepLearning.AI &amp; AWS (Coursera), <span>{% if page.lang == "en" %}Aug 2025{% else %}آب 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} Generative AI with Large Language Models" href="https://www.coursera.org/account/accomplishments/verify/YTFQUHB2MJ53"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
+     <li><div>Introduction to Retrieval Augmented Generation (RAG)<br><span>Coursera, <span>{% if page.lang == "en" %}Aug 2025{% else %}آب 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} Introduction to Retrieval Augmented Generation (RAG)" href="https://www.coursera.org/account/accomplishments/verify/YQDU7RAW4VCP"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
     </ul>
-    <h3 style="margin-top:30px"><span lang="en">Education</span><span lang="ar">التعليم</span></h3>
+    <h3 style="margin-top:30px"><span>{% if page.lang == "en" %}Education{% else %}التعليم{% endif %}</span></h3>
     <ul class="certs">
-     <li><div><span lang="en">B.Sc. in Applied Sciences (Computer Technologies Engineering)</span><span lang="ar">إجازة في العلوم التطبيقية (هندسة تقانات الحاسوب)</span><br><span><span lang="en">Damascus University, Applied Faculty, 2022–2025</span><span lang="ar">جامعة دمشق، الكلية التطبيقية، 2022–2025</span></span></div></li>
-     <li><div><span lang="en">Technical Diploma in Computer &amp; Automation Engineering</span><span lang="ar">دبلوم تقاني في هندسة الحاسوب والأتمتة</span><br><span><span lang="en">Homs University, 2020–2022</span><span lang="ar">جامعة حمص، 2020–2022</span></span></div></li>
+     <li><div><span>{% if page.lang == "en" %}B.Sc. in Applied Sciences (Computer Technologies Engineering){% else %}إجازة في العلوم التطبيقية (هندسة تقانات الحاسوب){% endif %}</span><br><span><span>{% if page.lang == "en" %}Damascus University, Applied Faculty, 2022–2025{% else %}جامعة دمشق، الكلية التطبيقية، 2022–2025{% endif %}</span></span></div></li>
+     <li><div><span>{% if page.lang == "en" %}Technical Diploma in Computer &amp; Automation Engineering{% else %}دبلوم تقاني في هندسة الحاسوب والأتمتة{% endif %}</span><br><span><span>{% if page.lang == "en" %}Homs University, 2020–2022{% else %}جامعة حمص، 2020–2022{% endif %}</span></span></div></li>
     </ul>
    </div>
   </div>
   <details class="disclosure">
-    <summary><span lang="en">Other certificates and training</span><span lang="ar">شهادات ودورات أخرى</span></summary>
+    <summary><span>{% if page.lang == "en" %}Other certificates and training{% else %}شهادات ودورات أخرى{% endif %}</span></summary>
     <ul class="certs">
-     <li><div>Prompt Engineering for ChatGPT<br><span>Vanderbilt University (Coursera), <span lang="en">Jul 2025</span><span lang="ar">تموز 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for ChatGPT" href="https://www.coursera.org/account/accomplishments/verify/P5TCLPOBQHPX"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Generative AI Essentials: From Fundamentals to Real-World Applications<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI Essentials: From Fundamentals to Real-World Applications" href="https://www.coursera.org/account/accomplishments/verify/J1LX0NT3ITGF"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Prompt Engineering for Generative AI: Build Better AI Prompts<br><span>IBM (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for Generative AI: Build Better AI Prompts" href="https://www.coursera.org/account/accomplishments/verify/0X0J0ZP0UV9N"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Step into RPA<br><span>UiPath (Coursera), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div></li>
-     <li><div>Artificial Intelligence Essentials V2<br><span>IBM (Credly badge), <span lang="en">Jun 2025</span><span lang="ar">حزيران 2025</span></span></div><a aria-label="{{ page.verify_label }} Artificial Intelligence Essentials V2" href="https://www.credly.com/badges/a2aab53a-5893-4924-84a8-cca8643673bb"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>AI For Everyone<br><span>DeepLearning.AI (Coursera), <span lang="en">May 2025</span><span lang="ar">أيار 2025</span></span></div><a aria-label="{{ page.verify_label }} AI For Everyone" href="https://coursera.org/verify/GDNXUUDQCIJV"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
-     <li><div>Generative AI for Everyone<br><span>DeepLearning.AI (Coursera), <span lang="en">May 2025</span><span lang="ar">أيار 2025</span></span></div><a aria-label="{{ page.verify_label }} Generative AI for Everyone" href="https://www.coursera.org/account/accomplishments/verify/W5CG9YWQY06U"><span lang="en">Verify</span><span lang="ar">تحقق</span></a></li>
+     <li><div>Prompt Engineering for ChatGPT<br><span>Vanderbilt University (Coursera), <span>{% if page.lang == "en" %}Jul 2025{% else %}تموز 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for ChatGPT" href="https://www.coursera.org/account/accomplishments/verify/P5TCLPOBQHPX"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
+     <li><div>Generative AI Essentials: From Fundamentals to Real-World Applications<br><span>IBM (Coursera), <span>{% if page.lang == "en" %}Jun 2025{% else %}حزيران 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} Generative AI Essentials: From Fundamentals to Real-World Applications" href="https://www.coursera.org/account/accomplishments/verify/J1LX0NT3ITGF"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
+     <li><div>Prompt Engineering for Generative AI: Build Better AI Prompts<br><span>IBM (Coursera), <span>{% if page.lang == "en" %}Jun 2025{% else %}حزيران 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} Prompt Engineering for Generative AI: Build Better AI Prompts" href="https://www.coursera.org/account/accomplishments/verify/0X0J0ZP0UV9N"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
+     <li><div>Step into RPA<br><span>UiPath (Coursera), <span>{% if page.lang == "en" %}Jun 2025{% else %}حزيران 2025{% endif %}</span></span></div></li>
+     <li><div>Artificial Intelligence Essentials V2<br><span>IBM (Credly badge), <span>{% if page.lang == "en" %}Jun 2025{% else %}حزيران 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} Artificial Intelligence Essentials V2" href="https://www.credly.com/badges/a2aab53a-5893-4924-84a8-cca8643673bb"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
+     <li><div>AI For Everyone<br><span>DeepLearning.AI (Coursera), <span>{% if page.lang == "en" %}May 2025{% else %}أيار 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} AI For Everyone" href="https://coursera.org/verify/GDNXUUDQCIJV"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
+     <li><div>Generative AI for Everyone<br><span>DeepLearning.AI (Coursera), <span>{% if page.lang == "en" %}May 2025{% else %}أيار 2025{% endif %}</span></span></div><a aria-label="{{ page.verify_label }} Generative AI for Everyone" href="https://www.coursera.org/account/accomplishments/verify/W5CG9YWQY06U"><span>{% if page.lang == "en" %}Verify{% else %}تحقق{% endif %}</span></a></li>
     </ul>
     <div class="gallery award-gallery">
-   <figure><a href="/assets/img/cert-edraak.jpg"><img class="contain" src="/assets/thumb/cert-edraak.webp" width="660" height="468" alt="{{ page.award_edraak_alt }}" loading="lazy"></a><figcaption><span lang="en">Edraak, Train-the-Trainer, May 2024</span><span lang="ar">إدراك، تدريب المدربين، أيار 2024</span></figcaption></figure>
-   <figure><a href="/assets/img/cert-icdl.jpg"><img class="contain" src="/assets/thumb/cert-icdl.webp" width="660" height="466" alt="{{ page.award_icdl_alt }}" loading="lazy"></a><figcaption><span lang="en">ICDL Base, Jun 2025</span><span lang="ar">ICDL Base، حزيران 2025</span></figcaption></figure>
+   <figure><a href="/assets/img/cert-edraak.jpg"><img class="contain" src="/assets/thumb/cert-edraak.webp" width="660" height="468" alt="{{ page.award_edraak_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Edraak, Train-the-Trainer, May 2024{% else %}إدراك، تدريب المدربين، أيار 2024{% endif %}</span></figcaption></figure>
+   <figure><a href="/assets/img/cert-icdl.jpg"><img class="contain" src="/assets/thumb/cert-icdl.webp" width="660" height="466" alt="{{ page.award_icdl_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}ICDL Base, Jun 2025{% else %}ICDL Base، حزيران 2025{% endif %}</span></figcaption></figure>
     </div>
-    <h3 style="margin-top:30px"><span lang="en">Other training</span><span lang="ar">تدريبات أخرى</span></h3>
+    <h3 style="margin-top:30px"><span>{% if page.lang == "en" %}Other training{% else %}تدريبات أخرى{% endif %}</span></h3>
     <ul class="certs">
-     <li><div><span lang="en">Training of Trainers, Student Club of Languages and Informatics</span><span lang="ar">تدريب المدربين، النادي الطلابي للغات والمعلوماتية</span><br><span><span lang="en">May 2024</span><span lang="ar">أيار 2024</span></span></div></li>
-     <li><div><span lang="en">3-Day AI Camp: AI-Powered Employment Hack, Fonte Aperta</span><span lang="ar">معسكر ذكاء اصطناعي لثلاثة أيام، Fonte Aperta</span><br><span><span lang="en">Jul 2025</span><span lang="ar">تموز 2025</span></span></div></li>
-     <li><div><span lang="en">Researcher Workshop, Evo-Tech Incubator</span><span lang="ar">ورشة انطلاقة باحث، حاضنة Evo-Tech</span><br><span>2024</span></div></li>
+     <li><div><span>{% if page.lang == "en" %}Training of Trainers, Student Club of Languages and Informatics{% else %}تدريب المدربين، النادي الطلابي للغات والمعلوماتية{% endif %}</span><br><span><span>{% if page.lang == "en" %}May 2024{% else %}أيار 2024{% endif %}</span></span></div></li>
+     <li><div><span>{% if page.lang == "en" %}3-Day AI Camp: AI-Powered Employment Hack, Fonte Aperta{% else %}معسكر ذكاء اصطناعي لثلاثة أيام، Fonte Aperta{% endif %}</span><br><span><span>{% if page.lang == "en" %}Jul 2025{% else %}تموز 2025{% endif %}</span></span></div></li>
+     <li><div><span>{% if page.lang == "en" %}Researcher Workshop, Evo-Tech Incubator{% else %}ورشة انطلاقة باحث، حاضنة Evo-Tech{% endif %}</span><br><span>2024</span></div></li>
     </ul>
    </details>
  </div>
@@ -332,46 +347,45 @@ try {
 <footer id="contact">
  <div class="wrap">
   <div>
-   <h2><span lang="en">What would you like to automate?</span><span lang="ar">ما العملية التي تريد أتمتتها؟</span></h2>
-   <p lang="en">Tell me about the workflow, the tools you use, and what you want the system to do.</p>
-   <p lang="ar">أخبرني بالعملية التي تريد أتمتتها والأدوات التي تستخدمها والنتيجة التي تحتاج إليها.</p>
+   <h2><span>{% if page.lang == "en" %}What would you like to automate?{% else %}ما العملية التي تريد أتمتتها؟{% endif %}</span></h2>
+   <p>{% if page.lang == "en" %}Tell me about the workflow, the tools you use, and what you want the system to do.{% else %}أخبرني بالعملية التي تريد أتمتتها والأدوات التي تستخدمها والنتيجة التي تحتاج إليها.{% endif %}</p>
    <div class="contact-actions">
-    <a class="contact-primary" href="mailto:{{ site.data.contact.email }}?subject={{ site.data.contact.email_subject[page.lang] }}"><span lang="en">Email me</span><span lang="ar">راسلني بالبريد</span></a>
-    <a href="{{ site.data.contact.whatsapp_url }}?text={{ site.data.contact.whatsapp_text[page.lang] }}"><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a>
+    <a class="contact-primary" href="mailto:{{ site.data.contact.email }}?subject={{ site.data.contact.email_subject[page.lang] }}"><span>{% if page.lang == "en" %}Email me{% else %}راسلني بالبريد{% endif %}</span></a>
+    <a href="{{ site.data.contact.whatsapp_url }}?text={{ site.data.contact.whatsapp_text[page.lang] }}"><span>{% if page.lang == "en" %}WhatsApp{% else %}واتساب{% endif %}</span></a>
     <a href="{{ site.data.contact.linkedin_url }}">LinkedIn</a>
    </div>
    <ul class="footer-links">
     <li><a href="mailto:{{ site.data.contact.email }}"><bdi dir="ltr">{{ site.data.contact.email }}</bdi></a></li>
-    <li><a href="tel:{{ site.data.contact.phone_tel }}"><span lang="en">Call</span><span lang="ar">اتصال</span> <bdi dir="ltr">{{ site.data.contact.phone_display }}</bdi></a></li>
+    <li><a href="tel:{{ site.data.contact.phone_tel }}"><span>{% if page.lang == "en" %}Call{% else %}اتصال{% endif %}</span> <bdi dir="ltr">{{ site.data.contact.phone_display }}</bdi></a></li>
     <li><a href="{{ site.data.contact.github_url }}">GitHub</a></li>
    </ul>
-   <p class="small"><span lang="en">Hiring for a remote AI or automation role?</span><span lang="ar">تبحث عن مهندس ذكاء اصطناعي وأتمتة للعمل عن بُعد؟</span> <a href="{{ site.data.contact.resume_url }}"><span lang="en">Read my résumé (English PDF)</span><span lang="ar">اطّلع على سيرتي الذاتية بالإنجليزية</span></a></p>
+   <p class="small"><span>{% if page.lang == "en" %}Hiring for a remote AI or automation role?{% else %}تبحث عن مهندس ذكاء اصطناعي وأتمتة للعمل عن بُعد؟{% endif %}</span> <a href="{{ site.data.contact.resume_url }}"><span>{% if page.lang == "en" %}Read my résumé (English PDF){% else %}اطّلع على سيرتي الذاتية بالإنجليزية{% endif %}</span></a></p>
   </div>
  </div>
 </footer>
 
 <dialog id="viewer" aria-label="{{ page.image_viewer_label }}">
- <button type="button" id="close"><span lang="en">Close</span><span lang="ar">إغلاق</span></button>
+ <button type="button" id="close"><span>{% if page.lang == "en" %}Close{% else %}إغلاق{% endif %}</span></button>
  <img id="viewer-img" alt="">
 </dialog>
 
 <dialog id="workflow-viewer" aria-label="{{ page.workflow_viewer_label }}">
  <div class="workflow-toolbar">
-  <button type="button" id="workflow-close" autofocus><span lang="en">Close</span><span lang="ar">إغلاق</span></button>
-  <button type="button" id="workflow-fit"><span lang="en">Fit</span><span lang="ar">ملاءمة الشاشة</span></button>
-  <button type="button" id="workflow-actual"><span lang="en">Actual size</span><span lang="ar">الحجم الفعلي</span></button>
+  <button type="button" id="workflow-close" autofocus><span>{% if page.lang == "en" %}Close{% else %}إغلاق{% endif %}</span></button>
+  <button type="button" id="workflow-fit"><span>{% if page.lang == "en" %}Fit{% else %}ملاءمة الشاشة{% endif %}</span></button>
+  <button type="button" id="workflow-actual"><span>{% if page.lang == "en" %}Actual size{% else %}الحجم الفعلي{% endif %}</span></button>
   <button type="button" id="workflow-smaller" aria-label="{{ page.workflow_zoom_out }}">−</button>
   <button type="button" id="workflow-larger" aria-label="{{ page.workflow_zoom_in }}">+</button>
   <output id="workflow-zoom"></output>
-  <button type="button" id="workflow-compact" aria-expanded="true" aria-controls="workflow-stages"><span lang="en">Hide steps</span><span lang="ar">إخفاء الخطوات</span></button>
+  <button type="button" id="workflow-compact" aria-expanded="true" aria-controls="workflow-stages"><span>{% if page.lang == "en" %}Hide steps{% else %}إخفاء الخطوات{% endif %}</span></button>
  </div>
  <div id="workflow-stages" hidden>
-  <button type="button" id="workflow-start"><span lang="en">Start at the first step</span><span lang="ar">ابدأ من أول خطوة</span></button>
-  <button type="button" id="workflow-prev"><span lang="en">Previous</span><span lang="ar">السابق</span></button>
-  <button type="button" id="workflow-next"><span lang="en">Next</span><span lang="ar">التالي</span></button>
+  <button type="button" id="workflow-start"><span>{% if page.lang == "en" %}Start at the first step{% else %}ابدأ من أول خطوة{% endif %}</span></button>
+  <button type="button" id="workflow-prev"><span>{% if page.lang == "en" %}Previous{% else %}السابق{% endif %}</span></button>
+  <button type="button" id="workflow-next"><span>{% if page.lang == "en" %}Next{% else %}التالي{% endif %}</span></button>
   <output id="workflow-stage" dir="ltr" aria-live="polite"></output>
  </div>
- <p class="workflow-touch-hint"><span lang="en">Swipe to explore the image. Use + or − to adjust the zoom.</span><span lang="ar">اسحب لاستكشاف الصورة، واستخدم زري التكبير والتصغير لضبط العرض.</span></p>
+ <p class="workflow-touch-hint"><span>{% if page.lang == "en" %}Swipe to explore the image. Use + or − to adjust the zoom.{% else %}اسحب لاستكشاف الصورة، واستخدم زري التكبير والتصغير لضبط العرض.{% endif %}</span></p>
  <div id="workflow-viewport" tabindex="0" role="region" aria-label="{{ page.workflow_label }}">
   <div id="workflow-canvas">
    <img id="workflow-img" alt="">

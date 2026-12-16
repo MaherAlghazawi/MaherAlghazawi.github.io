@@ -15,8 +15,12 @@ permalink: /sitemap.xml
 {%- endif %}
  <url>
   <loc>https://maheralghazawi.github.io{{ p.permalink }}</loc>
+  {%- if p.last_modified_at %}
+  <lastmod>{{ p.last_modified_at }}</lastmod>
+  {%- endif %}
   <xhtml:link rel="alternate" hreflang="en" href="https://maheralghazawi.github.io{{ en_path }}"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://maheralghazawi.github.io{{ ar_path }}"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://maheralghazawi.github.io{{ en_path }}"/>
  </url>
 {%- endfor %}
 </urlset>

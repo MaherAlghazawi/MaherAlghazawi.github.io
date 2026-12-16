@@ -1,28 +1,27 @@
   <article class="item" id="content">
    <span class="tag">We Got Nerds, n8n</span>
-   <h1><span lang="en">Social media content engine</span><span lang="ar">محرك محتوى لوسائل التواصل</span></h1>
-   <p class="case-outcome"><span lang="en">A short brief becomes a draft for each platform. A reviewer checks the copy and visual, requests revisions and approves the post by email before scheduling.</span><span lang="ar">يتحوّل وصف قصير إلى مسوّدة تناسب كل منصة. يراجع المسؤول النص والتصميم ويطلب التعديلات اللازمة، ثم يوافق على المنشور بالبريد قبل جدولته.</span></p>
+   <h1><span>{% if page.lang == "en" %}Social media content engine{% else %}محرك محتوى لوسائل التواصل{% endif %}</span></h1>
+   <p class="case-outcome"><span>{% if page.lang == "en" %}A short brief becomes a draft for each platform. A reviewer checks the copy and visual, requests revisions and approves the post by email before scheduling.{% else %}يتحوّل وصف قصير إلى مسوّدة تناسب كل منصة. يراجع المسؤول النص والتصميم ويطلب التعديلات اللازمة، ثم يوافق على المنشور بالبريد قبل جدولته.{% endif %}</span></p>
    <dl class="case-summary">
-    <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I built the n8n workflow for drafting copy and visuals, collecting feedback, and recording email approval before scheduling.</span><span lang="ar">بنيت مسار n8n لإعداد النص والصورة، وجمع الملاحظات، وتسجيل الموافقة بالبريد قبل الجدولة.</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built the n8n workflow for drafting copy and visuals, collecting feedback, and recording email approval before scheduling.{% else %}بنيت مسار n8n لإعداد النص والصورة، وجمع الملاحظات، وتسجيل الموافقة بالبريد قبل الجدولة.{% endif %}</span></dd></div>
    </dl>
    <ol role="list" class="route c-amber">
-    <li><span lang="en">Short brief</span><span lang="ar">وصف قصير</span></li>
-    <li class="hub"><span lang="en">Captions per platform (OpenAI)</span><span lang="ar">نصوص لكل منصة (OpenAI)</span></li>
-    <li class="hub"><span lang="en">Visual design (Gemini)</span><span lang="ar">تصميم الصورة (Gemini)</span></li>
-    <li><span lang="en">Revise on feedback</span><span lang="ar">تعديل حسب الملاحظات</span></li>
-    <li><span lang="en">Email approval</span><span lang="ar">موافقة بالبريد</span></li>
-    <li><span lang="en">Scheduled post</span><span lang="ar">نشر مجدول</span></li>
+    <li><span>{% if page.lang == "en" %}Short brief{% else %}وصف قصير{% endif %}</span></li>
+    <li class="hub"><span>{% if page.lang == "en" %}Captions per platform (OpenAI){% else %}نصوص لكل منصة (OpenAI){% endif %}</span></li>
+    <li class="hub"><span>{% if page.lang == "en" %}Visual design (Gemini){% else %}تصميم الصورة (Gemini){% endif %}</span></li>
+    <li><span>{% if page.lang == "en" %}Revise on feedback{% else %}تعديل حسب الملاحظات{% endif %}</span></li>
+    <li><span>{% if page.lang == "en" %}Email approval{% else %}موافقة بالبريد{% endif %}</span></li>
+    <li><span>{% if page.lang == "en" %}Scheduled post{% else %}نشر مجدول{% endif %}</span></li>
    </ol>
    <div class="case-example">
-    <strong><span lang="en">Illustrative example without client data</span><span lang="ar">مثال توضيحي من دون بيانات عملاء</span></strong>
-    <p lang="en"><b>Brief</b> — “Announce a free workshop.”<br><b>Review</b> — Add the topic, date and how to register.<br><b>Approved copy</b> — “Join our free spreadsheet workshop on Thursday at 5 pm. Register through the link in our bio.”</p>
-    <p lang="ar"><b>الوصف الأولي</b> — «أعلن عن ورشة مجانية».<br><b>ملاحظة المراجع</b> — أضف الموضوع والموعد وطريقة التسجيل.<br><b>النص بعد الموافقة</b> — «انضم إلى ورشتنا المجانية عن جداول البيانات يوم الخميس الساعة الخامسة مساءً. سجّل من الرابط في نبذة الحساب».</p>
+    <strong><span>{% if page.lang == "en" %}Illustrative example without client data{% else %}مثال توضيحي من دون بيانات عملاء{% endif %}</span></strong>
+    <p>{% if page.lang == "en" %}<b>Brief</b> — “Announce a free workshop.”<br><b>Review</b> — Add the topic, date and how to register.<br><b>Approved copy</b> — “Join our free spreadsheet workshop on Thursday at 5 pm. Register through the link in our bio.”{% else %}<b>الوصف الأولي</b> — «أعلن عن ورشة مجانية».<br><b>ملاحظة المراجع</b> — أضف الموضوع والموعد وطريقة التسجيل.<br><b>النص بعد الموافقة</b> — «انضم إلى ورشتنا المجانية عن جداول البيانات يوم الخميس الساعة الخامسة مساءً. سجّل من الرابط في نبذة الحساب».{% endif %}</p>
    </div>
    <details class="practice" id="review-example">
-    <summary><span lang="en">What if the reviewer rejects a draft?</span><span lang="ar">ماذا لو رفض المسؤول المسودة؟</span></summary>
+    <summary><span>{% if page.lang == "en" %}What if the reviewer rejects a draft?{% else %}ماذا لو رفض المسؤول المسودة؟{% endif %}</span></summary>
     <div class="practice-inner">
-     <p><span lang="en">Example of a workshop announcement with a missing registration link.</span><span lang="ar">مثال لإعلان ورشة ينقصه رابط التسجيل.</span></p>
-     <ol><li><span lang="en">The reviewer asks for a link. The draft stays unscheduled.</span><span lang="ar">يطلب المراجع إضافة الرابط، وتبقى المسودة خارج جدول النشر.</span></li><li><span lang="en">The editor adds the link and sends the revised draft back for review.</span><span lang="ar">يضيف المحرّر الرابط ويعيد النسخة المعدلة إلى المراجع.</span></li><li><span lang="en">Only the approved version is scheduled.</span><span lang="ar">تُجدول النسخة التي نالت الموافقة فقط.</span></li></ol>
+     <p><span>{% if page.lang == "en" %}Example of a workshop announcement with a missing registration link.{% else %}مثال لإعلان ورشة ينقصه رابط التسجيل.{% endif %}</span></p>
+     <ol><li><span>{% if page.lang == "en" %}The reviewer asks for a link. The draft stays unscheduled.{% else %}يطلب المراجع إضافة الرابط، وتبقى المسودة خارج جدول النشر.{% endif %}</span></li><li><span>{% if page.lang == "en" %}The editor adds the link and sends the revised draft back for review.{% else %}يضيف المحرّر الرابط ويعيد النسخة المعدلة إلى المراجع.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Only the approved version is scheduled.{% else %}تُجدول النسخة التي نالت الموافقة فقط.{% endif %}</span></li></ol>
     </div>
    </details>
    {% include project-workflows.html project="content" heading="h2" %}

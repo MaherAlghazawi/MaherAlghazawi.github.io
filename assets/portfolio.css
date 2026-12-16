@@ -16,7 +16,6 @@ html{scroll-padding-top:84px}
 body{margin:0;background:var(--paper);color:var(--ink);
   font:17px/1.6 "DM Sans","IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
 html[data-lang=ar] body{font-family:"IBM Plex Sans Arabic","DM Sans",Arial,sans-serif;line-height:1.75}
-html[data-lang=en] body [lang=ar]:not(#language-link), html[data-lang=ar] body [lang=en]:not(#language-link){display:none !important}
 a{color:var(--teal);text-underline-offset:3px}
 a:hover{color:var(--heading)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}

@@ -1,85 +1,80 @@
 <article id="hardware">
   <div class="head">
-   <h1><span lang="en">Robotics and hardware</span><span lang="ar">الروبوتات والعتاد</span></h1>
-   <p class="case-outcome"><span lang="en">Our warehouse robot earned bronze at ARC9 Syria in April 2024. It reads product QR codes, sorts items and counts stock.</span><span lang="ar">حصد روبوت المستودعات الذي بنيناه الميدالية البرونزية في مسابقة <bdi dir="ltr">ARC9</bdi> سوريا في نيسان 2024. يقرأ الروبوت رموز المنتجات ويفرزها ويحصي المخزون.</span></p>
+   <h1><span>{% if page.lang == "en" %}Robotics and hardware{% else %}الروبوتات والعتاد{% endif %}</span></h1>
+   <p class="case-outcome"><span>{% if page.lang == "en" %}Our warehouse robot earned bronze at ARC9 Syria in April 2024. It reads product QR codes, sorts items and counts stock.{% else %}حصد روبوت المستودعات الذي بنيناه الميدالية البرونزية في مسابقة <bdi dir="ltr">ARC9</bdi> سوريا في نيسان 2024. يقرأ الروبوت رموز المنتجات ويفرزها ويحصي المخزون.{% endif %}</span></p>
   </div>
    <details class="practice" id="sorting-example">
-    <summary><span lang="en">Follow one item through the warehouse robot</span><span lang="ar">تتبّع قطعة في روبوت المستودعات</span></summary>
+    <summary><span>{% if page.lang == "en" %}Follow one item through the warehouse robot{% else %}تتبّع قطعة في روبوت المستودعات{% endif %}</span></summary>
     <div class="practice-inner">
-     <p><span lang="en">I built the robot with my teammate on Machine Profs. This simplified example illustrates our sorting and counting process.</span><span lang="ar">بنيتُ الروبوت مع زميلي في فريق Machine Profs. يوضّح هذا المثال المبسّط تسلسل الفرز والعدّ في مشروعنا.</span></p>
-     <ol><li><span lang="en">A camera reads the QR code on a test box.</span><span lang="ar">تقرأ الكاميرا رمز الصندوق التجريبي.</span></li><li><span lang="en">Python and OpenCV identify the product so the arm can sort it.</span><span lang="ar">يُحدّد البرنامج نوع المنتج باستخدام Python وOpenCV لتفرزه الذراع.</span></li><li><span lang="en">Counting that box changes the example inventory from 2 to 3.</span><span lang="ar">بعد عدّ الصندوق يرتفع المخزون في المثال من قطعتين إلى ثلاث قطع.</span></li></ol>
+     <p><span>{% if page.lang == "en" %}I built the robot with my teammate on Machine Profs. This simplified example illustrates our sorting and counting process.{% else %}بنيتُ الروبوت مع زميلي في فريق Machine Profs. يوضّح هذا المثال المبسّط تسلسل الفرز والعدّ في مشروعنا.{% endif %}</span></p>
+     <ol><li><span>{% if page.lang == "en" %}A camera reads the QR code on a test box.{% else %}تقرأ الكاميرا رمز الصندوق التجريبي.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Python and OpenCV identify the product so the arm can sort it.{% else %}يُحدّد البرنامج نوع المنتج باستخدام Python وOpenCV لتفرزه الذراع.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Counting that box changes the example inventory from 2 to 3.{% else %}بعد عدّ الصندوق يرتفع المخزون في المثال من قطعتين إلى ثلاث قطع.{% endif %}</span></li></ol>
     </div>
    </details>
 
   <article class="item" id="arc9">
-   <span class="tag"><span lang="en">Bronze medal, ARC9 Syria 2024</span><span lang="ar">الميدالية البرونزية، ARC9 سوريا 2024</span></span>
-   <h2 class="case-subheading"><span lang="en">Warehouse management robot</span><span lang="ar">روبوت إدارة المستودعات</span></h2>
-   <p class="sub"><span lang="en"><strong>My role</strong> · I co-built the warehouse robot as one of two members of Machine Profs.</span><span lang="ar"><strong>دوري</strong> · شاركتُ زميلي في فريق <bdi dir="ltr">Machine Profs</bdi> المكوّن من شخصين في بناء روبوت المستودعات.</span></p>
+   <span class="tag"><span>{% if page.lang == "en" %}Bronze medal, ARC9 Syria 2024{% else %}الميدالية البرونزية، ARC9 سوريا 2024{% endif %}</span></span>
+   <h2 class="case-subheading"><span>{% if page.lang == "en" %}Warehouse management robot{% else %}روبوت إدارة المستودعات{% endif %}</span></h2>
+   <p class="sub"><span>{% if page.lang == "en" %}<strong>My role</strong> · I co-built the warehouse robot as one of two members of Machine Profs.{% else %}<strong>دوري</strong> · شاركتُ زميلي في فريق <bdi dir="ltr">Machine Profs</bdi> المكوّن من شخصين في بناء روبوت المستودعات.{% endif %}</span></p>
    <div class="project-visuals robot-preview">
     <div class="gallery">
      <figure>
       <a href="/assets/img/arc-1.jpg"><img src="/assets/thumb/arc-1.webp" width="660" height="371" alt="{{ page.warehouse_arm_alt }}" loading="lazy"></a>
-      <figcaption><span lang="en">The competition robot and its servo arm.</span><span lang="ar">الروبوت الذي شارك في المسابقة وذراعه.</span></figcaption>
+      <figcaption><span>{% if page.lang == "en" %}The competition robot and its servo arm.{% else %}الروبوت الذي شارك في المسابقة وذراعه.{% endif %}</span></figcaption>
      </figure>
     </div>
     <div>
-     <p lang="en">A four-wheel robot with a servo arm and a cargo bay that sorts and counts stock. A camera with Python and OpenCV identifies products by QR code, and a fire detector triggers an alarm and a water pump. Arduino firmware drives the motors, servos and sensors, and a C# Windows Forms app controls the robot from a PC. Won 3rd place in the Robotics Projects category of the Syria Annual Robotic Competition.</p>
-     <p lang="ar">روبوت بأربع عجلات مع ذراع سيرفو وحجرة حمولة، يفرز المخزون ويعدّه. تتعرف كاميرا تعمل بـ Python وOpenCV على المنتجات عبر رمز QR، ويطلق كاشف حريق إنذارًا ومضخة ماء. برمجيات Arduino تتحكم بالمحركات والسيرفو والحساسات، وتطبيق C# Windows Forms يتحكم بالروبوت من الحاسوب. حصل على المركز الثالث في فئة المشاريع الروبوتية في المسابقة السورية السنوية للروبوت.</p>
+     <p>{% if page.lang == "en" %}A four-wheel robot with a servo arm and a cargo bay that sorts and counts stock. A camera with Python and OpenCV identifies products by QR code, and a fire detector triggers an alarm and a water pump. Arduino firmware drives the motors, servos and sensors, and a C# Windows Forms app controls the robot from a PC. Won 3rd place in the Robotics Projects category of the Syria Annual Robotic Competition.{% else %}روبوت بأربع عجلات مع ذراع سيرفو وحجرة حمولة، يفرز المخزون ويعدّه. تتعرف كاميرا تعمل بـ Python وOpenCV على المنتجات عبر رمز QR، ويطلق كاشف حريق إنذارًا ومضخة ماء. برمجيات Arduino تتحكم بالمحركات والسيرفو والحساسات، وتطبيق C# Windows Forms يتحكم بالروبوت من الحاسوب. حصل على المركز الثالث في فئة المشاريع الروبوتية في المسابقة السورية السنوية للروبوت.{% endif %}</p>
     </div>
    </div>
    <div class="gallery">
     <figure><a href="/assets/img/arc-2.jpg"><img src="/assets/thumb/arc-2.webp" alt="{{ page.warehouse_control_alt }}" loading="lazy"></a></figure>
     <figure><a href="/assets/img/arc-3.jpg"><img src="/assets/thumb/arc-3.webp" alt="{{ page.warehouse_software_alt }}" loading="lazy"></a></figure>
-    <figure><a href="/assets/img/arc-poster.jpg"><img class="contain" src="/assets/thumb/arc-poster.webp" alt="{{ page.warehouse_poster_alt }}" loading="lazy"></a><figcaption><span lang="en">Competition poster</span><span lang="ar">ملصق المشروع في المسابقة</span></figcaption></figure>
+    <figure><a href="/assets/img/arc-poster.jpg"><img class="contain" src="/assets/thumb/arc-poster.webp" alt="{{ page.warehouse_poster_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Competition poster{% else %}ملصق المشروع في المسابقة{% endif %}</span></figcaption></figure>
    </div>
-   <div class="stack"><b><span lang="en">Stack</span><span lang="ar">التقنيات</span></b> Raspberry Pi, Arduino (C/C++), Python, OpenCV, cvzone, C# Windows Forms.</div>
+   <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Raspberry Pi, Arduino (C/C++), Python, OpenCV, cvzone, C# Windows Forms.</div>
   </article>
 
   <details class="disclosure">
-    <summary><span lang="en">More robotics and student projects</span><span lang="ar">المزيد من مشاريع الروبوتات والطلاب</span></summary>
+    <summary><span>{% if page.lang == "en" %}More robotics and student projects{% else %}المزيد من مشاريع الروبوتات والطلاب{% endif %}</span></summary>
   <article class="item" id="sdsar">
-   <span class="tag"><span lang="en">Mentor and firmware developer, 2025–2026</span><span lang="ar">مشرف ومطور البرمجيات المدمجة، 2025–2026</span></span>
-   <h2 class="case-subheading"><span lang="en">SD-SAR rescue-drone payload (ESP32)</span><span lang="ar">حمولة طائرة الإنقاذ SD-SAR (ESP32)</span></h2>
-   <ul lang="en">
+   <span class="tag"><span>{% if page.lang == "en" %}Mentor and firmware developer, 2025–2026{% else %}مشرف ومطور البرمجيات المدمجة، 2025–2026{% endif %}</span></span>
+   <h2 class="case-subheading"><span>{% if page.lang == "en" %}SD-SAR rescue-drone payload (ESP32){% else %}حمولة طائرة الإنقاذ SD-SAR (ESP32){% endif %}</span></h2>
+   <ul>{% if page.lang == "en" %}
     <li>ESP32 firmware that runs its own Wi-Fi access point and serves an Arabic web control panel: live status, pump, searchlight, payload arm and drop, and an emergency stop.</li>
     <li>Two independent payloads, a first-aid kit and a flotation device, with a safety interlock that never moves both at once.</li>
     <li>Water-level and light sensors; the searchlight turns on by itself in the dark. Circuit designed in Fritzing with MOSFET drivers and flyback diodes.</li>
-   </ul>
-   <ul lang="ar">
+   {% else %}
     <li>برمجيات ESP32 تشغّل نقطة Wi-Fi خاصة بها وتقدّم لوحة تحكم ويب بالعربية: الحالة المباشرة، والمضخة، والكشاف، وتسليح الحمولة وإسقاطها، وزر إيقاف طارئ.</li>
     <li>حمولتان مستقلتان، حقيبة إسعاف أولي وطوق نجاة، مع قفل أمان يمنع تحريكهما معًا.</li>
     <li>حساس لمستوى الماء وآخر للضوء، ويعمل الكشاف تلقائيًا في الظلام. الدارة مصممة في Fritzing مع مشغلات MOSFET وثنائيات حماية.</li>
-   </ul>
+   {% endif %}</ul>
    <div class="gallery">
     <figure><a href="/assets/img/sdsar-drone.jpg"><img src="/assets/thumb/sdsar-drone.webp" alt="{{ page.drone_alt }}" loading="lazy"></a></figure>
-    <figure><a href="/assets/img/sdsar-circuit.jpg"><img class="contain" src="/assets/thumb/sdsar-circuit.webp" alt="{{ page.drone_circuit_alt }}" loading="lazy"></a><figcaption><span lang="en">Payload circuit (Fritzing)</span><span lang="ar">دارة الحمولة (Fritzing)</span></figcaption></figure>
+    <figure><a href="/assets/img/sdsar-circuit.jpg"><img class="contain" src="/assets/thumb/sdsar-circuit.webp" alt="{{ page.drone_circuit_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Payload circuit (Fritzing){% else %}دارة الحمولة (Fritzing){% endif %}</span></figcaption></figure>
    </div>
   </article>
 
   <article class="item" id="wheelchair">
-   <span class="tag"><span lang="en">Diploma graduation project, 2022</span><span lang="ar">مشروع تخرج الدبلوم، 2022</span></span>
-   <h2 class="case-subheading"><span lang="en">Head-gesture wheelchair for quadriplegic patients</span><span lang="ar">كرسي متحرك بحركة الرأس لمرضى الشلل الرباعي</span></h2>
-   <p lang="en">An MPU6050 motion sensor reads the user's head tilt and the Arduino steers two DC motors with PWM; an ultrasonic sensor warns of obstacles with a buzzer. Team of 4.</p>
-   <p lang="ar">يقرأ حساس الحركة MPU6050 ميلان رأس المستخدم، ويوجّه Arduino محركين بتقنية PWM، ويحذّر حساس فوق صوتي من العوائق بصافرة. فريق من 4 أشخاص.</p>
+   <span class="tag"><span>{% if page.lang == "en" %}Diploma graduation project, 2022{% else %}مشروع تخرج الدبلوم، 2022{% endif %}</span></span>
+   <h2 class="case-subheading"><span>{% if page.lang == "en" %}Head-gesture wheelchair for quadriplegic patients{% else %}كرسي متحرك بحركة الرأس لمرضى الشلل الرباعي{% endif %}</span></h2>
+   <p>{% if page.lang == "en" %}An MPU6050 motion sensor reads the user's head tilt and the Arduino steers two DC motors with PWM; an ultrasonic sensor warns of obstacles with a buzzer. Team of 4.{% else %}يقرأ حساس الحركة MPU6050 ميلان رأس المستخدم، ويوجّه Arduino محركين بتقنية PWM، ويحذّر حساس فوق صوتي من العوائق بصافرة. فريق من 4 أشخاص.{% endif %}</p>
    <div class="gallery">
     <figure><a href="/assets/img/wheelchair.jpg"><img src="/assets/thumb/wheelchair.webp" alt="{{ page.wheelchair_alt }}" loading="lazy"></a></figure>
    </div>
   </article>
 
   <article class="item" id="students">
-   <span class="tag"><span lang="en">Mentor, circuit designer and firmware developer, 2022–2026</span><span lang="ar">مشرف ومصمم دارات ومطور برمجيات مدمجة، 2022–2026</span></span>
-   <h2 class="case-subheading"><span lang="en">Nine graduation projects I mentored</span><span lang="ar">الإشراف على تسعة مشاريع تخرج</span></h2>
-   <p lang="en">I mentored nine graduation project teams, designed the circuits and wrote the Arduino firmware.</p>
-   <p lang="ar">صمّمت الدارات، وكتبت برمجيات Arduino، وأشرفت على الفرق.</p>
-   <ul class="list-cols" lang="en">
+   <span class="tag"><span>{% if page.lang == "en" %}Mentor, circuit designer and firmware developer, 2022–2026{% else %}مشرف ومصمم دارات ومطور برمجيات مدمجة، 2022–2026{% endif %}</span></span>
+   <h2 class="case-subheading"><span>{% if page.lang == "en" %}Nine graduation projects I mentored{% else %}الإشراف على تسعة مشاريع تخرج{% endif %}</span></h2>
+   <p>{% if page.lang == "en" %}I mentored nine graduation project teams, designed the circuits and wrote the Arduino firmware.{% else %}صمّمت الدارات، وكتبت برمجيات Arduino، وأشرفت على الفرق.{% endif %}</p>
+   <ul class="list-cols">{% if page.lang == "en" %}
     <li>Smart greenhouse</li><li>Smart nature reserve</li><li>Smart mosque</li><li>Smart school</li><li>Smart car</li><li>Train station</li><li>Navigation aid for blind users</li><li>Patient-care bed</li><li>Sign-language glove</li>
-   </ul>
-   <ul class="list-cols" lang="ar">
+   {% else %}
     <li>البيت البلاستيكي الذكي</li><li>المحمية الذكية</li><li>المسجد الذكي</li><li>المدرسة الذكية</li><li>السيارة الذكية</li><li>محطة القطار</li><li>مساعد حركة للمكفوفين</li><li>سرير خدمة المصابين</li><li>قفاز يترجم لغة الإشارة</li>
-   </ul>
+   {% endif %}</ul>
    <div class="gallery">
-    <figure><a href="/assets/img/greenhouse-1.jpg"><img src="/assets/thumb/greenhouse-1.webp" alt="{{ page.greenhouse_alt }}" loading="lazy"></a><figcaption><span lang="en">Smart greenhouse prototype</span><span lang="ar">نموذج البيت البلاستيكي الذكي</span></figcaption></figure>
-    <figure><a href="/assets/img/reserve-build.jpg"><img src="/assets/thumb/reserve-build.webp" alt="{{ page.reserve_alt }}" loading="lazy"></a><figcaption><span lang="en">Smart nature reserve prototype</span><span lang="ar">نموذج المحمية الذكية</span></figcaption></figure>
+    <figure><a href="/assets/img/greenhouse-1.jpg"><img src="/assets/thumb/greenhouse-1.webp" alt="{{ page.greenhouse_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Smart greenhouse prototype{% else %}نموذج البيت البلاستيكي الذكي{% endif %}</span></figcaption></figure>
+    <figure><a href="/assets/img/reserve-build.jpg"><img src="/assets/thumb/reserve-build.webp" alt="{{ page.reserve_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Smart nature reserve prototype{% else %}نموذج المحمية الذكية{% endif %}</span></figcaption></figure>
    </div>
   </article>
    </details>

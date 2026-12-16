@@ -1,16 +1,16 @@
   <article class="item" id="mualimi">
-   <h1><span lang="en">Mualimi: AI tutor for Syrian students</span><span lang="ar">مُعلّمي: معلم ذكي للطلاب السوريين</span></h1>
-   <p class="case-outcome"><span lang="en">Students can photograph a problem, work through an explanation and practise with quizzes that the app grades automatically.</span><span lang="ar">يستطيع الطالب تصوير مسألة، وقراءة شرحها خطوة بخطوة، ثم التدرّب باختبارات يصحّحها التطبيق تلقائيًا.</span></p>
+   <h1><span>{% if page.lang == "en" %}Mualimi: AI tutor for Syrian students{% else %}مُعلّمي: معلم ذكي للطلاب السوريين{% endif %}</span></h1>
+   <p class="case-outcome"><span>{% if page.lang == "en" %}Students can photograph a problem, work through an explanation and practise with quizzes that the app grades automatically.{% else %}يستطيع الطالب تصوير مسألة، وقراءة شرحها خطوة بخطوة، ثم التدرّب باختبارات يصحّحها التطبيق تلقائيًا.{% endif %}</span></p>
    <dl class="case-summary">
-    <div><dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt><dd><span lang="en">Grade 9 and grade 12 science students need practice and explanations aligned with the Syrian curriculum.</span><span lang="ar">يحتاج طلاب الصف التاسع والبكالوريا العلمي إلى تمارين وشروح وفق المنهاج السوري.</span></dd></div>
-    <div><dt><span lang="en">My role</span><span lang="ar">دوري</span></dt><dd><span lang="en">I built the Flutter app and implemented AI features with Supabase Edge Functions.</span><span lang="ar">بنيت تطبيق Flutter ونفّذت ميزات الذكاء الاصطناعي باستخدام Supabase Edge Functions.</span></dd></div>
-    <div><dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt><dd><span lang="en">Keep the AI calls on the server so the web and Android apps can use the same backend without embedding API credentials.</span><span lang="ar">وضعت طلبات الذكاء الاصطناعي على الخادم حتى يستخدم تطبيقا الويب وأندرويد الخلفية نفسها دون تضمين مفاتيح API في التطبيق.</span></dd></div>
-    <div><dt><span lang="en">Available now</span><span lang="ar">المتاح الآن</span></dt><dd><span lang="en"><a href="https://mualimi-e5i.pages.dev/">Try the live web app</a>. I also built a signed Android version. The product supports student, parent and teacher accounts.</span><span lang="ar"><a href="https://mualimi-e5i.pages.dev/">جرّب تطبيق الويب المنشور</a>. أعددتُ أيضًا نسخة أندرويد موقّعة. يدعم التطبيق حسابات الطلاب والأهل والمعلّمين.</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Grade 9 and grade 12 science students need practice and explanations aligned with the Syrian curriculum.{% else %}يحتاج طلاب الصف التاسع والبكالوريا العلمي إلى تمارين وشروح وفق المنهاج السوري.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built the Flutter app and implemented AI features with Supabase Edge Functions.{% else %}بنيت تطبيق Flutter ونفّذت ميزات الذكاء الاصطناعي باستخدام Supabase Edge Functions.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Keep the AI calls on the server so the web and Android apps can use the same backend without embedding API credentials.{% else %}وضعت طلبات الذكاء الاصطناعي على الخادم حتى يستخدم تطبيقا الويب وأندرويد الخلفية نفسها دون تضمين مفاتيح API في التطبيق.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Available now{% else %}المتاح الآن{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}<a href="https://mualimi-e5i.pages.dev/">Try the live web app</a>. I also built a signed Android version. The product supports student, parent and teacher accounts.{% else %}<a href="https://mualimi-e5i.pages.dev/">جرّب تطبيق الويب المنشور</a>. أعددتُ أيضًا نسخة أندرويد موقّعة. يدعم التطبيق حسابات الطلاب والأهل والمعلّمين.{% endif %}</span></dd></div>
    </dl>
    <details class="practice" id="practice-equation">
-    <summary><span lang="en">Try a question without signing in</span><span lang="ar">جرّب مسألة دون تسجيل</span></summary>
+    <summary><span>{% if page.lang == "en" %}Try a question without signing in{% else %}جرّب مسألة دون تسجيل{% endif %}</span></summary>
     <div class="practice-inner">
-     <p><span lang="en">Use the difference of two squares. Which expression equals <bdi dir="ltr">x² − 16</bdi>? This practice question runs on the portfolio.</span><span lang="ar">باستخدام فرق مربعين، ما تحليل <bdi dir="ltr">x² − 16</bdi>؟ هذا تدريب قصير ضمن المعرض.</span></p>
+     <p><span>{% if page.lang == "en" %}Use the difference of two squares. Which expression equals <bdi dir="ltr">x² − 16</bdi>? This practice question runs on the portfolio.{% else %}باستخدام فرق مربعين، ما تحليل <bdi dir="ltr">x² − 16</bdi>؟ هذا تدريب قصير ضمن المعرض.{% endif %}</span></p>
      
      <div class="actions" dir="ltr" hidden><button type="button" data-choice="a">(x − 4)²</button><button type="button" data-choice="b">(x − 4)(x + 4)</button><button type="button" data-choice="c">(x − 8)(x + 2)</button></div>
      <p role="status" id="equation-answer"></p>
@@ -21,41 +21,38 @@
     <div class="gallery">
      <figure>
       <a href="/assets/img/projects/mualimi-live-welcome.webp"><img src="/assets/thumb/mualimi-live-welcome.webp" width="320" height="693" alt="{{ page.mualimi_welcome_alt }}" loading="lazy"></a>
-      <figcaption><span lang="en">Welcome screen from the published app.</span><span lang="ar">شاشة الترحيب من التطبيق المنشور.</span></figcaption>
+      <figcaption><span>{% if page.lang == "en" %}Welcome screen from the published app.{% else %}شاشة الترحيب من التطبيق المنشور.{% endif %}</span></figcaption>
      </figure>
     </div>
     <div>
-     <h2 class="case-subheading"><span lang="en">Published app</span><span lang="ar">التطبيق المنشور</span></h2>
-     <p class="project-links"><a href="https://mualimi-e5i.pages.dev/"><span lang="en">Open the published app</span><span lang="ar">افتح التطبيق المنشور</span></a></p>
+     <h2 class="case-subheading"><span>{% if page.lang == "en" %}Published app{% else %}التطبيق المنشور{% endif %}</span></h2>
+     <p class="project-links"><a href="https://mualimi-e5i.pages.dev/"><span>{% if page.lang == "en" %}Open the published app{% else %}افتح التطبيق المنشور{% endif %}</span></a></p>
     </div>
    </div>
    <div class="demo">
-    <h2 class="case-subheading"><span lang="en">A study session in three screens</span><span lang="ar">جلسة دراسية في ثلاث لقطات</span></h2>
+    <h2 class="case-subheading"><span>{% if page.lang == "en" %}A study session in three screens{% else %}جلسة دراسية في ثلاث لقطات{% endif %}</span></h2>
    <div class="case-example">
-    <strong><span lang="en">Sample study session</span><span lang="ar">مثال على جلسة دراسية</span></strong>
-    <p lang="en">A student asks, “How do I factor x² − 9?” The tutor shows how the difference of two squares gives (x − 3)(x + 3). The student tries x² − 16 and checks the answer.</p>
-    <p lang="ar">يسأل طالب «كيف أحلّل <bdi dir="ltr">x² − 9</bdi> إلى عوامل؟» يشرح المعلّم أن المقدار فرق بين مربّعين، فيصبح <bdi dir="ltr">(x − 3)(x + 3)</bdi>. يجرّب الطالب بعدها تحليل <bdi dir="ltr">x² − 16</bdi> ويراجع إجابته.</p>
+    <strong><span>{% if page.lang == "en" %}Sample study session{% else %}مثال على جلسة دراسية{% endif %}</span></strong>
+    <p>{% if page.lang == "en" %}A student asks, “How do I factor x² − 9?” The tutor shows how the difference of two squares gives (x − 3)(x + 3). The student tries x² − 16 and checks the answer.{% else %}يسأل طالب «كيف أحلّل <bdi dir="ltr">x² − 9</bdi> إلى عوامل؟» يشرح المعلّم أن المقدار فرق بين مربّعين، فيصبح <bdi dir="ltr">(x − 3)(x + 3)</bdi>. يجرّب الطالب بعدها تحليل <bdi dir="ltr">x² − 16</bdi> ويراجع إجابته.{% endif %}</p>
    </div>
-    <p class="note"><span lang="en">Screens from the interactive prototype, with sample data. The live app opens separately.</span><span lang="ar">لقطات من النموذج التفاعلي ببيانات تجريبية. يفتح التطبيق المنشور عبر الرابط أعلاه.</span></p>
+    <p class="note"><span>{% if page.lang == "en" %}Screens from the interactive prototype, with sample data. The live app opens separately.{% else %}لقطات من النموذج التفاعلي ببيانات تجريبية. يفتح التطبيق المنشور عبر الرابط أعلاه.{% endif %}</span></p>
     <div class="gallery phones">
-     <figure><a href="/assets/img/mualimi-student-home.jpg"><img src="/assets/thumb/mualimi-student-home.webp" alt="{{ page.demo_home_alt }}" loading="lazy"></a><figcaption><span lang="en">1. Start from the student dashboard.</span><span lang="ar">١. ابدأ من لوحة الطالب.</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-tutor.jpg"><img src="/assets/thumb/mualimi-tutor.webp" alt="{{ page.demo_tutor_alt }}" loading="lazy"></a><figcaption><span lang="en">2. Ask the virtual teacher and read the worked explanation.</span><span lang="ar">٢. اسأل المعلم الافتراضي واطّلع على خطوات الحل.</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-auto-grade.jpg"><img src="/assets/thumb/mualimi-auto-grade.webp" alt="{{ page.demo_grade_alt }}" loading="lazy"></a><figcaption><span lang="en">3. Practise and review the automatic grading.</span><span lang="ar">٣. تدرّب وراجع نتيجة التصحيح الآلي.</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-student-home.jpg"><img src="/assets/thumb/mualimi-student-home.webp" alt="{{ page.demo_home_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}1. Start from the student dashboard.{% else %}١. ابدأ من لوحة الطالب.{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-tutor.jpg"><img src="/assets/thumb/mualimi-tutor.webp" alt="{{ page.demo_tutor_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}2. Ask the virtual teacher and read the worked explanation.{% else %}٢. اسأل المعلم الافتراضي واطّلع على خطوات الحل.{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-auto-grade.jpg"><img src="/assets/thumb/mualimi-auto-grade.webp" alt="{{ page.demo_grade_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}3. Practise and review the automatic grading.{% else %}٣. تدرّب وراجع نتيجة التصحيح الآلي.{% endif %}</span></figcaption></figure>
     </div>
    </div>
    <div id="tutor-ai">
-   <p lang="en"><strong>From Tutor AI to Mualimi.</strong> The Damascus University graduation project used RAG with Python, GPT-4, LangChain, ChromaDB and FastAPI. It grew through a 30-screen prototype into the current product.</p>
-   <p lang="ar"><strong>من Tutor AI إلى مُعلّمي.</strong> استخدم مشروع التخرج في جامعة دمشق تقنية RAG مع Python وGPT-4 وLangChain وChromaDB وFastAPI. ثم تطوّر عبر نموذج تفاعلي من 30 واجهة إلى المنتج الحالي.</p>
+   <p>{% if page.lang == "en" %}<strong>From Tutor AI to Mualimi.</strong> The Damascus University graduation project used RAG with Python, GPT-4, LangChain, ChromaDB and FastAPI. It grew through a 30-screen prototype into the current product.{% else %}<strong>من Tutor AI إلى مُعلّمي.</strong> استخدم مشروع التخرج في جامعة دمشق تقنية RAG مع Python وGPT-4 وLangChain وChromaDB وFastAPI. ثم تطوّر عبر نموذج تفاعلي من 30 واجهة إلى المنتج الحالي.{% endif %}</p>
    </div>
    <details class="disclosure">
-    <summary><span lang="en">More product features and screens</span><span lang="ar">مزيد من الميزات والواجهات</span></summary>
-    <p lang="en">The app supports photographed problems, assignments, exams, weekly reports and parent messages. The project includes 15+ versioned PostgreSQL migrations and automated Flutter tests.</p>
-    <p lang="ar">يدعم التطبيق قراءة المسائل المصوّرة والواجبات والاختبارات والتقارير الأسبوعية ورسائل أولياء الأمور. ويتضمّن المشروع أكثر من 15 ترحيلًا لقاعدة PostgreSQL واختبارات Flutter آلية.</p>
+    <summary><span>{% if page.lang == "en" %}More product features and screens{% else %}مزيد من الميزات والواجهات{% endif %}</span></summary>
+    <p>{% if page.lang == "en" %}The app supports photographed problems, assignments, exams, weekly reports and parent messages. The project includes 15+ versioned PostgreSQL migrations and automated Flutter tests.{% else %}يدعم التطبيق قراءة المسائل المصوّرة والواجبات والاختبارات والتقارير الأسبوعية ورسائل أولياء الأمور. ويتضمّن المشروع أكثر من 15 ترحيلًا لقاعدة PostgreSQL واختبارات Flutter آلية.{% endif %}</p>
     <div class="gallery phones">
-     <figure><a href="/assets/img/mualimi-quiz-gen.jpg"><img src="/assets/thumb/mualimi-quiz-gen.webp" alt="{{ page.demo_quiz_alt }}" loading="lazy"></a><figcaption><span lang="en">Quiz generator</span><span lang="ar">توليد الاختبارات</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-parent-reports.jpg"><img src="/assets/thumb/mualimi-parent-reports.webp" alt="{{ page.demo_parent_alt }}" loading="lazy"></a><figcaption><span lang="en">Parent reports</span><span lang="ar">تقارير ولي الأمر</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-teacher-grading.jpg"><img src="/assets/thumb/mualimi-teacher-grading.webp" alt="{{ page.demo_teacher_alt }}" loading="lazy"></a><figcaption><span lang="en">Teacher grading</span><span lang="ar">تصحيح المعلم</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-quiz-gen.jpg"><img src="/assets/thumb/mualimi-quiz-gen.webp" alt="{{ page.demo_quiz_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Quiz generator{% else %}توليد الاختبارات{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-parent-reports.jpg"><img src="/assets/thumb/mualimi-parent-reports.webp" alt="{{ page.demo_parent_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Parent reports{% else %}تقارير ولي الأمر{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-teacher-grading.jpg"><img src="/assets/thumb/mualimi-teacher-grading.webp" alt="{{ page.demo_teacher_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Teacher grading{% else %}تصحيح المعلم{% endif %}</span></figcaption></figure>
     </div>
    </details>
-   <div class="stack"><b><span lang="en">Stack</span><span lang="ar">التقنيات</span></b> Flutter, Dart, Supabase (PostgreSQL, Auth, Edge Functions), TypeScript, Claude API, Cloudflare Pages.</div>
+   <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Flutter, Dart, Supabase (PostgreSQL, Auth, Edge Functions), TypeScript, Claude API, Cloudflare Pages.</div>
   </article>

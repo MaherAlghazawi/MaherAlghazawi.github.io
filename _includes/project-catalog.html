@@ -1,7 +1,7 @@
 <section class="case-page">
  <div class="wrap">
   <div class="head">
-   <h1><span lang="en">All projects</span><span lang="ar">جميع المشاريع</span></h1>
+   <h1><span>{% if page.lang == "en" %}All projects{% else %}جميع المشاريع{% endif %}</span></h1>
   </div>
   <nav class="experience-links" aria-label="{% if page.lang == 'ar' %}فئات المشاريع{% else %}Project categories{% endif %}">
    {% for group in site.data.project_catalog %}

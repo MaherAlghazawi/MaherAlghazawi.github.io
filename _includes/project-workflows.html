@@ -4,7 +4,7 @@
 {% assign project_workflows = site.data.project_workflows[include.project] %}
 <section class="project-workflows" id="{{ include.project }}-workflows" aria-labelledby="{{ include.project }}-workflows-heading">
  <{{ workflow_heading }} id="{{ include.project }}-workflows-heading">
-  <span lang="en">Workflows ({{ project_workflows.size }})</span><span lang="ar">مسارات العمل ({{ project_workflows.size }})</span>
+  <span>{% if page.lang == "en" %}Workflows ({{ project_workflows.size }}){% else %}مسارات العمل ({{ project_workflows.size }}){% endif %}</span>
  </{{ workflow_heading }}>
  <ol role="list" class="project-workflow-list">
  {% for workflow in project_workflows %}

@@ -1,63 +1,62 @@
 <article class="item" id="whatsapp">
  <span class="tag">2P PR &amp; Digital Marketing · Botpress + Make</span>
- <h1><span lang="en">Smart Transport Assistant on WhatsApp</span><span lang="ar">مساعد النقل الذكي على واتساب</span></h1>
-   <p class="case-outcome"><span lang="en">Drivers register and manage trips in Arabic on WhatsApp. Passengers can search for a route, book a seat and follow up in the same conversation.</span><span lang="ar">يسجّل السائقون بياناتهم ويديرون رحلاتهم بالعربية عبر واتساب. ويستطيع الراكب البحث عن رحلة وحجز مقعد ومتابعة الحجز في المحادثة نفسها.</span></p>
+ <h1><span>{% if page.lang == "en" %}Smart Transport Assistant on WhatsApp{% else %}مساعد النقل الذكي على واتساب{% endif %}</span></h1>
+   <p class="case-outcome"><span>{% if page.lang == "en" %}Drivers register and manage trips in Arabic on WhatsApp. Passengers can search for a route, book a seat and follow up in the same conversation.{% else %}يسجّل السائقون بياناتهم ويديرون رحلاتهم بالعربية عبر واتساب. ويستطيع الراكب البحث عن رحلة وحجز مقعد ومتابعة الحجز في المحادثة نفسها.{% endif %}</span></p>
 
  <dl class="case-summary">
   <div>
-   <dt><span lang="en">Problem</span><span lang="ar">المشكلة</span></dt>
-   <dd><span lang="en">A transport operator needed one channel for driver applications, approvals and passenger booking requests.</span><span lang="ar">احتاج مشغّل النقل إلى قناة واحدة لاستقبال طلبات السائقين ومتابعة اعتمادهم ومعالجة حجوزات الركاب.</span></dd>
+   <dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt>
+   <dd><span>{% if page.lang == "en" %}A transport operator needed one channel for driver applications, approvals and passenger booking requests.{% else %}احتاج مشغّل النقل إلى قناة واحدة لاستقبال طلبات السائقين ومتابعة اعتمادهم ومعالجة حجوزات الركاب.{% endif %}</span></dd>
   </div>
   <div>
-   <dt><span lang="en">My role</span><span lang="ar">دوري</span></dt>
-   <dd><span lang="en">I built the Make integration for driver onboarding and approval, connecting the Botpress assistant to WhatsApp and Google Sheets.</span><span lang="ar">بنيت التكامل في Make لتسجيل السائقين ومتابعة اعتمادهم، وربطت مساعد Botpress بواتساب وجداول Google.</span></dd>
+   <dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt>
+   <dd><span>{% if page.lang == "en" %}I built the Make integration for driver onboarding and approval, connecting the Botpress assistant to WhatsApp and Google Sheets.{% else %}بنيت التكامل في Make لتسجيل السائقين ومتابعة اعتمادهم، وربطت مساعد Botpress بواتساب وجداول Google.{% endif %}</span></dd>
   </div>
   <div>
-   <dt><span lang="en">Engineering decision</span><span lang="ar">القرار الهندسي</span></dt>
-   <dd><span lang="en">Botpress handles the conversation. Webhooks pass requests to the automation, and the assistant checks an approved driver's access code against the WhatsApp number.</span><span lang="ar">يدير Botpress المحادثة، وتنقل Webhooks الطلبات إلى الأتمتة. ويتحقّق المساعد من رمز السائق المعتمد بمطابقته مع رقم واتساب.</span></dd>
+   <dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt>
+   <dd><span>{% if page.lang == "en" %}Botpress handles the conversation. Webhooks pass requests to the automation, and the assistant checks an approved driver's access code against the WhatsApp number.{% else %}يدير Botpress المحادثة، وتنقل Webhooks الطلبات إلى الأتمتة. ويتحقّق المساعد من رمز السائق المعتمد بمطابقته مع رقم واتساب.{% endif %}</span></dd>
   </div>
   <div>
-   <dt><span lang="en">Result</span><span lang="ar">النتيجة</span></dt>
-   <dd><span lang="en">Drivers can register, receive an access code after approval and manage trips. Passengers can look up, book or cancel a ride from the same chat.</span><span lang="ar">يستطيع السائق التسجيل واستلام رمز دخول بعد الموافقة وإدارة رحلاته. ويستطيع الراكب البحث عن رحلة أو حجزها أو إلغاء حجزه من المحادثة نفسها.</span></dd>
+   <dt><span>{% if page.lang == "en" %}Result{% else %}النتيجة{% endif %}</span></dt>
+   <dd><span>{% if page.lang == "en" %}Drivers can register, receive an access code after approval and manage trips. Passengers can look up, book or cancel a ride from the same chat.{% else %}يستطيع السائق التسجيل واستلام رمز دخول بعد الموافقة وإدارة رحلاته. ويستطيع الراكب البحث عن رحلة أو حجزها أو إلغاء حجزه من المحادثة نفسها.{% endif %}</span></dd>
   </div>
  </dl>
    <details class="practice" id="seat-example">
-    <summary><span lang="en">Follow a passenger booking</span><span lang="ar">تتبّع حجز راكب</span></summary>
+    <summary><span>{% if page.lang == "en" %}Follow a passenger booking{% else %}تتبّع حجز راكب{% endif %}</span></summary>
     <div class="practice-inner">
-     <p><span lang="en">Illustrative conversation for a trip with no remaining seats.</span><span lang="ar">محادثة تجريبية لرحلة اكتمل عدد ركابها.</span></p>
-     <ol><li><span lang="en">Passenger · I need one seat on the morning trip.</span><span lang="ar">الراكب · أحتاج مقعدًا واحدًا في الرحلة الصباحية.</span></li><li><span lang="en">Assistant · That trip is full. Would you like the next departure?</span><span lang="ar">المساعد · اكتملت مقاعد الرحلة. هل يناسبك الموعد التالي؟</span></li><li><span lang="en">Passenger · Show me the time before I confirm. No seat has been booked yet.</span><span lang="ar">الراكب · اعرض الموعد قبل التأكيد. يبقى الحجز معلّقًا إلى أن يختار الراكب رحلة متاحة.</span></li></ol>
+     <p><span>{% if page.lang == "en" %}Illustrative conversation for a trip with no remaining seats.{% else %}محادثة تجريبية لرحلة اكتمل عدد ركابها.{% endif %}</span></p>
+     <ol><li><span>{% if page.lang == "en" %}Passenger · I need one seat on the morning trip.{% else %}الراكب · أحتاج مقعدًا واحدًا في الرحلة الصباحية.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Assistant · That trip is full. Would you like the next departure?{% else %}المساعد · اكتملت مقاعد الرحلة. هل يناسبك الموعد التالي؟{% endif %}</span></li><li><span>{% if page.lang == "en" %}Passenger · Show me the time before I confirm. No seat has been booked yet.{% else %}الراكب · اعرض الموعد قبل التأكيد. يبقى الحجز معلّقًا إلى أن يختار الراكب رحلة متاحة.{% endif %}</span></li></ol>
     </div>
    </details>
 
  <ol role="list" class="route c-plum">
-  <li><span lang="en">WhatsApp chat</span><span lang="ar">محادثة واتساب</span></li>
-  <li class="hub"><span lang="en">Arabic menu in Botpress</span><span lang="ar">قائمة عربية في Botpress</span></li>
-  <li><span lang="en">Driver or passenger request</span><span lang="ar">طلب سائق أو راكب</span></li>
-  <li class="hub"><span lang="en">Approval or booking</span><span lang="ar">متابعة الاعتماد أو الحجز</span></li>
-  <li><span lang="en">Reply on WhatsApp</span><span lang="ar">الرد عبر واتساب</span></li>
+  <li><span>{% if page.lang == "en" %}WhatsApp chat{% else %}محادثة واتساب{% endif %}</span></li>
+  <li class="hub"><span>{% if page.lang == "en" %}Arabic menu in Botpress{% else %}قائمة عربية في Botpress{% endif %}</span></li>
+  <li><span>{% if page.lang == "en" %}Driver or passenger request{% else %}طلب سائق أو راكب{% endif %}</span></li>
+  <li class="hub"><span>{% if page.lang == "en" %}Approval or booking{% else %}متابعة الاعتماد أو الحجز{% endif %}</span></li>
+  <li><span>{% if page.lang == "en" %}Reply on WhatsApp{% else %}الرد عبر واتساب{% endif %}</span></li>
  </ol>
 
  <div class="project-visuals" id="smart-transport-screenshots">
-  <h2><span lang="en">Inside the Botpress assistant</span><span lang="ar">داخل مساعد Botpress</span></h2>
+  <h2><span>{% if page.lang == "en" %}Inside the Botpress assistant{% else %}داخل مساعد Botpress{% endif %}</span></h2>
    <div class="case-example">
-    <strong><span lang="en">Follow one trip through the screens</span><span lang="ar">رحلة واحدة عبر الشاشات التالية</span></strong>
-    <p lang="en">A driver submits vehicle details. The operator reviews the application. A rejected driver gets no access code. Once approved, the driver can use the code to list a trip from Damascus to Homs. A passenger enters the route and date, selects the trip and books a seat.</p>
-    <p lang="ar">يرسل السائق بيانات المركبة، ويراجع المشغّل الطلب. إذا رفضه، لا يحصل السائق على رمز دخول. بعد الموافقة يستخدم السائق الرمز لإضافة رحلة من دمشق إلى حمص. يُدخل الراكب المدينتين والتاريخ، ويختار الرحلة ويحجز مقعدًا.</p>
+    <strong><span>{% if page.lang == "en" %}Follow one trip through the screens{% else %}رحلة واحدة عبر الشاشات التالية{% endif %}</span></strong>
+    <p>{% if page.lang == "en" %}A driver submits vehicle details. The operator reviews the application. A rejected driver gets no access code. Once approved, the driver can use the code to list a trip from Damascus to Homs. A passenger enters the route and date, selects the trip and books a seat.{% else %}يرسل السائق بيانات المركبة، ويراجع المشغّل الطلب. إذا رفضه، لا يحصل السائق على رمز دخول. بعد الموافقة يستخدم السائق الرمز لإضافة رحلة من دمشق إلى حمص. يُدخل الراكب المدينتين والتاريخ، ويختار الرحلة ويحجز مقعدًا.{% endif %}</p>
    </div>
   <div class="transport-gallery">
    {% for shot in site.data.transport_images %}
    <figure class="workflow-image">
     <a class="workflow-image-link" data-workflow-image href="/assets/img/smart-transport/{{ shot.file }}.webp">
      <img src="/assets/thumb/smart-transport/{{ shot.file }}.webp" width="{{ shot.width }}" height="{{ shot.height }}" alt="{{ shot.title[page.lang] | escape }}" loading="lazy">
-     <span class="workflow-open"><span lang="en">Open and zoom</span><span lang="ar">افتح الصورة وكبّرها</span></span>
+     <span class="workflow-open"><span>{% if page.lang == "en" %}Open and zoom{% else %}افتح الصورة وكبّرها{% endif %}</span></span>
     </a>
     <figcaption class="transport-caption">
-     <strong><span lang="en">{{ shot.title.en | escape }}</span><span lang="ar">{{ shot.title.ar | escape }}</span></strong>
-     <span lang="en">{{ shot.description.en | escape }}</span><span lang="ar">{{ shot.description.ar | escape }}</span>
+     <strong><span>{{ shot.title[page.lang] | escape }}</span></strong>
+     <span>{{ shot.description[page.lang] | escape }}</span>
     </figcaption>
    </figure>
    {% endfor %}
   </div>
  </div>
- <div class="stack"><b><span lang="en">Stack</span><span lang="ar">التقنيات</span></b> Botpress, Make, WhatsApp Cloud API, Webhooks, Google Sheets.</div>
+ <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Botpress, Make, WhatsApp Cloud API, Webhooks, Google Sheets.</div>
 </article>

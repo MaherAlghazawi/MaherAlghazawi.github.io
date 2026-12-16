@@ -1,12 +1,20 @@
+{%- capture localized_stages -%}
+[
+ {%- for stage in include.stages -%}
+  {"x":{{ stage.x | jsonify }},"y":{{ stage.y | jsonify }},"w":{{ stage.w | jsonify }},"h":{{ stage.h | jsonify }},"{{ page.lang }}":{{ stage[page.lang] | jsonify }}}
+  {%- unless forloop.last -%},{%- endunless -%}
+ {%- endfor -%}
+]
+{%- endcapture -%}
 <figure class="workflow-image" id="{{ include.name }}-workflow-image">
- <a class="workflow-image-link" href="/assets/n8n/n8n-{{ include.name }}.svg" data-workflow-image data-stages="{{ include.stages | jsonify | escape }}">
+ <a class="workflow-image-link" href="/assets/n8n/n8n-{{ include.name }}.svg" data-workflow-image data-stages="{{ localized_stages | escape }}">
   <img src="/assets/n8n/n8n-{{ include.name }}.svg" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt | escape }}" loading="lazy">
-  <span class="workflow-open"><span lang="en">Open and zoom</span><span lang="ar">افتح الصورة وكبّرها</span></span>
+  <span class="workflow-open"><span>{% if page.lang == "en" %}Open and zoom{% else %}افتح الصورة وكبّرها{% endif %}</span></span>
  </a>
  <figcaption>
-  <span><span lang="en">Full n8n export · {{ include.nodes }} nodes</span><span lang="ar">المخطط الكامل من تصدير n8n · {{ include.nodes }} عقدة</span></span>
+  <span><span>{% if page.lang == "en" %}Full n8n export · {{ include.nodes }} nodes{% else %}المخطط الكامل من تصدير n8n · {{ include.nodes }} عقدة{% endif %}</span></span>
   <a href="/assets/n8n/n8n-{{ include.name }}.webp" download>
-   <span lang="en">Download full image (WebP)</span><span lang="ar">نزّل الصورة الكاملة (WebP)</span>
+   <span>{% if page.lang == "en" %}Download full image (WebP){% else %}نزّل الصورة الكاملة (WebP){% endif %}</span>
   </a>
  </figcaption>
 </figure>
