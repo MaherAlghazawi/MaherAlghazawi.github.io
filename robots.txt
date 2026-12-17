@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://maheralghazawi.github.io/sitemap.xml
+Sitemap: https://maheralghazawi.github.io/sitemap.txt

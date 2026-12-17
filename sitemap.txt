@@ -1,0 +1,8 @@
+---
+layout: null
+permalink: /sitemap.txt
+---
+{%- assign portfolio_pages = site.pages | where: "layout", "portfolio" | sort: "permalink" -%}
+{% for p in portfolio_pages -%}
+https://maheralghazawi.github.io{{ p.permalink }}
+{% endfor -%}
