@@ -1,0 +1,36 @@
+  <article class="item" id="subtitles">
+   <span class="tag">Python · Whisper · Claude API</span>
+   <h1><span>{% if page.lang == "en" %}Arabic subtitle pipeline{% else %}خط الترجمة العربية للفيديو{% endif %}</span></h1>
+   <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}A video with English speech becomes a timed Arabic subtitle file. The tool checks every line against professional subtitle rules and lists the lines a translator should review first.{% else %}يتحوّل فيديو بكلام إنجليزي إلى ملف ترجمة عربية مضبوط التوقيت. تفحص الأداة كل سطر وفق قواعد الترجمة المرئية الاحترافية، وتعرض أولًا السطور التي ينبغي أن يراجعها المترجم.{% endif %}</span></p>
+   <p class="project-links">
+    {% if page.lang == "en" %}<a href="https://github.com/MaherAlghazawi/arabic-subtitle-pipeline#try-it">Run it from the GitHub repository</a>{% else %}<a href="https://github.com/MaherAlghazawi/arabic-subtitle-pipeline#try-it">شغّل الأداة من مستودع GitHub</a>{% endif %}
+    <a href="https://github.com/MaherAlghazawi/arabic-subtitle-pipeline/releases/tag/v0.7.1"><span>{% if page.lang == "en" %}Release v0.7.1{% else %}الإصدار <bdi dir="ltr">v0.7.1</bdi>{% endif %}</span></a>
+   </p>
+   <dl class="case-summary">
+    <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Machine subtitles fail quietly. Some lines are too long to read in their time on screen, and others hide a guess by the speech recognition or the translation.{% else %}تخطئ الترجمة الآلية بصمت. بعض السطور أطول من أن تُقرأ في مدة ظهورها، وبعضها يخفي تخمينًا من التعرّف على الكلام أو من الترجمة.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built the pipeline, its evaluation and the Arabic review interface, and published it as an open-source project with automated tests.{% else %}بنيتُ خط المعالجة وطريقة تقييمه وواجهة المراجعة العربية، ونشرتُه مشروعًا مفتوح المصدر مع اختبارات آلية.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The output is a first draft for a professional translator, not a replacement. A line that is too fast to read is flagged for the reviewer instead of being shortened automatically, because shortening can drop meaning without anyone noticing.{% else %}الناتج مسودة أولى للمترجم المحترف وليس بديلًا عنه. يُعلَّم السطر السريع على المراجع بدل اختصاره تلقائيًا، لأن الاختصار قد يُسقط جزءًا من المعنى دون أن يلاحظه أحد.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Measured result{% else %}النتيجة المقيسة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}On a 3-minute test clip with Claude Opus, 78.3% of subtitles break no rule, at about 3 US cents per minute of video. An optional shorter-lines setting reached 91.7% but lost some meaning, so it is off by default.{% else %}على مقطع اختبار مدته 3 دقائق باستخدام <bdi dir="ltr">Claude Opus</bdi>، التزم 78.3٪ من السطور بكل القواعد، بتكلفة نحو 3 سنتات أمريكية لكل دقيقة فيديو. ورفع خيار «سطور أقصر» النسبة إلى 91.7٪ لكنه أسقط بعض المعنى، لذا يبقى معطّلًا افتراضيًا.{% endif %}</span></dd></div>
+   </dl>
+   <ol role="list" class="route c-teal">
+    <li><span>{% if page.lang == "en" %}Video{% else %}الفيديو{% endif %}</span></li>
+    <li class="hub"><span>{% if page.lang == "en" %}Speech to text with word timings (Whisper){% else %}تفريغ الكلام بتوقيت الكلمات (Whisper){% endif %}</span></li>
+    <li class="hub"><span>{% if page.lang == "en" %}Translation with surrounding context (Claude){% else %}ترجمة ترى سياق الجمل المحيطة (Claude){% endif %}</span></li>
+    <li><span>{% if page.lang == "en" %}Subtitle rules: line length, reading speed, right-to-left{% else %}قواعد الترجمة المرئية: طول السطر وسرعة القراءة والاتجاه من اليمين{% endif %}</span></li>
+    <li><span>{% if page.lang == "en" %}Review list, riskiest lines first{% else %}قائمة مراجعة تبدأ بالسطور الأخطر{% endif %}</span></li>
+    <li><span>{% if page.lang == "en" %}Edited Arabic SRT file{% else %}ملف ترجمة عربي بصيغة SRT بعد التعديل{% endif %}</span></li>
+   </ol>
+   <div class="project-visuals" id="subtitles-screenshots">
+    <h2 class="case-subheading"><span>{% if page.lang == "en" %}Arabic review interface{% else %}واجهة المراجعة العربية{% endif %}</span></h2>
+    <p class="note"><span>{% if page.lang == "en" %}Screenshots from the web interface, using a generated test video and sample lines.{% else %}لقطات من واجهة الويب باستخدام فيديو اختبار مولَّد وسطور تجريبية.{% endif %}</span></p>
+    <div class="gallery">
+     <figure><a href="/assets/img/projects/subtitles-new-job.webp"><img src="/assets/thumb/subtitles-new-job.webp" width="640" height="400" alt="{% if page.lang == 'ar' %}شاشة مهمة جديدة: اختيار الفيديو ومستوى الدقة ثم بدء الترجمة{% else %}New job screen: choose a video and a precision level, then start the translation{% endif %}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}1. Pick a video and a precision level.{% else %}١. اختر الفيديو ومستوى الدقة.{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/projects/subtitles-editor.webp"><img src="/assets/thumb/subtitles-editor.webp" width="640" height="400" alt="{% if page.lang == 'ar' %}محرّر المراجعة: الفيديو بالترجمة العربية وبجانبه السطور التي تحتاج مراجعة{% else %}Review editor: the video with the Arabic draft next to the lines that need review{% endif %}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}2. Play each flagged line, edit it with a live reading-speed meter and download the edited file.{% else %}٢. شغّل كل سطر معلَّم وعدّله مع مؤشر مباشر لسرعة القراءة، ثم نزّل الملف المعدَّل.{% endif %}</span></figcaption></figure>
+    </div>
+   </div>
+   <details class="disclosure">
+    <summary><span>{% if page.lang == "en" %}How the numbers were measured{% else %}كيف قيست الأرقام{% endif %}</span></summary>
+    <p>{% if page.lang == "en" %}One run per setting on a 180-second excerpt, on a CPU with no GPU. With Claude Haiku the cost falls below 0.1 cent per minute and compliance to 72.1%. Most remaining violations are dense narration that cannot be shown at 17 characters per second without cutting content. The Arabic reference was not made by a human translator, so the translation scores are indicative only. A local mode translates with Ollama and makes no network calls.{% else %}تشغيل واحد لكل إعداد على مقطع مدته 180 ثانية، على معالج عادي دون بطاقة رسوميات. مع <bdi dir="ltr">Claude Haiku</bdi> تنخفض التكلفة إلى أقل من عُشر سنت للدقيقة، وتنخفض نسبة الالتزام إلى 72.1٪. معظم المخالفات المتبقية سرد كثيف لا يمكن عرضه بسرعة 17 حرفًا في الثانية دون حذف شيء منه. لم يُعدّ النص العربي المرجعي مترجمٌ بشري، لذا تبقى درجات جودة الترجمة استرشادية. ويتيح وضع محلي الترجمة عبر <bdi dir="ltr">Ollama</bdi> دون أي اتصال بالشبكة.{% endif %}</p>
+   </details>
+   <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Python, FFmpeg, faster-whisper, WhisperX, Claude API, FastAPI, pytest, GitHub Actions, Docker.</div>
+  </article>

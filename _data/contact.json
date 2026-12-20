@@ -31,6 +31,10 @@
     "odoo": {
       "en": "Which steps do you want to connect to Odoo? Tell me where orders arrive and how your team checks stock or follows up on repairs.",
       "ar": "ما الخطوات التي تريد ربطها بنظام Odoo؟ أخبرني أين تستقبل الطلبات وكيف يتحقق فريقك من المخزون أو يتابع طلبات الصيانة."
+    },
+    "subtitles": {
+      "en": "Need Arabic subtitles or another speech and translation workflow? Let’s discuss what your reviewers need to check.",
+      "ar": "هل تحتاج إلى ترجمة عربية لمقاطع الفيديو أو مسار آخر لتفريغ الكلام وترجمته؟ لنتحدث عمّا يحتاج المراجعون لديك إلى التحقق منه."
     }
   }
 }
