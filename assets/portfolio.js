@@ -1,13 +1,28 @@
 (function () {
   const root = document.documentElement;
   const toggle = document.getElementById('theme-toggle');
+  const lightPreference = window.matchMedia('(prefers-color-scheme: light)');
+  let hasThemeOverride = false;
+  try {
+    const saved = localStorage.getItem('portfolio-theme');
+    hasThemeOverride = saved === 'dark' || saved === 'light';
+  } catch {}
+
+  function applyTheme(theme) {
+    root.dataset.theme = theme;
+    toggle.setAttribute('aria-pressed', String(theme === 'dark'));
+  }
+
+  applyTheme(root.dataset.theme);
   toggle.hidden = false;
-  toggle.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+  lightPreference.addEventListener('change', event => {
+    if (!hasThemeOverride) applyTheme(event.matches ? 'light' : 'dark');
+  });
   toggle.addEventListener('click', () => {
-    const dark = root.dataset.theme !== 'dark';
-    root.dataset.theme = dark ? 'dark' : 'light';
-    toggle.setAttribute('aria-pressed', String(dark));
-    try { localStorage.setItem('portfolio-theme', root.dataset.theme); } catch {}
+    const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    hasThemeOverride = true;
+    applyTheme(theme);
+    try { localStorage.setItem('portfolio-theme', theme); } catch {}
   });
 
   const menu = document.querySelector('.nav-extra');
@@ -40,6 +55,20 @@
   }
   placeMenu();
   stacked.addEventListener('change', placeMenu);
+
+  const highlights = document.getElementById('hero-highlights');
+  if (highlights) {
+    const hero = highlights.parentElement;
+    const featured = document.querySelector('#featured .wrap');
+    const compact = window.matchMedia('(max-width: 520px)');
+    function placeHighlights() {
+      const active = document.activeElement;
+      (compact.matches ? featured : hero).append(highlights);
+      if (highlights.contains(active)) active.focus({preventScroll: true});
+    }
+    placeHighlights();
+    compact.addEventListener('change', placeHighlights);
+  }
 
   const local = (en, ar) => language === 'ar' ? ar : en;
   const demo = document.getElementById('dedup-demo');

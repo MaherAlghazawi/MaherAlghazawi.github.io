@@ -25,9 +25,14 @@
 <meta property="og:image:alt" content="{{ page.title | escape }}">
 <meta name="twitter:card" content="summary_large_image">
 <script>
-try {
-  document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') === 'light' ? 'light' : 'dark';
-} catch {}
+(() => {
+  let theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  try {
+    const saved = localStorage.getItem('portfolio-theme');
+    if (saved === 'light' || saved === 'dark') theme = saved;
+  } catch {}
+  document.documentElement.dataset.theme = theme;
+})();
 </script>
 <script src="/assets/portfolio.js?v={{ site.time | date: '%s' }}" defer></script>
 <link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -180,15 +185,17 @@ try {
    <div class="hero-network" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
    <img class="hero-portrait" src="/assets/thumb/maher-portrait.webp?v=2" srcset="/assets/thumb/maher-portrait-sm.webp 160w, /assets/thumb/maher-portrait.webp?v=2 512w" sizes="(max-width: 480px) 68px, (max-width: 760px) 108px, 222px" fetchpriority="high" alt="{% if page.lang == 'ar' %}صورة ماهر الغزاوي{% else %}Portrait of Maher Alghazawi{% endif %}" width="512" height="512">
   </div>
-  <ul class="hero-proof" role="list">
-   <li><a href="{{ project_index_path }}gcc-lead-generation/"><b dir="ltr">6</b><span>{% if page.lang == "en" %}Gulf countries covered by the lead-generation system{% else %}دول خليجية يغطيها نظام توليد العملاء{% endif %}</span></a></li>
-   <li><a href="{{ project_index_path }}ai-recruiting/"><b dir="ltr">2,000+</b><span>{% if page.lang == "en" %}CVs processed since February 2026 across eight connected n8n workflows{% else %}سيرة ذاتية عالجها النظام منذ فبراير 2026 عبر ثمانية مسارات مترابطة في <bdi dir="ltr">n8n</bdi>{% endif %}</span></a></li>
-   <li><a href="{{ project_index_path }}mualimi/"><b><span>{% if page.lang == "en" %}Mualimi{% else %}مُعلّمي{% endif %}</span></b><span>{% if page.lang == "en" %}Published AI tutor for the Syrian curriculum{% else %}تطبيق تعليمي منشور وفق المنهاج السوري{% endif %}</span></a></li>
-   <li><a href="{{ project_index_path }}robotics/#arc9"><b><span>{% if page.lang == "en" %}Bronze{% else %}برونزية{% endif %}</span></b><span>{% if page.lang == "en" %}ARC9 Syria robotics competition, 2024{% else %}مسابقة ARC9 سوريا للروبوتات، 2024{% endif %}</span></a></li>
-  </ul>
-  <ul class="hero-stack" role="list" dir="ltr">
-   <li>n8n</li><li>Python</li><li>REST APIs</li><li>Applied AI</li>
-  </ul>
+  <div class="hero-highlights" id="hero-highlights">
+   <ul class="hero-proof" role="list">
+    <li><a href="{{ project_index_path }}gcc-lead-generation/"><b dir="ltr">6</b><span>{% if page.lang == "en" %}Gulf countries covered{% else %}دول خليجية يغطيها المشروع{% endif %}</span></a></li>
+    <li><a href="{{ project_index_path }}ai-recruiting/"><b dir="ltr">2,000+</b><span>{% if page.lang == "en" %}CVs processed since Feb 2026{% else %}سيرة ذاتية عولجت منذ فبراير 2026{% endif %}</span></a></li>
+    <li><a href="{{ project_index_path }}mualimi/"><b><span>{% if page.lang == "en" %}Mualimi{% else %}مُعلّمي{% endif %}</span></b><span>{% if page.lang == "en" %}Live AI tutor for the Syrian curriculum{% else %}معلّم ذكي منشور للمنهاج السوري{% endif %}</span></a></li>
+    <li><a href="{{ project_index_path }}robotics/#arc9"><b><span>{% if page.lang == "en" %}Bronze{% else %}برونزية{% endif %}</span></b><span>{% if page.lang == "en" %}ARC9 Syria robotics competition, 2024{% else %}مسابقة ARC9 سوريا للروبوتات، 2024{% endif %}</span></a></li>
+   </ul>
+   <ul class="hero-stack" role="list" dir="ltr">
+    <li>n8n</li><li>Python</li><li>REST APIs</li><li>Applied AI</li>
+   </ul>
+  </div>
  </div>
 </div>
 

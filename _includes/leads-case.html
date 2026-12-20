@@ -1,13 +1,28 @@
   <article class="item" id="leads">
    <span class="tag">We Got Nerds, n8n</span>
    <h1>{% if page.lang == "en" %}GCC B2B lead generation with n8n{% else %}أتمتة توليد العملاء المحتملين في الخليج باستخدام <bdi dir="ltr">n8n</bdi>{% endif %}</h1>
-   <p class="case-outcome">
+   <p class="case-outcome case-outcome--brief">
     {% if page.lang == "en" %}
-    I connected n8n and Apollo to an internal CRM for B2B sales across six Gulf countries. The workflow checks for duplicates before spending Apollo credits. At the latest documented count, the CRM held <strong>8,000+ records in total</strong>.
+    I built the n8n integration linking Apollo to an internal CRM for B2B sales across six Gulf countries. At the latest documented count, the CRM held <strong>8,000+ records in total</strong>.
     {% else %}
-    ربطت <bdi dir="ltr">n8n</bdi> و<bdi dir="ltr">Apollo</bdi> بنظام <bdi dir="ltr">CRM</bdi> داخلي لدعم مبيعات الشركات في ست دول خليجية. يتحقّق المسار من التكرار قبل استهلاك رصيد Apollo. بلغ <strong>إجمالي سجلات النظام أكثر من <bdi dir="ltr">8,000</bdi> سجل</strong> عند آخر تحديث موثّق.
+    بنيتُ تكاملًا عبر <bdi dir="ltr">n8n</bdi> يربط <bdi dir="ltr">Apollo</bdi> بنظام <bdi dir="ltr">CRM</bdi> داخلي لدعم مبيعات الشركات في ست دول خليجية. تجاوز <strong>إجمالي سجلات النظام <bdi dir="ltr">8,000</bdi> سجل</strong> عند آخر إحصاء موثّق.
     {% endif %}
    </p>
+   <dl class="case-summary">
+    <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The sales team needed reachable business contacts across the six Gulf countries without manual searching.{% else %}احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I contributed to the internal CRM and built the REST integration that adds leads and checks for duplicate phone numbers.{% else %}ساهمت في تطوير نظام CRM الداخلي وبنيت الربط عبر REST لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.{% else %}تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}What you can verify{% else %}ما يمكنك التحقّق منه{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Run the duplicate-check example twice and see why the second run adds no records. The captures below document all seven workflows.{% else %}شغّل مثال منع التكرار مرتين لترى لماذا لا يضيف التشغيل الثاني أي سجل. توثّق اللقطات أدناه المسارات السبعة.{% endif %}</span></dd></div>
+   </dl>
+   <section class="case-flow" aria-labelledby="leads-flow-heading">
+    <h2 id="leads-flow-heading">{% if page.lang == "en" %}How the automation works{% else %}كيف تعمل الأتمتة؟{% endif %}</h2>
+    <ol role="list" class="route c-teal">
+     <li><span>{% if page.lang == "en" %}Run a scheduled Apollo search{% else %}بحث مجدول عبر <bdi dir="ltr">Apollo</bdi>{% endif %}</span></li>
+     <li class="hub"><span>{% if page.lang == "en" %}Skip existing CRM records before using credits{% else %}تجاوز السجلات الموجودة قبل صرف الأرصدة{% endif %}</span></li>
+     <li class="hub"><span>{% if page.lang == "en" %}Find a Gulf mobile number and save the lead{% else %}العثور على رقم جوّال خليجي وحفظ العميل المحتمل{% endif %}</span></li>
+     <li><span>{% if page.lang == "en" %}Report daily and weekly{% else %}إعداد التقارير اليومية والأسبوعية{% endif %}</span></li>
+    </ol>
+   </section>
    <details class="practice" id="dedup-demo">
     <summary><span>{% if page.lang == "en" %}Try the duplicate check{% else %}جرّب منع التكرار{% endif %}</span></summary>
     <div class="practice-inner">
@@ -25,20 +40,6 @@
      <p class="practice-links"><a href="https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup"><span>{% if page.lang == "en" %}View the Node.js sample{% else %}عرض الشيفرة على GitHub{% endif %}</span></a> <a download href="/examples/lead-dedup/workflow.json"><span>{% if page.lang == "en" %}Get the n8n example{% else %}تنزيل مثال n8n{% endif %}</span></a></p>
     </div>
    </details>
-   <dl class="case-summary">
-    <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The sales team needed reachable business contacts across the six Gulf countries without manual searching.{% else %}احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I contributed to the internal CRM and built the REST integration that adds leads and checks for duplicate phone numbers.{% else %}ساهمت في تطوير نظام CRM الداخلي وبنيت الربط عبر REST لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.{% else %}تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}CRM coverage{% else %}حجم قاعدة البيانات{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The CRM contained <strong>8,000+ records in total</strong> at the latest documented count. My integration checks phone numbers, adds new leads and produces reports.{% else %}بلغ <strong>إجمالي سجلات نظام CRM أكثر من <bdi dir="ltr">8,000</bdi> سجل</strong> عند آخر تحديث للرقم. يفحص الربط الذي طوّرته أرقام الهواتف ويضيف العملاء الجدد ويُعدّ التقارير.{% endif %}</span></dd></div>
-   </dl>
-   <ol role="list" class="route c-teal">
-    <li><span>{% if page.lang == "en" %}Scheduled run{% else %}تشغيل مجدول{% endif %}</span></li>
-    <li class="hub"><span>{% if page.lang == "en" %}Apollo search, 6 GCC countries{% else %}بحث Apollo في 6 دول خليجية{% endif %}</span></li>
-    <li><span>{% if page.lang == "en" %}Skip known leads{% else %}تجاوز العملاء المعروفين{% endif %}</span></li>
-    <li><span>{% if page.lang == "en" %}Find a Gulf mobile number{% else %}العثور على رقم جوّال خليجي{% endif %}</span></li>
-    <li class="hub"><span>{% if page.lang == "en" %}Save to CRM{% else %}الحفظ في CRM{% endif %}</span></li>
-    <li><span>{% if page.lang == "en" %}Daily + weekly report{% else %}تقرير يومي وأسبوعي{% endif %}</span></li>
-   </ol>
    <ul>{% if page.lang == "en" %}
     <li>Leads already in the CRM are skipped before any Apollo credits are spent; a daily credit budget and low-credit warnings keep costs under control.</li>
     <li>Contributed to the in-house CRM and wrote its integration through a REST API: new leads enter a shared pool, and each phone number is checked against other leads first.</li>
