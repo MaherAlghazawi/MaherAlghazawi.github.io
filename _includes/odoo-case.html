@@ -7,12 +7,20 @@
   <article class="item" id="odoo">
    <span class="tag"><span>{% if page.lang == "en" %}Freelance project{% else %}مشروع حر{% endif %}</span></span>
    <{{ odoo_heading }}><span>{% if page.lang == "en" %}Odoo ERP sales and service automation{% else %}أتمتة المبيعات وخدمة العملاء عبر Odoo ERP{% endif %}</span></{{ odoo_heading }}>
-   <p class="case-outcome"><span>{% if page.lang == "en" %}A printer and ink retailer can check stock, take confirmed orders and open repair requests in Odoo from WhatsApp. GPT-4o agents also handle business enquiries by email.{% else %}يستطيع متجر الطابعات والأحبار التحقق من المخزون وتسجيل الطلبات المؤكدة وفتح طلبات الصيانة في <bdi dir="ltr">Odoo</bdi> عبر واتساب. ويتولّى وكلاء <bdi dir="ltr">GPT-4o</bdi> أيضًا استفسارات الشركات بالبريد.{% endif %}</span></p>
+   <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}I connected a printer and ink retailer’s WhatsApp assistant to Odoo. It checks stock and creates a sales order <strong>after the customer confirms</strong>. It can also open repair requests, while GPT-4o handles business enquiries by email.{% else %}ربطتُ مساعد واتساب لمتجر طابعات وأحبار بنظام <bdi dir="ltr">Odoo</bdi>. يتحقّق المساعد من المخزون ويسجّل أمر البيع <strong>بعد تأكيد العميل</strong>، ويمكنه فتح طلبات الصيانة. ويتولّى <bdi dir="ltr">GPT-4o</bdi> استفسارات الشركات عبر البريد.{% endif %}</span></p>
    {% if page.case_project == "odoo" %}
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Business need{% else %}حاجة العمل{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The retailer needed to handle product enquiries, orders and repairs across WhatsApp and email using the sales and inventory data already in Odoo.{% else %}احتاج متجر الطابعات والأحبار إلى معالجة استفسارات المنتجات والطلبات والصيانة عبر واتساب والبريد، والاستفادة من بيانات المبيعات والمخزون الموجودة في Odoo.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I wrote the Python REST API module and connected it to n8n so the workflows could look up products and stock, create sales orders and open repair requests in Odoo.{% else %}طوّرت وحدة REST API بلغة Python وربطتها بـ n8n لاسترجاع بيانات المنتجات والمخزون وإنشاء أوامر البيع وفتح طلبات الصيانة في Odoo.{% endif %}</span></dd></div>
    </dl>
+   <h2 class="case-subheading"><span>{% if page.lang == "en" %}From WhatsApp to Odoo{% else %}من واتساب إلى Odoo{% endif %}</span></h2>
+   <ol role="list" class="route c-navy">
+    <li><span>{% if page.lang == "en" %}Customer message{% else %}رسالة العميل{% endif %}</span></li>
+    <li class="hub"><span>{% if page.lang == "en" %}GPT-4o agent{% else %}وكيل GPT-4o{% endif %}</span></li>
+    <li><span>{% if page.lang == "en" %}Odoo API module{% else %}وحدة Odoo API{% endif %}</span></li>
+    <li><span>{% if page.lang == "en" %}Stock check{% else %}فحص المخزون{% endif %}</span></li>
+    <li class="hub"><span>{% if page.lang == "en" %}Confirm the sale or open a repair request{% else %}تأكيد البيع أو فتح طلب صيانة{% endif %}</span></li>
+   </ol>
    <details class="practice" id="stock-example">
     <summary><span>{% if page.lang == "en" %}Try a low-stock scenario{% else %}مثال عند نقص المخزون{% endif %}</span></summary>
     <div class="practice-inner">
@@ -32,15 +40,5 @@
     <div><dt><span>{% if page.lang == "en" %}Ink refill reminders{% else %}تذكيرات إعادة تعبئة الحبر{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Checks eligible customers on a schedule and sends refill reminders through WhatsApp.{% else %}يراجع العملاء المستحقين للتذكير وفق جدول زمني ويرسل تذكيرات إعادة تعبئة الحبر عبر واتساب.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Purchase-order alerts{% else %}تنبيهات أوامر الشراء{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Receives events from Odoo and notifies the administrator on WhatsApp when a purchase order is created.{% else %}يستقبل الأحداث من Odoo ويُخطر المسؤول عبر واتساب عند إنشاء أمر شراء.{% endif %}</span></dd></div>
    </dl>
-   {% if page.case_project == "odoo" %}
-   <h2 class="case-subheading"><span>{% if page.lang == "en" %}From WhatsApp to Odoo{% else %}من واتساب إلى Odoo{% endif %}</span></h2>
-   {% endif %}
-   <ol role="list" class="route c-navy">
-    <li><span>{% if page.lang == "en" %}Customer message{% else %}رسالة العميل{% endif %}</span></li>
-    <li class="hub"><span>{% if page.lang == "en" %}GPT-4o agent{% else %}وكيل GPT-4o{% endif %}</span></li>
-    <li><span>{% if page.lang == "en" %}Odoo API module{% else %}وحدة Odoo API{% endif %}</span></li>
-    <li><span>{% if page.lang == "en" %}Stock check{% else %}فحص المخزون{% endif %}</span></li>
-    <li class="hub"><span>{% if page.lang == "en" %}Sales or repair order{% else %}طلب بيع أو صيانة{% endif %}</span></li>
-   </ol>
    {% include project-workflows.html project="odoo" heading=odoo_workflow_heading %}
   </article>

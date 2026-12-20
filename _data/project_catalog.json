@@ -13,8 +13,8 @@
           "ar": "توليد العملاء المحتملين لسوق الخليج"
         },
         "summary": {
-          "en": "CRM integration, duplicate checks and reporting across six Gulf countries.",
-          "ar": "تكامل CRM وفحص التكرار والتقارير في ست دول خليجية."
+          "en": "Apollo-to-CRM integration across six Gulf countries, with duplicate checks before credit use.",
+          "ar": "تكامل بين Apollo ونظام CRM في ست دول خليجية، مع فحص التكرار قبل استهلاك الأرصدة."
         },
         "anchors": [
           "leads"
@@ -24,12 +24,12 @@
       {
         "slug": "ai-recruiting",
         "title": {
-          "en": "AI recruiting pipeline",
-          "ar": "نظام توظيف بالذكاء الاصطناعي"
+          "en": "CV screening and interview coordination",
+          "ar": "فرز السير الذاتية وتنسيق المقابلات"
         },
         "summary": {
-          "en": "Eight n8n workflows for CV processing, matching and interview coordination.",
-          "ar": "ثمانية مسارات n8n لمعالجة السير الذاتية والمطابقة وتنسيق المقابلات."
+          "en": "Eight connected n8n workflows to read scanned CVs, match candidates and coordinate interviews.",
+          "ar": "ثمانية مسارات مترابطة في n8n لقراءة السير الممسوحة ومطابقة المرشحين وتنسيق المقابلات."
         },
         "anchors": [
           "recruiting",
@@ -44,8 +44,8 @@
           "ar": "أتمتة المبيعات وخدمة العملاء عبر Odoo"
         },
         "summary": {
-          "en": "A Python REST API links four automation branches to Odoo ERP.",
-          "ar": "واجهة Python REST API تربط أربعة فروع للأتمتة بنظام Odoo ERP."
+          "en": "A Python REST API links four automation branches to Odoo, including WhatsApp orders after customer confirmation.",
+          "ar": "تربط واجهة Python REST API أربعة فروع أتمتة بنظام Odoo، منها تسجيل طلبات واتساب بعد تأكيد العميل."
         },
         "anchors": [
           "odoo",
@@ -56,12 +56,12 @@
       {
         "slug": "content-automation",
         "title": {
-          "en": "Social media content engine",
-          "ar": "محرك محتوى لوسائل التواصل"
+          "en": "Social media drafting and approval",
+          "ar": "أتمتة إعداد محتوى المنصات ومراجعته"
         },
         "summary": {
-          "en": "Drafts platform-specific content and routes it through approval before publishing.",
-          "ar": "يعدّ محتوى لكل منصة ويمرّره للمراجعة والموافقة قبل النشر."
+          "en": "An n8n workflow drafts content for each platform and schedules it after email approval.",
+          "ar": "مسار n8n يعدّ مسوّدة لكل منصة ويجدولها بعد الموافقة بالبريد."
         },
         "anchors": [
           "content"
@@ -71,12 +71,12 @@
       {
         "slug": "smart-transport",
         "title": {
-          "en": "Smart Transport Assistant",
-          "ar": "مساعد النقل الذكي"
+          "en": "Smart Transport Assistant on WhatsApp",
+          "ar": "مساعد النقل الذكي على واتساب"
         },
         "summary": {
-          "en": "An Arabic WhatsApp assistant for driver registration and passenger booking.",
-          "ar": "مساعد عربي على واتساب لتسجيل السائقين وحجز الرحلات."
+          "en": "I built the driver registration and approval integration for an Arabic assistant that also supports passenger bookings.",
+          "ar": "بنيتُ تكامل تسجيل السائقين واعتمادهم لمساعد عربي عبر واتساب يدعم أيضًا حجز الرحلات للركّاب."
         },
         "anchors": [
           "whatsapp",
@@ -95,12 +95,12 @@
       {
         "slug": "mualimi",
         "title": {
-          "en": "Mualimi AI tutor",
-          "ar": "مُعلّمي للتعلّم بالذكاء الاصطناعي"
+          "en": "Mualimi · AI tutor for the Syrian curriculum",
+          "ar": "مُعلّمي · معلّم ذكي وفق المنهاج السوري"
         },
         "summary": {
-          "en": "A curriculum-aligned learning app for students, teachers, and parents.",
-          "ar": "تطبيق متوافق مع المنهاج السوري للطلاب والمعلمين وأولياء الأمور."
+          "en": "A published learning app that explains photographed questions and grades practice quizzes.",
+          "ar": "تطبيق منشور يشرح المسائل المصوّرة ويصحّح الاختبارات التدريبية."
         },
         "anchors": [
           "mualimi",
@@ -110,12 +110,12 @@
       {
         "slug": "telegram-study-platform",
         "title": {
-          "en": "Telegram study platform",
-          "ar": "منصة دراسية على تيليجرام"
+          "en": "Telegram study platform and Android app",
+          "ar": "منصة دراسية على تيليجرام مع تطبيق أندرويد"
         },
         "summary": {
-          "en": "A bot, Android app, and teacher dashboard built around a shared API.",
-          "ar": "بوت وتطبيق أندرويد ولوحة للمعلمين تعمل عبر واجهة برمجية مشتركة."
+          "en": "Teachers manage subscriptions and support from one dashboard. The bot and app share the same quiz grading logic.",
+          "ar": "يدير المعلّم الاشتراكات والدعم من لوحة واحدة، ويستخدم البوت والتطبيق منطق التصحيح نفسه."
         },
         "anchors": [
           "telegram"
@@ -133,12 +133,12 @@
       {
         "slug": "robotics",
         "title": {
-          "en": "Robotics competition and student projects",
-          "ar": "مشاريع مسابقات الروبوتات والطلاب"
+          "en": "Robotics and embedded systems projects",
+          "ar": "مشاريع الروبوتات والأنظمة المدمجة"
         },
         "summary": {
-          "en": "The award-winning warehouse robot, embedded prototypes, and student projects I mentored.",
-          "ar": "روبوت المستودعات الفائز بجائزة، ونماذج الأنظمة المدمجة، ومشاريع الطلاب التي أشرفت عليها."
+          "en": "The warehouse robot that earned bronze at ARC9, plus embedded prototypes and student projects I mentored.",
+          "ar": "روبوت المستودعات الحائز على برونزية ARC9، ونماذج الأنظمة المدمجة، ومشاريع الطلاب التي أشرفت عليها."
         },
         "anchors": [
           "hardware",

@@ -6,19 +6,19 @@
 {% endif %}
   <article class="item" id="recruiting">
    <span class="tag">We Got Nerds, n8n</span>
-   <{{ recruiting_heading }}>{% if page.lang == "en" %}CV screening and AI recruiting with n8n{% else %}فرز السير الذاتية وأتمتة التوظيف باستخدام <bdi dir="ltr">n8n</bdi>{% endif %}</{{ recruiting_heading }}>
+   <{{ recruiting_heading }}>{% if page.lang == "en" %}CV screening and interview coordination with n8n{% else %}فرز السير الذاتية وتنسيق المقابلات باستخدام <bdi dir="ltr">n8n</bdi>{% endif %}</{{ recruiting_heading }}>
    <p class="case-outcome case-outcome--brief">
     {% if page.lang == "en" %}
-    I built eight connected n8n workflows for CV screening and interview coordination at We Got Nerds. The system has processed <strong>2,000+ CVs since February 2026</strong>.
+    The system has processed <strong>2,000+ CVs since February 2026</strong>. I built its eight connected n8n workflows at We Got Nerds.
     {% else %}
-    بنيتُ ثمانية مسارات مترابطة في <bdi dir="ltr">n8n</bdi> لفرز السير الذاتية وتنسيق المقابلات في <bdi dir="ltr">We Got Nerds</bdi>. عالج النظام <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية منذ فبراير 2026</strong>.
+    عالج النظام <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية منذ فبراير 2026</strong>. بنيتُ مساراته الثمانية المترابطة في <bdi dir="ltr">n8n</bdi> خلال عملي مع <bdi dir="ltr">We Got Nerds</bdi>.
     {% endif %}
    </p>
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}CVs arrived from several channels, with scanned PDFs and duplicate applications.{% else %}كانت السير الذاتية تصل من عدة قنوات، ومنها ملفات ممسوحة ضوئيًا وطلبات مكرّرة.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built n8n workflows for CV processing, ranking and interview scheduling, with daily health checks and error alerts.{% else %}بنيت مسارات n8n لمعالجة السير الذاتية وترتيب المرشحين وجدولة المقابلات، مع فحوص يومية وتنبيهات أخطاء.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Use OCR for scans and check job requirements with rules before sending candidates through GPT scoring.{% else %}استخدمت OCR لقراءة الملفات الممسوحة، وطبّقت قواعد متطلبات الوظيفة قبل إرسال المرشحين إلى مرحلة تقييم GPT.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}What you can verify{% else %}ما يمكنك التحقّق منه{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Compare the close-up of OCR fallback with the full n8n capture and the example of an unreadable scan.{% else %}قارن لقطة التعرّف الضوئي عند تعذّر استخراج النص باللقطة الكاملة لمسار <bdi dir="ltr">n8n</bdi> وبمثال السيرة الممسوحة غير المقروءة.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Before scheduling an interview{% else %}قبل تنسيق المقابلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The team can review profiles and match scores. The scheduling workflow emails people already on the shortlist who still need an interview.{% else %}يمكن لفريق التوظيف مراجعة ملفات المرشحين ودرجات المطابقة. يراسل مسار الجدولة المرشحين الموجودين في القائمة المختصرة ممن لم تُجدول مقابلتهم بعد.{% endif %}</span></dd></div>
    </dl>
    <section class="case-flow" aria-labelledby="recruiting-flow-heading">
     <{{ recruiting_subheading }} id="recruiting-flow-heading">{% if page.lang == "en" %}How the automation works{% else %}كيف تعمل الأتمتة؟{% endif %}</{{ recruiting_subheading }}>
@@ -30,7 +30,7 @@
     </ol>
    </section>
    <details class="practice" id="ocr-example">
-    <summary><span>{% if page.lang == "en" %}What if a scan is unreadable?{% else %}ماذا يحدث عند تعذّر قراءة السيرة؟{% endif %}</span></summary>
+    <summary><span>{% if page.lang == "en" %}Example of an unreadable CV scan{% else %}مثال على سيرة ممسوحة غير مقروءة{% endif %}</span></summary>
     <div class="practice-inner">
      <p><span>{% if page.lang == "en" %}Illustrative test using a fictional record, CV-014. No applicant data is shown.{% else %}مثال توضيحي لسجل افتراضي يحمل الرمز CV-014، دون استخدام بيانات متقدمين.{% endif %}</span></p>
      <ol><li><span>{% if page.lang == "en" %}A scanned PDF has no selectable text, so the document needs OCR.{% else %}يصل ملف ممسوح ضوئيًا دون نص قابل للتحديد، فيحتاج إلى قراءة ضوئية.{% endif %}</span></li><li><span>{% if page.lang == "en" %}The scan yields a name and a job title but no readable contact address.{% else %}تظهر نتيجة القراءة الاسم والمسمّى الوظيفي، بينما يتعذّر تمييز عنوان التواصل.{% endif %}</span></li><li><span>{% if page.lang == "en" %}In this example, a reviewer checks the original before any invitation is sent. The missing address stays empty.{% else %}في هذا المثال يراجع الموظف الأصل قبل إرسال أي دعوة، ويُترك العنوان الناقص فارغًا.{% endif %}</span></li></ol>
@@ -39,11 +39,9 @@
    <ul>{% if page.lang == "en" %}
     <li>CVs arrive from Google Drive, the company website and a job platform; an OpenAI agent turns each one into a structured profile, with OCR for scanned PDFs, and merges duplicate applications.</li>
     <li>Job descriptions become structured requirements, and candidates are ranked in two stages: a rule-based prefilter, then GPT scoring against the requirements.</li>
-    <li>The recruiting team can review candidate profiles and match scores against the job requirements. The scheduling workflow emails candidates already on the shortlist who still need an interview. A daily health check and error alerts catch silent failures.</li>
    {% else %}
     <li>تصل السير الذاتية من Google Drive وموقع الشركة ومنصة توظيف، فيحوّل وكيل OpenAI كل سيرة إلى ملف منظم، مع OCR للملفات الممسوحة ضوئيًا، ويدمج الطلبات المكررة.</li>
     <li>يتحول كل وصف وظيفي إلى متطلبات منظمة، ويُرتَّب المرشحون على مرحلتين: فلترة بالقواعد أولًا، ثم تقييم GPT مقابل المتطلبات.</li>
-    <li>يمكن لفريق التوظيف مراجعة ملفات المرشحين ودرجات المطابقة مع متطلبات الوظيفة. يرسل مسار الجدولة بريدًا إلى المرشحين الموجودين في القائمة المختصرة ممّن لم تُجدول مقابلتهم بعد. يكشف فحص يومي وتنبيهات الأخطاء أي تعطل صامت.</li>
    {% endif %}</ul>
    <div id="recruiting-screenshots" class="project-visuals">
     <{{ recruiting_subheading }}><span>{% if page.lang == "en" %}Inside the CV processing workflow{% else %}داخل مسار معالجة السير الذاتية{% endif %}</span></{{ recruiting_subheading }}>

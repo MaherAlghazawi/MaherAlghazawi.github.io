@@ -169,15 +169,15 @@
    <h1>{% if page.lang == "en" %}Maher Alghazawi{% else %}ماهر الغزاوي{% endif %}</h1>
    <div class="summary">
     {% if page.lang == "en" %}
-    <p>I build AI-powered apps and automate sales, recruiting, and customer support workflows with n8n, Python, and REST APIs.</p>
+    <p>I build AI-powered applications and automate workflows for sales, recruiting, and customer support.</p>
     {% else %}
-    <p>أبني تطبيقات ذكاء اصطناعي وأؤتمت عمليات المبيعات والتوظيف وخدمة العملاء باستخدام <bdi dir="ltr">n8n</bdi> و<bdi dir="ltr">Python</bdi> وواجهات <bdi dir="ltr">REST</bdi>.</p>
+    <p>أبني تطبيقات مدعومة بالذكاء الاصطناعي، وأؤتمت سير العمل في المبيعات والتوظيف وخدمة العملاء.</p>
     {% endif %}
    </div>
    <div class="links">
-    <a class="primary" href="#contact"><span>{% if page.lang == "en" %}Discuss a project{% else %}ناقش مشروعًا{% endif %}</span></a>
-    <a href="#featured"><span>{% if page.lang == "en" %}See my work{% else %}شاهد أعمالي{% endif %}</span></a>
-    <a class="hero-contact" href="{{ site.data.contact.resume_url }}"><span>{% if page.lang == "en" %}Résumé (English PDF){% else %}السيرة الذاتية (PDF بالإنجليزية){% endif %}</span></a>
+    <a class="primary" href="#featured"><span>{% if page.lang == "en" %}See selected work{% else %}شاهد أبرز أعمالي{% endif %}</span></a>
+    <a class="hero-contact" href="{{ site.data.contact.resume_url }}"><span>{% if page.lang == "en" %}Résumé (English PDF){% else %}السيرة الذاتية بالإنجليزية (PDF){% endif %}</span></a>
+    <a href="#contact"><span>{% if page.lang == "en" %}Discuss a project{% else %}تواصل بشأن مشروع{% endif %}</span></a>
    </div>
    <p class="where"><span>{% if page.lang == "en" %}Damascus, Syria · Open to remote engineering roles and freelance projects{% else %}دمشق، سوريا · متاح لوظائف عن بُعد ومشاريع مستقلة{% endif %}</span></p>
   </div>
@@ -193,7 +193,7 @@
     <li><a href="{{ project_index_path }}robotics/#arc9"><b><span>{% if page.lang == "en" %}Bronze{% else %}برونزية{% endif %}</span></b><span>{% if page.lang == "en" %}ARC9 Syria robotics competition, 2024{% else %}مسابقة ARC9 سوريا للروبوتات، 2024{% endif %}</span></a></li>
    </ul>
    <ul class="hero-stack" role="list" dir="ltr">
-    <li>n8n</li><li>Python</li><li>REST APIs</li><li>Applied AI</li>
+    <li>n8n</li><li>Python</li><li>REST APIs</li>
    </ul>
   </div>
  </div>
@@ -212,7 +212,7 @@
     <div class="featured-copy">
      <p class="featured-stack">n8n · Apollo · CRM REST API</p>
      <h3><span>{% if page.lang == "en" %}GCC B2B lead generation{% else %}توليد العملاء المحتملين لسوق الخليج{% endif %}</span></h3>
-     <p>{% if page.lang == "en" %}I connected Apollo to an internal CRM for lead discovery across six Gulf countries. The integration checks for duplicates before using credits and supports daily and weekly reports.{% else %}ربطت Apollo بنظام CRM عبر ست دول خليجية. يتحقّق المسار من السجلات الموجودة قبل استهلاك الأرصدة، ويدعم التقارير اليومية والأسبوعية.{% endif %}</p>
+     <p>{% if page.lang == "en" %}I linked Apollo to an internal CRM to support sales across six Gulf countries. The integration checks for existing records before using Apollo credits.{% else %}ربطت <bdi dir="ltr">Apollo</bdi> بنظام <bdi dir="ltr">CRM</bdi> داخلي لدعم المبيعات في ست دول خليجية. يتحقّق التكامل من السجلات الموجودة قبل استهلاك أرصدة <bdi dir="ltr">Apollo</bdi>.{% endif %}</p>
      <a href="{{ project_index_path }}gcc-lead-generation/"><span>{% if page.lang == "en" %}Read the lead generation case study{% else %}اقرأ دراسة حالة توليد العملاء{% endif %}</span></a>
     </div>
    </article>
@@ -222,8 +222,8 @@
     </div>
     <div class="featured-copy">
      <p class="featured-stack">n8n · OpenAI · OCR</p>
-     <h3><span>{% if page.lang == "en" %}AI recruiting pipeline{% else %}نظام توظيف بالذكاء الاصطناعي{% endif %}</span></h3>
-     <p>{% if page.lang == "en" %}Eight n8n workflows collect CVs, read scanned documents with OCR, and support candidate matching and interview coordination.{% else %}ثمانية مسارات في n8n تجمع السير الذاتية، وتعالج الملفات الممسوحة، وتدعم مطابقة المرشحين وتنسيق المقابلات.{% endif %}</p>
+     <h3><span>{% if page.lang == "en" %}CV screening and interview coordination{% else %}فرز السير الذاتية وتنسيق المقابلات{% endif %}</span></h3>
+     <p>{% if page.lang == "en" %}I built eight connected n8n workflows to read scanned CVs, merge duplicate applications, and support candidate matching and interview coordination.{% else %}بنيتُ ثمانية مسارات مترابطة في <bdi dir="ltr">n8n</bdi> لقراءة السير الممسوحة، ودمج الطلبات المكرّرة، ودعم مطابقة المرشحين وتنسيق المقابلات.{% endif %}</p>
      <a href="{{ project_index_path }}ai-recruiting/"><span>{% if page.lang == "en" %}Read the recruiting case study{% else %}اقرأ دراسة حالة التوظيف{% endif %}</span></a>
     </div>
    </article>
@@ -233,8 +233,8 @@
     </div>
     <div class="featured-copy">
      <p class="featured-stack">Flutter · Supabase</p>
-     <h3><span>{% if page.lang == "en" %}Mualimi{% else %}مُعلّمي{% endif %}</span></h3>
-     <p>{% if page.lang == "en" %}I built and published an AI tutor for grades 9 and 12 science in Syria, with separate student, parent, and teacher accounts.{% else %}بنيت ونشرت معلّمًا ذكيًا للصف التاسع والثالث الثانوي العلمي في سوريا، بحسابات للطلاب وأولياء الأمور والمعلمين.{% endif %}</p>
+     <h3><span>{% if page.lang == "en" %}Mualimi · AI tutor for the Syrian curriculum{% else %}مُعلّمي · معلّم ذكي وفق المنهاج السوري{% endif %}</span></h3>
+     <p>{% if page.lang == "en" %}I built and published an app that helps students in grade 9 and the grade 12 science track understand photographed problems and practise with auto-graded quizzes.{% else %}بنيت ونشرت تطبيقًا يساعد طلاب الصف التاسع والثالث الثانوي العلمي على فهم المسائل المصوّرة والتدرّب باختبارات تُصحَّح تلقائيًا.{% endif %}</p>
      <a href="{{ project_index_path }}mualimi/"><span>{% if page.lang == "en" %}Explore Mualimi{% else %}استكشف تطبيق مُعلّمي{% endif %}</span></a>
     </div>
    </article>

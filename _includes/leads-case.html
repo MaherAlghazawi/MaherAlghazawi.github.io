@@ -3,16 +3,16 @@
    <h1>{% if page.lang == "en" %}GCC B2B lead generation with n8n{% else %}أتمتة توليد العملاء المحتملين في الخليج باستخدام <bdi dir="ltr">n8n</bdi>{% endif %}</h1>
    <p class="case-outcome case-outcome--brief">
     {% if page.lang == "en" %}
-    I built the n8n integration linking Apollo to an internal CRM for B2B sales across six Gulf countries. At the latest documented count, the CRM held <strong>8,000+ records in total</strong>.
+    I built the integration between Apollo and an internal CRM using n8n to support B2B sales across six Gulf countries. At the latest documented count, the CRM held <strong>8,000+ records in total</strong>.
     {% else %}
-    بنيتُ تكاملًا عبر <bdi dir="ltr">n8n</bdi> يربط <bdi dir="ltr">Apollo</bdi> بنظام <bdi dir="ltr">CRM</bdi> داخلي لدعم مبيعات الشركات في ست دول خليجية. تجاوز <strong>إجمالي سجلات النظام <bdi dir="ltr">8,000</bdi> سجل</strong> عند آخر إحصاء موثّق.
+    بنيتُ التكامل بين <bdi dir="ltr">Apollo</bdi> ونظام <bdi dir="ltr">CRM</bdi> داخلي باستخدام <bdi dir="ltr">n8n</bdi> لدعم مبيعات الشركات في ست دول خليجية. بلغ إجمالي السجلات في النظام <strong><bdi dir="ltr">8,000+</bdi> سجل</strong> عند آخر إحصاء موثّق.
     {% endif %}
    </p>
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The sales team needed reachable business contacts across the six Gulf countries without manual searching.{% else %}احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I contributed to the internal CRM and built the REST integration that adds leads and checks for duplicate phone numbers.{% else %}ساهمت في تطوير نظام CRM الداخلي وبنيت الربط عبر REST لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.{% else %}تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}What you can verify{% else %}ما يمكنك التحقّق منه{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Run the duplicate-check example twice and see why the second run adds no records. The captures below document all seven workflows.{% else %}شغّل مثال منع التكرار مرتين لترى لماذا لا يضيف التشغيل الثاني أي سجل. توثّق اللقطات أدناه المسارات السبعة.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Reporting and alerts{% else %}التقارير والتنبيهات{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The system produces daily and weekly reports and alerts the team to low credit or workflow failures.{% else %}يُعدّ النظام تقارير يومية وأسبوعية وينبّه الفريق عند انخفاض الرصيد أو تعطل أحد المسارات.{% endif %}</span></dd></div>
    </dl>
    <section class="case-flow" aria-labelledby="leads-flow-heading">
     <h2 id="leads-flow-heading">{% if page.lang == "en" %}How the automation works{% else %}كيف تعمل الأتمتة؟{% endif %}</h2>
@@ -26,7 +26,7 @@
    <details class="practice" id="dedup-demo">
     <summary><span>{% if page.lang == "en" %}Try the duplicate check{% else %}جرّب منع التكرار{% endif %}</span></summary>
     <div class="practice-inner">
-     <p><span>{% if page.lang == "en" %}Four synthetic entries arrive. DEMO0100 is already in the CRM. Which entry should be added? This example runs here without contacting a service.{% else %}تصل أربعة سجلات تجريبية. المعرّف DEMO0100 موجود مسبقًا في قاعدة العملاء. أيّها سيُضاف؟ تعمل التجربة على جهازك دون الاتصال بأي خدمة.{% endif %}</span></p>
+     <p><span>{% if page.lang == "en" %}Four sample records arrive. DEMO0100 is already in the CRM. Run the same batch twice and see why the second run adds no records. The demo runs in your browser without contacting a service.{% else %}تصل أربعة سجلات تجريبية، أحدها يحمل المعرّف <bdi dir="ltr">DEMO0100</bdi> الموجود مسبقًا. شغّل الدفعة نفسها مرتين لترى لماذا لا يُضاف أي سجل في الجولة الثانية. تعمل التجربة في متصفحك دون الاتصال بأي خدمة.{% endif %}</span></p>
      
      <ul class="demo-list" id="lead-list" dir="ltr">
       <li><code>Demo-0100</code><span></span></li>
@@ -40,15 +40,6 @@
      <p class="practice-links"><a href="https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup"><span>{% if page.lang == "en" %}View the Node.js sample{% else %}عرض الشيفرة على GitHub{% endif %}</span></a> <a download href="/examples/lead-dedup/workflow.json"><span>{% if page.lang == "en" %}Get the n8n example{% else %}تنزيل مثال n8n{% endif %}</span></a></p>
     </div>
    </details>
-   <ul>{% if page.lang == "en" %}
-    <li>Leads already in the CRM are skipped before any Apollo credits are spent; a daily credit budget and low-credit warnings keep costs under control.</li>
-    <li>Contributed to the in-house CRM and wrote its integration through a REST API: new leads enter a shared pool, and each phone number is checked against other leads first.</li>
-    <li>A failure-alert workflow emails the team when any stage fails.</li>
-   {% else %}
-    <li>يتجاوز النظام العملاء الموجودين في CRM قبل صرف أي رصيد من Apollo، وتضبط ميزانية يومية وتنبيهات انخفاض الرصيد التكلفة.</li>
-    <li>ساهمت في تطوير نظام CRM الداخلي وكتبت ربطه عبر REST API: يدخل العملاء الجدد مجموعة مشتركة، ويُفحص كل رقم هاتف مقابل العملاء الآخرين أولًا.</li>
-    <li>مسار تنبيه خاص يرسل بريدًا للفريق عند فشل أي مرحلة.</li>
-   {% endif %}</ul>
-   <p class="note"><span>{% if page.lang == "en" %}Six workflows support the core automation. The seventh covers the separate LinkedIn Sales Navigator import.{% else %}تدعم ستة مسارات الأتمتة الأساسية، ويغطّي المسار السابع الاستيراد المستقل من LinkedIn Sales Navigator.{% endif %}</span></p>
+   <p class="note"><span>{% if page.lang == "en" %}New leads go into a shared CRM pool once their numbers have been checked. Six workflows support the core automation, including email alerts when a stage fails. The seventh handles the separate LinkedIn Sales Navigator import.{% else %}تدخل السجلات الجديدة إلى مجموعة مشتركة في نظام <bdi dir="ltr">CRM</bdi> بعد فحص أرقامها. تدعم ستة مسارات الأتمتة الأساسية، منها التنبيه بالبريد عند تعطل إحدى المراحل. ويختص المسار السابع بالاستيراد المستقل من <bdi dir="ltr">LinkedIn Sales Navigator</bdi>.{% endif %}</span></p>
    {% include project-workflows.html project="leads" heading="h2" %}
   </article>

@@ -1,7 +1,7 @@
 <article class="item" id="whatsapp">
  <span class="tag">2P PR &amp; Digital Marketing · Botpress + Make</span>
  <h1><span>{% if page.lang == "en" %}Smart Transport Assistant on WhatsApp{% else %}مساعد النقل الذكي على واتساب{% endif %}</span></h1>
-   <p class="case-outcome"><span>{% if page.lang == "en" %}Drivers register and manage trips in Arabic on WhatsApp. Passengers can search for a route, book a seat and follow up in the same conversation.{% else %}يسجّل السائقون بياناتهم ويديرون رحلاتهم بالعربية عبر واتساب. ويستطيع الراكب البحث عن رحلة وحجز مقعد ومتابعة الحجز في المحادثة نفسها.{% endif %}</span></p>
+   <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}I built the driver registration and approval integration for an Arabic WhatsApp transport assistant. The assistant also lets passengers search for and book trips in the same chat.{% else %}بنيتُ تكامل تسجيل السائقين ومتابعة اعتمادهم لمساعد نقل عربي عبر واتساب. ويتيح المساعد للركّاب البحث عن الرحلات وحجزها من المحادثة نفسها.{% endif %}</span></p>
 
  <dl class="case-summary">
   <div>
@@ -21,14 +21,6 @@
    <dd><span>{% if page.lang == "en" %}Drivers can register, receive an access code after approval and manage trips. Passengers can look up, book or cancel a ride from the same chat.{% else %}يستطيع السائق التسجيل واستلام رمز دخول بعد الموافقة وإدارة رحلاته. ويستطيع الراكب البحث عن رحلة أو حجزها أو إلغاء حجزه من المحادثة نفسها.{% endif %}</span></dd>
   </div>
  </dl>
-   <details class="practice" id="seat-example">
-    <summary><span>{% if page.lang == "en" %}Follow a passenger booking{% else %}تتبّع حجز راكب{% endif %}</span></summary>
-    <div class="practice-inner">
-     <p><span>{% if page.lang == "en" %}Illustrative conversation for a trip with no remaining seats.{% else %}محادثة تجريبية لرحلة اكتمل عدد ركابها.{% endif %}</span></p>
-     <ol><li><span>{% if page.lang == "en" %}Passenger · I need one seat on the morning trip.{% else %}الراكب · أحتاج مقعدًا واحدًا في الرحلة الصباحية.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Assistant · That trip is full. Would you like the next departure?{% else %}المساعد · اكتملت مقاعد الرحلة. هل يناسبك الموعد التالي؟{% endif %}</span></li><li><span>{% if page.lang == "en" %}Passenger · Show me the time before I confirm. No seat has been booked yet.{% else %}الراكب · اعرض الموعد قبل التأكيد. يبقى الحجز معلّقًا إلى أن يختار الراكب رحلة متاحة.{% endif %}</span></li></ol>
-    </div>
-   </details>
-
  <ol role="list" class="route c-plum">
   <li><span>{% if page.lang == "en" %}WhatsApp chat{% else %}محادثة واتساب{% endif %}</span></li>
   <li class="hub"><span>{% if page.lang == "en" %}Arabic menu in Botpress{% else %}قائمة عربية في Botpress{% endif %}</span></li>
@@ -36,6 +28,14 @@
   <li class="hub"><span>{% if page.lang == "en" %}Approval or booking{% else %}متابعة الاعتماد أو الحجز{% endif %}</span></li>
   <li><span>{% if page.lang == "en" %}Reply on WhatsApp{% else %}الرد عبر واتساب{% endif %}</span></li>
  </ol>
+
+   <details class="practice" id="seat-example">
+    <summary><span>{% if page.lang == "en" %}Follow a passenger booking{% else %}تتبّع حجز راكب{% endif %}</span></summary>
+    <div class="practice-inner">
+     <p><span>{% if page.lang == "en" %}Illustrative conversation for a trip with no remaining seats.{% else %}محادثة تجريبية لرحلة اكتمل عدد ركابها.{% endif %}</span></p>
+     <ol><li><span>{% if page.lang == "en" %}Passenger · I need one seat on the morning trip.{% else %}الراكب · أحتاج مقعدًا واحدًا في الرحلة الصباحية.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Assistant · That trip is full. Would you like the next departure?{% else %}المساعد · اكتملت مقاعد الرحلة. هل يناسبك الموعد التالي؟{% endif %}</span></li><li><span>{% if page.lang == "en" %}Passenger · Show me the time before I confirm. No seat has been booked yet.{% else %}الراكب · اعرض الموعد قبل التأكيد. يبقى الحجز معلّقًا إلى أن يختار الراكب رحلة متاحة.{% endif %}</span></li></ol>
+    </div>
+   </details>
 
  <div class="project-visuals" id="smart-transport-screenshots">
   <h2><span>{% if page.lang == "en" %}Inside the Botpress assistant{% else %}داخل مساعد Botpress{% endif %}</span></h2>

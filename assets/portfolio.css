@@ -387,9 +387,10 @@ html:has(#workflow-viewer[open]){overflow:hidden}
   .nav-extra[open] summary::after{transform:translateY(2px) rotate(225deg)}
   .nav-extra div{display:grid;position:absolute;inset-inline-end:0;top:100%;padding:4px 16px;min-width:190px;background:var(--deep);border:1px solid var(--mint-border);border-radius:8px;box-shadow:0 12px 28px #08162166}
   .nav-extra a+a{border-top:1px solid var(--mint-border)}
-  .hero .links{gap:4px 8px}
+  .hero .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;justify-items:start}
+  .hero .links .primary{grid-column:1 / -1}
   .hero .links a{padding-inline:12px}
-  .hero .links .hero-contact{padding-inline:0;flex-basis:100%}
+  .hero .links .hero-contact{padding-inline:0}
 }
 @media (max-width:360px){
   .bar .wrap{padding-inline:12px;column-gap:6px}

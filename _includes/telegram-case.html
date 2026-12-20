@@ -1,7 +1,7 @@
   <article class="item" id="telegram">
    <span class="tag">TypeScript · Cloudflare Workers</span>
    <h1><span>{% if page.lang == "en" %}Telegram study platform and Android app{% else %}منصة دراسية على تيليجرام مع تطبيق أندرويد{% endif %}</span></h1>
-   <p class="case-outcome"><span>{% if page.lang == "en" %}Students take auto-graded quizzes in Telegram or the Android app. Teachers manage access, review receipts and answer support requests from one dashboard.{% else %}يُجري الطلاب اختبارات تُصحَّح تلقائيًا على تيليجرام أو تطبيق أندرويد، ويدير المعلّم الاشتراكات ويراجع الإيصالات ويردّ على طلبات الدعم من لوحة واحدة.{% endif %}</span></p>
+   <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}Teachers manage subscriptions, review receipts and answer support requests from one dashboard. Students take auto-graded quizzes in Telegram or Android, with the same grading rules in both.{% else %}يدير المعلّم الاشتراكات ويراجع الإيصالات ويردّ على طلبات الدعم من لوحة واحدة. ويحلّ الطلاب اختبارات تُصحَّح تلقائيًا في تيليجرام أو تطبيق أندرويد وفق القواعد نفسها.{% endif %}</span></p>
    <p class="project-links">
     {% if page.lang == "en" %}<a href="https://github.com/MaherAlghazawi/teacher-study-platform">Run the public TypeScript sample</a>{% else %}<a href="https://github.com/MaherAlghazawi/teacher-study-platform/blob/main/README.ar.md">شغّل عينة TypeScript العامة</a>{% endif %}
     <a href="https://t.me/MajdPhilosophyBot"><span>{% if page.lang == "en" %}Open the Telegram bot{% else %}افتح البوت على تيليجرام{% endif %}</span></a>
@@ -12,14 +12,6 @@
     <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The bot and app share the same logic for quizzes, registration and support. I documented the versioned REST API in OpenAPI.{% else %}يستخدم البوت والتطبيق المنطق البرمجي نفسه للاختبارات والتسجيل والدعم. ووثّقت واجهة REST ذات الإصدارات بمواصفة OpenAPI.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Shared quiz scoring{% else %}تصحيح موحّد للاختبارات{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}When a student submits answers in the Android app, the API calls the same grading logic the bot uses. Both interfaces apply the same rules to the answers.{% else %}عندما يرسل الطالب إجاباته من تطبيق أندرويد، تستدعي الواجهة البرمجية منطق التصحيح نفسه الذي يستخدمه البوت. بذلك تُطبّق القواعد نفسها في الواجهتين.{% endif %}</span></dd></div>
    </dl>
-   <div class="project-visuals" id="teacher-dashboard">
-    <h2 class="case-subheading"><span>{% if page.lang == "en" %}Teacher dashboard sign-in{% else %}واجهة تسجيل دخول المعلّم{% endif %}</span></h2>
-    <p class="note"><span>{% if page.lang == "en" %}The original teacher interface, captured in a local preview with empty sign-in fields.{% else %}الواجهة الأصلية للمعلمين، مصوّرة من معاينة محلية بحقول دخول فارغة.{% endif %}</span></p>
-    <div class="gallery">
-     <figure><a href="/assets/img/projects/teacher-sign-in-desktop.webp"><img src="/assets/thumb/teacher-sign-in-desktop.webp" width="640" height="411" alt="{% if page.lang == 'ar' %}واجهة تسجيل دخول المعلّم على الكمبيوتر بالوضع الداكن{% else %}Teacher sign-in on desktop in dark mode{% endif %}" loading="lazy"></a></figure>
-     <figure><a href="/assets/img/projects/teacher-sign-in-mobile.webp"><img src="/assets/thumb/teacher-sign-in-mobile.webp" width="390" height="760" alt="{% if page.lang == 'ar' %}واجهة تسجيل دخول المعلّم على الهاتف بالوضع الفاتح{% else %}Teacher sign-in on mobile in light mode{% endif %}" loading="lazy"></a></figure>
-    </div>
-   </div>
    <details class="practice" id="quiz-demo">
     <summary><span>{% if page.lang == "en" %}See how a pending answer affects the score{% else %}جرّب تقييم إجابة قيد التصحيح{% endif %}</span></summary>
     <div class="practice-inner">
@@ -29,5 +21,13 @@
      <div class="actions" hidden><button type="button" data-score="1"><span>{% if page.lang == "en" %}Award the point{% else %}احتساب النقطة{% endif %}</span></button><button type="button" data-score="0"><span>{% if page.lang == "en" %}No point{% else %}دون نقطة{% endif %}</span></button><button type="button" data-score="reset"><span>{% if page.lang == "en" %}Reset{% else %}إعادة{% endif %}</span></button></div>
     </div>
    </details>
+   <div class="project-visuals" id="teacher-dashboard">
+    <h2 class="case-subheading"><span>{% if page.lang == "en" %}Teacher dashboard sign-in{% else %}واجهة تسجيل دخول المعلّم{% endif %}</span></h2>
+    <p class="note"><span>{% if page.lang == "en" %}The original teacher interface, captured in a local preview with empty sign-in fields.{% else %}الواجهة الأصلية للمعلمين، مصوّرة من معاينة محلية بحقول دخول فارغة.{% endif %}</span></p>
+    <div class="gallery">
+     <figure><a href="/assets/img/projects/teacher-sign-in-desktop.webp"><img src="/assets/thumb/teacher-sign-in-desktop.webp" width="640" height="411" alt="{% if page.lang == 'ar' %}واجهة تسجيل دخول المعلّم على الكمبيوتر بالوضع الداكن{% else %}Teacher sign-in on desktop in dark mode{% endif %}" loading="lazy"></a></figure>
+     <figure><a href="/assets/img/projects/teacher-sign-in-mobile.webp"><img src="/assets/thumb/teacher-sign-in-mobile.webp" width="390" height="760" alt="{% if page.lang == 'ar' %}واجهة تسجيل دخول المعلّم على الهاتف بالوضع الفاتح{% else %}Teacher sign-in on mobile in light mode{% endif %}" loading="lazy"></a></figure>
+    </div>
+   </div>
    <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> TypeScript, Cloudflare Workers, Cloudflare D1, Telegram Bot API, React Native (Expo), OpenAPI.</div>
   </article>
