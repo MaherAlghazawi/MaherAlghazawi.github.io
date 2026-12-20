@@ -1,16 +1,16 @@
   <article class="item" id="leads">
    <span class="tag">We Got Nerds, n8n</span>
-   <h1>{% if page.lang == "en" %}GCC B2B lead generation with n8n{% else %}أتمتة توليد العملاء المحتملين في الخليج باستخدام <bdi dir="ltr">n8n</bdi>{% endif %}</h1>
+   <h1>{% if page.lang == "en" %}GCC B2B lead generation{% else %}توليد العملاء المحتملين لسوق الخليج{% endif %}</h1>
    <p class="case-outcome case-outcome--brief">
     {% if page.lang == "en" %}
-    I built the integration between Apollo and an internal CRM using n8n to support B2B sales across six Gulf countries. At the latest documented count, the CRM held <strong>8,000+ records in total</strong>.
+    The integration supports B2B sales across six Gulf countries. At the latest documented count, the internal CRM held <strong>8,000+ records in total</strong>.
     {% else %}
-    بنيتُ التكامل بين <bdi dir="ltr">Apollo</bdi> ونظام <bdi dir="ltr">CRM</bdi> داخلي باستخدام <bdi dir="ltr">n8n</bdi> لدعم مبيعات الشركات في ست دول خليجية. بلغ إجمالي السجلات في النظام <strong><bdi dir="ltr">8,000+</bdi> سجل</strong> عند آخر إحصاء موثّق.
+    يدعم التكامل مبيعات الشركات في ست دول خليجية. بلغ إجمالي السجلات في نظام <bdi dir="ltr">CRM</bdi> الداخلي <strong><bdi dir="ltr">8,000+</bdi> سجل</strong> عند آخر إحصاء موثّق.
     {% endif %}
    </p>
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The sales team needed reachable business contacts across the six Gulf countries without manual searching.{% else %}احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I contributed to the internal CRM and built the REST integration that adds leads and checks for duplicate phone numbers.{% else %}ساهمت في تطوير نظام CRM الداخلي وبنيت الربط عبر REST لإضافة العملاء المحتملين والتحقق من تكرار أرقام الهاتف.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I helped develop the CRM and built the n8n integration linking it to Apollo via REST. The integration checks for duplicate phone numbers before adding new leads.{% else %}ساهمتُ في تطوير نظام <bdi dir="ltr">CRM</bdi> وبنيتُ تكامل <bdi dir="ltr">n8n</bdi> لربطه بـ<bdi dir="ltr">Apollo</bdi> عبر <bdi dir="ltr">REST</bdi>. يتحقّق التكامل من تكرار أرقام الهاتف قبل إضافة السجلات الجديدة.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.{% else %}تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Reporting and alerts{% else %}التقارير والتنبيهات{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The system produces daily and weekly reports and alerts the team to low credit or workflow failures.{% else %}يُعدّ النظام تقارير يومية وأسبوعية وينبّه الفريق عند انخفاض الرصيد أو تعطل أحد المسارات.{% endif %}</span></dd></div>
    </dl>

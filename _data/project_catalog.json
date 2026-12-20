@@ -40,8 +40,8 @@
       {
         "slug": "odoo-automation",
         "title": {
-          "en": "Odoo sales and service automation",
-          "ar": "أتمتة المبيعات وخدمة العملاء عبر Odoo"
+          "en": "Odoo sales and customer support",
+          "ar": "المبيعات وخدمة العملاء عبر Odoo"
         },
         "summary": {
           "en": "A Python REST API links four automation branches to Odoo, including WhatsApp orders after customer confirmation.",
@@ -57,7 +57,7 @@
         "slug": "content-automation",
         "title": {
           "en": "Social media drafting and approval",
-          "ar": "أتمتة إعداد محتوى المنصات ومراجعته"
+          "ar": "إعداد محتوى المنصات ومراجعته"
         },
         "summary": {
           "en": "An n8n workflow drafts content for each platform and schedules it after email approval.",
@@ -71,8 +71,8 @@
       {
         "slug": "smart-transport",
         "title": {
-          "en": "Smart Transport Assistant on WhatsApp",
-          "ar": "مساعد النقل الذكي على واتساب"
+          "en": "WhatsApp transport assistant",
+          "ar": "مساعد النقل عبر واتساب"
         },
         "summary": {
           "en": "I built the driver registration and approval integration for an Arabic assistant that also supports passenger bookings.",
@@ -95,8 +95,8 @@
       {
         "slug": "mualimi",
         "title": {
-          "en": "Mualimi · AI tutor for the Syrian curriculum",
-          "ar": "مُعلّمي · معلّم ذكي وفق المنهاج السوري"
+          "en": "Mualimi · AI tutor",
+          "ar": "مُعلّمي · معلّم ذكي"
         },
         "summary": {
           "en": "A published learning app that explains photographed questions and grades practice quizzes.",
@@ -110,8 +110,8 @@
       {
         "slug": "telegram-study-platform",
         "title": {
-          "en": "Telegram study platform and Android app",
-          "ar": "منصة دراسية على تيليجرام مع تطبيق أندرويد"
+          "en": "Telegram study platform",
+          "ar": "منصة دراسية على تيليجرام"
         },
         "summary": {
           "en": "Teachers manage subscriptions and support from one dashboard. The bot and app share the same quiz grading logic.",
@@ -133,8 +133,8 @@
       {
         "slug": "robotics",
         "title": {
-          "en": "Robotics and embedded systems projects",
-          "ar": "مشاريع الروبوتات والأنظمة المدمجة"
+          "en": "Robotics and embedded systems",
+          "ar": "الروبوتات والأنظمة المدمجة"
         },
         "summary": {
           "en": "The warehouse robot that earned bronze at ARC9, plus embedded prototypes and student projects I mentored.",

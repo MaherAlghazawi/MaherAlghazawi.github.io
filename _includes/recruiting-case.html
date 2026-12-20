@@ -6,17 +6,17 @@
 {% endif %}
   <article class="item" id="recruiting">
    <span class="tag">We Got Nerds, n8n</span>
-   <{{ recruiting_heading }}>{% if page.lang == "en" %}CV screening and interview coordination with n8n{% else %}فرز السير الذاتية وتنسيق المقابلات باستخدام <bdi dir="ltr">n8n</bdi>{% endif %}</{{ recruiting_heading }}>
+   <{{ recruiting_heading }}>{% if page.lang == "en" %}CV screening and interview coordination{% else %}فرز السير الذاتية وتنسيق المقابلات{% endif %}</{{ recruiting_heading }}>
    <p class="case-outcome case-outcome--brief">
     {% if page.lang == "en" %}
-    The system has processed <strong>2,000+ CVs since February 2026</strong>. I built its eight connected n8n workflows at We Got Nerds.
+    Eight connected workflows have processed <strong>2,000+ CVs since February 2026</strong>.
     {% else %}
-    عالج النظام <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية منذ فبراير 2026</strong>. بنيتُ مساراته الثمانية المترابطة في <bdi dir="ltr">n8n</bdi> خلال عملي مع <bdi dir="ltr">We Got Nerds</bdi>.
+    عالج النظام <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية منذ فبراير 2026</strong> عبر ثمانية مسارات مترابطة.
     {% endif %}
    </p>
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}CVs arrived from several channels, with scanned PDFs and duplicate applications.{% else %}كانت السير الذاتية تصل من عدة قنوات، ومنها ملفات ممسوحة ضوئيًا وطلبات مكرّرة.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built n8n workflows for CV processing, ranking and interview scheduling, with daily health checks and error alerts.{% else %}بنيت مسارات n8n لمعالجة السير الذاتية وترتيب المرشحين وجدولة المقابلات، مع فحوص يومية وتنبيهات أخطاء.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built the n8n workflows for CV intake, candidate ranking and interview scheduling. I added daily health checks and failure alerts.{% else %}بنيتُ مسارات <bdi dir="ltr">n8n</bdi> لتلقّي السير الذاتية وترتيب المرشحين وجدولة المقابلات. وأضفتُ فحوصًا يومية وتنبيهات عند تعطّل المسارات.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Use OCR for scans and check job requirements with rules before sending candidates through GPT scoring.{% else %}استخدمت OCR لقراءة الملفات الممسوحة، وطبّقت قواعد متطلبات الوظيفة قبل إرسال المرشحين إلى مرحلة تقييم GPT.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Before scheduling an interview{% else %}قبل تنسيق المقابلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The team can review profiles and match scores. The scheduling workflow emails people already on the shortlist who still need an interview.{% else %}يمكن لفريق التوظيف مراجعة ملفات المرشحين ودرجات المطابقة. يراسل مسار الجدولة المرشحين الموجودين في القائمة المختصرة ممن لم تُجدول مقابلتهم بعد.{% endif %}</span></dd></div>
    </dl>
