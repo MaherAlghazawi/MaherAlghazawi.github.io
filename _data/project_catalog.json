@@ -120,6 +120,21 @@
         "anchors": [
           "telegram"
         ]
+      },
+      {
+        "slug": "arabic-subtitles",
+        "title": {
+          "en": "Arabic subtitle pipeline",
+          "ar": "خط الترجمة العربية للفيديو"
+        },
+        "summary": {
+          "en": "An open-source tool that turns English speech into timed Arabic subtitles and lists the riskiest lines for review.",
+          "ar": "أداة مفتوحة المصدر تحوّل الكلام الإنجليزي إلى ترجمة عربية مضبوطة التوقيت، وتعرض السطور الأخطر للمراجعة."
+        },
+        "anchors": [
+          "subtitles",
+          "subtitles-screenshots"
+        ]
       }
     ]
   },
