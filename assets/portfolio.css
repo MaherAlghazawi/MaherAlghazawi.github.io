@@ -1,7 +1,10 @@
 /* Self-hosted typefaces from the brand guide. */
 @font-face{font-family:"DM Sans";src:url("/assets/fonts/dm-sans.woff2") format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Noto Sans Arabic";src:url("/assets/fonts/noto-arabic-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:"Noto Sans Arabic";src:url("/assets/fonts/noto-arabic-700.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Noto Sans Arabic";src:url("/assets/fonts/noto-common-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-0671,U+200C-200F}
+@font-face{font-family:"Noto Sans Arabic";src:url("/assets/fonts/noto-common-700.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-0671,U+200C-200F}
+/* Keep the original Noto faces available for extended characters. */
+@font-face{font-family:"Noto Sans Arabic";src:url("/assets/fonts/noto-arabic-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0672-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Noto Sans Arabic";src:url("/assets/fonts/noto-arabic-700.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0672-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
 
 :root{
   --brand-petrol:#0b2435;
@@ -522,6 +525,7 @@ a,button,summary{touch-action:manipulation}
 .project-search:focus-within{outline:2px solid currentColor}
 .project-search input{border:0;outline:0;flex:1;height:52px;color:var(--ink);background:none;width:100%;font-size:16px}
 .project-search input::placeholder{color:var(--secondary)}
+[dir=rtl] .project-search input:placeholder-shown{text-align:right}
 .project-search input::-webkit-search-cancel-button{display:none}
 .project-search button{min-width:44px;min-height:44px;background:none;border:0;color:var(--accent);font-weight:650}
 #result-count:empty{margin:0}

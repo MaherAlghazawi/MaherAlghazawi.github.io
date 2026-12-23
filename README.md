@@ -67,3 +67,18 @@ python3 _checks/browser.py http://127.0.0.1:4000
 ```
 
 Set `CHROMIUM_PATH` to use an existing Chromium installation. Search terms are stored in the URL fragment so the server does not receive them. The category links restore the complete list.
+
+### Arabic fonts
+
+The common Arabic characters use smaller WOFF2 subsets. CSS loads the original Noto files for extended characters. Keep the two sets of Unicode ranges in sync with the 404 page. Both subsets retain the original layout features, including contextual letter forms and mark positioning. The [Noto license](assets/fonts/Noto-Sans-Arabic-LICENSE.txt) covers the original fonts and the subsets.
+
+To regenerate the subsets, install FontTools with Brotli support and run the following in the repository root.
+
+```sh
+for weight in 400 700; do
+  pyftsubset "assets/fonts/noto-arabic-$weight.woff2" \
+    --output-file="assets/fonts/noto-common-$weight.woff2" \
+    --unicodes='U+0600-0671,U+200C-200F,U+20,U+25CC' \
+    --flavor=woff2 --layout-features='*' --name-IDs='*' --name-languages='*'
+done
+```
