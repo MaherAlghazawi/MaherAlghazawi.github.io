@@ -32,6 +32,11 @@ class Page(HTMLParser):
         self.canonical = None
         self.social = None
         self.next = None
+        self.title = ""
+        self.in_title = False
+        self.meta = {}
+        self.switch = None
+        self.outbound = set()
 
     def handle_starttag(self, tag, attrs):
         info = dict(attrs)
@@ -41,6 +46,14 @@ class Page(HTMLParser):
         if tag == "html":
             self.language = info["lang"]
             assert info["dir"] == ("rtl" if self.language == "ar" else "ltr")
+        if tag == "title":
+            self.in_title = True
+        if tag == "meta" and info.get("content"):
+            self.meta[info.get("name") or info.get("property")] = info["content"]
+        if tag == "a" and "href" in info:
+            self.outbound.add(urljoin(self.path, info["href"]))
+            if info.get("id") == "language-link":
+                self.switch = urljoin(self.path, info["href"])
         if tag == "h1":
             self.headings += 1
         if tag == "img":
@@ -66,10 +79,14 @@ class Page(HTMLParser):
                 links.add(urljoin(self.path, info[key]))
 
     def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
         if tag == "script":
             self.script = None
 
     def handle_data(self, data):
+        if self.in_title:
+            self.title += data
         if self.script == "bootstrap":
             digest = base64.b64encode(hashlib.sha256(data.encode()).digest()).decode()
             assert f"'sha256-{digest}'" in self.policy, "Update the script-src hash for the theme bootstrap"
@@ -96,6 +113,53 @@ for url in sitemap:
         assert {item["url"] for item in items} == {u for u in sitemap if u.startswith(url) and u != url}
     if page.schema[0]["@type"] == "CreativeWork":
         assert page.next and page.next != path, path
+
+# Ensure that metadata, the language switch, the sitemap and the visible links agree.
+names = {"en": "Maher Alghazawi", "ar": "ماهر الغزاوي"}
+author_id = BASE + "/#person"
+assert len({p.title for p in pages.values()}) == len(pages)
+assert len({p.meta["description"] for p in pages.values()}) == len(pages)
+for entry in ElementTree.parse(ROOT / "sitemap.xml").findall("{*}url"):
+    url = entry.find("{*}loc").text
+    page = pages[urlsplit(url).path]
+    lang = page.language
+    other = "ar" if lang == "en" else "en"
+    assert page.switch == page.alternates[other], url
+    assert pages[urlsplit(page.switch).path].switch == url, url
+    assert {x.get("hreflang"): x.get("href") for x in entry.findall("{*}link")} == page.alternates, url
+    assert names[lang] == page.meta["author"] and names[lang] in page.title, url
+    assert page.meta["og:url"] == url and page.meta["og:title"] == page.title, url
+    assert page.meta["og:description"] == page.meta["description"] != "", url
+    assert "noindex" not in page.meta.get("robots", "").lower(), url
+    content = next(x for x in page.schema if x.get("url") == url and x["@type"] != "WebSite")
+    assert content["dateModified"] == entry.find("{*}lastmod").text, url
+    assert content["inLanguage"] == lang and content["description"] == page.meta["description"], url
+    if content["@type"] == "ProfilePage":
+        person = content["mainEntity"]
+        assert len(set(person["sameAs"])) >= 3, url
+    else:
+        assert content["author"]["@id"] == author_id, url
+        person = next((x for x in page.schema if x["@type"] == "Person"), content["author"])
+    assert person["@type"] == "Person" and person["@id"] == author_id, url
+    assert person["name"] == names[lang] and person["alternateName"] == names[other], url
+    if content["@type"] == "Blog":
+        posts = {item["url"] for item in content["blogPost"]}
+        assert posts == {u for u in sitemap if u.startswith(url) and u != url}, url
+        assert posts and posts <= page.outbound, url
+    if content["@type"] == "BlogPosting":
+        assert content["headline"] and content["datePublished"] <= content["dateModified"], url
+        assert page.meta["og:type"] == "article" and content["image"] == page.social, url
+        assert page.ids == pages[urlsplit(page.switch).path].ids, url
+        case = content["about"]["@id"].split("#")[0]
+        assert case in page.outbound and url in pages[urlsplit(case).path].outbound, url
+
+# Every published page must be reachable through real links from the home page.
+reached, todo = set(), {BASE + "/"}
+while todo:
+    url = todo.pop()
+    reached.add(url)
+    todo.update((pages[urlsplit(url).path].outbound & set(sitemap)) - reached)
+assert reached == set(sitemap), set(sitemap) - reached
 
 for url in links:
     if not url.startswith(BASE + "/"):

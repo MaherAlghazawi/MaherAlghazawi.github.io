@@ -1,0 +1,12 @@
+<ul class="story-list" role="list">
+ {% for post in articles limit:include.limit %}
+ <li>
+  <a href="{{ post.permalink }}">
+   <span class="story-topic">{{ post.topic | escape }}</span>
+   <span class="story-title">{{ post.heading | escape }}</span>
+   {% include icon.html name="arrow" %}
+  </a>
+  <p>{{ post.excerpt_text | escape }}</p>
+ </li>
+ {% endfor %}
+</ul>

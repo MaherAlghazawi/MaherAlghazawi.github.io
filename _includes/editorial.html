@@ -1,0 +1,85 @@
+<section class="case-page page-reading">
+ <div class="wrap">
+  <nav class="crumbs" aria-label="{% if ar %}مسار الصفحة{% else %}Breadcrumb{% endif %}">
+   <a href="{{ portfolio_path }}">{{ person_name }}</a>
+   {% if page.kind == 'post' %}{% include icon.html name="arrow" %}<a href="{{ blog_path }}">{% if ar %}المدوّنة{% else %}Blog{% endif %}</a>{% endif %}
+  </nav>
+  <article>
+   {% if page.kind == 'post' %}<p class="story-topic">{{ page.topic | escape }}</p>{% endif %}
+   <h1>{{ page.heading | escape }}</h1>
+   {% case page.kind %}
+   {% when 'post' %}
+    <div class="byline">
+     <img src="/assets/thumb/maher-portrait-sm.webp" width="160" height="160" alt="">
+     <a rel="author" href="{{ about_path }}">{{ person_name }}</a>
+     <time datetime="{{ page.published_on }}">{% if ar %}{% assign month_index = page.published_on | date: "%m" | minus: 1 %}{% assign months = "يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر" | split: " " %}{{ page.published_on | date: "%-d" }} {{ months[month_index] }} {{ page.published_on | date: "%Y" }}{% else %}{{ page.published_on | date: "%-d %B %Y" }}{% endif %}</time>
+    </div>
+    <div class="prose">{{ content }}</div>
+    <div class="reading-links">
+     <a href="{{ project_index_path }}{{ page.project }}/">{% if ar %}دراسة الحالة الكاملة{% else %}Full case study{% endif %}{% include icon.html name="arrow" %}</a>
+     <a href="{{ blog_path }}">{% if ar %}كل المقالات{% else %}All posts{% endif %}</a>
+    </div>
+   {% when 'blog' %}
+    <p class="reading-lead">{% if ar %}أكتب هنا عن قرارات اتخذتها في مشاريعي. في كل مقال مثال يمكنك اختباره بنفسك، من قراءة سيرة ذاتية إلى عدّ الصناديق في مستودع.{% else %}I write about decisions I made while building software and robots. Each article includes a problem you can try, from reading a scanned CV to counting boxes in a warehouse.{% endif %}</p>
+    {% include story-list.html limit=articles.size %}
+   {% when 'about' %}
+    <div class="about-lead">
+     <img src="/assets/thumb/maher-portrait.webp" width="512" height="512" alt="{{ person_name }}">
+     <p class="reading-lead">{% if ar %}أنا ماهر الغزاوي <bdi lang="en">(Maher Alghazawi)</bdi>، مهندس ذكاء اصطناعي وأتمتة من دمشق، سوريا. أبني أدوات تساعد فرق التوظيف والمبيعات وخدمة العملاء على تنظيم عملها، وأطوّر تطبيقات تعليمية للطلاب.{% else %}I’m Maher Alghazawi (<bdi lang="ar">ماهر الغزاوي</bdi>), an AI and automation engineer based in Damascus, Syria. I build tools for recruiting, sales and customer support teams, and educational apps for students.{% endif %}</p>
+    </div>
+    <div class="prose">
+    {% if ar %}
+     <h2>من مختبر الروبوتات إلى تعليم البرمجة</h2>
+     <p>بدأت بدراسة هندسة الحاسوب والأتمتة في حمص، ثم تابعت دراستي في جامعة دمشق. في مشروع <a href="{{ project_index_path }}robotics/#arc9">روبوت المستودع</a> عملت مع زميلي على ربط ما تراه الكاميرا بحركة الذراع وعدّ المنتجات. حصل فريقنا على البرونزية في مسابقة ARC9 عام 2024.</p>
+     <p>منذ أكتوبر 2022 أدرّب الطلاب على فهم الدارات والبرامج التي أبنيها باستخدام Arduino وESP32. عملت مع أكثر من 50 طالب هندسة ضمن عشرة فرق. وأدرّس الأطفال واليافعين البرمجة باستخدام Scratch وPictoBlox وPython.</p>
+     <h2>كيف تحوّل مشروع التخرّج إلى مُعلّمي؟</h2>
+     <p>بدأ المشروع في جامعة دمشق باسم Tutor AI. استخدمت لغة Python لاسترجاع المعلومات من المواد التعليمية قبل توليد الإجابة. ثم طوّرت الفكرة إلى <a href="{{ project_index_path }}mualimi/">تطبيق مُعلّمي</a> الذي يشرح المسائل المصوّرة ويصحّح التدريبات لطلاب التاسع والبكالوريا العلمية وفق المنهاج السوري.</p>
+     <h2>أتمتة أعمال الشركات</h2>
+     <p>في عام 2025 ربطتُ تسجيل السائقين عبر واتساب بمراجعة الطلبات في شركة 2P PR &amp; Digital Marketing. ومنذ أكتوبر 2025 أعمل في We Got Nerds، حيث بنيت <a href="{{ project_index_path }}ai-recruiting/">نظامًا عالج أكثر من 2,000 سيرة ذاتية منذ فبراير 2026</a>، وربطت <a href="{{ project_index_path }}gcc-lead-generation/">منصة Apollo بنظام إدارة العملاء</a> لفريق مبيعات يعمل في ست دول خليجية.</p>
+     <p>أعمل عن بُعد وأستقبل مشاريع مستقلة. <a href="#contact">أخبرني عن العملية التي تريد أتمتتها</a>.</p>
+    {% else %}
+     <h2>From the robotics lab to teaching</h2>
+     <p>I studied computer and automation engineering in Homs and continued my studies at Damascus University. For our <a href="{{ project_index_path }}robotics/#arc9">warehouse robot</a>, my teammate and I connected what the camera saw to the movement of a robotic arm and a stock count. Our team won bronze at ARC9 in 2024.</p>
+     <p>Since October 2022 I’ve taught more than 50 engineering students across ten teams how the circuits and firmware I built with Arduino and ESP32 work. I also teach children and teenagers to program with Scratch, PictoBlox and Python.</p>
+     <h2>How a graduation project became Mualimi</h2>
+     <p>My Damascus University project began as Tutor AI. I used Python to retrieve relevant study material before generating an answer. I developed that idea into <a href="{{ project_index_path }}mualimi/">Mualimi</a>, an app that explains photographed problems and grades practice for Syrian grade 9 and grade 12 science students.</p>
+     <h2>Building tools for business teams</h2>
+     <p>At 2P PR &amp; Digital Marketing in 2025, I connected driver sign-ups on WhatsApp to an approval process. I joined We Got Nerds in October 2025. There, I built a <a href="{{ project_index_path }}ai-recruiting/">system that has processed over 2,000 CVs since February 2026</a> and <a href="{{ project_index_path }}gcc-lead-generation/">connected Apollo to the internal CRM</a> for sales across six Gulf countries.</p>
+     <p>I’m available for remote roles and freelance work. <a href="#contact">Tell me about a process you’d like to automate</a>.</p>
+    {% endif %}
+    </div>
+    <h2>{% if ar %}التعليم{% else %}Education{% endif %}</h2>
+    {% include education.html %}
+    <div class="reading-links"><a href="{{ portfolio_path }}awards/">{% if ar %}الجوائز{% else %}Awards{% endif %}</a><a href="{{ portfolio_path }}certificates/">{% if ar %}الشهادات{% else %}Certificates{% endif %}</a><a href="{{ site.data.contact.resume_url }}" hreflang="en">{% if ar %}سيرتي بالإنجليزية (PDF){% else %}My résumé (PDF){% endif %}</a></div>
+   {% when 'awards' %}
+    <p class="reading-lead">{% if ar %}شاركتُ في مسابقة ARC9 عضوًا في فريق من شخصين، وفي Codeavour مدرّبًا لفريقين من الطلاب.{% else %}I competed at ARC9 as part of a two-person robotics team. At Codeavour I coached two student teams.{% endif %}</p>
+    <h2>{% if ar %}برونزية مسابقة ARC9 في سوريا{% else %}Bronze at ARC9 Syria{% endif %}</h2>
+    <p>{% if ar %}في أبريل 2024 أحرز فريقنا Machine Profs المركز الثالث في فئة مشاريع الروبوتات في المسابقة السنوية السورية للروبوتات. بنيت مع زميلي روبوتًا يقرأ رموز المنتجات ويفرز الصناديق بذراع آلية ويحصي المخزون.{% else %}In April 2024, our team Machine Profs placed third in the Robotics Projects category at the Syria Annual Robotic Competition. My teammate and I built a robot that reads product codes, sorts boxes with a servo arm and counts stock.{% endif %}</p>
+    <div class="gallery">
+     <figure><a href="/assets/img/arc-1.jpg"><img src="/assets/thumb/arc-1.webp" width="660" height="371" alt="{% if ar %}روبوت المستودع وذراعه الآلية{% else %}The warehouse robot and its servo arm{% endif %}"></a><figcaption>{% if ar %}روبوت فريق Machine Profs{% else %}The Machine Profs robot{% endif %}</figcaption></figure>
+     <figure><a href="/assets/img/cert-arc9.jpg"><img class="contain" src="/assets/thumb/cert-arc9.webp" width="660" height="510" alt="{% if ar %}شهادة المركز الثالث في فئة مشاريع الروبوتات{% else %}Third place in the Robotics Projects category{% endif %}"></a><figcaption>{% if ar %}شهادة مسابقة ARC9، أبريل 2024{% else %}ARC9 certificate, April 2024{% endif %}</figcaption></figure>
+    </div>
+    <p><a href="{{ project_index_path }}robotics/#arc9">{% if ar %}كيف يعمل روبوت المستودع؟{% else %}Explore the warehouse robot{% endif %}</a></p>
+    <h2>{% if ar %}المركز الثالث في سوريا لفريق درّبته في Codeavour{% else %}Third in Syria for a team I coached at Codeavour{% endif %}</h2>
+    <p>{% if ar %}درّبتُ فريقين في مسابقة Codeavour 5.0 الدولية لموسم <bdi>2023–2024</bdi> على استخدام الرؤية الحاسوبية للتعرّف إلى أمراض النبات والجلد. حقّق أحد الفريقين المركز الثالث على مستوى سوريا. حصلتُ على شهادة اعتماد مدرّب في مايو 2024.{% else %}I coached two teams for Codeavour 5.0 International in 2023–2024 on using computer vision to identify plant and skin diseases. One team placed third nationally in Syria. I received my accredited trainer certificate in May 2024.{% endif %}</p>
+    <div class="reading-links"><a href="{{ portfolio_path }}certificates/#trainer">{% if ar %}شهادة اعتماد المدرّب{% else %}Trainer certificate{% endif %}</a><a href="{{ portfolio_path }}#codeavour">{% if ar %}تجربتي في التدريب{% else %}My coaching experience{% endif %}</a></div>
+   {% when 'certificates' %}
+    <p class="reading-lead">{% if ar %}درستُ هندسة تقانات الحاسوب في جامعة دمشق. وأكملتُ دورات في النماذج اللغوية وأتمتة العمليات. تفتح روابط «تحقّق» سجلّ الشهادة لدى الجهة المصدرة حيث يتوفر.{% else %}I studied computer technologies engineering at Damascus University and completed courses in language models and automation. Where available, a verification link opens the issuer’s record.{% endif %}</p>
+    <h2>{% if ar %}النماذج اللغوية واسترجاع المعلومات{% else %}Language models and retrieval{% endif %}</h2>
+    {% include featured-certificates.html %}
+    <h2>{% if ar %}الذكاء الاصطناعي وأتمتة العمليات{% else %}AI and process automation{% endif %}</h2>
+    {% include further-certificates.html %}
+    <h2 id="trainer">{% if ar %}التدريب والمهارات الرقمية{% else %}Training and digital skills{% endif %}</h2>
+    <div class="gallery">
+     <figure><a href="/assets/img/cert-codeavour.jpg"><img class="contain" src="/assets/thumb/cert-codeavour.webp" width="660" height="476" loading="lazy" alt="{% if ar %}شهادة اعتماد ماهر الغزاوي مدرّبًا في Codeavour{% else %}Maher Alghazawi’s Codeavour trainer accreditation{% endif %}"></a><figcaption>{% if ar %}اعتماد مدرّب في Codeavour، مايو 2024{% else %}Codeavour trainer accreditation, May 2024{% endif %}</figcaption></figure>
+     <figure><a href="/assets/img/cert-edraak.jpg"><img class="contain" src="/assets/thumb/cert-edraak.webp" width="660" height="468" loading="lazy" alt="{% if ar %}شهادة تدريب المدرّبين من إدراك{% else %}Edraak Train-the-Trainer certificate{% endif %}"></a><figcaption>{% if ar %}إدراك، تدريب المدرّبين، مايو 2024{% else %}Edraak, Train-the-Trainer, May 2024{% endif %}</figcaption></figure>
+     <figure><a href="/assets/img/cert-icdl.jpg"><img class="contain" src="/assets/thumb/cert-icdl.webp" width="660" height="466" loading="lazy" alt="{% if ar %}شهادة المهارات الرقمية ICDL Base{% else %}ICDL Base digital skills certificate{% endif %}"></a><figcaption>{% if ar %}ICDL Base، يونيو 2025{% else %}ICDL Base, June 2025{% endif %}</figcaption></figure>
+    </div>
+    {% include training.html %}
+    <h2>{% if ar %}التعليم الجامعي{% else %}Higher education{% endif %}</h2>
+    {% include education.html %}
+    <div class="reading-links"><a href="{{ about_path }}">{% if ar %}مسيرتي{% else %}My background{% endif %}</a><a href="{{ portfolio_path }}awards/">{% if ar %}جوائز المسابقات{% else %}Competition awards{% endif %}</a></div>
+   {% endcase %}
+  </article>
+ </div>
+</section>

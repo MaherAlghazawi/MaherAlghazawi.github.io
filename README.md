@@ -1,8 +1,12 @@
-# Maher Alghazawi · AI & Automation Portfolio
+# Maher Alghazawi · ماهر الغزاوي
+
+AI & Automation Engineer in Damascus, Syria · مهندس ذكاء اصطناعي وأتمتة في دمشق، سوريا
 
 A bilingual portfolio of production automations, AI products and robotics projects. The case studies document the problem, my role, an engineering decision and the result.
 
 [English portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال بالعربية](https://maheralghazawi.github.io/ar/) · [All projects](https://maheralghazawi.github.io/projects/) · [Résumé (English PDF)](https://maheralghazawi.github.io/maher-alghazawi-cv.pdf)
+
+[About me](https://maheralghazawi.github.io/about/) · [من أنا](https://maheralghazawi.github.io/ar/about/) · [Technical blog](https://maheralghazawi.github.io/blog/) · [المدوّنة التقنية](https://maheralghazawi.github.io/ar/blog/)
 
 ## Try a workflow
 
@@ -32,6 +36,12 @@ The screenshots show the n8n editor with workflow groups expanded. The export-ba
 | [_data/project_workflows.json](_data/project_workflows.json) | Workflow titles, descriptions and image metadata in both languages |
 | [_data/transport_images.json](_data/transport_images.json) | Bilingual Botpress image captions |
 | [assets/n8n/](assets/n8n/) | Zoomable SVG diagrams, editor screenshots and downloadable WebP images |
+
+## Adding bilingual articles
+
+Use matching folders under [blog/](blog/) and [ar/blog/](ar/blog/). Each article uses the portfolio layout and a Markdown body. Set the paired paths, independent title and description, publication date, last substantive edit date, and the same project slug and story key in both languages. The layout builds the blog index, author links, project references and structured data from that metadata. Keep the exercise in [_data/case_notes.json](_data/case_notes.json) aligned with the case study.
+
+Both sitemaps include the portfolio pages automatically. The site check tests reciprocal language links, unique titles and descriptions, author identity, article links and navigation from the home page. Keep the Google verification file and the public IndexNow key file at the root when publishing.
 
 ## Preview locally
 

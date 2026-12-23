@@ -1,0 +1,9 @@
+{% assign note = site.data.case_notes[page.case_project] %}
+{% assign article = articles | where: "story", page.case_project | first %}
+<aside class="case-note" aria-labelledby="test-heading">
+ <h2 id="test-heading">{{ note[page.lang][0] | escape }}</h2>
+ <p>{{ note[page.lang][1] | escape }}</p>
+ <a href="#{{ note.anchor }}">{% if ar %}راجع المثال{% else %}See the example{% endif %}</a>
+ {% if article %}<p><a href="{{ article.permalink }}">{{ article.heading | escape }}</a></p>{% endif %}
+</aside>
+<p class="case-credit">{% if ar %}إعداد{% else %}Case study by{% endif %} <a rel="author" href="{{ about_path }}">{{ person_name }}</a></p>

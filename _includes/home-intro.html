@@ -3,12 +3,13 @@
   <div class="identity">
    <p class="role">{% if ar %}مهندس ذكاء اصطناعي وأتمتة{% else %}AI &amp; Automation Engineer{% endif %}</p>
    <h1>{% if ar %}ماهر الغزاوي{% else %}Maher Alghazawi{% endif %}</h1>
+   <bdi class="other-name" lang="{{ page.alternate_lang }}" dir="auto">{% if ar %}Maher Alghazawi{% else %}ماهر الغزاوي{% endif %}</bdi>
   </div>
   <div class="portrait">
    <img src="/assets/thumb/maher-portrait.webp" srcset="/assets/thumb/maher-portrait-sm.webp 160w, /assets/thumb/maher-portrait.webp 512w" sizes="(max-width: 680px) 19vw, (max-width: 1250px) 25vw, 312px" fetchpriority="high" alt="{% if ar %}ماهر الغزاوي{% else %}Maher Alghazawi{% endif %}" width="512" height="512">
   </div>
   <div class="intro">
-   <p>{% if ar %}أبني تطبيقات ذكاء اصطناعي وأربط أدوات المبيعات والتوظيف وخدمة العملاء، من فرز السير الذاتية إلى تأكيد الطلبات عبر واتساب.{% else %}I build AI apps and connect business tools with Python and n8n. My work ranges from screening CVs to confirming orders on WhatsApp.{% endif %}</p>
+   <p>{% if ar %}أستخدم Python وn8n لفرز السير الذاتية ومساعدة فرق المبيعات على إيجاد عملاء محتملين. وطوّرت «مُعلّمي» لشرح المسائل خطوة بخطوة.{% else %}I build tools with Python and n8n to screen CVs and find sales leads. I also created Mualimi, an AI tutor that explains maths problems step by step.{% endif %}</p>
    <div class="actions">
     <a class="button primary" href="#featured">{% if ar %}استكشف أعمالي{% else %}Explore my work{% endif %}{% include icon.html name="down" %}</a>
     <a class="button" href="#contact">{% if ar %}ناقش مشروعك معي{% else %}Discuss a project{% endif %}</a>

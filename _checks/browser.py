@@ -119,6 +119,29 @@ def check_workflow(page, prefix, mobile):
     expect(page.locator('#workflow-viewer')).to_be_hidden()
 
 
+def check_articles(page, prefix, mobile):
+    other = "" if prefix else "/ar"
+    page.goto(ORIGIN + prefix + "/")
+    if mobile:
+        page.locator(".nav-extra summary").click()
+    page.locator('.bar a[href$="/blog/"]:visible').click()
+    expect(page.locator(".story-list li")).to_have_count(5)
+    page.locator(".story-list a").first.click()
+    expect(page.locator('article .byline a[rel="author"]')).to_have_attribute("href", prefix + "/about/")
+    page.goto(page.url + "#scoring")
+    page.locator("#language-link").click()
+    expect(page).to_have_url(ORIGIN + other + "/blog/cv-screening-n8n/#scoring")
+    expect(page.locator("#scoring")).to_be_in_viewport()
+    page.locator(".reading-links a").first.click()
+    expect(page.locator(".case-note a").last).to_have_attribute("href", other + "/blog/cv-screening-n8n/")
+    page.locator('.site-directory a[href$="/awards/"]').click()
+    page.locator('a[href$="/certificates/#trainer"]').click()
+    expect(page.locator("#trainer")).to_be_in_viewport()
+    page.locator(".gallery a").first.click()
+    expect(page.locator("#viewer")).to_be_visible()
+    page.locator("#close").click()
+
+
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH'))
     errors = []
@@ -135,6 +158,7 @@ with sync_playwright() as pw:
                 baseline = results
             assert results == baseline
             check_gallery(page, prefix, mobile)
+            check_articles(page, prefix, mobile)
             check_workflow(page, prefix, mobile)
             page.close()
             print(width, prefix or '/en', 'passed', flush=True)

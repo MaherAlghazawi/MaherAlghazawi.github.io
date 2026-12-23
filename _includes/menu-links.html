@@ -1,3 +1,3 @@
    <a href="{{ project_index_path }}"{% if page.project_index %} aria-current="page"{% endif %}><span>{% if page.lang == "en" %}All projects{% else %}جميع المشاريع{% endif %}</span></a>
-   <a href="{{ portfolio_path }}#experience"><span>{% if page.lang == "en" %}Experience{% else %}الخبرة{% endif %}</span></a>
-   <a href="{{ portfolio_path }}#teaching"><span>{% if page.lang == "en" %}Training{% else %}التدريب{% endif %}</span></a>
+   <a href="{{ about_path }}"{% if page.kind == "about" %} aria-current="page"{% endif %}>{% if ar %}من أنا{% else %}About me{% endif %}</a>
+   <a href="{{ blog_path }}"{% if page.kind == "blog" %} aria-current="page"{% endif %}>{% if ar %}المدوّنة{% else %}Blog{% endif %}</a>

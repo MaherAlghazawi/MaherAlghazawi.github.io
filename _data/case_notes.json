@@ -1,0 +1,47 @@
+{
+ "recruiting": {
+  "anchor":"ocr-example",
+  "en":["What if the same CV arrives twice?", "Try a scanned CV followed by a clearer PDF with the same details. Compare the extracted fields before merging. Keep a missing address open for review and check that one shortlisted person gets only one invitation."],
+  "ar":["ماذا لو وصلت السيرة الذاتية مرتين؟","جرّب نسخة ممسوحة ضوئيًا ثم نسخة أوضح من السيرة نفسها. قارن الحقول قبل دمج الملفين، واترك العنوان الناقص للمراجعة. تحقّق من أن المرشح في القائمة المختصرة يتلقّى دعوة واحدة فقط."]
+ },
+ "mualimi": {
+  "anchor":"practice-equation",
+  "en":["Can the student explain the signs?", "After the practice question, ask the student to multiply the factors back out. If a term in x remains, check the two middle terms together. A second question with a different square tests whether the student can reuse the rule."],
+  "ar":["هل يستطيع الطالب تفسير الإشارتين؟","بعد سؤال التدريب، اطلب من الطالب نشر حاصل ضرب العاملين. إذا بقي حدّ من الدرجة الأولى، افحص معه الحدّين الأوسطين. غيّر العدد المربّع في مسألة ثانية لترى كيف يطبّق الطالب القاعدة."]
+ },
+ "leads": {
+  "anchor":"dedup-demo",
+  "en":["Which check caught the duplicate?", "Run the sample twice. One record already exists before the first run, while a second duplicate appears within the batch itself. Save the new entry before replaying the sample. The expected number of additional entries on the replay is zero."],
+  "ar":["أين اكتشفنا التكرار؟","شغّل المثال مرتين. أحد السجلات محفوظ مسبقًا، ويتكرّر سجل آخر ضمن الدفعة نفسها. احفظ الإدخال الجديد قبل إعادة التجربة. يفترض ألا تضيف الإعادة أي سجل جديد."]
+ },
+ "hardware": {
+  "anchor":"sorting-example",
+  "en":["One box or two?", "Compare two camera readings of the same stationary label with readings from two separate boxes of the same product. The expected stock changes are one unit and two units respectively, assuming each box is sorted once."],
+  "ar":["صندوق واحد أم صندوقان؟","قارن قراءة ملصق صندوق ثابت مرتين بقراءة ملصقي صندوقين منفصلين من المنتج نفسه. إذا فرزنا كل صندوق مرة واحدة، يزيد المخزون قطعة واحدة في الحالة الأولى وقطعتين في الثانية."]
+ },
+ "odoo": {
+  "anchor":"stock-example",
+  "en":["What quantity did the customer confirm?", "Try a request for two units with only one available. Ask for the price, then decline. There should be no order. In a separate test, confirm one unit and compare the order line in Odoo with the final offer."],
+  "ar":["ما الكمية التي وافق العميل عليها؟","اطلب قطعتين عند توفر قطعة واحدة. اسأل عن السعر ثم ارفض العرض. يُفترض ألا ينشأ أي أمر بيع. في اختبار منفصل أكّد شراء قطعة واحدة وقارن بند الطلب في Odoo بالعرض الأخير."]
+ },
+ "whatsapp": {
+  "anchor":"seat-example",
+  "en":["How can you check access and seat counts?", "In a test conversation, try a driver code from a different test number. Driver controls should stay unavailable. Then switch to the passenger flow, request more seats than remain and check that the trip’s available capacity stays unchanged."],
+  "ar":["كيف نختبر صلاحية السائق وعدد المقاعد؟","في محادثة تجريبية استخدم رمز سائق من رقم اختبار آخر. يجب أن تبقى أدوات السائق غير متاحة. انتقل إلى مسار الراكب واطلب مقاعد أكثر من المتاح، ثم تحقّق من بقاء عدد المقاعد كما كان."]
+ },
+ "content": {
+  "anchor":"review-example",
+  "en":["Which draft reaches the schedule?", "Ask the reviewer to change the date in a sample announcement. Check the caption and visual together, then approve the revision. The scheduled version should display the new date in both places, with the old draft still unscheduled."],
+  "ar":["أي نسخة تصل إلى جدول النشر؟","اطلب تعديل التاريخ في إعلان تجريبي. افحص نص المنشور والتصميم معًا، ثم وافق على التعديل. تحقّق من ظهور الموعد الجديد في الموضعين ومن بقاء النسخة القديمة خارج جدول النشر."]
+ },
+ "telegram": {
+  "anchor":"quiz-demo",
+  "en":["Does a pending answer change the result?", "Give the Telegram bot and Android app the same quiz answers, including one that needs a teacher’s review. Compare the displayed score and the pending count. After the teacher grades the answer, check both again against the same saved result."],
+  "ar":["كيف تؤثر الإجابة المعلّقة في النتيجة؟","أدخل الإجابات نفسها في بوت تيليغرام وتطبيق أندرويد، واترك إجابة تنتظر تقييم المعلّم. قارن الدرجة وعدد الإجابات المعلّقة. بعد التصحيح قارن ما يظهر في الواجهتين بالنتيجة المحفوظة نفسها."]
+ },
+ "subtitles": {
+  "anchor":"subtitles-screenshots",
+  "en":["What does the 78.3% figure measure?", "It counts subtitles that passed every display rule on the three-minute test clip. To review meaning, play the source audio alongside the Arabic text, check names and numbers, then watch again at normal speed to judge whether each line is readable."],
+  "ar":["ماذا تقيس نسبة 78.3%؟","هي نسبة المقاطع النصية التي اجتازت كل قواعد العرض في فيديو الاختبار ومدته ثلاث دقائق. لمراجعة المعنى، استمع إلى الصوت الأصلي واقرأ النص العربي، ودقّق في الأسماء والأرقام. أعد التشغيل بالسرعة العادية لتقييم سهولة القراءة."]
+ }
+}
