@@ -8,31 +8,39 @@ sitemap: false
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Page not found · Maher Alghazawi</title>
+<title>Page not found · الصفحة غير موجودة · Maher Alghazawi</title>
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <style>
 @font-face{font-family:"DM Sans";src:url("/assets/fonts/dm-sans.woff2") format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"IBM Plex Sans Arabic";src:url("/assets/fonts/plex-arabic-600.woff2") format("woff2");font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
-:root{--deep:#0d2533;--glow:#1b4a66;--mint:#7fd3c6;--text:#e6f0f3;--muted:#a9c0ca}
+@font-face{font-family:"Noto Sans Arabic";src:url("/assets/fonts/noto-arabic-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+:root{color-scheme:dark;--deep:#0b2435;--glow:#234e67;--mint:#8ce1d5;--text:#fbfeff;--muted:#c3d8e2;--line:#568598}
+@media(prefers-color-scheme:light){
+ :root{color-scheme:light;--deep:#fbfeff;--glow:#e2f5f2;--mint:#066b69;--text:#0b2435;--muted:#234e67;--line:#7394a1}
+ .mark path:first-child{fill:var(--text)}
+ .mark :is(path:nth-child(2),circle){fill:var(--mint)}
+}
 *{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;min-height:100%;display:grid;place-items:center;padding:32px 20px;
+html{height:100%}
+body{margin:0;min-height:100%;min-height:100dvh;display:grid;place-items:center;padding:32px 20px;
   background:radial-gradient(ellipse at 50% 0%,var(--glow),var(--deep) 70%);color:var(--text);
-  font-family:"DM Sans","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.6}
+  font-family:"DM Sans","Noto Sans Arabic",system-ui,sans-serif;line-height:1.6}
 main{width:100%;max-width:620px;text-align:center}
-.mark{width:84px;height:auto;margin:0 auto 22px;display:block}
+main>a{display:block;width:84px;margin:0 auto 22px;border-radius:4px}
+main>a:focus-visible{outline:3px solid var(--mint);outline-offset:5px}
+.mark{width:100%;height:auto;display:block}
 .code{font-size:15px;letter-spacing:.2em;color:var(--mint);font-weight:700;margin:0 0 6px}
-h1{font-size:clamp(26px,5vw,34px);line-height:1.25;margin:0 0 10px;color:#fff}
+h1{font-size:clamp(26px,5vw,34px);line-height:1.25;margin:0 0 10px;color:var(--text)}
 p{margin:0 0 6px;color:var(--muted);font-size:16.5px}
-.ar{font-family:"IBM Plex Sans Arabic","DM Sans",system-ui,sans-serif}
+.ar h1{line-height:1.55}
+.ar{font-family:"Noto Sans Arabic","DM Sans",system-ui,sans-serif}
 .links{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;
-  border:1px solid rgba(127,211,198,.45);color:var(--text);text-decoration:none;font-size:15.5px}
+  border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:15.5px}
 .links a.primary{background:var(--mint);color:var(--deep);border-color:var(--mint);font-weight:700}
-.links a:hover,.links a:focus-visible{border-color:var(--mint);outline:none;box-shadow:0 0 0 3px rgba(127,211,198,.35)}
-hr{border:0;border-top:1px solid rgba(169,192,202,.25);margin:30px auto;max-width:200px}
+.links a:hover,.links a:focus-visible{border-color:var(--mint);outline:3px solid var(--mint);outline-offset:3px}
+hr{border:0;border-top:1px solid var(--line);margin:30px auto;max-width:200px}
 </style>
 </head>
 <body>
@@ -54,7 +62,7 @@ hr{border:0;border-top:1px solid rgba(169,192,202,.25);margin:30px auto;max-widt
 
  <section class="ar" lang="ar" dir="rtl">
   <h1>هذه الصفحة غير موجودة</h1>
-  <p>ربما يكون الرابط قديماً أو مكتوباً بشكل خاطئ. تجد مشاريعي ووسائل التواصل في الروابط التالية.</p>
+  <p>قد يكون الرابط قديمًا أو فيه خطأ. يمكنك تصفّح مشاريعي أو التواصل معي من هنا.</p>
   <ul class="links">
    <li><a class="primary" href="/ar/">الصفحة الرئيسية</a></li>
    <li><a href="/ar/projects/">جميع المشاريع</a></li>

@@ -3,7 +3,7 @@
   <h1>{% if ar %}جميع المشاريع{% else %}All projects{% endif %}</h1>
   <div class="project-search" role="search" hidden>
    <label for="project-search">{% include icon.html name="search" %}<span class="sr-only">{% if ar %}البحث في المشاريع{% else %}Search projects{% endif %}</span></label>
-   <input id="project-search" type="search" dir="auto" autocomplete="off" placeholder="{% if ar %}ابحث باسم المشروع أو التقنية مثل Python{% else %}Search by project or tool, e.g. Python{% endif %}">
+   <input id="project-search" type="search" dir="auto" autocomplete="off" maxlength="120" enterkeyhint="search" placeholder="{% if ar %}ابحث عن مشروع أو تقنية{% else %}Search by project or tool{% endif %}">
    <button id="clear-search" type="button" hidden>{% if ar %}مسح{% else %}Clear{% endif %}</button>
   </div>
   <nav class="categories" aria-label="{% if ar %}فئات المشاريع{% else %}Project categories{% endif %}">
@@ -17,7 +17,7 @@
    <h2 class="case-subheading" id="{{ group.id }}-heading">{{ group.title[page.lang] | escape }}</h2>
    <ul class="catalog-list" role="list">
     {% for project in group.projects %}
-     <li class="catalog-card" data-keywords="{{ project.title[page.alternate_lang] | escape }} {{ project.keywords | escape }}">
+     <li class="catalog-card" data-keywords="{{ project.title[page.alternate_lang] | escape }} {{ project.summary[page.alternate_lang] | escape }} {{ project.keywords | escape }} {{ group.keywords | escape }}">
       <p class="tools" dir="ltr">{{ project.tools }}</p>
       <h3><a href="{{ project_index_path }}{{ project.slug }}/">{{ project.title[page.lang] | escape }}{% include icon.html name="arrow" %}</a></h3>
       <p>{{ project.summary[page.lang] | escape }}</p>

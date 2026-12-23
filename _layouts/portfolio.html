@@ -147,7 +147,10 @@
    <a href="#contact"><span>{% if page.lang == "en" %}Contact{% else %}التواصل{% endif %}</span></a>
    <details class="nav-extra">
     <summary><span>{% if page.lang == "en" %}More{% else %}المزيد{% endif %}</span></summary>
-    <div>{% include menu-links.html %}</div>
+    <div>
+     {% include menu-links.html %}
+     <a href="{{ portfolio_path }}#proof">{% if ar %}الشهادات{% else %}Credentials{% endif %}</a>
+    </div>
    </details>
   </nav>
   <button type="button" class="theme-toggle" id="theme-toggle" aria-label="{% if page.lang == 'ar' %}الوضع الداكن{% else %}Dark mode{% endif %}" aria-pressed="false" hidden>
@@ -292,9 +295,10 @@
  <button id="gallery-prev" type="button" aria-label="{% if ar %}الصورة السابقة{% else %}Previous image{% endif %}">{% include icon.html name="back" %}</button>
  <output id="gallery-position" dir="ltr"></output>
  <button id="gallery-next" type="button" aria-label="{% if ar %}الصورة التالية{% else %}Next image{% endif %}">{% include icon.html name="arrow" %}</button>
- <a id="original">{% if ar %}فتح الأصل{% else %}Open image{% endif %}</a>
- <button type="button" id="close"><span>{% if page.lang == "en" %}Close{% else %}إغلاق{% endif %}</span></button>
+ <a id="original">{% if ar %}فتح الأصل<span class="sr-only"> في علامة تبويب جديدة</span>{% else %}Open image<span class="sr-only"> in a new tab</span>{% endif %}</a>
+ <button type="button" id="close" aria-label="{% if ar %}إغلاق{% else %}Close{% endif %}">{% include icon.html name="close" %}</button>
  </div>
+ <div id="gallery-frame"></div>
  <p id="gallery-caption" aria-live="polite"></p>
 </dialog>
 
@@ -310,12 +314,12 @@
   <button type="button" id="workflow-compact" aria-expanded="true" aria-controls="workflow-stages"><span>{% if page.lang == "en" %}Hide steps{% else %}إخفاء الخطوات{% endif %}</span></button>
  </div>
  <div id="workflow-stages" hidden>
-  <button type="button" id="workflow-start"><span>{% if page.lang == "en" %}Start at the first step{% else %}ابدأ من أول خطوة{% endif %}</span></button>
+  <button type="button" id="workflow-start"><span>{% if page.lang == "en" %}First step{% else %}الخطوة الأولى{% endif %}</span></button>
   <button type="button" id="workflow-prev"><span>{% if page.lang == "en" %}Previous{% else %}السابق{% endif %}</span></button>
   <button type="button" id="workflow-next"><span>{% if page.lang == "en" %}Next{% else %}التالي{% endif %}</span></button>
   <output id="workflow-stage" dir="{{ page.direction }}" aria-live="polite"></output>
  </div>
- <p class="workflow-touch-hint"><span>{% if page.lang == "en" %}Swipe to explore the image. Use + or − to adjust the zoom.{% else %}اسحب لاستكشاف الصورة، واستخدم زري التكبير والتصغير لضبط العرض.{% endif %}</span></p>
+ <p class="workflow-touch-hint"><span>{% if page.lang == "en" %}Drag to explore. Use + or − to zoom.{% else %}اسحب لاستكشاف الصورة واضبط التكبير بالزرّين.{% endif %}</span></p>
  <div id="workflow-viewport" tabindex="0" role="region" aria-label="{{ page.workflow_label }}">
   <div id="workflow-canvas">
    <span id="workflow-focus" aria-hidden="true" hidden></span>

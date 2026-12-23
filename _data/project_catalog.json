@@ -22,7 +22,7 @@
         ],
         "workflow_group": "leads",
         "tools": "n8n · Apollo · CRM REST API",
-        "keywords": "مبيعات sales linkedin",
+        "keywords": "مبيعات sales linkedin Gulf leads GitHub",
         "featured": "pipeline"
       },
       {
@@ -42,7 +42,7 @@
         ],
         "workflow_group": "recruiting",
         "tools": "n8n · OpenAI · OCR",
-        "keywords": "توظيف مقابلات recruiting",
+        "keywords": "توظيف مقابلات recruiting AI ذكاء اصطناعي recruitment resume سيرة ذاتية Google Drive GPT",
         "featured": "screening"
       },
       {
@@ -62,7 +62,7 @@
         ],
         "workflow_group": "odoo",
         "tools": "Python · Odoo · WhatsApp · n8n",
-        "keywords": "GPT-4o واتساب مخزون"
+        "keywords": "GPT-4o واتساب مخزون AI ذكاء اصطناعي أودو واتس اب inventory"
       },
       {
         "slug": "content-automation",
@@ -80,7 +80,7 @@
         ],
         "workflow_group": "content",
         "tools": "n8n · OpenAI · Gemini",
-        "keywords": "social media محتوى نشر"
+        "keywords": "social media محتوى نشر AI ذكاء اصطناعي scheduling جدولة تواصل اجتماعي"
       },
       {
         "slug": "smart-transport",
@@ -98,9 +98,10 @@
           "seat-example"
         ],
         "tools": "Make · Botpress · WhatsApp",
-        "keywords": "نقل حجز Google Sheets"
+        "keywords": "نقل حجز Google Sheets واتس اب رحلات مواصلات booking"
       }
-    ]
+    ],
+    "keywords": "automation integrations أتمتة تكامل الأنظمة"
   },
   {
     "id": "products",
@@ -125,7 +126,7 @@
           "practice-equation"
         ],
         "tools": "Flutter · Supabase · Claude · Gemma 4",
-        "keywords": "تعليم RAG Python LangChain ذكاء اصطناعي",
+        "keywords": "تعليم RAG Python LangChain ذكاء اصطناعي education learning رياضيات منهاج",
         "featured": "tutor"
       },
       {
@@ -144,7 +145,7 @@
           "teacher-dashboard"
         ],
         "tools": "TypeScript · Cloudflare Workers · React Native",
-        "keywords": "Telegram D1 Android بوت"
+        "keywords": "Telegram D1 Android بوت تيليغرام تلغرام تليجرام تلجرام تليغرام تعليم اختبارات education learning GitHub"
       },
       {
         "slug": "arabic-subtitles",
@@ -161,9 +162,10 @@
           "subtitles-screenshots"
         ],
         "tools": "Python · Whisper · FastAPI · Docker",
-        "keywords": "speech translation Claude Ollama ترجمة"
+        "keywords": "speech translation Claude Ollama ترجمة AI ذكاء اصطناعي subtitles GitHub مفتوح المصدر تفريغ صوتي"
       }
-    ]
+    ],
+    "keywords": "applications apps تطبيقات"
   },
   {
     "id": "robotics",
@@ -191,8 +193,9 @@
           "sorting-example"
         ],
         "tools": "Arduino · ESP32 · Python · OpenCV",
-        "keywords": "Raspberry Pi ARC9 روبوت"
+        "keywords": "Raspberry Pi ARC9 روبوت روبوتات أردوينو wheelchair drone كرسي طائرة مستودع"
       }
-    ]
+    ],
+    "keywords": "hardware عتاد"
   }
 ]

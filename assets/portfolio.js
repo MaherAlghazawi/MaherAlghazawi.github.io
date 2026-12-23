@@ -87,37 +87,74 @@
     const count = document.getElementById('result-count');
     const groups = [...document.querySelectorAll('.catalog-group')];
     const normalize = value => value.toLowerCase().normalize('NFKD')
-      .replace(/[\u0640\u064B-\u065F\u0670]/g, '').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
+      .replace(/[\u0300-\u036f\u0640\u064B-\u065F\u0670]/g, '').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+      .replace(/[\s.,،؛·\-_/]+/g, ' ').trim()
+      .replace(/\bartificial intelligence\b/g, 'ai');
+    // The alternate title and summary are included even when the visible copy changes.
     const entries = [...document.querySelectorAll('.catalog-card')].map(card => ({
-      card, text: normalize([card.textContent, card.dataset.keywords,
-        card.closest('section').querySelector('h2').textContent].join(' '))
+      card, text: normalize(card.textContent + ' ' + card.dataset.keywords)
     }));
     function filterProjects() {
-      const terms = normalize(search.value.trim()).split(/\s+/);
+      const terms = normalize(search.value).split(' ').filter(Boolean);
       let visible = 0;
       for (const {card, text} of entries) {
-        card.hidden = !terms.every(term => text.includes(term));
+        card.hidden = !terms.every(term => {
+          if (term === 'ai') return /\bai\b/.test(text);
+          if (text.includes(term)) return true;
+          return term.startsWith('ال') && term.length >= 5 && text.includes(term.slice(2));
+        });
         if (!card.hidden) visible++;
       }
       for (const group of groups) group.hidden = !group.querySelector('.catalog-card:not([hidden])');
       clear.hidden = !search.value;
-      count.textContent = !search.value.trim() ? '' : visible
+      count.textContent = !terms.length ? '' : visible
         ? local('Matching projects: ', 'عدد المشاريع المطابقة ') + visible
         : local('No matches. Try a different tool or clear the search.', 'لا نتائج مطابقة. جرّب تقنية أخرى أو امسح البحث.');
     }
-    function resetSearch() {
-      search.value = '';
+    // Keep searches in the fragment so reload, history and language changes
+    // restore them without sending the search text to the server.
+    function restoreSearch() {
+      const params = new URLSearchParams(location.hash.slice(1));
+      search.value = (params.get('q') || '').slice(0, search.maxLength);
       filterProjects();
     }
+    function updateSearch() {
+      filterProjects();
+      const next = new URL(location.href);
+      next.hash = search.value ? new URLSearchParams({q: search.value}).toString() : '';
+      languageLink.hash = next.hash;
+      // A browser can limit rapid history updates during extended typing.
+      if (next.href !== location.href) {
+        try { history.replaceState(history.state, '', next); } catch {}
+      }
+    }
+    function clearSearch() {
+      search.value = '';
+      updateSearch();
+      search.focus();
+    }
     search.closest('.project-search').hidden = false;
-    search.addEventListener('input', filterProjects);
-    window.addEventListener('pageshow', filterProjects);
-    clear.addEventListener('click', () => { resetSearch(); search.focus(); });
-    document.querySelector('.categories').addEventListener('click', event => {
-      if (event.target.closest('a')) resetSearch();
+    restoreSearch();
+    search.addEventListener('input', updateSearch);
+    search.addEventListener('keydown', event => {
+      if (event.isComposing) return;
+      if (event.key === 'Enter' && search.value.trim()) {
+        event.preventDefault();
+        document.querySelector('.catalog-card:not([hidden]) a')?.focus();
+      } else if (event.key === 'Escape' && search.value) {
+        event.preventDefault();
+        clearSearch();
+      }
     });
-    window.addEventListener('hashchange', () => {
-      if (groups.some(group => '#' + group.id === location.hash)) resetSearch();
+    clear.addEventListener('click', clearSearch);
+    window.addEventListener('pageshow', restoreSearch);
+    window.addEventListener('hashchange', restoreSearch);
+    document.querySelector('.categories').addEventListener('click', event => {
+      if (event.target.closest('a') && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+        // Reveal the destination before the browser scrolls to the anchor.
+        search.value = '';
+        filterProjects();
+      }
     });
   }
 
@@ -249,9 +286,17 @@
 
   const dialog = document.getElementById('viewer');
   if (typeof dialog.showModal !== 'function') return;
+  const frame = document.getElementById('gallery-frame');
+  const caption = document.getElementById('gallery-caption');
+  const original = document.getElementById('original');
+  original.target = '_blank';
+  original.rel = 'noopener';
   const enlarged = new Image();
   enlarged.id = 'viewer-img';
-  document.getElementById('gallery-caption').before(enlarged);
+  frame.append(enlarged);
+  enlarged.addEventListener('error', () => {
+    caption.textContent = local('Unable to load the image. Try opening it in a new tab.', 'تعذّر تحميل الصورة. جرّب فتح الأصل في علامة تبويب جديدة.');
+  });
 
   const prevImage = document.getElementById('gallery-prev');
   const nextImage = document.getElementById('gallery-next');
@@ -262,11 +307,8 @@
     const link = photos[photoIndex];
     enlarged.src = link.href;
     enlarged.alt = link.querySelector('img').alt;
-    const original = document.getElementById('original');
     original.href = link.href;
-    original.target = '_blank';
-    original.rel = 'noopener';
-    document.getElementById('gallery-caption').textContent =
+    caption.textContent =
       link.closest('figure').querySelector('figcaption')?.textContent.trim() || enlarged.alt;
     position.value = (photoIndex + 1) + ' / ' + photos.length;
     prevImage.hidden = nextImage.hidden = position.hidden = photos.length < 2;
@@ -283,15 +325,37 @@
   });
   prevImage.addEventListener('click', () => showPhoto(photoIndex - 1));
   nextImage.addEventListener('click', () => showPhoto(photoIndex + 1));
+  function movePhoto(direction) {
+    if (photos.length > 1) showPhoto(photoIndex + (language === 'ar' ? -direction : direction));
+  }
   dialog.addEventListener('keydown', event => {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
     if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
       event.preventDefault();
-      const direction = event.key === 'ArrowRight' ? 1 : -1;
-      showPhoto(photoIndex + (language === 'ar' ? -direction : direction));
+      movePhoto(event.key === 'ArrowRight' ? 1 : -1);
     }
+  });
+
+  // Preserve native vertical scrolling and pinch zoom. Only a deliberate
+  // single-finger horizontal swipe should advance the gallery.
+  let startTouch;
+  frame.addEventListener('touchstart', event => {
+    startTouch = event.touches.length === 1 ? event.touches[0] : null;
+  }, {passive: true});
+  frame.addEventListener('touchcancel', () => { startTouch = null; });
+  frame.addEventListener('touchend', event => {
+    if (!startTouch) return;
+    const dx = event.changedTouches[0].clientX - startTouch.clientX;
+    const dy = event.changedTouches[0].clientY - startTouch.clientY;
+    startTouch = null;
+    if (window.visualViewport?.scale > 1 || Math.abs(dx) < 44 || Math.abs(dx) <= Math.abs(dy) * 1.5) return;
+    movePhoto(dx < 0 ? 1 : -1);
   });
   document.getElementById('close').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
-    if (event.target === dialog) dialog.close();
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
   });
 })();

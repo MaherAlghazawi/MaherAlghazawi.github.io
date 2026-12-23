@@ -55,3 +55,15 @@ node examples/lead-dedup/index.mjs
 The check compares both sitemaps, follows internal links and legacy fragments, and checks language pairs, structured data, image dimensions and the theme script’s CSP hash. If you change the inline theme bootstrap, update the matching SHA-256 source in the layout. The browser hashes the exact text between the script tags, including newlines.
 
 When adding a case study, add the English and Arabic pages and an entry in the project catalog. Supply a localized prompt in `_data/contact.json`. Check the search field in both languages and test the case links, gallery and diagrams with a keyboard. Project search and the demos run entirely in the browser.
+
+### Browser regression checks
+
+The optional Playwright check exercises search in both languages, back navigation, touch swipes, keyboard controls, mouse dragging and phone rotation. It uses Chromium with mobile and desktop viewports. Run these commands in a Python virtual environment with Jekyll serving the site in another terminal.
+
+```sh
+python3 -m pip install playwright
+python3 -m playwright install chromium
+python3 _checks/browser.py http://127.0.0.1:4000
+```
+
+Set `CHROMIUM_PATH` to use an existing Chromium installation. Search terms are stored in the URL fragment so the server does not receive them. The category links restore the complete list.
