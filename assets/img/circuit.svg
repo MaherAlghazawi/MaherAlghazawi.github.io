@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="416" viewBox="0 0 520 416" fill="none">
+ <defs>
+  <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#46a79f" opacity=".57"/></pattern>
+  <radialGradient id="fade"><stop stop-color="#fff"/><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="edge"><rect width="520" height="416" fill="url(#fade)"/></mask>
+ </defs>
+ <rect width="520" height="416" fill="url(#dots)" mask="url(#edge)"/>
+ <g stroke="#409c99" stroke-width="1.5">
+  <circle cx="260" cy="208" r="176" opacity=".52"/>
+  <circle cx="260" cy="208" r="194" opacity=".62" stroke-dasharray="3 7"/>
+  <path d="M275 14a194 194 0 0 1 107 43M245 402a194 194 0 0 1-107-43" stroke-width="3"/>
+  <path d="M161 145H92a16 16 0 0 1-16-16V98M355 277h82a14 14 0 0 1 14 14v32M391 183h64a16 16 0 0 0 16-16v-45M166 245H59a16 16 0 0 0-16 16v42M406 210h83M21 210h104"/>
+ </g>
+ <g fill="#78e4cb" stroke="#1b7978" stroke-width="1.6">
+  <circle cx="21" cy="210" r="4"/><circle cx="489" cy="210" r="4"/><circle cx="43" cy="303" r="5"/><circle cx="471" cy="122" r="5"/><circle cx="185" cy="49" r="6"/><circle cx="335" cy="367" r="6"/>
+ </g>
+ <g stroke="#54bfb2" stroke-width="1.6" fill="#10354a">
+  <rect x="48" y="46" width="56" height="56" rx="16"/><rect x="423" y="314" width="56" height="56" rx="16"/>
+ </g>
+ <g stroke="#8ce1d5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m69 67-8 7 8 7m14-14 8 7-8 7m-10 4 6-22"/>
+  <circle cx="439" cy="342" r="4"/><circle cx="463" cy="332" r="4"/><circle cx="463" cy="352" r="4"/><path d="M443 342h4q4 0 4-5t4-5h4m-12 10q4 0 4 5t4 5h4"/>
+ </g>
+</svg>

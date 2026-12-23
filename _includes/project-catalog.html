@@ -1,25 +1,25 @@
-<section class="case-page">
+<section class="case-page catalog">
  <div class="wrap">
-  <div class="head">
-   <h1><span>{% if page.lang == "en" %}All projects{% else %}جميع المشاريع{% endif %}</span></h1>
+  <h1>{% if ar %}جميع المشاريع{% else %}All projects{% endif %}</h1>
+  <div class="project-search" role="search" hidden>
+   <label for="project-search">{% include icon.html name="search" %}<span class="sr-only">{% if ar %}البحث في المشاريع{% else %}Search projects{% endif %}</span></label>
+   <input id="project-search" type="search" dir="auto" autocomplete="off" placeholder="{% if ar %}ابحث باسم المشروع أو التقنية مثل Python{% else %}Search by project or tool, e.g. Python{% endif %}">
+   <button id="clear-search" type="button" hidden>{% if ar %}مسح{% else %}Clear{% endif %}</button>
   </div>
-  <nav class="experience-links" aria-label="{% if page.lang == 'ar' %}فئات المشاريع{% else %}Project categories{% endif %}">
+  <nav class="categories" aria-label="{% if ar %}فئات المشاريع{% else %}Project categories{% endif %}">
    {% for group in site.data.project_catalog %}
     <a href="#{{ group.id }}">{{ group.title[page.lang] | escape }}</a>
    {% endfor %}
   </nav>
+  <p id="result-count" role="status"></p>
   {% for group in site.data.project_catalog %}
   <section class="catalog-group" id="{{ group.id }}" aria-labelledby="{{ group.id }}-heading">
    <h2 class="case-subheading" id="{{ group.id }}-heading">{{ group.title[page.lang] | escape }}</h2>
    <ul class="catalog-list" role="list">
     {% for project in group.projects %}
-     {% if project.external_path %}
-      {% assign project_url = project.external_path | append: '#' | append: page.lang %}
-     {% else %}
-      {% assign project_url = project_index_path | append: project.slug | append: '/' %}
-     {% endif %}
-     <li class="catalog-card">
-      <h3><a href="{{ project_url }}">{{ project.title[page.lang] | escape }}</a></h3>
+     <li class="catalog-card" data-keywords="{{ project.title[page.alternate_lang] | escape }} {{ project.keywords | escape }}">
+      <p class="tools" dir="ltr">{{ project.tools }}</p>
+      <h3><a href="{{ project_index_path }}{{ project.slug }}/">{{ project.title[page.lang] | escape }}{% include icon.html name="arrow" %}</a></h3>
       <p>{{ project.summary[page.lang] | escape }}</p>
      </li>
     {% endfor %}

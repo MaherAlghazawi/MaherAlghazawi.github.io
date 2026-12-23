@@ -14,6 +14,7 @@
     عالج النظام <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية منذ فبراير 2026</strong> عبر ثمانية مسارات مترابطة.
     {% endif %}
    </p>
+   {% include case-navigation.html example="ocr-example" screens="recruiting-screenshots" %}
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}CVs arrived from several channels, with scanned PDFs and duplicate applications.{% else %}كانت السير الذاتية تصل من عدة قنوات، ومنها ملفات ممسوحة ضوئيًا وطلبات مكرّرة.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built the n8n workflows for CV intake, candidate ranking and interview scheduling. I added daily health checks and failure alerts.{% else %}بنيتُ مسارات <bdi dir="ltr">n8n</bdi> لتلقّي السير الذاتية وترتيب المرشحين وجدولة المقابلات. وأضفتُ فحوصًا يومية وتنبيهات عند تعطّل المسارات.{% endif %}</span></dd></div>

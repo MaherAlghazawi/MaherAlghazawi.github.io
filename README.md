@@ -28,7 +28,7 @@ The screenshots show the n8n editor with workflow groups expanded. The export-ba
 | [projects/](projects/) and [ar/projects/](ar/projects/) | Project catalog and individual case-study pages |
 | [_layouts/portfolio.html](_layouts/portfolio.html) | Shared portfolio layout and project copy |
 | [_includes/](_includes/) | Reusable case-study and image components |
-| [_data/project_catalog.json](_data/project_catalog.json) | Project categories, links and legacy anchors |
+| [_data/project_catalog.json](_data/project_catalog.json) | Bilingual card copy, technologies, keywords and legacy anchors |
 | [_data/project_workflows.json](_data/project_workflows.json) | Workflow titles, descriptions and image metadata in both languages |
 | [_data/transport_images.json](_data/transport_images.json) | Bilingual Botpress image captions |
 | [assets/n8n/](assets/n8n/) | Zoomable SVG diagrams, editor screenshots and downloadable WebP images |
@@ -38,3 +38,20 @@ The screenshots show the n8n editor with workflow groups expanded. The export-ba
 The site uses Jekyll and publishes from the `main` branch through GitHub Pages. With [Jekyll installed](https://jekyllrb.com/docs/installation/), run `jekyll serve` in the repository root. Open `http://localhost:4000/` for English and `http://localhost:4000/ar/` for Arabic. When editing a case study, update both languages in the shared template or its data file.
 
 يوثّق هذا المستودع بنية المعرض ومواده المرئية. لقراءة دراسات الحالة بالعربية، افتح [النسخة العربية من الموقع](https://maheralghazawi.github.io/ar/).
+
+
+## Checking a change
+
+Jekyll 3.10 and Python 3.9+ can check both languages locally without contacting external services.
+
+```sh
+jekyll build --safe
+python3 _checks/site.py _site
+node --check assets/portfolio.js
+node --check assets/workflow-viewer.js
+node examples/lead-dedup/index.mjs
+```
+
+The check compares both sitemaps, follows internal links and legacy fragments, and checks language pairs, structured data, image dimensions and the theme script’s CSP hash. If you change the inline theme bootstrap, update the matching SHA-256 source in the layout. The browser hashes the exact text between the script tags, including newlines.
+
+When adding a case study, add the English and Arabic pages and an entry in the project catalog. Supply a localized prompt in `_data/contact.json`. Check the search field in both languages and test the case links, gallery and diagrams with a keyboard. Project search and the demos run entirely in the browser.

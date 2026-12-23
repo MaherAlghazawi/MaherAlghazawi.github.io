@@ -35,6 +35,22 @@
     "subtitles": {
       "en": "Need Arabic subtitles or another speech and translation workflow? Let’s discuss what your reviewers need to check.",
       "ar": "هل تحتاج إلى ترجمة عربية لمقاطع الفيديو أو مسار آخر لتفريغ الكلام وترجمته؟ لنتحدث عمّا يحتاج المراجعون لديك إلى التحقق منه."
+    },
+    "whatsapp": {
+      "en": "What should your WhatsApp assistant handle, and which decisions need your team’s approval?",
+      "ar": "ما المهام التي تريد أن ينجزها مساعد واتساب؟ وما القرارات التي تحتاج إلى موافقة فريقك؟"
+    },
+    "telegram": {
+      "en": "Tell me how your students access lessons and how you want to manage quizzes and subscriptions.",
+      "ar": "أخبرني كيف يصل طلابك إلى الدروس وكيف تريد إدارة الاختبارات والاشتراكات."
+    },
+    "hardware": {
+      "en": "Tell me about your prototype, the hardware you have and what you want to learn or test.",
+      "ar": "حدّثني عن نموذجك الأولي والمكوّنات المتاحة وما ترغب في تعلّمه أو اختباره."
+    },
+    "content": {
+      "en": "Which platforms do you publish on, and who reviews each draft before it goes live?",
+      "ar": "على أي منصات تنشر محتواك؟ ومن يراجع المسوّدات قبل نشرها؟"
     }
   }
 }

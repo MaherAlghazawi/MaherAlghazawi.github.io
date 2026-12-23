@@ -9,17 +9,21 @@
       {
         "slug": "gcc-lead-generation",
         "title": {
-          "en": "GCC B2B lead generation",
-          "ar": "توليد العملاء المحتملين لسوق الخليج"
+          "ar": "استقطاب عملاء للشركات في الخليج",
+          "en": "GCC B2B lead generation"
         },
         "summary": {
-          "en": "Apollo-to-CRM integration across six Gulf countries, with duplicate checks before credit use.",
-          "ar": "تكامل بين Apollo ونظام CRM في ست دول خليجية، مع فحص التكرار قبل استهلاك الأرصدة."
+          "en": "I connected Apollo to a sales CRM across six Gulf countries. The workflow skips existing contacts before spending credits.",
+          "ar": "ربطتُ Apollo بنظام إدارة العملاء في ست دول خليجية. يتجاوز المسار جهات الاتصال المسجّلة قبل استهلاك الرصيد."
         },
         "anchors": [
-          "leads"
+          "leads",
+          "dedup-demo"
         ],
-        "workflow_group": "leads"
+        "workflow_group": "leads",
+        "tools": "n8n · Apollo · CRM REST API",
+        "keywords": "مبيعات sales linkedin",
+        "featured": "pipeline"
       },
       {
         "slug": "ai-recruiting",
@@ -28,14 +32,18 @@
           "ar": "فرز السير الذاتية وتنسيق المقابلات"
         },
         "summary": {
-          "en": "Eight connected n8n workflows to read scanned CVs, match candidates and coordinate interviews.",
-          "ar": "ثمانية مسارات مترابطة في n8n لقراءة السير الممسوحة ومطابقة المرشحين وتنسيق المقابلات."
+          "en": "Eight workflows read scanned CVs, merge duplicate applications and help recruiters shortlist candidates for interviews.",
+          "ar": "تقرأ ثمانية مسارات السير الذاتية الممسوحة ضوئيًا، وتدمج الطلبات المكررة، وتساعد فريق التوظيف على اختيار المرشحين للمقابلات."
         },
         "anchors": [
           "recruiting",
-          "recruiting-screenshots"
+          "recruiting-screenshots",
+          "ocr-example"
         ],
-        "workflow_group": "recruiting"
+        "workflow_group": "recruiting",
+        "tools": "n8n · OpenAI · OCR",
+        "keywords": "توظيف مقابلات recruiting",
+        "featured": "screening"
       },
       {
         "slug": "odoo-automation",
@@ -49,9 +57,12 @@
         },
         "anchors": [
           "odoo",
-          "odoo-branches"
+          "odoo-branches",
+          "stock-example"
         ],
-        "workflow_group": "odoo"
+        "workflow_group": "odoo",
+        "tools": "Python · Odoo · WhatsApp · n8n",
+        "keywords": "GPT-4o واتساب مخزون"
       },
       {
         "slug": "content-automation",
@@ -64,9 +75,12 @@
           "ar": "مسار n8n يعدّ مسوّدة لكل منصة ويجدولها بعد الموافقة بالبريد."
         },
         "anchors": [
-          "content"
+          "content",
+          "review-example"
         ],
-        "workflow_group": "content"
+        "workflow_group": "content",
+        "tools": "n8n · OpenAI · Gemini",
+        "keywords": "social media محتوى نشر"
       },
       {
         "slug": "smart-transport",
@@ -80,8 +94,11 @@
         },
         "anchors": [
           "whatsapp",
-          "smart-transport-screenshots"
-        ]
+          "smart-transport-screenshots",
+          "seat-example"
+        ],
+        "tools": "Make · Botpress · WhatsApp",
+        "keywords": "نقل حجز Google Sheets"
       }
     ]
   },
@@ -99,13 +116,17 @@
           "ar": "مُعلّمي · معلّم ذكي"
         },
         "summary": {
-          "en": "A published learning app that explains photographed questions and grades practice quizzes.",
-          "ar": "تطبيق منشور يشرح المسائل المصوّرة ويصحّح الاختبارات التدريبية."
+          "en": "I built an app for Syrian students that explains photographed maths problems step by step and grades practice quizzes.",
+          "ar": "طوّرتُ تطبيقًا لطلاب المنهاج السوري يشرح حل المسائل المصوّرة خطوة بخطوة ويصحّح الاختبارات التدريبية تلقائيًا."
         },
         "anchors": [
           "mualimi",
-          "tutor-ai"
-        ]
+          "tutor-ai",
+          "practice-equation"
+        ],
+        "tools": "Flutter · Supabase · Claude · Gemma 4",
+        "keywords": "تعليم RAG Python LangChain ذكاء اصطناعي",
+        "featured": "tutor"
       },
       {
         "slug": "telegram-study-platform",
@@ -118,8 +139,12 @@
           "ar": "يدير المعلّم الاشتراكات والدعم من لوحة واحدة، ويستخدم البوت والتطبيق منطق التصحيح نفسه."
         },
         "anchors": [
-          "telegram"
-        ]
+          "telegram",
+          "quiz-demo",
+          "teacher-dashboard"
+        ],
+        "tools": "TypeScript · Cloudflare Workers · React Native",
+        "keywords": "Telegram D1 Android بوت"
       },
       {
         "slug": "arabic-subtitles",
@@ -129,12 +154,14 @@
         },
         "summary": {
           "en": "An open-source tool that turns English speech into timed Arabic subtitles and lists the riskiest lines for review.",
-          "ar": "أداة مفتوحة المصدر تحوّل الكلام الإنجليزي إلى ترجمة عربية مضبوطة التوقيت، وتعرض السطور الأخطر للمراجعة."
+          "ar": "أداة مفتوحة المصدر تحوّل الكلام الإنجليزي إلى ترجمة عربية مضبوطة التوقيت، وترتّب السطور بحسب حاجتها إلى المراجعة."
         },
         "anchors": [
           "subtitles",
           "subtitles-screenshots"
-        ]
+        ],
+        "tools": "Python · Whisper · FastAPI · Docker",
+        "keywords": "speech translation Claude Ollama ترجمة"
       }
     ]
   },
@@ -160,8 +187,11 @@
           "arc9",
           "sdsar",
           "wheelchair",
-          "students"
-        ]
+          "students",
+          "sorting-example"
+        ],
+        "tools": "Arduino · ESP32 · Python · OpenCV",
+        "keywords": "Raspberry Pi ARC9 روبوت"
       }
     ]
   }

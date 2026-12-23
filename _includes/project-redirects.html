@@ -1,6 +1,7 @@
 {
  "automation": "{{ project_index_path }}#automation",
- "products": "{{ project_index_path }}#products"
+ "products": "{{ project_index_path }}#products",
+ "robotics": "{{ project_index_path }}#robotics"
  {%- for group in site.data.project_catalog -%}
   {%- for project in group.projects -%}
    {%- assign project_url = project_index_path | append: project.slug | append: '/' -%}

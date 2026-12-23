@@ -1,0 +1,12 @@
+{% assign projects = '' | split: ',' %}
+{% for category in site.data.project_catalog %}{% assign projects = projects | concat: category.projects %}{% endfor %}
+{% for entry in projects %}
+ {% assign destination = project_index_path | append: entry.slug | append: '/' %}
+ {% if destination == page.permalink %}
+  {% assign following = projects[forloop.index] | default: projects.first %}
+  <nav class="related" aria-label="{% if ar %}تصفح المشاريع{% else %}Browse projects{% endif %}">
+   <a href="{{ project_index_path }}" class="text-link">{% include icon.html name="back" %}{% if ar %}كل المشاريع{% else %}All projects{% endif %}</a>
+   <a href="{{ project_index_path }}{{ following.slug }}/" rel="next"><small>{% if ar %}المشروع التالي{% else %}Next project{% endif %}</small><span class="text-link">{{ following.title[page.lang] | escape }}{% include icon.html name="arrow" %}</span></a>
+  </nav>
+ {% endif %}
+{% endfor %}

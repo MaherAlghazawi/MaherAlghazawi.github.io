@@ -1,0 +1,28 @@
+<footer id="contact">
+ <div class="wrap">
+  <div>
+   <h2 id="project-contact-heading">{% if ar %}لنتحدث عن مشروعك{% else %}Let’s talk about your project{% endif %}</h2>
+   <p>{% if page.case_project %}{{ site.data.contact.project_prompts[page.case_project][page.lang] | escape }}{% elsif ar %}ما المهمة التي تكرّرها يوميًا؟ أخبرني كيف تنجزها الآن وما الذي تودّ تغييره.{% else %}What task do you repeat every day? Tell me how you do it now and what you’d like to change.{% endif %}</p>
+   <div class="contact-actions">
+    {% include project-contact.html %}
+   </div>
+  </div>
+  <div class="contact-details">
+   <div class="address">
+    <a href="mailto:{{ site.data.contact.email }}"><bdi dir="ltr">{{ site.data.contact.email }}</bdi></a>
+    <button id="copy-email" hidden aria-label="{% if ar %}نسخ البريد الإلكتروني{% else %}Copy email address{% endif %}">{% include icon.html name="copy" %}</button>
+    <span id="copy-status" role="status"></span>
+   </div>
+   <a href="tel:{{ site.data.contact.phone_tel }}"><bdi dir="ltr">{{ site.data.contact.phone_display }}</bdi></a>
+   <div class="social">
+    <a href="{{ site.data.contact.linkedin_url }}">LinkedIn</a>
+    <a href="{{ site.data.contact.github_url }}">GitHub</a>
+    <a href="{{ site.data.contact.resume_url }}" hreflang="en">{% if ar %}السيرة بالإنجليزية (PDF){% else %}Résumé (PDF){% endif %}</a>
+   </div>
+  </div>
+  <div class="footer-end">
+   <span>© {{ site.time | date: '%Y' }} {% if ar %}ماهر الغزاوي{% else %}Maher Alghazawi{% endif %}</span>
+   <a class="text-link" href="#top">{% if ar %}أعلى الصفحة{% else %}Back to top{% endif %}{% include icon.html name="up" %}</a>
+  </div>
+ </div>
+</footer>

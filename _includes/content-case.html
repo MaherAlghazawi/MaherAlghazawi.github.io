@@ -2,6 +2,7 @@
    <span class="tag">We Got Nerds, n8n</span>
    <h1><span>{% if page.lang == "en" %}Social media drafting and approval{% else %}إعداد محتوى المنصات ومراجعته{% endif %}</span></h1>
    <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}A short brief becomes a draft for each platform. The workflow schedules the post <strong>after the reviewer approves it by email</strong>.{% else %}يتحوّل وصف قصير إلى مسوّدة تناسب كل منصة. تُجدول المسوّدة <strong>بعد موافقة المراجع عليها بالبريد</strong>.{% endif %}</span></p>
+   {% include case-navigation.html example="review-example" %}
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built the n8n workflow connecting OpenAI for copy and Gemini for visuals to the review steps. I configured it to handle revision requests and record approvals.{% else %}بنيتُ مسار <bdi dir="ltr">n8n</bdi> الذي يربط إعداد النص بـ<bdi dir="ltr">OpenAI</bdi> وتصميم الصورة بـ<bdi dir="ltr">Gemini</bdi> بمراحل المراجعة. وضبطتُ فيه متابعة طلبات التعديل وتسجيل الموافقات.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Editorial approval{% else %}المراجعة قبل الجدولة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The reviewer checks the copy and visual and can request changes before approving a draft.{% else %}يراجع المسؤول النص والتصميم، ويمكنه طلب تعديلات قبل اعتماد المسوّدة.{% endif %}</span></dd></div>

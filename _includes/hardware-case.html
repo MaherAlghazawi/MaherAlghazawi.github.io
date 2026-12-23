@@ -1,7 +1,8 @@
 <article id="hardware">
   <div class="head">
    <h1><span>{% if page.lang == "en" %}Robotics and embedded systems{% else %}الروبوتات والأنظمة المدمجة{% endif %}</span></h1>
-   <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}The warehouse robot reads product QR codes, sorts items and counts stock. It <strong>earned bronze at ARC9 Syria in April 2024</strong>.{% else %}يقرأ روبوت المستودعات رموز المنتجات ويفرزها ويحصي المخزون. وقد <strong>حصد برونزية <bdi dir="ltr">ARC9</bdi> سوريا في نيسان 2024</strong>.{% endif %}</span></p>
+   <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}The warehouse robot reads product QR codes, sorts items and counts stock. It <strong>earned bronze at ARC9 Syria in April 2024</strong>.{% else %}يقرأ روبوت المستودعات رموز المنتجات ويفرزها ويحصي المخزون. وقد <strong>حصد برونزية <bdi dir="ltr">ARC9</bdi> سوريا في أبريل 2024</strong>.{% endif %}</span></p>
+   {% include case-navigation.html example="sorting-example" %}
   </div>
   <article class="item" id="arc9">
    <span class="tag"><span>{% if page.lang == "en" %}Bronze medal, ARC9 Syria 2024{% else %}الميدالية البرونزية، ARC9 سوريا 2024{% endif %}</span></span>
@@ -27,9 +28,9 @@
     </div>
    </div>
    <div class="gallery">
-    <figure><a href="/assets/img/arc-2.jpg"><img src="/assets/thumb/arc-2.webp" alt="{{ page.warehouse_control_alt }}" loading="lazy"></a></figure>
-    <figure><a href="/assets/img/arc-3.jpg"><img src="/assets/thumb/arc-3.webp" alt="{{ page.warehouse_software_alt }}" loading="lazy"></a></figure>
-    <figure><a href="/assets/img/arc-poster.jpg"><img class="contain" src="/assets/thumb/arc-poster.webp" alt="{{ page.warehouse_poster_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Competition poster{% else %}ملصق المشروع في المسابقة{% endif %}</span></figcaption></figure>
+    <figure><a href="/assets/img/arc-2.jpg"><img src="/assets/thumb/arc-2.webp" width="660" height="371" alt="{{ page.warehouse_control_alt }}" loading="lazy"></a></figure>
+    <figure><a href="/assets/img/arc-3.jpg"><img src="/assets/thumb/arc-3.webp" width="660" height="371" alt="{{ page.warehouse_software_alt }}" loading="lazy"></a></figure>
+    <figure><a href="/assets/img/arc-poster.jpg"><img class="contain" src="/assets/thumb/arc-poster.webp" width="467" height="660" alt="{{ page.warehouse_poster_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Competition poster{% else %}ملصق المشروع في المسابقة{% endif %}</span></figcaption></figure>
    </div>
    <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Raspberry Pi, Arduino (C/C++), Python, OpenCV, cvzone, C# Windows Forms.</div>
   </article>
@@ -37,7 +38,7 @@
   <details class="disclosure">
     <summary><span>{% if page.lang == "en" %}More robotics and student projects{% else %}المزيد من مشاريع الروبوتات والطلاب{% endif %}</span></summary>
   <article class="item" id="sdsar">
-   <span class="tag"><span>{% if page.lang == "en" %}Circuit designer and firmware developer, 2025–2026{% else %}مصمم دارات ومطور برمجيات مدمجة، 2025–2026{% endif %}</span></span>
+   <span class="tag"><span>{% if page.lang == "en" %}Circuit designer and firmware developer, <bdi dir="ltr">2025–2026</bdi>{% else %}مصمم دارات ومطور برمجيات مدمجة، <bdi dir="ltr">2025–2026</bdi>{% endif %}</span></span>
    <h2 class="case-subheading"><span>{% if page.lang == "en" %}SD-SAR rescue-drone payload (ESP32){% else %}حمولة طائرة الإنقاذ SD-SAR (ESP32){% endif %}</span></h2>
    <ul>{% if page.lang == "en" %}
     <li>ESP32 firmware that runs its own Wi-Fi access point and serves an Arabic web control panel: live status, pump, searchlight, payload arm and drop, and an emergency stop.</li>
@@ -49,8 +50,8 @@
     <li>حساس لمستوى الماء وآخر للضوء، ويعمل الكشاف تلقائيًا في الظلام. الدارة مصممة في Fritzing مع مشغلات MOSFET وثنائيات حماية.</li>
    {% endif %}</ul>
    <div class="gallery">
-    <figure><a href="/assets/img/sdsar-drone.jpg"><img src="/assets/thumb/sdsar-drone.webp" alt="{{ page.drone_alt }}" loading="lazy"></a></figure>
-    <figure><a href="/assets/img/sdsar-circuit.jpg"><img class="contain" src="/assets/thumb/sdsar-circuit.webp" alt="{{ page.drone_circuit_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Payload circuit (Fritzing){% else %}دارة الحمولة (Fritzing){% endif %}</span></figcaption></figure>
+    <figure><a href="/assets/img/sdsar-drone.jpg"><img src="/assets/thumb/sdsar-drone.webp" width="660" height="495" alt="{{ page.drone_alt }}" loading="lazy"></a></figure>
+    <figure><a href="/assets/img/sdsar-circuit.jpg"><img class="contain" src="/assets/thumb/sdsar-circuit.webp" width="660" height="532" alt="{{ page.drone_circuit_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Payload circuit (Fritzing){% else %}دارة الحمولة (Fritzing){% endif %}</span></figcaption></figure>
    </div>
   </article>
 
@@ -59,12 +60,12 @@
    <h2 class="case-subheading"><span>{% if page.lang == "en" %}Head-gesture wheelchair for quadriplegic patients{% else %}كرسي متحرك بحركة الرأس لمرضى الشلل الرباعي{% endif %}</span></h2>
    <p>{% if page.lang == "en" %}An MPU6050 motion sensor reads the user's head tilt and the Arduino steers two DC motors with PWM; an ultrasonic sensor warns of obstacles with a buzzer. Team of 4.{% else %}يقرأ حساس الحركة MPU6050 ميلان رأس المستخدم، ويوجّه Arduino محركين بتقنية PWM، ويحذّر حساس فوق صوتي من العوائق بصافرة. فريق من 4 أشخاص.{% endif %}</p>
    <div class="gallery">
-    <figure><a href="/assets/img/wheelchair.jpg"><img src="/assets/thumb/wheelchair.webp" alt="{{ page.wheelchair_alt }}" loading="lazy"></a></figure>
+    <figure><a href="/assets/img/wheelchair.jpg"><img src="/assets/thumb/wheelchair.webp" width="660" height="581" alt="{{ page.wheelchair_alt }}" loading="lazy"></a></figure>
    </div>
   </article>
 
   <article class="item" id="students">
-   <span class="tag"><span>{% if page.lang == "en" %}Circuit designer, firmware developer and trainer, 2022–2026{% else %}مصمم دارات ومطور برمجيات مدمجة ومدرّب، 2022–2026{% endif %}</span></span>
+   <span class="tag"><span>{% if page.lang == "en" %}Circuit designer, firmware developer and trainer, <bdi dir="ltr">2022–2026</bdi>{% else %}مصمم دارات ومطور برمجيات مدمجة ومدرّب، <bdi dir="ltr">2022–2026</bdi>{% endif %}</span></span>
    <h2 class="case-subheading"><span>{% if page.lang == "en" %}Nine student projects I designed and built{% else %}تسعة مشاريع طلابية صمّمتها وبنيتها{% endif %}</span></h2>
    <p>{% if page.lang == "en" %}I designed the circuits and wrote the Arduino firmware, then taught each team step by step how its system works.{% else %}صمّمت الدارات وكتبت برمجيات Arduino، ثم شرحت لكل فريق خطوة بخطوة كيف يعمل نظامه.{% endif %}</p>
    <ul class="list-cols">{% if page.lang == "en" %}
@@ -73,8 +74,8 @@
     <li>البيت البلاستيكي الذكي</li><li>المحمية الذكية</li><li>المسجد الذكي</li><li>المدرسة الذكية</li><li>السيارة الذكية</li><li>محطة القطار</li><li>مساعد حركة للمكفوفين</li><li>سرير خدمة المصابين</li><li>قفاز يترجم لغة الإشارة</li>
    {% endif %}</ul>
    <div class="gallery">
-    <figure><a href="/assets/img/greenhouse-1.jpg"><img src="/assets/thumb/greenhouse-1.webp" alt="{{ page.greenhouse_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Smart greenhouse prototype{% else %}نموذج البيت البلاستيكي الذكي{% endif %}</span></figcaption></figure>
-    <figure><a href="/assets/img/reserve-build.jpg"><img src="/assets/thumb/reserve-build.webp" alt="{{ page.reserve_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Smart nature reserve prototype{% else %}نموذج المحمية الذكية{% endif %}</span></figcaption></figure>
+    <figure><a href="/assets/img/greenhouse-1.jpg"><img src="/assets/thumb/greenhouse-1.webp" width="660" height="465" alt="{{ page.greenhouse_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Smart greenhouse prototype{% else %}نموذج البيت البلاستيكي الذكي{% endif %}</span></figcaption></figure>
+    <figure><a href="/assets/img/reserve-build.jpg"><img src="/assets/thumb/reserve-build.webp" width="495" height="660" alt="{{ page.reserve_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Smart nature reserve prototype{% else %}نموذج المحمية الذكية{% endif %}</span></figcaption></figure>
    </div>
   </article>
    </details>

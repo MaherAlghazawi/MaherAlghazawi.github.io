@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="208" viewBox="0 0 420 208" fill="none">
+ <g stroke="#75e8cc" stroke-width="1.5" stroke-dasharray="4 4">
+  <path d="M0 104h63m58 0h44m90 0h45m58 0h62M210 60V0m0 148v60"/>
+ </g>
+ <g fill="#0c374a" stroke="#61b2b5">
+  <rect x="61" y="74" width="60" height="60" rx="15"/>
+  <rect x="299" y="74" width="60" height="60" rx="15"/>
+  <rect x="161" y="55" width="98" height="98" rx="25" opacity=".6"/>
+  <rect x="169" y="63" width="82" height="82" rx="18" fill="#88efd6" stroke="#c6ffeb"/>
+ </g>
+ <g stroke="#abf7eb" stroke-width="2.3" stroke-linecap="round">
+  <circle cx="89" cy="102" r="11"/><path d="m97 110 9 9m-17-23v12m-6-6h12"/>
+  <ellipse cx="329" cy="95" rx="13" ry="5"/>
+  <path d="M316 95v19a13 5 0 0 0 26 0V95m-26 9a13 5 0 0 0 26 0"/>
+ </g>
+ <g stroke="#0a4855" stroke-width="3.5">
+  <circle cx="187" cy="104" r="4.3"/><circle cx="204" cy="104" r="4.3"/><circle cx="220" cy="92" r="4.3"/><circle cx="220" cy="116" r="4.3"/><circle cx="235" cy="92" r="4.3"/>
+  <path d="M191 104h9m8 0q4 0 4-6t4-6m-8 12q4 0 4 6t4 6m8-24h7"/>
+ </g>
+ <g fill="#9cf9d8"><circle cx="143" cy="104" r="3.6"/><circle cx="278" cy="104" r="3.6"/><circle cx="210" cy="30" r="3.6"/><circle cx="210" cy="179" r="3.6"/></g>
+</svg>

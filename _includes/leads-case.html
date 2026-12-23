@@ -1,6 +1,6 @@
   <article class="item" id="leads">
    <span class="tag">We Got Nerds, n8n</span>
-   <h1>{% if page.lang == "en" %}GCC B2B lead generation{% else %}توليد العملاء المحتملين لسوق الخليج{% endif %}</h1>
+   <h1>{% if page.lang == "en" %}GCC B2B lead generation{% else %}استقطاب عملاء للشركات في الخليج{% endif %}</h1>
    <p class="case-outcome case-outcome--brief">
     {% if page.lang == "en" %}
     The integration supports B2B sales across six Gulf countries. At the latest documented count, the internal CRM held <strong>8,000+ records in total</strong>.
@@ -8,6 +8,7 @@
     يدعم التكامل مبيعات الشركات في ست دول خليجية. بلغ إجمالي السجلات في نظام <bdi dir="ltr">CRM</bdi> الداخلي <strong><bdi dir="ltr">8,000+</bdi> سجل</strong> عند آخر إحصاء موثّق.
     {% endif %}
    </p>
+   {% include case-navigation.html example="dedup-demo" interactive=true %}
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The sales team needed reachable business contacts across the six Gulf countries without manual searching.{% else %}احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I helped develop the CRM and built the n8n integration linking it to Apollo via REST. The integration checks for duplicate phone numbers before adding new leads.{% else %}ساهمتُ في تطوير نظام <bdi dir="ltr">CRM</bdi> وبنيتُ تكامل <bdi dir="ltr">n8n</bdi> لربطه بـ<bdi dir="ltr">Apollo</bdi> عبر <bdi dir="ltr">REST</bdi>. يتحقّق التكامل من تكرار أرقام الهاتف قبل إضافة السجلات الجديدة.{% endif %}</span></dd></div>

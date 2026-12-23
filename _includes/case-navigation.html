@@ -1,0 +1,19 @@
+<nav class="case-navigation" aria-label="{% if ar %}أقسام المشروع{% else %}On this page{% endif %}">
+ {% if include.example %}
+  <a href="#{{ include.example }}">{% if include.interactive %}{% if ar %}جرّب بنفسك{% else %}Try the demo{% endif %}{% elsif ar %}مثال تطبيقي{% else %}Worked example{% endif %}</a>
+ {% endif %}
+ {% if include.screens %}
+  <a href="#{{ include.screens }}">{% if ar %}لقطات الشاشة{% else %}Screenshots{% endif %}</a>
+ {% endif %}
+ {% if site.data.project_workflows[page.case_project] %}
+  <a href="#{{ page.case_project }}-workflows">{% if ar %}مسارات العمل{% else %}Workflows{% endif %} ({{ site.data.project_workflows[page.case_project].size }})</a>
+ {% endif %}
+ {% if page.case_project == 'hardware' %}
+  <a href="#sdsar">{% if ar %}طائرة الإنقاذ{% else %}Rescue drone{% endif %}</a>
+  <a href="#wheelchair">{% if ar %}الكرسي المتحرك{% else %}Wheelchair{% endif %}</a>
+  <a href="#students">{% if ar %}مشاريع الطلاب{% else %}Student projects{% endif %}</a>
+ {% endif %}
+ {% if page.case_project == 'odoo' %}
+  <a href="#odoo-branches">{% if ar %}فروع الأتمتة{% else %}Automation branches{% endif %}</a>
+ {% endif %}
+</nav>

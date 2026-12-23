@@ -1,6 +1,7 @@
   <article class="item" id="mualimi">
    <h1><span>{% if page.lang == "en" %}Mualimi · AI tutor{% else %}مُعلّمي · معلّم ذكي{% endif %}</span></h1>
    <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}Mualimi follows the Syrian curriculum. It explains photographed problems step by step and automatically grades practice quizzes.{% else %}يستند مُعلّمي إلى المنهاج السوري. يشرح المسائل المصوّرة خطوة بخطوة ويصحّح الاختبارات التدريبية تلقائيًا.{% endif %}</span></p>
+   {% include case-navigation.html example="practice-equation" interactive=true screens="mualimi-screens" %}
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Grade 9 and grade 12 science students need practice and explanations aligned with the Syrian curriculum.{% else %}يحتاج طلاب الصف التاسع والبكالوريا العلمي إلى تمارين وشروح وفق المنهاج السوري.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built and published the Flutter app and implemented its AI features with Supabase Edge Functions.{% else %}بنيتُ التطبيق باستخدام <bdi dir="ltr">Flutter</bdi> ونشرتُه. ونفّذتُ ميزات الذكاء الاصطناعي باستخدام <bdi dir="ltr">Supabase Edge Functions</bdi>.{% endif %}</span></dd></div>
@@ -17,7 +18,7 @@
      <noscript><bdi dir="ltr">x² − 16 = (x − 4)(x + 4)</bdi></noscript>
     </div>
    </details>
-   <div class="project-visuals mualimi-preview">
+   <div class="project-visuals mualimi-preview" id="mualimi-screens">
     <div class="gallery">
      <figure>
       <a href="/assets/img/projects/mualimi-live-welcome.webp"><img src="/assets/thumb/mualimi-live-welcome.webp" width="320" height="693" alt="{{ page.mualimi_welcome_alt }}" loading="lazy"></a>
@@ -26,6 +27,7 @@
     </div>
     <div>
      <h2 class="case-subheading"><span>{% if page.lang == "en" %}Published app{% else %}التطبيق المنشور{% endif %}</span></h2>
+     <p>{% if ar %}قارنتُ سبعة نماذج لغوية على مجموعة من 53 سؤالًا بالعربية في العلوم والرياضيات والتقنية. أجاب <bdi dir="ltr">Gemma 4</bdi> عن الأسئلة الـ53 إجابة صحيحة في هذا الاختبار، وهو الخيار الأول للمستخدمين في سوريا.{% else %}I compared seven language models on 53 Arabic STEM questions. Gemma 4 answered all 53 correctly on this test set. It is the first choice for users in Syria.{% endif %}</p>
      <p class="project-links"><a href="https://mualimi-e5i.pages.dev/"><span>{% if page.lang == "en" %}Open the published app{% else %}افتح التطبيق المنشور{% endif %}</span></a></p>
     </div>
    </div>
@@ -37,9 +39,9 @@
    </div>
     <p class="note"><span>{% if page.lang == "en" %}Screens from the interactive prototype, with sample data. The live app opens separately.{% else %}لقطات من النموذج التفاعلي ببيانات تجريبية. يفتح التطبيق المنشور عبر الرابط أعلاه.{% endif %}</span></p>
     <div class="gallery phones">
-     <figure><a href="/assets/img/mualimi-student-home.jpg"><img src="/assets/thumb/mualimi-student-home.webp" alt="{{ page.demo_home_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}1. Start from the student dashboard.{% else %}١. ابدأ من لوحة الطالب.{% endif %}</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-tutor.jpg"><img src="/assets/thumb/mualimi-tutor.webp" alt="{{ page.demo_tutor_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}2. Ask the virtual teacher and read the worked explanation.{% else %}٢. اسأل المعلم الافتراضي واطّلع على خطوات الحل.{% endif %}</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-auto-grade.jpg"><img src="/assets/thumb/mualimi-auto-grade.webp" alt="{{ page.demo_grade_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}3. Practise and review the automatic grading.{% else %}٣. تدرّب وراجع نتيجة التصحيح الآلي.{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-student-home.jpg"><img src="/assets/thumb/mualimi-student-home.webp" width="531" height="1100" alt="{{ page.demo_home_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}1. Start from the student dashboard.{% else %}١. ابدأ من لوحة الطالب.{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-tutor.jpg"><img src="/assets/thumb/mualimi-tutor.webp" width="531" height="1100" alt="{{ page.demo_tutor_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}2. Ask the virtual teacher and read the worked explanation.{% else %}٢. اسأل المعلم الافتراضي واطّلع على خطوات الحل.{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-auto-grade.jpg"><img src="/assets/thumb/mualimi-auto-grade.webp" width="531" height="1100" alt="{{ page.demo_grade_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}3. Practise and review the automatic grading.{% else %}٣. تدرّب وراجع نتيجة التصحيح الآلي.{% endif %}</span></figcaption></figure>
     </div>
    </div>
    <div id="tutor-ai">
@@ -49,10 +51,10 @@
     <summary><span>{% if page.lang == "en" %}More product features and screens{% else %}مزيد من الميزات والواجهات{% endif %}</span></summary>
     <p>{% if page.lang == "en" %}The app supports photographed problems, assignments, exams, weekly reports and parent messages. The project includes 15+ versioned PostgreSQL migrations and automated Flutter tests.{% else %}يدعم التطبيق قراءة المسائل المصوّرة والواجبات والاختبارات والتقارير الأسبوعية ورسائل أولياء الأمور. ويتضمّن المشروع أكثر من 15 ترحيلًا لقاعدة PostgreSQL واختبارات Flutter آلية.{% endif %}</p>
     <div class="gallery phones">
-     <figure><a href="/assets/img/mualimi-quiz-gen.jpg"><img src="/assets/thumb/mualimi-quiz-gen.webp" alt="{{ page.demo_quiz_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Quiz generator{% else %}توليد الاختبارات{% endif %}</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-parent-reports.jpg"><img src="/assets/thumb/mualimi-parent-reports.webp" alt="{{ page.demo_parent_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Parent reports{% else %}تقارير ولي الأمر{% endif %}</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-teacher-grading.jpg"><img src="/assets/thumb/mualimi-teacher-grading.webp" alt="{{ page.demo_teacher_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Teacher grading{% else %}تصحيح المعلم{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-quiz-gen.jpg"><img src="/assets/thumb/mualimi-quiz-gen.webp" width="531" height="1100" alt="{{ page.demo_quiz_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Quiz generator{% else %}توليد الاختبارات{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-parent-reports.jpg"><img src="/assets/thumb/mualimi-parent-reports.webp" width="531" height="1100" alt="{{ page.demo_parent_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Parent reports{% else %}تقارير ولي الأمر{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-teacher-grading.jpg"><img src="/assets/thumb/mualimi-teacher-grading.webp" width="531" height="1100" alt="{{ page.demo_teacher_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Teacher grading{% else %}تصحيح المعلم{% endif %}</span></figcaption></figure>
     </div>
    </details>
-   <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Flutter, Dart, Supabase (PostgreSQL, Auth, Edge Functions), TypeScript, Claude API, Cloudflare Pages.</div>
+   <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Flutter, Dart, Supabase (PostgreSQL, Auth, Edge Functions), TypeScript, Claude API, Gemma 4, Cloudflare Pages.</div>
   </article>

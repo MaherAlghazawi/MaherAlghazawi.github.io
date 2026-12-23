@@ -1,0 +1,61 @@
+<div class="hero">
+ <div class="wrap">
+  <div class="identity">
+   <p class="role">{% if ar %}مهندس ذكاء اصطناعي وأتمتة{% else %}AI &amp; Automation Engineer{% endif %}</p>
+   <h1>{% if ar %}ماهر الغزاوي{% else %}Maher Alghazawi{% endif %}</h1>
+  </div>
+  <div class="portrait">
+   <img src="/assets/thumb/maher-portrait.webp" srcset="/assets/thumb/maher-portrait-sm.webp 160w, /assets/thumb/maher-portrait.webp 512w" sizes="(max-width: 680px) 19vw, (max-width: 1250px) 25vw, 312px" fetchpriority="high" alt="{% if ar %}ماهر الغزاوي{% else %}Maher Alghazawi{% endif %}" width="512" height="512">
+  </div>
+  <div class="intro">
+   <p>{% if ar %}أبني تطبيقات ذكاء اصطناعي وأربط أدوات المبيعات والتوظيف وخدمة العملاء، من فرز السير الذاتية إلى تأكيد الطلبات عبر واتساب.{% else %}I build AI apps and connect business tools with Python and n8n. My work ranges from screening CVs to confirming orders on WhatsApp.{% endif %}</p>
+   <div class="actions">
+    <a class="button primary" href="#featured">{% if ar %}استكشف أعمالي{% else %}Explore my work{% endif %}{% include icon.html name="down" %}</a>
+    <a class="button" href="#contact">{% if ar %}ناقش مشروعك معي{% else %}Discuss a project{% endif %}</a>
+    <a class="resume" href="{{ site.data.contact.resume_url }}" type="application/pdf" hreflang="en">{% include icon.html name="file" %}{% if ar %}السيرة الذاتية بالإنجليزية (PDF){% else %}Résumé (PDF){% endif %}</a>
+   </div>
+   <div class="availability">
+    <span>{% include icon.html name="pin" %}{% if ar %}دمشق، سوريا{% else %}Damascus, Syria{% endif %}</span>
+    <span>{% if ar %}متاح للعمل عن بُعد والمشاريع المستقلة{% else %}Open to remote roles and freelance work{% endif %}</span>
+   </div>
+  </div>
+  <ul class="highlights" id="hero-highlights" role="list">
+   <li><a href="{{ project_index_path }}ai-recruiting/">{% include icon.html name="people" %}<b dir="ltr">2,000+</b><span>{% if ar %}سيرة ذاتية عالجها النظام منذ فبراير 2026{% else %}CVs processed since Feb 2026{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}gcc-lead-generation/">{% include icon.html name="globe" %}<b>{% if ar %}6 دول{% else %}6 countries{% endif %}</b><span>{% if ar %}يغطيها نظام المبيعات في الخليج{% else %}Covered by the GCC sales workflow{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}mualimi/">{% include icon.html name="book" %}<b>{% if ar %}مُعلّمي{% else %}Mualimi{% endif %}</b><span>{% if ar %}معلّم ذكي وفق المنهاج السوري{% else %}AI tutor for the Syrian curriculum{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}robotics/#arc9">{% include icon.html name="trophy" %}<b>{% if ar %}برونزية{% else %}Bronze{% endif %}</b><span>{% if ar %}مسابقة الروبوتات السورية ARC9 عام 2024{% else %}ARC9 Syria robotics competition, 2024{% endif %}</span></a></li>
+  </ul>
+ </div>
+</div>
+
+<section id="featured" aria-labelledby="featured-heading">
+ <div class="wrap">
+  <div class="section-row">
+   <h2 id="featured-heading">{% if ar %}أبرز الأعمال{% else %}Selected work{% endif %}</h2>
+   <a class="text-link" href="{{ project_index_path }}">{% if ar %}كل المشاريع{% else %}All projects{% endif %}{% include icon.html name="arrow" %}</a>
+  </div>
+  <div class="featured-grid">
+   {% for group in site.data.project_catalog %}
+    {% for project in group.projects %}
+     {% if project.featured %}
+      <article class="featured-card">
+       <div class="art art-{{ project.featured }}" aria-hidden="true">
+        {% if project.featured == 'tutor' %}
+         <img src="/assets/thumb/mualimi-live-welcome.webp" width="320" height="693" alt="" loading="lazy">
+        {% else %}
+         <img src="/assets/img/{{ project.featured }}.svg" width="420" height="208" alt="" loading="lazy">
+        {% endif %}
+       </div>
+       <div class="featured-copy">
+        <p class="tools" dir="ltr">{{ project.tools }}</p>
+        <h3><a href="{{ project_index_path }}{{ project.slug }}/">{{ project.title[page.lang] | escape }}</a></h3>
+        <p>{{ project.summary[page.lang] | escape }}</p>
+        <span class="text-link" aria-hidden="true">{% if ar %}اقرأ دراسة الحالة{% else %}Read case study{% endif %}{% include icon.html name="arrow" %}</span>
+       </div>
+      </article>
+     {% endif %}
+    {% endfor %}
+   {% endfor %}
+  </div>
+ </div>
+</section>

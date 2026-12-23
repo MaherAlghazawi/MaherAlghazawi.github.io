@@ -1,0 +1,20 @@
+<svg aria-hidden="true" focusable="false" class="icon icon-{{ include.name }}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+{%- case include.name -%}
+{% when 'moon' %}<path d="M20.7 14.2A9 9 0 0 1 9.8 3.3a9 9 0 1 0 10.9 10.9Z"/>
+{% when 'sun' %}<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+{% when 'down' %}<path d="M12 4v16m-7-7 7 7 7-7"/>
+{% when 'arrow' %}<path d="M4 12h16m-7-7 7 7-7 7"/>
+{% when 'back' %}<path d="M20 12H4m7-7-7 7 7 7"/>
+{% when 'up' %}<path d="M12 20V4m-7 7 7-7 7 7"/>
+{% when 'file' %}<path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h4"/>
+{% when 'pin' %}<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/>
+{% when 'people' %}<circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-7.5 14-7.5 14 0m0-15a3.5 3.5 0 0 1 0 6.5m2 3c3 .5 4 2.5 4 5"/>
+{% when 'globe' %}<circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/>
+{% when 'book' %}<path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1Zm0 0v14"/>
+{% when 'trophy' %}<path d="M6 3h12v5c0 9-12 9-12 0V3ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v6m-5 0h10"/>
+{% when 'search' %}<circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/>
+{% when 'mail' %}<rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/>
+{% when 'copy' %}<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/>
+{% when 'language' %}<path d="M2 5h12m-6 0V2m3 3q-1 7-8 11m2-8q2 4 6 6m1 7 5-13 5 13m-8-4h6"/>
+{%- endcase -%}
+</svg>

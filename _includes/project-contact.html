@@ -1,10 +1,16 @@
-<section class="project-contact" aria-labelledby="project-contact-heading">
- <h2 id="project-contact-heading"><span>{% if page.lang == "en" %}Work with me{% else %}لنعمل معًا{% endif %}</span></h2>
- <p>{{ site.data.contact.project_prompts[page.case_project][page.lang] | escape }}</p>
- <div class="project-contact-links">
-  <a class="project-contact-primary" href="mailto:{{ site.data.contact.email }}?subject={{ site.data.contact.email_subject[page.lang] }}"><span>{% if page.lang == "en" %}Email me about your project{% else %}راسلني بالبريد بشأن مشروعك{% endif %}</span></a>
-  <a href="{{ site.data.contact.whatsapp_url }}?text={{ site.data.contact.whatsapp_text[page.lang] }}"><span>{% if page.lang == "en" %}WhatsApp{% else %}واتساب{% endif %}</span></a>
-  <a href="{{ site.data.contact.linkedin_url }}">LinkedIn</a>
-  <a href="{{ site.data.contact.resume_url }}"><span>{% if page.lang == "en" %}View my résumé (English PDF){% else %}اطّلع على سيرتي الذاتية بالإنجليزية{% endif %}</span></a>
- </div>
-</section>
+{% assign subject = site.data.contact.email_subject[page.lang] %}
+{% assign message = site.data.contact.whatsapp_text[page.lang] %}
+{% if page.case_project %}
+ {% assign topic = page.title | split: " | " | first %}
+ {% if ar %}
+  {% assign subject = topic | prepend: 'استفسار عن مشروع ' %}
+  {% assign message = 'مرحبًا ماهر، أودّ مناقشة مشروع مشابه لهذا المشروع. ' %}
+ {% else %}
+  {% assign subject = topic | prepend: 'Project inquiry – ' %}
+  {% assign message = 'Hi Maher, I would like to discuss a project similar to this one. ' %}
+ {% endif %}
+ {% assign subject = subject | url_encode | replace: '+', '%20' %}
+ {% assign message = message | append: 'https://maheralghazawi.github.io' | append: page.permalink | url_encode | replace: '+', '%20' %}
+{% endif %}
+<a class="button primary" href="mailto:{{ site.data.contact.email }}?subject={{ subject }}">{% include icon.html name="mail" %}{% if ar %}راسلني بالبريد{% else %}Email me{% endif %}</a>
+<a class="button" href="{{ site.data.contact.whatsapp_url }}?text={{ message }}">{% if ar %}واتساب{% else %}WhatsApp{% endif %}</a>
