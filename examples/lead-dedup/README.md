@@ -16,7 +16,7 @@ The example inserts one contact on the first run and none after replaying the ba
 
 ## Run the n8n example
 
-[Try the browser demo](https://maheralghazawi.github.io/projects/gcc-lead-generation/#dedup-demo) or download [workflow.json](./workflow.json) and use **Import from File** in n8n. Click **Execute workflow** and inspect the last node. No credentials or external services are used. Both runs take place in memory during the same execution. Starting it again restores the initial data.
+[Try the browser demo](https://maheralghazawi.com/projects/gcc-lead-generation/#dedup-demo) or download [workflow.json](./workflow.json) and use **Import from File** in n8n. Click **Execute workflow** and inspect the last node. No credentials or external services are used. Both runs take place in memory during the same execution. Starting it again restores the initial data.
 
 | Step | Added | Skipped |
 | --- | --- | --- |
@@ -25,4 +25,4 @@ The example inserts one contact on the first run and none after replaying the ba
 
 ## تجربة n8n
 
-[جرّب المثال في المتصفح](https://maheralghazawi.github.io/ar/projects/gcc-lead-generation/#dedup-demo) أو نزّل [ملف المسار](./workflow.json) واستورده من ملف في n8n. شغّل المسار يدويًا وافتح نتيجة الخطوة الأخيرة. تُضاف جهة واحدة في المرة الأولى، ولا تُضاف أي جهة عند إعادة الدفعة بعد الحفظ. تتم المحاكاة في الذاكرة ضمن تشغيل واحد، وتبدأ ببيانات جديدة في كل تشغيل مستقل.
+[جرّب المثال في المتصفح](https://maheralghazawi.com/ar/projects/gcc-lead-generation/#dedup-demo) أو نزّل [ملف المسار](./workflow.json) واستورده من ملف في n8n. شغّل المسار يدويًا وافتح نتيجة الخطوة الأخيرة. تُضاف جهة واحدة في المرة الأولى، ولا تُضاف أي جهة عند إعادة الدفعة بعد الحفظ. تتم المحاكاة في الذاكرة ضمن تشغيل واحد، وتبدأ ببيانات جديدة في كل تشغيل مستقل.

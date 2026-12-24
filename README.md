@@ -4,23 +4,23 @@ AI & Automation Engineer in Damascus, Syria · مهندس ذكاء اصطناع�
 
 A bilingual portfolio of production automations, AI products and robotics projects. The case studies document the problem, my role, an engineering decision and the result.
 
-[English portfolio](https://maheralghazawi.github.io/) · [معرض الأعمال بالعربية](https://maheralghazawi.github.io/ar/) · [All projects](https://maheralghazawi.github.io/projects/) · [Résumé (English PDF)](https://maheralghazawi.github.io/maher-alghazawi-cv.pdf)
+[English portfolio](https://maheralghazawi.com/) · [معرض الأعمال بالعربية](https://maheralghazawi.com/ar/) · [All projects](https://maheralghazawi.com/projects/) · [Résumé (English PDF)](https://maheralghazawi.com/maher-alghazawi-cv.pdf)
 
-[About me](https://maheralghazawi.github.io/about/) · [من أنا](https://maheralghazawi.github.io/ar/about/) · [Technical blog](https://maheralghazawi.github.io/blog/) · [المدوّنة التقنية](https://maheralghazawi.github.io/ar/blog/)
+[About me](https://maheralghazawi.com/about/) · [من أنا](https://maheralghazawi.com/ar/about/) · [Technical blog](https://maheralghazawi.com/blog/) · [المدوّنة التقنية](https://maheralghazawi.com/ar/blog/)
 
 ## Try a workflow
 
-[Check a synthetic batch](https://maheralghazawi.github.io/projects/gcc-lead-generation/#dedup-demo) · [Node.js example and importable n8n workflow](examples/lead-dedup/) · [جرّب منع التكرار بالعربية](https://maheralghazawi.github.io/ar/projects/gcc-lead-generation/#dedup-demo)
+[Check a synthetic batch](https://maheralghazawi.com/projects/gcc-lead-generation/#dedup-demo) · [Node.js example and importable n8n workflow](examples/lead-dedup/) · [جرّب منع التكرار بالعربية](https://maheralghazawi.com/ar/projects/gcc-lead-generation/#dedup-demo)
 
 ## Project evidence
 
-- **Production automation** · [Recruiting](https://maheralghazawi.github.io/projects/ai-recruiting/#recruiting-workflows), [GCC lead generation](https://maheralghazawi.github.io/projects/gcc-lead-generation/#leads-workflows), [social content](https://maheralghazawi.github.io/projects/content-automation/#content-workflows) and [Odoo sales support](https://maheralghazawi.github.io/projects/odoo-automation/#odoo-workflows). The portfolio includes 17 dark-mode editor screenshots, bilingual descriptions, and vector diagrams across the four projects.
-- **Smart Transport Assistant** · [Botpress screenshots](https://maheralghazawi.github.io/projects/smart-transport/#smart-transport-screenshots) show the routing menu, driver registration, approved-driver services and passenger booking.
-- **Mualimi** · [Product walkthrough](https://maheralghazawi.github.io/projects/mualimi/) with a screenshot from the published app and separately labelled prototype images.
-- **Arabic subtitle generator** · [Case study](https://maheralghazawi.github.io/projects/arabic-subtitles/) and [open-source code](https://github.com/MaherAlghazawi/arabic-subtitle-pipeline) for a tool that turns English speech into timed Arabic subtitles. 78.3% of subtitles met every display rule on a measured test clip, at about 3 US cents per video minute.
-- **Robotics** · [Warehouse management robot](https://maheralghazawi.github.io/projects/robotics/#arc9), awarded bronze at ARC9 Syria.
+- **Production automation** · [Recruiting](https://maheralghazawi.com/projects/ai-recruiting/#recruiting-workflows), [GCC lead generation](https://maheralghazawi.com/projects/gcc-lead-generation/#leads-workflows), [social content](https://maheralghazawi.com/projects/content-automation/#content-workflows) and [Odoo sales support](https://maheralghazawi.com/projects/odoo-automation/#odoo-workflows). The portfolio includes 17 dark-mode editor screenshots, bilingual descriptions, and vector diagrams across the four projects.
+- **Smart Transport Assistant** · [Botpress screenshots](https://maheralghazawi.com/projects/smart-transport/#smart-transport-screenshots) show the routing menu, driver registration, approved-driver services and passenger booking.
+- **Mualimi** · [Product walkthrough](https://maheralghazawi.com/projects/mualimi/) with a screenshot from the published app and separately labelled prototype images.
+- **Arabic subtitle generator** · [Case study](https://maheralghazawi.com/projects/arabic-subtitles/) and [open-source code](https://github.com/MaherAlghazawi/arabic-subtitle-pipeline) for a tool that turns English speech into timed Arabic subtitles. 78.3% of subtitles met every display rule on a measured test clip, at about 3 US cents per video minute.
+- **Robotics** · [Warehouse management robot](https://maheralghazawi.com/projects/robotics/#arc9), awarded bronze at ARC9 Syria.
 
-[![OCR and candidate-profile analysis in the dark n8n editor](assets/img/projects/n8n-cv-detail-dark.webp)](https://maheralghazawi.github.io/projects/ai-recruiting/#recruiting-screenshots)
+[![OCR and candidate-profile analysis in the dark n8n editor](assets/img/projects/n8n-cv-detail-dark.webp)](https://maheralghazawi.com/projects/ai-recruiting/#recruiting-screenshots)
 
 The screenshots show the n8n editor with workflow groups expanded. The export-based vector diagrams can be enlarged to read node labels. Internal URL and configuration details are obscured where they appear in the editor.
 
@@ -47,7 +47,7 @@ Both sitemaps include the portfolio pages automatically. The site check tests re
 
 The site uses Jekyll and publishes from the `main` branch through GitHub Pages. With [Jekyll installed](https://jekyllrb.com/docs/installation/), run `jekyll serve` in the repository root. Open `http://localhost:4000/` for English and `http://localhost:4000/ar/` for Arabic. When editing a case study, update both languages in the shared template or its data file.
 
-يوثّق هذا المستودع بنية المعرض ومواده المرئية. لقراءة دراسات الحالة بالعربية، افتح [النسخة العربية من الموقع](https://maheralghazawi.github.io/ar/).
+يوثّق هذا المستودع بنية المعرض ومواده المرئية. لقراءة دراسات الحالة بالعربية، افتح [النسخة العربية من الموقع](https://maheralghazawi.com/ar/).
 
 
 ## Checking a change
