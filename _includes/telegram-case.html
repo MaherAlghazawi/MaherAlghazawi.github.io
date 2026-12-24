@@ -18,7 +18,7 @@
     <div class="practice-inner">
      <p><span>{% if page.lang == "en" %}In this sample, a student earns one point on a two-question quiz. The second answer is still pending. The same calculation is available in the public TypeScript sample.{% else %}في هذا المثال نال الطالب نقطة في اختبار من سؤالين. الإجابة الثانية قيد المراجعة. يمكنك الاطلاع على طريقة الحساب نفسها في عيّنة الشيفرة المنشورة.{% endif %}</span></p>
      
-     <p class="try-status" role="status" id="score-output"><span>{% if page.lang == "en" %}1 of 2 points · 50% so far · 1 answer pending{% else %}نقطة من نقطتين، النتيجة المؤقتة ٥٠٪، وإجابة واحدة قيد التصحيح{% endif %}</span></p>
+     <p class="try-status" role="status" id="score-output"><span>{% if page.lang == "en" %}1 of 2 points · 50% so far · 1 answer pending{% else %}نقطة من نقطتين، النتيجة المؤقتة 50٪، وإجابة واحدة قيد التصحيح{% endif %}</span></p>
      <div class="actions" hidden><button type="button" data-score="1"><span>{% if page.lang == "en" %}Award the point{% else %}احتساب النقطة{% endif %}</span></button><button type="button" data-score="0"><span>{% if page.lang == "en" %}No point{% else %}دون نقطة{% endif %}</span></button><button type="button" data-score="reset"><span>{% if page.lang == "en" %}Reset{% else %}إعادة{% endif %}</span></button></div>
     </div>
    </details>

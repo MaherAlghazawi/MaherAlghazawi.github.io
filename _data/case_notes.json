@@ -37,11 +37,11 @@
  "telegram": {
   "anchor":"quiz-demo",
   "en":["Does a pending answer change the result?", "Give the Telegram bot and Android app the same quiz answers, including one that needs a teacher’s review. Compare the displayed score and the pending count. After the teacher grades the answer, check both again against the same saved result."],
-  "ar":["كيف تؤثر الإجابة المعلّقة في النتيجة؟","أدخل الإجابات نفسها في بوت تيليغرام وتطبيق أندرويد، واترك إجابة تنتظر تقييم المعلّم. قارن الدرجة وعدد الإجابات المعلّقة. بعد التصحيح قارن ما يظهر في الواجهتين بالنتيجة المحفوظة نفسها."]
+  "ar":["كيف تؤثر الإجابة المعلّقة في النتيجة؟","أدخل الإجابات نفسها في بوت تيليجرام وتطبيق أندرويد، واترك إجابة تنتظر تقييم المعلّم. قارن الدرجة وعدد الإجابات المعلّقة. بعد التصحيح قارن ما يظهر في الواجهتين بالنتيجة المحفوظة نفسها."]
  },
  "subtitles": {
   "anchor":"subtitles-screenshots",
   "en":["What does the 78.3% figure measure?", "It counts subtitles that passed every display rule on the three-minute test clip. To review meaning, play the source audio alongside the Arabic text, check names and numbers, then watch again at normal speed to judge whether each line is readable."],
-  "ar":["ماذا تقيس نسبة 78.3%؟","هي نسبة المقاطع النصية التي اجتازت كل قواعد العرض في فيديو الاختبار ومدته ثلاث دقائق. لمراجعة المعنى، استمع إلى الصوت الأصلي واقرأ النص العربي، ودقّق في الأسماء والأرقام. أعد التشغيل بالسرعة العادية لتقييم سهولة القراءة."]
+  "ar":["ماذا تقيس نسبة 78.3٪؟","هي نسبة المقاطع النصية التي اجتازت كل قواعد العرض في فيديو الاختبار ومدته ثلاث دقائق. لمراجعة المعنى، استمع إلى الصوت الأصلي واقرأ النص العربي، ودقّق في الأسماء والأرقام. أعد التشغيل بالسرعة العادية لتقييم سهولة القراءة."]
  }
 }

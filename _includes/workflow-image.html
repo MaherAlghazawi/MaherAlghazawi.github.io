@@ -12,7 +12,7 @@
   <span class="workflow-open"><span>{% if page.lang == "en" %}Open and zoom{% else %}افتح الصورة وكبّرها{% endif %}</span></span>
  </a>
  <figcaption>
-  <span><span>{% if page.lang == "en" %}Full n8n export · {{ include.nodes }} nodes{% else %}المخطط الكامل من تصدير n8n · {{ include.nodes }} عقدة{% endif %}</span></span>
+  <span><span>{% if page.lang == "en" %}Full n8n export · {{ include.nodes }} nodes{% else %}المخطط الكامل من تصدير n8n · {% if include.nodes == 2 %}عقدتان{% elsif include.nodes > 2 and include.nodes < 11 %}{{ include.nodes }} عقد{% else %}{{ include.nodes }} عقدة{% endif %}{% endif %}</span></span>
   <a href="/assets/n8n/n8n-{{ include.name }}.webp" download>
    <span>{% if page.lang == "en" %}Download full image (WebP){% else %}نزّل الصورة الكاملة (WebP){% endif %}</span>
   </a>
