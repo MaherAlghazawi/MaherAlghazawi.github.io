@@ -9,7 +9,7 @@ import json
 import sys
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
-BASE = "https://maheralghazawi.github.io"
+BASE = "https://maheralghazawi.com"
 sitemap = (ROOT / "sitemap.txt").read_text().split()
 locations = ElementTree.parse(ROOT / "sitemap.xml").findall(".//{*}loc")
 assert sorted(x.text for x in locations) == sorted(sitemap)

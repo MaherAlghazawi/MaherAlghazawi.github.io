@@ -10,7 +10,7 @@
   {% assign message = 'Hi Maher, I would like to discuss a project similar to this one. ' %}
  {% endif %}
  {% assign subject = subject | url_encode | replace: '+', '%20' %}
- {% assign message = message | append: 'https://maheralghazawi.github.io' | append: page.permalink | url_encode | replace: '+', '%20' %}
+ {% assign message = message | append: 'https://maheralghazawi.com' | append: page.permalink | url_encode | replace: '+', '%20' %}
 {% endif %}
 <a class="button primary" href="mailto:{{ site.data.contact.email }}?subject={{ subject }}">{% include icon.html name="mail" %}{% if ar %}راسلني بالبريد{% else %}Email me{% endif %}</a>
 <a class="button" href="{{ site.data.contact.whatsapp_url }}?text={{ message }}">{% if ar %}واتساب{% else %}WhatsApp{% endif %}</a>
