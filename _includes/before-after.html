@@ -1,0 +1,18 @@
+{% assign change = site.data.before_after[page.case_project] %}
+<section class="before-after" aria-labelledby="change-heading">
+ <h2 class="case-subheading" id="change-heading">{% if ar %}ما الذي تغيّر؟{% else %}What changed{% endif %}</h2>
+ <div class="before-after-grid">
+  <div>
+   <h3>{% if ar %}قبل{% else %}Before{% endif %}</h3>
+   <p>{{ change.before[page.lang] | escape }}</p>
+  </div>
+  <div class="after">
+   <h3>{% if ar %}بعد{% else %}After{% endif %}</h3>
+   <ul>
+    {% for item in change.after[page.lang] %}
+    <li>{{ item | escape }}</li>
+    {% endfor %}
+   </ul>
+  </div>
+ </div>
+</section>

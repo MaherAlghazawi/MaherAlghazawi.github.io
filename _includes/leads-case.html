@@ -9,11 +9,10 @@
     {% endif %}
    </p>
    {% include case-navigation.html example="dedup-demo" interactive=true %}
+   {% include before-after.html %}
    <dl class="case-summary">
-    <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The sales team needed reachable business contacts across the six Gulf countries without manual searching.{% else %}احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في دول الخليج الست، دون بحث يدوي.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I helped develop the CRM and built the n8n integration linking it to Apollo via REST. The integration checks for duplicate phone numbers before adding new leads.{% else %}ساهمتُ في تطوير نظام <bdi dir="ltr">CRM</bdi> وبنيتُ تكامل <bdi dir="ltr">n8n</bdi> لربطه بـ<bdi dir="ltr">Apollo</bdi> عبر <bdi dir="ltr">REST</bdi>. يتحقّق التكامل من تكرار أرقام الهاتف قبل إضافة السجلات الجديدة.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.{% else %}تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}Reporting and alerts{% else %}التقارير والتنبيهات{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The system produces daily and weekly reports and alerts the team to low credit or workflow failures.{% else %}يُعدّ النظام تقارير يومية وأسبوعية وينبّه الفريق عند انخفاض الرصيد أو تعطل أحد المسارات.{% endif %}</span></dd></div>
    </dl>
    <section class="case-flow" aria-labelledby="leads-flow-heading">
     <h2 id="leads-flow-heading">{% if page.lang == "en" %}How the automation works{% else %}كيف تعمل الأتمتة؟{% endif %}</h2>

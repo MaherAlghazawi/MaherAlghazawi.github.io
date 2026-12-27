@@ -4,11 +4,8 @@
    <p class="case-outcome case-outcome--brief"><span>{% if page.lang == "en" %}I built the driver registration and approval integration for an Arabic WhatsApp transport assistant. The assistant also lets passengers search for and book trips in the same chat.{% else %}بنيتُ تكامل تسجيل السائقين ومتابعة اعتمادهم لمساعد نقل عربي عبر واتساب. ويتيح المساعد للركّاب البحث عن الرحلات وحجزها من المحادثة نفسها.{% endif %}</span></p>
    {% include case-navigation.html example="seat-example" screens="smart-transport-screenshots" %}
 
+   {% include before-after.html %}
  <dl class="case-summary">
-  <div>
-   <dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt>
-   <dd><span>{% if page.lang == "en" %}A transport operator needed one channel for driver applications, approvals and passenger booking requests.{% else %}احتاج مشغّل النقل إلى قناة واحدة لاستقبال طلبات السائقين ومتابعة اعتمادهم ومعالجة حجوزات الركاب.{% endif %}</span></dd>
-  </div>
   <div>
    <dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt>
    <dd><span>{% if page.lang == "en" %}I connected the Botpress assistant to WhatsApp and used Make to link driver applications to Google Sheets for tracking.{% else %}ربطتُ مساعد <bdi dir="ltr">Botpress</bdi> بواتساب، واستخدمتُ <bdi dir="ltr">Make</bdi> لربط طلبات السائقين بجداول <bdi dir="ltr">Google</bdi> ومتابعتها.{% endif %}</span></dd>
@@ -16,10 +13,6 @@
   <div>
    <dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt>
    <dd><span>{% if page.lang == "en" %}Botpress handles the conversation. Webhooks pass requests to the automation, and the assistant checks an approved driver's access code against the WhatsApp number.{% else %}يدير Botpress المحادثة، وتنقل Webhooks الطلبات إلى الأتمتة. ويتحقّق المساعد من رمز السائق المعتمد بمطابقته مع رقم واتساب.{% endif %}</span></dd>
-  </div>
-  <div>
-   <dt><span>{% if page.lang == "en" %}Result{% else %}النتيجة{% endif %}</span></dt>
-   <dd><span>{% if page.lang == "en" %}Drivers can register, receive an access code after approval and manage trips. Passengers can look up, book or cancel a ride from the same chat.{% else %}يستطيع السائق التسجيل واستلام رمز دخول بعد الموافقة وإدارة رحلاته. ويستطيع الراكب البحث عن رحلة أو حجزها أو إلغاء حجزه من المحادثة نفسها.{% endif %}</span></dd>
   </div>
  </dl>
  <ol role="list" class="route c-plum">

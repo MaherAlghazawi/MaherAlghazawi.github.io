@@ -594,6 +594,17 @@ a,button,summary{touch-action:manipulation}
 .case-summary dd{margin-block-start:8px}
 .case-summary a{display:inline;min-height:auto}
 .case-flow{max-width:100%;margin-block:32px}
+.case-summary > div:last-child:nth-child(odd){grid-column:1/-1}
+.before-after-grid{display:grid;grid-template-columns:2fr 3fr;gap:18px}
+.before-after-grid > div{padding:clamp(16px,2.4vw,27px);background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.before-after-grid > .after{border-color:var(--accent)}
+.before-after h3{margin:0 0 8px;font-size:18px;color:var(--secondary)}
+.before-after .after h3{color:var(--accent)}
+.before-after :is(p,ul){margin:0}
+.before-after ul{padding-inline-start:20px}
+.before-after li+li{margin-block-start:6px}
+.before-after li::marker{color:var(--accent)}
+@media(max-width:680px){.before-after-grid{grid-template-columns:1fr;gap:12px}}
 .case-page .practice{max-width:none}
 .practice summary,.disclosure summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
 :is(.practice,.disclosure) summary::-webkit-details-marker{display:none}

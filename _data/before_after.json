@@ -1,0 +1,52 @@
+{
+  "recruiting": {
+    "before": {
+      "en": "CVs arrived from Google Drive, the company website and a job platform. Some were scans, and some candidates had applied more than once.",
+      "ar": "كانت السير الذاتية تصل من Google Drive وموقع الشركة ومنصة توظيف. وكان بعضها ممسوحًا ضوئيًا، وبعض الطلبات مكررًا."
+    },
+    "after": {
+      "en": ["One structured profile per candidate, including scanned CVs", "Candidates filtered by the job rules, then scored for the team to review", "Interview emails for the shortlist, and an alert if a workflow fails"],
+      "ar": ["ملف منظّم واحد لكل مرشح، حتى من السير الممسوحة ضوئيًا", "فرز المرشحين وفق قواعد الوظيفة، ثم تقييمهم ليراجعهم الفريق", "مراسلة القائمة المختصرة لتنسيق المقابلات، وتنبيه عند تعطّل أي مسار"]
+    }
+  },
+  "leads": {
+    "before": {
+      "en": "The sales team needed business contacts it could reach in six Gulf countries, without searching for them by hand.",
+      "ar": "احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في ست دول خليجية، دون البحث عنها يدويًا."
+    },
+    "after": {
+      "en": ["A scheduled search that adds new leads to a shared CRM pool", "Existing records skipped before any paid credit is used", "Daily and weekly reports, with alerts for low credit or a failed workflow"],
+      "ar": ["بحث مجدول يضيف العملاء الجدد إلى قائمة مشتركة في نظام إدارة العملاء", "تجاوز السجلات الموجودة قبل صرف أي رصيد مدفوع", "تقارير يومية وأسبوعية، وتنبيه عند انخفاض الرصيد أو تعطّل أحد المسارات"]
+    }
+  },
+  "odoo": {
+    "before": {
+      "en": "Product questions, orders and repair requests came in on WhatsApp and by email, while the sales and stock data sat in Odoo.",
+      "ar": "كانت أسئلة المنتجات والطلبات والصيانة تصل عبر واتساب والبريد، بينما بيانات المبيعات والمخزون موجودة في Odoo."
+    },
+    "after": {
+      "en": ["Stock answers on WhatsApp, taken directly from Odoo", "Sales orders created only after the customer confirms", "Repair requests opened in Odoo from the same chat"],
+      "ar": ["إجابات عن المخزون عبر واتساب من بيانات Odoo مباشرةً", "إنشاء أمر البيع بعد تأكيد العميل فقط", "فتح طلبات الصيانة في Odoo من المحادثة نفسها"]
+    }
+  },
+  "whatsapp": {
+    "before": {
+      "en": "The transport operator needed one channel for driver applications, approvals and passenger bookings.",
+      "ar": "احتاج مشغّل النقل إلى قناة واحدة لطلبات السائقين ومتابعة اعتمادهم وحجوزات الركاب."
+    },
+    "after": {
+      "en": ["Drivers register on WhatsApp and receive an access code once approved", "Approved drivers manage their trips in the chat", "Passengers find, book or cancel a ride in the same chat"],
+      "ar": ["يسجّل السائق عبر واتساب ويستلم رمز دخول بعد الموافقة", "يدير السائق المعتمد رحلاته من المحادثة", "يبحث الراكب عن رحلة أو يحجزها أو يلغي حجزه من المحادثة نفسها"]
+    }
+  },
+  "telegram": {
+    "before": {
+      "en": "Students needed one place for lessons and practice. Teachers needed an easier way to manage access and answer support requests.",
+      "ar": "احتاج الطلاب إلى مكان واحد للدروس والتدريب، واحتاج المعلّم إلى طريقة أسهل لإدارة الاشتراكات والرد على طلبات الدعم."
+    },
+    "after": {
+      "en": ["Subscriptions, receipts and support requests in one dashboard", "Quizzes graded automatically in Telegram and the Android app", "The same grading rules in both places"],
+      "ar": ["الاشتراكات والإيصالات وطلبات الدعم في لوحة واحدة", "اختبارات تُصحَّح تلقائيًا في تيليجرام وتطبيق أندرويد", "قواعد التصحيح نفسها في الواجهتين"]
+    }
+  }
+}
