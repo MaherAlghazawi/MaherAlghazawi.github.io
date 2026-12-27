@@ -24,7 +24,7 @@
     {% include story-list.html limit=articles.size %}
    {% when 'about' %}
     <div class="about-lead">
-     <img src="/assets/thumb/maher-portrait.webp" width="512" height="512" alt="{{ person_name }}">
+     {% include portrait.html sizes="(max-width: 760px) 104px, 144px" %}
      <p class="reading-lead">{% if ar %}أنا ماهر الغزاوي <bdi lang="en">(Maher Alghazawi)</bdi>، مهندس ذكاء اصطناعي وأتمتة من دمشق، سوريا. أبني أدوات تساعد فرق التوظيف والمبيعات وخدمة العملاء على تنظيم عملها، وأطوّر تطبيقات تعليمية للطلاب.{% else %}I’m Maher Alghazawi (<bdi lang="ar">ماهر الغزاوي</bdi>), an AI and automation engineer based in Damascus, Syria. I build tools for recruiting, sales and customer support teams, and educational apps for students.{% endif %}</p>
     </div>
     <div class="prose">
@@ -34,6 +34,9 @@
      <p>منذ أكتوبر 2022 أدرّب الطلاب على فهم الدارات والبرامج التي أبنيها باستخدام Arduino وESP32. عملت مع أكثر من 50 طالب هندسة ضمن عشرة فرق. وأدرّس الأطفال واليافعين البرمجة باستخدام Scratch وPictoBlox وPython.</p>
      <h2>كيف تحوّل مشروع التخرّج إلى مُعلّمي؟</h2>
      <p>بدأ المشروع في جامعة دمشق باسم Tutor AI. استخدمت لغة Python لاسترجاع المعلومات من المواد التعليمية قبل توليد الإجابة. ثم طوّرت الفكرة إلى <a href="{{ project_index_path }}mualimi/">تطبيق مُعلّمي</a> الذي يشرح المسائل المصوّرة ويصحّح التدريبات لطلاب التاسع والبكالوريا العلمية وفق المنهاج السوري.</p>
+     <p>ولكي يتابع الطلاب تدريباتهم من الهاتف، بنيتُ <a href="{{ project_index_path }}telegram-study-platform/">منصة دراسية على تيليجرام</a>. تستخدم المنصة وتطبيق أندرويد قواعد التصحيح نفسها، فتظهر للطالب النتيجة ذاتها في الحالتين.</p>
+     <h2>ترجمة الفيديو إلى العربية</h2>
+     <p>قد يصعب على المشاهد قراءة ترجمة دقيقة إذا اختفت عن الشاشة بسرعة. لذلك صمّمتُ <a href="{{ project_index_path }}arabic-subtitles/">أداة مفتوحة المصدر لترجمة الفيديو</a> تراعي حدود العبارات عند تقسيم النص، وتحدّد للمترجم الأسطر التي تحتاج إلى مراجعة أولًا.</p>
      <h2>أتمتة أعمال الشركات</h2>
      <p>في عام 2025 ربطتُ تسجيل السائقين عبر واتساب بمراجعة الطلبات في شركة 2P PR &amp; Digital Marketing. ومنذ أكتوبر 2025 أعمل في We Got Nerds، حيث بنيت <a href="{{ project_index_path }}ai-recruiting/">نظامًا عالج أكثر من 2,000 سيرة ذاتية منذ فبراير 2026</a>، وربطت <a href="{{ project_index_path }}gcc-lead-generation/">منصة Apollo بنظام إدارة العملاء</a> لفريق مبيعات يعمل في ست دول خليجية.</p>
      <p>أعمل عن بُعد وأستقبل مشاريع مستقلة. <a href="#contact">أخبرني عن العملية التي تريد أتمتتها</a>.</p>
@@ -43,6 +46,9 @@
      <p>Since October 2022 I’ve taught more than 50 engineering students across ten teams how the circuits and firmware I built with Arduino and ESP32 work. I also teach children and teenagers to program with Scratch, PictoBlox and Python.</p>
      <h2>How a graduation project became Mualimi</h2>
      <p>My Damascus University project began as Tutor AI. I used Python to retrieve relevant study material before generating an answer. I developed that idea into <a href="{{ project_index_path }}mualimi/">Mualimi</a>, an app that explains photographed problems and grades practice for Syrian grade 9 and grade 12 science students.</p>
+     <p>I also built a <a href="{{ project_index_path }}telegram-study-platform/">study platform on Telegram</a> for students who practise on their phones. The bot and the companion Android app use the same grading rules, so students get the same score in either place.</p>
+     <h2>Making Arabic subtitles easier to read</h2>
+     <p>Even an accurate translation can disappear before a viewer finishes reading it. My <a href="{{ project_index_path }}arabic-subtitles/">open-source Arabic subtitle generator</a> splits captions at phrase boundaries and flags the lines a translator should review first.</p>
      <h2>Building tools for business teams</h2>
      <p>At 2P PR &amp; Digital Marketing in 2025, I connected driver sign-ups on WhatsApp to an approval process. I joined We Got Nerds in October 2025. There, I built a <a href="{{ project_index_path }}ai-recruiting/">system that has processed over 2,000 CVs since February 2026</a> and <a href="{{ project_index_path }}gcc-lead-generation/">connected Apollo to the internal CRM</a> for sales across six Gulf countries.</p>
      <p>I’m available for remote roles and freelance work. <a href="#contact">Tell me about a process you’d like to automate</a>.</p>
@@ -50,7 +56,7 @@
     </div>
     <h2>{% if ar %}التعليم{% else %}Education{% endif %}</h2>
     {% include education.html %}
-    <div class="reading-links"><a href="{{ portfolio_path }}awards/">{% if ar %}الجوائز{% else %}Awards{% endif %}</a><a href="{{ portfolio_path }}certificates/">{% if ar %}الشهادات{% else %}Certificates{% endif %}</a><a href="{{ site.data.contact.resume_url }}" hreflang="en">{% if ar %}سيرتي بالإنجليزية (PDF){% else %}My résumé (PDF){% endif %}</a></div>
+    <div class="reading-links"><a href="{{ portfolio_path }}awards/">{% if ar %}الجوائز{% else %}Awards{% endif %}</a><a href="{{ portfolio_path }}certificates/">{% if ar %}الشهادات{% else %}Certificates{% endif %}</a>{% include resume-links.html %}</div>
    {% when 'awards' %}
     <p class="reading-lead">{% if ar %}شاركتُ في مسابقة ARC9 عضوًا في فريق من شخصين، وفي Codeavour مدرّبًا لفريقين من الطلاب.{% else %}I competed at ARC9 as part of a two-person robotics team. At Codeavour I coached two student teams.{% endif %}</p>
     <h2>{% if ar %}برونزية مسابقة ARC9 في سوريا{% else %}Bronze at ARC9 Syria{% endif %}</h2>

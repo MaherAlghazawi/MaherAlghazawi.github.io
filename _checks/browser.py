@@ -119,6 +119,30 @@ def check_workflow(page, prefix, mobile):
     expect(page.locator('#workflow-viewer')).to_be_hidden()
 
 
+def check_localized_content(page, prefix):
+    page.goto(ORIGIN + prefix + '/')
+    resume = page.locator('.intro .resume')
+    language = 'ar' if prefix else 'en'
+    path = '/maher-alghazawi-cv-ar.pdf' if prefix else '/maher-alghazawi-cv.pdf'
+    expect(resume).to_have_attribute('hreflang', language)
+    expect(resume).to_have_attribute('href', path)
+    expect(page.locator('footer a[type="application/pdf"]')).to_have_count(2)
+    for slug in ('arabic-subtitles', 'telegram-study-platform'):
+        expect(page.locator(f'.more-work a[href="{prefix}/projects/{slug}/"]')).to_be_visible()
+    page.locator('.more-work a[href$="/telegram-study-platform/"]').click()
+    page.locator('#quiz-demo summary').click()
+    output = page.locator('#score-output')
+    pending = output.inner_text()
+    sign = '٪' if prefix else '%'
+    assert '50' + sign in pending
+    for choice, score in (('1', '100'), ('0', '50')):
+        page.locator(f'[data-score="{choice}"]').click()
+        expect(output).to_contain_text(score + sign)
+        expect(output).not_to_have_text(pending)
+    page.locator('[data-score="reset"]').click()
+    expect(output).to_have_text(pending)
+
+
 def check_articles(page, prefix, mobile):
     other = "" if prefix else "/ar"
     page.goto(ORIGIN + prefix + "/")
@@ -158,6 +182,7 @@ with sync_playwright() as pw:
                 baseline = results
             assert results == baseline
             check_gallery(page, prefix, mobile)
+            check_localized_content(page, prefix)
             check_articles(page, prefix, mobile)
             check_workflow(page, prefix, mobile)
             page.close()

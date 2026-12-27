@@ -4,7 +4,7 @@ AI & Automation Engineer in Damascus, Syria · مهندس ذكاء اصطناع�
 
 A bilingual portfolio of production automations, AI products and robotics projects. The case studies document the problem, my role, an engineering decision and the result.
 
-[English portfolio](https://maheralghazawi.com/) · [معرض الأعمال بالعربية](https://maheralghazawi.com/ar/) · [All projects](https://maheralghazawi.com/projects/) · [Résumé (English PDF)](https://maheralghazawi.com/maher-alghazawi-cv.pdf)
+[English portfolio](https://maheralghazawi.com/) · [معرض الأعمال بالعربية](https://maheralghazawi.com/ar/) · [All projects](https://maheralghazawi.com/projects/) · [Résumé (English PDF)](https://maheralghazawi.com/maher-alghazawi-cv.pdf) · [السيرة الذاتية بالعربية (PDF)](https://maheralghazawi.com/maher-alghazawi-cv-ar.pdf)
 
 [About me](https://maheralghazawi.com/about/) · [من أنا](https://maheralghazawi.com/ar/about/) · [Technical blog](https://maheralghazawi.com/blog/) · [المدوّنة التقنية](https://maheralghazawi.com/ar/blog/)
 
@@ -58,13 +58,15 @@ Jekyll 3.10 and Python 3.9+ can check both languages locally without contacting 
 jekyll build --safe
 python3 _checks/site.py _site
 node --check assets/portfolio.js
+node --check assets/project-search.js
+node --check assets/project-demos.js
 node --check assets/workflow-viewer.js
 node examples/lead-dedup/index.mjs
 ```
 
 The check compares both sitemaps, follows internal links and legacy fragments, and checks language pairs, structured data, image dimensions and the theme script’s CSP hash. If you change the inline theme bootstrap, update the matching SHA-256 source in the layout. The browser hashes the exact text between the script tags, including newlines.
 
-When adding a case study, add the English and Arabic pages and an entry in the project catalog. Supply a localized prompt in `_data/contact.json`. Check the search field in both languages and test the case links, gallery and diagrams with a keyboard. Project search and the demos run entirely in the browser.
+When adding a case study, add the English and Arabic pages and an entry in the project catalog. Supply a localized prompt in `_data/contact.json`. Check the search field in both languages and test the case links, gallery and diagrams with a keyboard. Project search and the demos run entirely in the browser. The layout loads their deferred scripts only on the pages that use them. Keep both résumé URLs stable when updating the PDFs. The home page offers the matching language and the about page and footer offer both versions.
 
 ### Browser regression checks
 

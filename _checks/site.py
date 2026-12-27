@@ -153,6 +153,19 @@ for entry in ElementTree.parse(ROOT / "sitemap.xml").findall("{*}url"):
         case = content["about"]["@id"].split("#")[0]
         assert case in page.outbound and url in pages[urlsplit(case).path].outbound, url
 
+# Both résumés must be reachable without JavaScript, and the home and
+# author pages must link directly to the two learning projects.
+resume_paths = {BASE + "/maher-alghazawi-cv.pdf", BASE + "/maher-alghazawi-cv-ar.pdf"}
+for page in pages.values():
+    assert resume_paths <= page.outbound, page.path
+for prefix in ("", "/ar"):
+    for path in (prefix + "/", prefix + "/about/"):
+        for slug in ("arabic-subtitles", "telegram-study-platform"):
+            assert BASE + prefix + "/projects/" + slug + "/" in pages[path].outbound, path
+for resume in resume_paths:
+    assert (ROOT / urlsplit(resume).path[1:]).read_bytes().startswith(b"%PDF-"), resume
+
+
 # Every published page must be reachable through real links from the home page.
 reached, todo = set(), {BASE + "/"}
 while todo:

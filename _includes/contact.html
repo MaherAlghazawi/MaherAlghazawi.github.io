@@ -18,7 +18,9 @@
     <a href="{{ site.data.contact.linkedin_url }}">LinkedIn</a>
     <a href="{{ site.data.contact.github_url }}">GitHub</a>
     <a href="{{ site.data.contact.krown_url }}">Krown</a>
-    <a href="{{ site.data.contact.resume_url }}" hreflang="en">{% if ar %}السيرة بالإنجليزية (PDF){% else %}Résumé (PDF){% endif %}</a>
+   </div>
+   <div class="social resume-links">
+    {% include resume-links.html %}
    </div>
   </div>
   <nav class="site-directory" aria-label="{% if ar %}دليل الموقع{% else %}Site directory{% endif %}">

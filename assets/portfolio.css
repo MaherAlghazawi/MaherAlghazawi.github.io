@@ -490,6 +490,11 @@ a,button,summary{touch-action:manipulation}
 #featured{padding-block:clamp(32px,4.2vw,62px)}
 .section-row{margin-bottom:24px}
 .section-row h2{margin:0}
+.more-work{margin-block-start:26px;padding-block-start:18px;border-block-start:1px solid var(--line)}
+.more-work h3{font-size:18px;line-height:1.55}
+.more-work div{display:flex;flex-wrap:wrap;gap:0 32px;margin-block-start:4px}
+.more-work a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;color:var(--accent);font-size:16px}
+.more-work .icon{width:17px;flex:none}
 .featured-grid,.training-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .featured-card,.catalog-card{position:relative;border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;background:var(--white);transition:border-color .2s,box-shadow .2s}
 .featured-card:hover,.catalog-card:hover,.featured-card:focus-within,.catalog-card:focus-within{border-color:var(--accent);box-shadow:0 8px 28px #032f4214}
@@ -633,6 +638,7 @@ footer :focus-visible{outline-color:var(--mint)}
 #copy-email{flex:none;color:var(--mint);border-color:#48697e}
 #copy-status:not(:empty){position:absolute;inset-block-end:100%;font-size:14px;color:var(--mint)}
 .social{flex-wrap:wrap;gap:0 20px;font-size:16px}
+.resume-links{font-size:15px;column-gap:16px}
 .social a{display:inline-flex;align-items:center;min-height:44px}
 .footer-end{grid-column:1/-1;border-top:1px solid #345064;padding-top:14px;font-size:14px}
 .footer-end .text-link{font-size:14px;gap:6px}
@@ -685,7 +691,7 @@ html[lang=en] .lang{min-width:94px;justify-content:center}
 .byline{border-bottom:1px solid var(--line);margin-block:0 28px;padding-block-end:16px}
 .byline img{width:40px;height:40px;object-fit:cover;border-radius:50%}
 .about-lead{display:flex;align-items:center;gap:30px}
-.about-lead img{width:22%;height:auto;border-radius:50%}
+.about-lead img{flex:none;width:144px;height:auto;border-radius:50%}
 .reading-lead,.prose>p:first-child{color:var(--emphasis);font-size:clamp(18px,2vw,21px);line-height:1.65}
 .reading-lead{margin:0 0 28px}
 .about-lead .reading-lead{margin:0}

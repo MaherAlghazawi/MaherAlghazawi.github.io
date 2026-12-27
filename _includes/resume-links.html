@@ -1,0 +1,7 @@
+{% if ar %}
+<a href="{{ site.data.contact.resume_ar_url }}" hreflang="ar" type="application/pdf">السيرة بالعربية (PDF)</a>
+<a href="{{ site.data.contact.resume_url }}" hreflang="en" type="application/pdf">السيرة بالإنجليزية (PDF)</a>
+{% else %}
+<a href="{{ site.data.contact.resume_url }}" hreflang="en" type="application/pdf">English résumé (PDF)</a>
+<a href="{{ site.data.contact.resume_ar_url }}" hreflang="ar" type="application/pdf">Arabic résumé (PDF)</a>
+{% endif %}
