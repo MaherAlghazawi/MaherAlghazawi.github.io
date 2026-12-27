@@ -176,12 +176,15 @@
  <div class="wrap">
   <a class="brand" href="{{ portfolio_path }}"><svg class="brand-mark" viewBox="0 0 177 100" aria-hidden="true" focusable="false"><path fill="#fbfeff" d="M0 100V0H22L52 48.3871 82 0H107L52 88.7097 21 38.7097V100Z"/><path fill="#8ce1d5" d="M53 100 115 0 177 100H152L115 40.3226 78 100Z"/><circle cx="115" cy="85" r="11" fill="#8ce1d5"/></svg><b><span>{% if page.lang == "en" %}Maher Alghazawi{% else %}ماهر الغزاوي{% endif %}</span></b></a>
   <nav aria-label="{{ page.nav_label }}">
+   <a href="{{ portfolio_path }}#services">{% if ar %}الخدمات{% else %}Services{% endif %}</a>
    <a href="{{ portfolio_path }}#featured"><span>{% if page.lang == "en" %}Selected work{% else %}أبرز الأعمال{% endif %}</span></a>
    {% include menu-links.html %}
    <a href="#contact"><span>{% if page.lang == "en" %}Contact{% else %}التواصل{% endif %}</span></a>
    <details class="nav-extra">
     <summary><span>{% if page.lang == "en" %}More{% else %}المزيد{% endif %}</span></summary>
     <div>
+     <a href="{{ portfolio_path }}#services">{% if ar %}الخدمات{% else %}Services{% endif %}</a>
+     <a href="{{ portfolio_path }}#featured">{% if ar %}أبرز الأعمال{% else %}Selected work{% endif %}</a>
      {% include menu-links.html %}
      <a href="{{ portfolio_path }}awards/">{% if ar %}الجوائز{% else %}Awards{% endif %}</a>
      <a href="{{ portfolio_path }}certificates/">{% if ar %}الشهادات{% else %}Certificates{% endif %}</a>
@@ -218,15 +221,8 @@
 {% else %}
 {% include home-intro.html %}
 
-<section id="writing">
- <div class="wrap">
-  <div class="section-row">
-   <h2>{% if ar %}من المدوّنة{% else %}From the blog{% endif %}</h2>
-   <a class="text-link" href="{{ blog_path }}">{% if ar %}كل المقالات{% else %}All posts{% endif %}{% include icon.html name="arrow" %}</a>
-  </div>
-  {% include story-list.html limit=3 %}
- </div>
-</section>
+{% include process.html %}
+
 <section id="experience">
  <div class="wrap">
   <div class="head"><h2><span>{% if page.lang == "en" %}Experience{% else %}الخبرة العملية{% endif %}</span></h2></div>
@@ -244,77 +240,58 @@
  </div>
 </section>
 
-<!-- ===================== TEACHING ===================== -->
+<section id="writing">
+ <div class="wrap">
+  <div class="section-row">
+   <h2>{% if ar %}من المدوّنة{% else %}From the blog{% endif %}</h2>
+   <a class="text-link" href="{{ blog_path }}">{% if ar %}كل المقالات{% else %}All posts{% endif %}{% include icon.html name="arrow" %}</a>
+  </div>
+  {% include story-list.html limit=3 %}
+ </div>
+</section>
+
 <section id="teaching">
  <div class="wrap">
   <div class="head">
-   <h2><span>{% if page.lang == "en" %}Teaching and training{% else %}التدريب والتعليم{% endif %}</span></h2>
-   <p>{% if page.lang == "en" %}Since 2022, I’ve taught more than 50 engineering students across 10 teams how the circuits and firmware I built for them work. <a href="{{ project_index_path }}robotics/#students">Explore student projects</a>.{% else %}منذ عام 2022، شرحتُ لأكثر من 50 طالب هندسة في 10 فرق آلية عمل الدارات والبرمجيات التي طوّرتها لهم. <a href="{{ project_index_path }}robotics/#students">تصفّح مشاريع الطلاب</a>.{% endif %}</p>
+   <h2>{% if ar %}التدريب والتعليم{% else %}Teaching and training{% endif %}</h2>
+   <p>{% if ar %}منذ عام 2022، شرحتُ لأكثر من 50 طالب هندسة في 10 فرق آلية عمل الدارات والبرمجيات التي طوّرتها لهم. <a href="{{ project_index_path }}robotics/#students">تصفّح مشاريع الطلاب</a>.{% else %}Since 2022, I’ve taught more than 50 engineering students across 10 teams how the circuits and firmware I built for them work. <a href="{{ project_index_path }}robotics/#students">Explore student projects</a>.{% endif %}</p>
   </div>
   <div class="training-grid">
+   <article class="item" id="workshops">
+    <h3>{% if ar %}ورش الذكاء الاصطناعي التوليدي{% else %}Generative AI workshops{% endif %}</h3>
+    <p>{% if ar %}ورش عملية للأفراد والفرق منذ 2024 في هندسة الموجّهات والأتمتة من دون برمجة. <a href="{{ project_index_path }}gcc-lead-generation/#dedup-demo">جرّب تمرينًا</a>.{% else %}Hands-on sessions for individuals and teams since 2024, covering prompt engineering and no-code automation. <a href="{{ project_index_path }}gcc-lead-generation/#dedup-demo">Try an exercise</a>.{% endif %}</p>
+   </article>
    <article class="item" id="codeavour">
-    <h3><span>{% if page.lang == "en" %}Codeavour 5.0 International{% else %}مسابقة Codeavour 5.0 الدولية{% endif %}</span></h3>
-    <p class="sub"><bdi dir="ltr">2023–2024</bdi></p>
-    <p>{% if page.lang == "en" %}I trained two teams to use computer vision to detect skin and plant diseases. One team placed third in Syria. I earned Codeavour's Accredited Training of Trainers certificate.{% else %}درّبتُ فريقين على استخدام الرؤية الحاسوبية لكشف الأمراض الجلدية وأمراض النبات، وحصل أحدهما على المركز الثالث على مستوى سوريا. نلت شهادة مدرب معتمد من Codeavour.{% endif %}</p>
-    <div class="gallery">
-     <figure><a href="/assets/img/cert-codeavour.jpg"><img class="contain" src="/assets/thumb/cert-codeavour.webp" width="660" height="476" alt="{{ page.award_codeavour_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Codeavour 5.0, accredited trainer, May 2024{% else %}Codeavour 5.0، مدرب معتمد، مايو 2024{% endif %}</span></figcaption></figure>
-    </div>
+    <h3>{% if ar %}مسابقة Codeavour 5.0 الدولية{% else %}Codeavour 5.0 International{% endif %}</h3>
+    <p>{% if ar %}درّبتُ فريقين على الرؤية الحاسوبية، وحصل أحدهما على المركز الثالث على مستوى سوريا. <a href="{{ portfolio_path }}awards/">اقرأ القصة</a>.{% else %}I trained two teams in computer vision. One placed third in Syria. <a href="{{ portfolio_path }}awards/">Read the story</a>.{% endif %}</p>
    </article>
    <article class="item" id="pictoblox">
-    <h3><span>{% if page.lang == "en" %}AI and coding for ages 7–17{% else %}الذكاء الاصطناعي والبرمجة للأعمار من 7 إلى 17 عامًا{% endif %}</span></h3>
-    <p>{% if page.lang == "en" %}I taught Python, Scratch and AI to learners aged 7–17 through hands-on PictoBlox projects, including vision classifiers and a hand-tracking game.{% else %}درّبت طلابًا بين 7 و17 عامًا على Python وScratch والذكاء الاصطناعي عبر مشاريع عملية في PictoBlox، منها مصنّفات صور ولعبة بتتبّع اليد.{% endif %}</p>
-   </article>
-   <article class="item" id="workshops">
-    <h3><span>{% if page.lang == "en" %}Generative AI workshops{% else %}ورش الذكاء الاصطناعي التوليدي{% endif %}</span></h3>
-    <p class="sub"><span>{% if page.lang == "en" %}Since 2024{% else %}منذ 2024{% endif %}</span></p>
-    <p>{% if page.lang == "en" %}Hands-on workshops on Generative AI, prompt engineering, AI tools and no-code automation for individuals and teams.{% else %}ورش عملية في الذكاء الاصطناعي التوليدي، وهندسة الموجّهات، والأتمتة من دون برمجة للأفراد والفرق.{% endif %}</p>
-    <p>{% if page.lang == "en" %}<strong>Sample exercise.</strong> Run a CRM batch twice, explain why the second run adds no records, and identify where the workflow checks for duplicates.{% else %}<strong>تمرين تطبيقي.</strong> شغّل دفعة سجلات تجريبية مرتين، واشرح سبب عدم إضافة سجلات في الجولة الثانية، وحدد موضع التحقق من التكرار.{% endif %}</p>
-    <p><a href="{{ project_index_path }}gcc-lead-generation/#dedup-demo"><span>{% if page.lang == "en" %}Try the exercise{% else %}جرّب التمرين{% endif %}</span></a></p>
+    <h3>{% if ar %}الذكاء الاصطناعي والبرمجة للأعمار من 7 إلى 17 عامًا{% else %}AI and coding for ages 7–17{% endif %}</h3>
+    <p>{% if ar %}درّبت على Python وScratch والذكاء الاصطناعي عبر مشاريع عملية، منها مصنّفات صور ولعبة بتتبّع اليد.{% else %}I taught Python, Scratch and AI through hands-on projects, including image classifiers and a hand-tracking game.{% endif %}</p>
    </article>
   </div>
  </div>
 </section>
 
-<!-- ===================== PROOF ===================== -->
 <section id="proof">
  <div class="wrap">
-  <div class="head">
-   <h2><span>{% if page.lang == "en" %}Awards, certificates and education{% else %}الجوائز والشهادات والتعليم{% endif %}</span></h2>
-   <p>{% if page.lang == "en" %}Certificates with a public verification page link directly to the issuer.{% else %}ترتبط الشهادات التي لها صفحة تحقق عامة بموقع الجهة المانحة مباشرةً.{% endif %}</p>
-  </div>
-
-  <div class="experience-links">
-   <a href="{{ portfolio_path }}awards/">{% if ar %}قصص الجوائز{% else %}Award stories{% endif %}</a>
-   <a href="{{ portfolio_path }}certificates/">{% if ar %}كل الشهادات وروابط التحقق{% else %}Certificates and verification{% endif %}</a>
+  <div class="section-row">
+   <h2>{% if ar %}التعليم والجوائز{% else %}Education and awards{% endif %}</h2>
+   <a class="text-link" href="{{ portfolio_path }}certificates/">{% if ar %}كل الشهادات وروابط التحقق{% else %}Certificates and verification{% endif %}{% include icon.html name="arrow" %}</a>
   </div>
   <div class="two proof-grid">
    <div>
-    <h3><span>{% if page.lang == "en" %}Awards{% else %}الجوائز{% endif %}</span></h3>
-    <ul class="certs">
-     <li><div><span>{% if page.lang == "en" %}Bronze medal (3rd place), ARC9 Syria Annual Robotic Competition, Robotics Projects category{% else %}الميدالية البرونزية (المركز الثالث)، المسابقة السورية السنوية للروبوتات ARC9، فئة مشاريع الروبوتات{% endif %}</span><br><span><span>{% if page.lang == "en" %}Apr 2024{% else %}أبريل 2024{% endif %}</span></span></div></li>
-     <li><div><span>{% if page.lang == "en" %}3rd place nationally (Syria), Codeavour 5.0 International AI competition, as team trainer{% else %}المركز الثالث على مستوى سوريا، مسابقة Codeavour 5.0 الدولية للذكاء الاصطناعي، بصفة مدرب الفريق{% endif %}</span><br><span><bdi dir="ltr">2023–2024</bdi></span></div></li>
-    </ul>
-    <div class="gallery award-gallery">
-   <figure><a href="/assets/img/cert-arc9.jpg"><img class="contain" src="/assets/thumb/cert-arc9.webp" width="660" height="510" alt="{{ page.award_arc9_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}ARC9 Syria, bronze medal, Apr 2024{% else %}ARC9 سوريا، الميدالية البرونزية، أبريل 2024{% endif %}</span></figcaption></figure>
-    </div>
-   </div>
-   <div>
-    <h3><span>{% if page.lang == "en" %}Selected certificates{% else %}شهادات مختارة{% endif %}</span></h3>
-    {% include featured-certificates.html %}
-    <h3 class="subsection-title"><span>{% if page.lang == "en" %}Education{% else %}التعليم{% endif %}</span></h3>
+    <h3>{% if ar %}التعليم{% else %}Education{% endif %}</h3>
     {% include education.html %}
    </div>
+   <div>
+    <h3>{% if ar %}الجوائز{% else %}Awards{% endif %}</h3>
+    <ul class="certs">
+     <li><div>{% if ar %}الميدالية البرونزية في فئة مشاريع الروبوتات، مسابقة ARC9 سوريا{% else %}Bronze medal in Robotics Projects, ARC9 Syria{% endif %}<br><span>{% if ar %}أبريل 2024{% else %}Apr 2024{% endif %}</span></div><a href="{{ project_index_path }}robotics/#arc9">{% if ar %}شاهد الروبوت{% else %}See the robot{% endif %}</a></li>
+     <li><div>{% if ar %}المركز الثالث على مستوى سوريا، مسابقة Codeavour 5.0 الدولية، بصفة مدرب الفريق{% else %}3rd place in Syria, Codeavour 5.0 International, as team trainer{% endif %}<br><span><bdi dir="ltr">2023–2024</bdi></span></div><a href="{{ portfolio_path }}awards/">{% if ar %}اقرأ القصة{% else %}Read the story{% endif %}</a></li>
+    </ul>
+   </div>
   </div>
-  <details class="disclosure">
-    <summary><span>{% if page.lang == "en" %}Other certificates and training{% else %}شهادات ودورات أخرى{% endif %}</span></summary>
-    {% include further-certificates.html %}
-    <div class="gallery award-gallery">
-   <figure><a href="/assets/img/cert-edraak.jpg"><img class="contain" src="/assets/thumb/cert-edraak.webp" width="660" height="468" alt="{{ page.award_edraak_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Edraak, Train-the-Trainer, May 2024{% else %}إدراك، تدريب المدربين، مايو 2024{% endif %}</span></figcaption></figure>
-   <figure><a href="/assets/img/cert-icdl.jpg"><img class="contain" src="/assets/thumb/cert-icdl.webp" width="660" height="466" alt="{{ page.award_icdl_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}ICDL Base, Jun 2025{% else %}ICDL Base، يونيو 2025{% endif %}</span></figcaption></figure>
-    </div>
-    <h3 class="subsection-title"><span>{% if page.lang == "en" %}Other training{% else %}تدريبات أخرى{% endif %}</span></h3>
-    {% include training.html %}
-   </details>
  </div>
 </section>
 

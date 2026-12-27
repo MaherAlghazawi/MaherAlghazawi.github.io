@@ -1,0 +1,73 @@
+{
+  "offers": [
+    {
+      "title": {"en": "Screen CVs and documents", "ar": "فرز السير الذاتية والمستندات"},
+      "problem": {
+        "en": "Your team opens every CV, form or PDF by hand, and the same file arrives twice.",
+        "ar": "يفتح فريقك كل سيرة ذاتية أو نموذج أو ملف PDF يدويًا، ويصل الملف نفسه أكثر من مرة."
+      },
+      "deliverables": {
+        "en": ["Workflows that read files, including scans", "Structured records with duplicates merged", "Alerts when a step fails"],
+        "ar": ["مسارات تقرأ الملفات، ومنها الممسوحة ضوئيًا", "سجلات منظّمة بعد دمج المكرّر منها", "تنبيهات عند تعطّل أي خطوة"]
+      },
+      "example_slug": "ai-recruiting",
+      "example": {"en": "See the CV screening project", "ar": "شاهد مشروع فرز السير الذاتية"}
+    },
+    {
+      "title": {"en": "Send sales leads to your CRM", "ar": "نقل العملاء المحتملين إلى نظام إدارة العملاء"},
+      "problem": {
+        "en": "Leads sit in separate tools, and your team copies them into the CRM one by one.",
+        "ar": "يتوزّع العملاء المحتملون على أدوات منفصلة، وينقلهم فريقك إلى نظام إدارة العملاء واحدًا تلو الآخر."
+      },
+      "deliverables": {
+        "en": ["New leads added after a duplicate check", "A daily limit on paid credits", "Daily and weekly reports"],
+        "ar": ["إضافة العملاء الجدد بعد التحقق من التكرار", "حدّ يومي لاستهلاك الرصيد المدفوع", "تقارير يومية وأسبوعية"]
+      },
+      "example_slug": "gcc-lead-generation",
+      "example": {"en": "See the GCC sales project", "ar": "شاهد مشروع المبيعات في الخليج"}
+    },
+    {
+      "title": {"en": "Answer customers on WhatsApp", "ar": "الرد على العملاء عبر واتساب"},
+      "problem": {
+        "en": "Customers ask about stock, orders and repairs, and someone has to look up each answer.",
+        "ar": "يسأل العملاء عن المخزون والطلبات والصيانة، ويبحث أحد الموظفين عن كل إجابة."
+      },
+      "deliverables": {
+        "en": ["An assistant that checks your own data", "Orders created only after the customer confirms", "Separate paths for sales and repairs"],
+        "ar": ["مساعد يتحقق من بياناتك مباشرةً", "إنشاء الطلب بعد تأكيد العميل فقط", "مساران منفصلان للمبيعات والصيانة"]
+      },
+      "example_slug": "odoo-automation",
+      "example": {"en": "See the Odoo project", "ar": "شاهد مشروع Odoo"}
+    }
+  ],
+  "steps": [
+    {
+      "title": {"en": "Show me the task", "ar": "أرني المهمة"},
+      "text": {
+        "en": "You walk me through how the work is done today and which tools you use.",
+        "ar": "تشرح لي كيف يُنجز العمل اليوم وما الأدوات التي تستخدمها."
+      }
+    },
+    {
+      "title": {"en": "Agree on the scope", "ar": "نتفق على النطاق"},
+      "text": {
+        "en": "We write down what will be automated, what stays with your team and how to measure the result.",
+        "ar": "نحدّد كتابيًا ما سيُؤتمت وما سيبقى بيد فريقك وكيف نقيس النتيجة."
+      }
+    },
+    {
+      "title": {"en": "Build and test", "ar": "أبني وأختبر"},
+      "text": {
+        "en": "I test with sample data first, then with real cases that you choose.",
+        "ar": "أختبر النظام ببيانات تجريبية أولًا، ثم بحالات حقيقية تختارها."
+      }
+    },
+    {
+      "title": {"en": "Hand it over", "ar": "أسلّمك النظام"},
+      "text": {
+        "en": "You receive the workflow, a short guide and alerts for when something needs attention.",
+        "ar": "تستلم النظام مع دليل مختصر وتنبيهات عندما يحتاج أمر ما إلى تدخّل."
+      }
+    }
+  ]
+}

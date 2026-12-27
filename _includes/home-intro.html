@@ -1,15 +1,14 @@
 <div class="hero">
  <div class="wrap">
   <div class="identity">
-   <p class="role">{% if ar %}مهندس ذكاء اصطناعي وأتمتة{% else %}AI &amp; Automation Engineer{% endif %}</p>
-   <h1>{% if ar %}ماهر الغزاوي{% else %}Maher Alghazawi{% endif %}</h1>
-   <bdi class="other-name" lang="{{ page.alternate_lang }}" dir="auto">{% if ar %}Maher Alghazawi{% else %}ماهر الغزاوي{% endif %}</bdi>
+   <p class="role"><span>{% if ar %}ماهر الغزاوي · مهندس ذكاء اصطناعي وأتمتة{% else %}Maher Alghazawi · AI &amp; Automation Engineer{% endif %}</span></p>
+   <h1>{% if ar %}أؤتمت أعمال التوظيف والمبيعات وخدمة العملاء بالذكاء الاصطناعي{% else %}I automate recruiting, sales and customer support with AI{% endif %}</h1>
   </div>
   <div class="portrait">
    {% include portrait.html sizes="(max-width: 680px) 19vw, (max-width: 900px) 21.6vw, (max-width: 1266px) 22.68vw, 288px" %}
   </div>
   <div class="intro">
-   <p>{% if ar %}أستخدم Python وn8n لفرز السير الذاتية ومساعدة فرق المبيعات على إيجاد عملاء محتملين. وطوّرت «مُعلّمي» لشرح المسائل خطوة بخطوة.{% else %}I build tools with Python and n8n to screen CVs and find sales leads. I also created Mualimi, an AI tutor that explains maths problems step by step.{% endif %}</p>
+   <p>{% if ar %}أربط الأدوات التي يستخدمها فريقك، مثل واتساب وOdoo ونظام إدارة العملاء، عبر n8n وPython. وطوّرت أيضًا «مُعلّمي»، وهو معلّم ذكي لطلاب المنهاج السوري.{% else %}I connect the tools your team already uses, such as WhatsApp, Odoo and your CRM, with n8n and Python. I also created Mualimi, an AI tutor for students in Syria.{% endif %}</p>
    <div class="actions">
     <a class="button primary" href="#featured">{% if ar %}استكشف أعمالي{% else %}Explore my work{% endif %}{% include icon.html name="down" %}</a>
     <a class="button" href="#contact">{% if ar %}ناقش مشروعك معي{% else %}Discuss a project{% endif %}</a>
@@ -21,13 +20,15 @@
    </div>
   </div>
   <ul class="highlights" id="hero-highlights" role="list">
-   <li><a href="{{ project_index_path }}ai-recruiting/">{% include icon.html name="people" %}<b dir="ltr">2,000+</b><span>{% if ar %}سيرة ذاتية عالجها النظام منذ فبراير 2026{% else %}CVs processed since Feb 2026{% endif %}</span></a></li>
-   <li><a href="{{ project_index_path }}gcc-lead-generation/">{% include icon.html name="globe" %}<b>{% if ar %}6 دول{% else %}6 countries{% endif %}</b><span>{% if ar %}يغطيها نظام المبيعات في الخليج{% else %}Covered by the GCC sales workflow{% endif %}</span></a></li>
-   <li><a href="{{ project_index_path }}mualimi/">{% include icon.html name="book" %}<b>{% if ar %}مُعلّمي{% else %}Mualimi{% endif %}</b><span>{% if ar %}معلّم ذكي وفق المنهاج السوري{% else %}AI tutor for the Syrian curriculum{% endif %}</span></a></li>
-   <li><a href="{{ project_index_path }}robotics/#arc9">{% include icon.html name="trophy" %}<b>{% if ar %}برونزية{% else %}Bronze{% endif %}</b><span>{% if ar %}مسابقة الروبوتات السورية ARC9 عام 2024{% else %}ARC9 Syria robotics competition, 2024{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}ai-recruiting/">{% include icon.html name="file" %}<b dir="ltr">2,000+</b><span>{% if ar %}سيرة ذاتية عالجها النظام منذ فبراير 2026{% else %}CVs processed since Feb 2026{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}gcc-lead-generation/">{% include icon.html name="globe" %}<b dir="ltr">6</b><span>{% if ar %}دول خليجية يغطيها نظام المبيعات{% else %}Gulf countries covered by the sales workflow{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}mualimi/">{% include icon.html name="book" %}<b dir="ltr">53/53</b><span>{% if ar %}إجابة صحيحة للنموذج المعتمد في مُعلّمي ضمن اختبار علمي بالعربية{% else %}Arabic STEM test score of the model Mualimi uses first{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}robotics/#students">{% include icon.html name="people" %}<b dir="ltr">50+</b><span>{% if ar %}طالب هندسة درّبتهم ضمن 10 فرق{% else %}Engineering students taught across 10 teams{% endif %}</span></a></li>
   </ul>
  </div>
 </div>
+
+{% include services.html %}
 
 <section id="featured" aria-labelledby="featured-heading">
  <div class="wrap">
