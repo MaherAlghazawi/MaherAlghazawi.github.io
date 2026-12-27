@@ -94,3 +94,9 @@ for weight in 400 700; do
     --flavor=woff2 --layout-features='*' --name-IDs='*' --name-languages='*'
 done
 ```
+
+## Copyright
+
+© 2026 Maher Alghazawi. All rights reserved. The code, text, design and images in this repository may not be reused or republished without my written permission. Third-party materials, including the fonts in [assets/fonts/](assets/fonts/), company names and certificates, belong to their respective owners and keep their own licenses.
+
+© 2026 ماهر الغزاوي. جميع الحقوق محفوظة. لا يجوز إعادة استخدام الكود أو النصوص أو التصميم أو الصور الموجودة في هذا المستودع أو إعادة نشرها دون إذن كتابي مني. أما مواد الجهات الأخرى، ومنها الخطوط وأسماء الشركات والشهادات، فتبقى حقوقها لأصحابها وتخضع لتراخيصها.
