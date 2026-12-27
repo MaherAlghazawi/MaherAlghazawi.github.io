@@ -34,7 +34,8 @@
    <a href="{{ portfolio_path }}certificates/">{% if ar %}الشهادات{% else %}Certificates{% endif %}</a>
   </nav>
   <div class="footer-end">
-   <span>© {{ site.time | date: '%Y' }} {% if ar %}ماهر الغزاوي{% else %}Maher Alghazawi{% endif %}</span>
+   <span>© {{ site.time | date: '%Y' }} {% if ar %}ماهر الغزاوي{% else %}Maher Alghazawi{% endif %}</span>{% if site.data.analytics.goatcounter_code != "" %}
+   <span>{% if ar %}أحصي الزيارات عبر <a href="https://www.goatcounter.com/privacy"><bdi dir="ltr">GoatCounter</bdi></a> دون ملفات تعريف ارتباط.{% else %}I count visits with <a href="https://www.goatcounter.com/privacy">GoatCounter</a>, without cookies.{% endif %}</span>{% endif %}
    <a class="text-link" href="#top">{% if ar %}أعلى الصفحة{% else %}Back to top{% endif %}{% include icon.html name="up" %}</a>
   </div>
  </div>

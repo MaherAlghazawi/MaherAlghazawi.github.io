@@ -34,6 +34,7 @@ The screenshots show the n8n editor with workflow groups expanded. The export-ba
 | [_includes/](_includes/) | Reusable case-study and image components |
 | [_data/project_catalog.json](_data/project_catalog.json) | Bilingual card copy, technologies, keywords and legacy anchors |
 | [_data/project_workflows.json](_data/project_workflows.json) | Workflow titles, descriptions and image metadata in both languages |
+| [_data/analytics.json](_data/analytics.json) | GoatCounter account code for [assets/visits.js](assets/visits.js). Leave it empty to count nothing |
 | [_data/transport_images.json](_data/transport_images.json) | Bilingual Botpress image captions |
 | [assets/n8n/](assets/n8n/) | Zoomable SVG diagrams, editor screenshots and downloadable WebP images |
 

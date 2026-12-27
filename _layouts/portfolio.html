@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; media-src 'none'; form-action 'none'; script-src 'self' 'sha256-aKglYUfOCxH3ji4Ql4bkzHBm9R0wEBon0ZID5v0OIn4='; style-src 'self'; img-src 'self'; connect-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; media-src 'none'; form-action 'none'; script-src 'self' 'sha256-aKglYUfOCxH3ji4Ql4bkzHBm9R0wEBon0ZID5v0OIn4='; style-src 'self'; img-src 'self'; connect-src 'self'{% if site.data.analytics.goatcounter_code != "" %} https://{{ site.data.analytics.goatcounter_code }}.goatcounter.com/count{% endif %}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }}</title>
 <meta name="robots" content="max-image-preview:large">
@@ -52,7 +52,8 @@
 })();
 </script>
 {% assign asset_version = site.github.build_revision | default: '2' | slice: 0, 10 %}
-<script src="/assets/portfolio.js?v={{ asset_version }}" defer></script>
+<script src="/assets/portfolio.js?v={{ asset_version }}" defer></script>{% if site.data.analytics.goatcounter_code != "" %}
+<script src="/assets/visits.js?v={{ asset_version }}" data-endpoint="https://{{ site.data.analytics.goatcounter_code }}.goatcounter.com/count" defer></script>{% endif %}
 {% if page.project_index %}
 <script src="/assets/project-search.js?v={{ asset_version }}" defer></script>
 {% elsif page.case_project == "leads" or page.case_project == "mualimi" or page.case_project == "telegram" %}
