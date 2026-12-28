@@ -3,7 +3,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 445.2)">
 <title>workflow</title>
 <polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-445.2 7033.2,-445.2 7033.2,25.2 -25.2,25.2"/>
-<text text-anchor="middle" x="3504" y="-396.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Draft, review and publish social content</text>
+<text text-anchor="middle" x="3504" y="-396.8" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="24.00" fill="#e8eff6">Draft, review and publish social content</text>
 <!-- n0&#45;&gt;n3 -->
 <g id="edge2" class="edge">
 <title>n0&#45;&gt;n3</title>
@@ -386,418 +386,418 @@
 <g id="node0" class="node">
 <title>n0</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6302,-280C6302,-280 6143,-280 6143,-280 6137,-280 6131,-274 6131,-268 6131,-268 6131,-248 6131,-248 6131,-242 6137,-236 6143,-236 6143,-236 6302,-236 6302,-236 6308,-236 6314,-242 6314,-248 6314,-248 6314,-268 6314,-268 6314,-274 6308,-280 6302,-280"/>
-<text text-anchor="start" x="6145" y="-260" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Append row in sheet</text>
-<text text-anchor="start" x="6183" y="-248.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="6145" y="-260" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Append row in sheet</text>
+<text text-anchor="start" x="6183" y="-248.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n1 -->
 <g id="node1" class="node">
 <title>n1</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M5723,-216.5C5723,-216.5 5531,-216.5 5531,-216.5 5525,-216.5 5519,-210.5 5519,-204.5 5519,-204.5 5519,-169.5 5519,-169.5 5519,-163.5 5525,-157.5 5531,-157.5 5531,-157.5 5723,-157.5 5723,-157.5 5729,-157.5 5735,-163.5 5735,-169.5 5735,-169.5 5735,-204.5 5735,-204.5 5735,-210.5 5729,-216.5 5723,-216.5"/>
-<text text-anchor="start" x="5533" y="-196.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Upload generated img to</text>
-<text text-anchor="start" x="5533" y="-181.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">drive</text>
-<text text-anchor="start" x="5592" y="-169.7" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Drive</text>
+<text text-anchor="start" x="5533" y="-196.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Upload generated img to</text>
+<text text-anchor="start" x="5533" y="-181.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">drive</text>
+<text text-anchor="start" x="5592" y="-169.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Drive</text>
 </g>
 <!-- n2 -->
 <g id="node2" class="node">
 <title>n2</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5319,-322C5319,-322 5108,-322 5108,-322 5102,-322 5096,-316 5096,-310 5096,-310 5096,-260 5096,-260 5096,-254 5102,-248 5108,-248 5108,-248 5319,-248 5319,-248 5325,-248 5331,-254 5331,-260 5331,-260 5331,-310 5331,-310 5331,-316 5325,-322 5319,-322"/>
-<text text-anchor="start" x="5110" y="-302" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Generate Timestamp based</text>
-<text text-anchor="start" x="5110" y="-287" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">ID (serves as img&amp;Row ID</text>
-<text text-anchor="start" x="5110" y="-272" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">)</text>
-<text text-anchor="start" x="5204.5" y="-260.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="5110" y="-302" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Generate Timestamp based</text>
+<text text-anchor="start" x="5110" y="-287" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">ID (serves as img&amp;Row ID</text>
+<text text-anchor="start" x="5110" y="-272" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">)</text>
+<text text-anchor="start" x="5204.5" y="-260.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n3 -->
 <g id="node3" class="node">
 <title>n3</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6524,-280C6524,-280 6397,-280 6397,-280 6391,-280 6385,-274 6385,-268 6385,-268 6385,-248 6385,-248 6385,-242 6391,-236 6397,-236 6397,-236 6524,-236 6524,-236 6530,-236 6536,-242 6536,-248 6536,-248 6536,-268 6536,-268 6536,-274 6530,-280 6524,-280"/>
-<text text-anchor="start" x="6399" y="-260" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send a message</text>
-<text text-anchor="start" x="6445" y="-248.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+<text text-anchor="start" x="6399" y="-260" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Send a message</text>
+<text text-anchor="start" x="6445" y="-248.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">gmail</text>
 </g>
 <!-- n4 -->
 <g id="node4" class="node">
 <title>n4</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M596.5,-353C596.5,-353 441.5,-353 441.5,-353 435.5,-353 429.5,-347 429.5,-341 429.5,-341 429.5,-321 429.5,-321 429.5,-315 435.5,-309 441.5,-309 441.5,-309 596.5,-309 596.5,-309 602.5,-309 608.5,-315 608.5,-321 608.5,-321 608.5,-341 608.5,-341 608.5,-347 602.5,-353 596.5,-353"/>
-<text text-anchor="start" x="443.5" y="-333" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update row in sheet</text>
-<text text-anchor="start" x="479.5" y="-321.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="443.5" y="-333" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Update row in sheet</text>
+<text text-anchor="start" x="479.5" y="-321.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n5 -->
 <g id="node5" class="node">
 <title>n5</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2069.5,-354C2069.5,-354 1965.5,-354 1965.5,-354 1959.5,-354 1953.5,-348 1953.5,-342 1953.5,-342 1953.5,-322 1953.5,-322 1953.5,-316 1959.5,-310 1965.5,-310 1965.5,-310 2069.5,-310 2069.5,-310 2075.5,-310 2081.5,-316 2081.5,-322 2081.5,-322 2081.5,-342 2081.5,-342 2081.5,-348 2075.5,-354 2069.5,-354"/>
-<text text-anchor="start" x="1967.5" y="-334" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Create a post</text>
-<text text-anchor="start" x="1994.5" y="-322.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">linked In</text>
+<text text-anchor="start" x="1967.5" y="-334" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Create a post</text>
+<text text-anchor="start" x="1994.5" y="-322.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">linked In</text>
 </g>
 <!-- n6 -->
 <g id="node6" class="node">
 <title>n6</title>
 <path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M578,-119C578,-119 460,-119 460,-119 454,-119 448,-113 448,-107 448,-107 448,-87 448,-87 448,-81 454,-75 460,-75 460,-75 578,-75 578,-75 584,-75 590,-81 590,-87 590,-87 590,-107 590,-107 590,-113 584,-119 578,-119"/>
-<text text-anchor="start" x="462" y="-99" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">instant posting</text>
-<text text-anchor="start" x="485.5" y="-87.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">form Trigger</text>
+<text text-anchor="start" x="462" y="-99" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">instant posting</text>
+<text text-anchor="start" x="485.5" y="-87.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#85daca">form Trigger</text>
 </g>
 <!-- n7 -->
 <g id="node7" class="node">
 <title>n7</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M861.5,-126.5C861.5,-126.5 690.5,-126.5 690.5,-126.5 684.5,-126.5 678.5,-120.5 678.5,-114.5 678.5,-114.5 678.5,-79.5 678.5,-79.5 678.5,-73.5 684.5,-67.5 690.5,-67.5 690.5,-67.5 861.5,-67.5 861.5,-67.5 867.5,-67.5 873.5,-73.5 873.5,-79.5 873.5,-79.5 873.5,-114.5 873.5,-114.5 873.5,-120.5 867.5,-126.5 861.5,-126.5"/>
-<text text-anchor="start" x="692.5" y="-106.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">extract fields form the</text>
-<text text-anchor="start" x="692.5" y="-91.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Form that ran</text>
-<text text-anchor="start" x="767" y="-79.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="692.5" y="-106.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">extract fields form the</text>
+<text text-anchor="start" x="692.5" y="-91.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Form that ran</text>
+<text text-anchor="start" x="767" y="-79.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n8 -->
 <g id="node8" class="node">
 <title>n8</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M2084.5,-168.5C2084.5,-168.5 1950.5,-168.5 1950.5,-168.5 1944.5,-168.5 1938.5,-162.5 1938.5,-156.5 1938.5,-156.5 1938.5,-121.5 1938.5,-121.5 1938.5,-115.5 1944.5,-109.5 1950.5,-109.5 1950.5,-109.5 2084.5,-109.5 2084.5,-109.5 2090.5,-109.5 2096.5,-115.5 2096.5,-121.5 2096.5,-121.5 2096.5,-156.5 2096.5,-156.5 2096.5,-162.5 2090.5,-168.5 2084.5,-168.5"/>
-<text text-anchor="start" x="1952.5" y="-148.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">first time gen , or</text>
-<text text-anchor="start" x="1952.5" y="-133.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">feedback re gen?</text>
-<text text-anchor="start" x="1999.5" y="-121.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">switch</text>
+<text text-anchor="start" x="1952.5" y="-148.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">first time gen , or</text>
+<text text-anchor="start" x="1952.5" y="-133.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">feedback re gen?</text>
+<text text-anchor="start" x="1999.5" y="-121.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">switch</text>
 </g>
 <!-- n9 -->
 <g id="node9" class="node">
 <title>n9</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1127,-119C1127,-119 955,-119 955,-119 949,-119 943,-113 943,-107 943,-107 943,-87 943,-87 943,-81 949,-75 955,-75 955,-75 1127,-75 1127,-75 1133,-75 1139,-81 1139,-87 1139,-87 1139,-107 1139,-107 1139,-113 1133,-119 1127,-119"/>
-<text text-anchor="start" x="957" y="-99" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">isFirstContentCreation</text>
-<text text-anchor="start" x="1032" y="-87.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="957" y="-99" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">isFirstContentCreation</text>
+<text text-anchor="start" x="1032" y="-87.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n10 -->
 <g id="node10" class="node">
 <title>n10</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M608,-278.5C608,-278.5 430,-278.5 430,-278.5 424,-278.5 418,-272.5 418,-266.5 418,-266.5 418,-231.5 418,-231.5 418,-225.5 424,-219.5 430,-219.5 430,-219.5 608,-219.5 608,-219.5 614,-219.5 620,-225.5 620,-231.5 620,-231.5 620,-266.5 620,-266.5 620,-272.5 614,-278.5 608,-278.5"/>
-<text text-anchor="start" x="432" y="-258.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab the row user want</text>
-<text text-anchor="start" x="432" y="-243.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">to complain about</text>
-<text text-anchor="start" x="479.5" y="-231.7" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="432" y="-258.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">grab the row user want</text>
+<text text-anchor="start" x="432" y="-243.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">to complain about</text>
+<text text-anchor="start" x="479.5" y="-231.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n11 -->
 <g id="node11" class="node">
 <title>n11</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1121.5,-205.5C1121.5,-205.5 960.5,-205.5 960.5,-205.5 954.5,-205.5 948.5,-199.5 948.5,-193.5 948.5,-193.5 948.5,-158.5 948.5,-158.5 948.5,-152.5 954.5,-146.5 960.5,-146.5 960.5,-146.5 1121.5,-146.5 1121.5,-146.5 1127.5,-146.5 1133.5,-152.5 1133.5,-158.5 1133.5,-158.5 1133.5,-193.5 1133.5,-193.5 1133.5,-199.5 1127.5,-205.5 1121.5,-205.5"/>
-<text text-anchor="start" x="962.5" y="-185.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">set user feedback on</text>
-<text text-anchor="start" x="962.5" y="-170.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">text</text>
-<text text-anchor="start" x="1032" y="-158.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="962.5" y="-185.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">set user feedback on</text>
+<text text-anchor="start" x="962.5" y="-170.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">text</text>
+<text text-anchor="start" x="1032" y="-158.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n12 -->
 <g id="node12" class="node">
 <title>n12</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1138,-277C1138,-277 944,-277 944,-277 938,-277 932,-271 932,-265 932,-265 932,-245 932,-245 932,-239 938,-233 944,-233 944,-233 1138,-233 1138,-233 1144,-233 1150,-239 1150,-245 1150,-245 1150,-265 1150,-265 1150,-271 1144,-277 1138,-277"/>
-<text text-anchor="start" x="946" y="-257" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">set user feedback on img</text>
-<text text-anchor="start" x="1032" y="-245.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="946" y="-257" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">set user feedback on img</text>
+<text text-anchor="start" x="1032" y="-245.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n13 -->
 <g id="node13" class="node">
 <title>n13</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1404,-198C1404,-198 1209,-198 1209,-198 1203,-198 1197,-192 1197,-186 1197,-186 1197,-166 1197,-166 1197,-160 1203,-154 1209,-154 1209,-154 1404,-154 1404,-154 1410,-154 1416,-160 1416,-166 1416,-166 1416,-186 1416,-186 1416,-192 1410,-198 1404,-198"/>
-<text text-anchor="start" x="1211" y="-178" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">No Operation, do nothing</text>
-<text text-anchor="start" x="1289.5" y="-166.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">no Op</text>
+<text text-anchor="start" x="1211" y="-178" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">No Operation, do nothing</text>
+<text text-anchor="start" x="1289.5" y="-166.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">no Op</text>
 </g>
 <!-- n14 -->
 <g id="node14" class="node">
 <title>n14</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2342,-176C2342,-176 2177,-176 2177,-176 2171,-176 2165,-170 2165,-164 2165,-164 2165,-114 2165,-114 2165,-108 2171,-102 2177,-102 2177,-102 2342,-102 2342,-102 2348,-102 2354,-108 2354,-114 2354,-114 2354,-164 2354,-164 2354,-170 2348,-176 2342,-176"/>
-<text text-anchor="start" x="2179" y="-156" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">text content prompt</text>
-<text text-anchor="start" x="2179" y="-141" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">selector(first creation</text>
-<text text-anchor="start" x="2179" y="-126" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">vs feedback)</text>
-<text text-anchor="start" x="2246" y="-114.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="2179" y="-156" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">text content prompt</text>
+<text text-anchor="start" x="2179" y="-141" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">selector(first creation</text>
+<text text-anchor="start" x="2179" y="-126" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">vs feedback)</text>
+<text text-anchor="start" x="2246" y="-114.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n15 -->
 <g id="node15" class="node">
 <title>n15</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3455,-219.5C3455,-219.5 3317,-219.5 3317,-219.5 3311,-219.5 3305,-213.5 3305,-207.5 3305,-207.5 3305,-172.5 3305,-172.5 3305,-166.5 3311,-160.5 3317,-160.5 3317,-160.5 3455,-160.5 3455,-160.5 3461,-160.5 3467,-166.5 3467,-172.5 3467,-172.5 3467,-207.5 3467,-207.5 3467,-213.5 3461,-219.5 3455,-219.5"/>
-<text text-anchor="start" x="3319" y="-199.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">first time img gen</text>
-<text text-anchor="start" x="3319" y="-184.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">prompt</text>
-<text text-anchor="start" x="3377" y="-172.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="3319" y="-199.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">first time img gen</text>
+<text text-anchor="start" x="3319" y="-184.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">prompt</text>
+<text text-anchor="start" x="3377" y="-172.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n16 -->
 <g id="node16" class="node">
 <title>n16</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1848.5,-161C1848.5,-161 1733.5,-161 1733.5,-161 1727.5,-161 1721.5,-155 1721.5,-149 1721.5,-149 1721.5,-129 1721.5,-129 1721.5,-123 1727.5,-117 1733.5,-117 1733.5,-117 1848.5,-117 1848.5,-117 1854.5,-117 1860.5,-123 1860.5,-129 1860.5,-129 1860.5,-149 1860.5,-149 1860.5,-155 1854.5,-161 1848.5,-161"/>
-<text text-anchor="start" x="1735.5" y="-141" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">path detection</text>
-<text text-anchor="start" x="1777.5" y="-129.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="1735.5" y="-141" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">path detection</text>
+<text text-anchor="start" x="1777.5" y="-129.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n17 -->
 <g id="node17" class="node">
 <title>n17</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3691,-231C3691,-231 3526,-231 3526,-231 3520,-231 3514,-225 3514,-219 3514,-219 3514,-169 3514,-169 3514,-163 3520,-157 3526,-157 3526,-157 3691,-157 3691,-157 3697,-157 3703,-163 3703,-169 3703,-169 3703,-219 3703,-219 3703,-225 3697,-231 3691,-231"/>
-<text text-anchor="start" x="3528" y="-211" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">img gen prompt</text>
-<text text-anchor="start" x="3528" y="-196" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">selector(first creation</text>
-<text text-anchor="start" x="3528" y="-181" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">vs img feedback)</text>
-<text text-anchor="start" x="3595" y="-169.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="3528" y="-211" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">img gen prompt</text>
+<text text-anchor="start" x="3528" y="-196" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">selector(first creation</text>
+<text text-anchor="start" x="3528" y="-181" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">vs img feedback)</text>
+<text text-anchor="start" x="3595" y="-169.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n18 -->
 <g id="node18" class="node">
 <title>n18</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M2589,-88C2589,-88 2427,-88 2427,-88 2421,-88 2415,-82 2415,-76 2415,-76 2415,-56 2415,-56 2415,-50 2421,-44 2427,-44 2427,-44 2589,-44 2589,-44 2595,-44 2601,-50 2601,-56 2601,-56 2601,-76 2601,-76 2601,-82 2595,-88 2589,-88"/>
-<text text-anchor="start" x="2429" y="-68" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Content writer Agent</text>
-<text text-anchor="start" x="2492" y="-56.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+<text text-anchor="start" x="2429" y="-68" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Content writer Agent</text>
+<text text-anchor="start" x="2492" y="-56.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">agent</text>
 </g>
 <!-- n19 -->
 <g id="node19" class="node">
 <title>n19</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M2356,-75C2356,-75 2163,-75 2163,-75 2157,-75 2151,-69 2151,-63 2151,-63 2151,-43 2151,-43 2151,-37 2157,-31 2163,-31 2163,-31 2356,-31 2356,-31 2362,-31 2368,-37 2368,-43 2368,-43 2368,-63 2368,-63 2368,-69 2362,-75 2356,-75"/>
-<text text-anchor="start" x="2165" y="-55" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Structured Output Parser</text>
-<text text-anchor="start" x="2191.5" y="-43.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">output Parser Structured</text>
+<text text-anchor="start" x="2165" y="-55" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Structured Output Parser</text>
+<text text-anchor="start" x="2191.5" y="-43.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">output Parser Structured</text>
 </g>
 <!-- n20 -->
 <g id="node20" class="node">
 <title>n20</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1624,-161C1624,-161 1490,-161 1490,-161 1484,-161 1478,-155 1478,-149 1478,-149 1478,-129 1478,-129 1478,-123 1484,-117 1490,-117 1490,-117 1624,-117 1624,-117 1630,-117 1636,-123 1636,-129 1636,-129 1636,-149 1636,-149 1636,-155 1630,-161 1624,-161"/>
-<text text-anchor="start" x="1492" y="-141" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">set company info</text>
-<text text-anchor="start" x="1548" y="-129.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="1492" y="-141" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">set company info</text>
+<text text-anchor="start" x="1548" y="-129.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n21 -->
 <g id="node21" class="node">
 <title>n21</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1377,-123C1377,-123 1236,-123 1236,-123 1230,-123 1224,-117 1224,-111 1224,-111 1224,-91 1224,-91 1224,-85 1230,-79 1236,-79 1236,-79 1377,-79 1377,-79 1383,-79 1389,-85 1389,-91 1389,-91 1389,-111 1389,-111 1389,-117 1383,-123 1377,-123"/>
-<text text-anchor="start" x="1238" y="-103" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">set initial prompts</text>
-<text text-anchor="start" x="1297.5" y="-91.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="1238" y="-103" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">set initial prompts</text>
+<text text-anchor="start" x="1297.5" y="-91.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n22 -->
 <g id="node22" class="node">
 <title>n22</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5732,-288C5732,-288 5522,-288 5522,-288 5516,-288 5510,-282 5510,-276 5510,-276 5510,-256 5510,-256 5510,-250 5516,-244 5522,-244 5522,-244 5732,-244 5732,-244 5738,-244 5744,-250 5744,-256 5744,-256 5744,-276 5744,-276 5744,-282 5738,-288 5732,-288"/>
-<text text-anchor="start" x="5524" y="-268" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Save Image to imgbb.com3</text>
-<text text-anchor="start" x="5591" y="-256.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+<text text-anchor="start" x="5524" y="-268" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Save Image to imgbb.com3</text>
+<text text-anchor="start" x="5591" y="-256.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request</text>
 </g>
 <!-- n23 -->
 <g id="node23" class="node">
 <title>n23</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M6069,-216.5C6069,-216.5 5925,-216.5 5925,-216.5 5919,-216.5 5913,-210.5 5913,-204.5 5913,-204.5 5913,-169.5 5913,-169.5 5913,-163.5 5919,-157.5 5925,-157.5 5925,-157.5 6069,-157.5 6069,-157.5 6075,-157.5 6081,-163.5 6081,-169.5 6081,-169.5 6081,-204.5 6081,-204.5 6081,-210.5 6075,-216.5 6069,-216.5"/>
-<text text-anchor="start" x="5927" y="-196.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">first time gen , or</text>
-<text text-anchor="start" x="5927" y="-181.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">feedback re gen?1</text>
-<text text-anchor="start" x="5979" y="-169.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">switch</text>
+<text text-anchor="start" x="5927" y="-196.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">first time gen , or</text>
+<text text-anchor="start" x="5927" y="-181.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">feedback re gen?1</text>
+<text text-anchor="start" x="5979" y="-169.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">switch</text>
 </g>
 <!-- n24 -->
 <g id="node24" class="node">
 <title>n24</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M5854,-209C5854,-209 5803,-209 5803,-209 5797,-209 5791,-203 5791,-197 5791,-197 5791,-177 5791,-177 5791,-171 5797,-165 5803,-165 5803,-165 5854,-165 5854,-165 5860,-165 5866,-171 5866,-177 5866,-177 5866,-197 5866,-197 5866,-203 5860,-209 5854,-209"/>
-<text text-anchor="start" x="5805" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Merge</text>
-<text text-anchor="start" x="5810.5" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">merge</text>
+<text text-anchor="start" x="5805" y="-189" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Merge</text>
+<text text-anchor="start" x="5810.5" y="-177.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">merge</text>
 </g>
 <!-- n25 -->
 <g id="node25" class="node">
 <title>n25</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M859.5,-276.5C859.5,-276.5 692.5,-276.5 692.5,-276.5 686.5,-276.5 680.5,-270.5 680.5,-264.5 680.5,-264.5 680.5,-229.5 680.5,-229.5 680.5,-223.5 686.5,-217.5 692.5,-217.5 692.5,-217.5 859.5,-217.5 859.5,-217.5 865.5,-217.5 871.5,-223.5 871.5,-229.5 871.5,-229.5 871.5,-264.5 871.5,-264.5 871.5,-270.5 865.5,-276.5 859.5,-276.5"/>
-<text text-anchor="start" x="694.5" y="-256.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">if it is feedback about</text>
-<text text-anchor="start" x="694.5" y="-241.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">text</text>
-<text text-anchor="start" x="772.5" y="-229.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="694.5" y="-256.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">if it is feedback about</text>
+<text text-anchor="start" x="694.5" y="-241.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">text</text>
+<text text-anchor="start" x="772.5" y="-229.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n26 -->
 <g id="node26" class="node">
 <title>n26</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6305,-209C6305,-209 6140,-209 6140,-209 6134,-209 6128,-203 6128,-197 6128,-197 6128,-177 6128,-177 6128,-171 6134,-165 6140,-165 6140,-165 6305,-165 6305,-165 6311,-165 6317,-171 6317,-177 6317,-177 6317,-197 6317,-197 6317,-203 6311,-209 6305,-209"/>
-<text text-anchor="start" x="6142" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update row in sheet1</text>
-<text text-anchor="start" x="6183" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="6142" y="-189" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Update row in sheet1</text>
+<text text-anchor="start" x="6183" y="-177.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n27 -->
 <g id="node27" class="node">
 <title>n27</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M2092,-44C2092,-44 1943,-44 1943,-44 1937,-44 1931,-38 1931,-32 1931,-32 1931,-12 1931,-12 1931,-6 1937,0 1943,0 1943,0 2092,0 2092,0 2098,0 2104,-6 2104,-12 2104,-12 2104,-32 2104,-32 2104,-38 2098,-44 2092,-44"/>
-<text text-anchor="start" x="1945" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">OpenAI Chat Model</text>
-<text text-anchor="start" x="1972" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
+<text text-anchor="start" x="1945" y="-24" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">OpenAI Chat Model</text>
+<text text-anchor="start" x="1972" y="-12.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
 </g>
 <!-- n28 -->
 <g id="node28" class="node">
 <title>n28</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6305,-138C6305,-138 6140,-138 6140,-138 6134,-138 6128,-132 6128,-126 6128,-126 6128,-106 6128,-106 6128,-100 6134,-94 6140,-94 6140,-94 6305,-94 6305,-94 6311,-94 6317,-100 6317,-106 6317,-106 6317,-126 6317,-126 6317,-132 6311,-138 6305,-138"/>
-<text text-anchor="start" x="6142" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update row in sheet2</text>
-<text text-anchor="start" x="6183" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="6142" y="-118" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Update row in sheet2</text>
+<text text-anchor="start" x="6183" y="-106.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n29 -->
 <g id="node29" class="node">
 <title>n29</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6540,-138C6540,-138 6381,-138 6381,-138 6375,-138 6369,-132 6369,-126 6369,-126 6369,-106 6369,-106 6369,-100 6375,-94 6381,-94 6381,-94 6540,-94 6540,-94 6546,-94 6552,-100 6552,-106 6552,-106 6552,-126 6552,-126 6552,-132 6546,-138 6540,-138"/>
-<text text-anchor="start" x="6383" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab row to fill email</text>
-<text text-anchor="start" x="6421" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="6383" y="-118" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">grab row to fill email</text>
+<text text-anchor="start" x="6421" y="-106.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n30 -->
 <g id="node30" class="node">
 <title>n30</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6545,-209C6545,-209 6376,-209 6376,-209 6370,-209 6364,-203 6364,-197 6364,-197 6364,-177 6364,-177 6364,-171 6370,-165 6376,-165 6376,-165 6545,-165 6545,-165 6551,-165 6557,-171 6557,-177 6557,-177 6557,-197 6557,-197 6557,-203 6551,-209 6545,-209"/>
-<text text-anchor="start" x="6378" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab row to fill email1</text>
-<text text-anchor="start" x="6421" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="6378" y="-189" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">grab row to fill email1</text>
+<text text-anchor="start" x="6421" y="-177.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n31 -->
 <g id="node31" class="node">
 <title>n31</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M5037,-223.5C5037,-223.5 4897,-223.5 4897,-223.5 4891,-223.5 4885,-217.5 4885,-211.5 4885,-211.5 4885,-176.5 4885,-176.5 4885,-170.5 4891,-164.5 4897,-164.5 4897,-164.5 5037,-164.5 5037,-164.5 5043,-164.5 5049,-170.5 5049,-176.5 5049,-176.5 5049,-211.5 5049,-211.5 5049,-217.5 5043,-223.5 5037,-223.5"/>
-<text text-anchor="start" x="4899" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">if it is 1st creation</text>
-<text text-anchor="start" x="4899" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">generate new ID</text>
-<text text-anchor="start" x="4963.5" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="4899" y="-203.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">if it is 1st creation</text>
+<text text-anchor="start" x="4899" y="-188.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">generate new ID</text>
+<text text-anchor="start" x="4963.5" y="-176.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n32 -->
 <g id="node32" class="node">
 <title>n32</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M5300,-220.5C5300,-220.5 5127,-220.5 5127,-220.5 5121,-220.5 5115,-214.5 5115,-208.5 5115,-208.5 5115,-173.5 5115,-173.5 5115,-167.5 5121,-161.5 5127,-161.5 5127,-161.5 5300,-161.5 5300,-161.5 5306,-161.5 5312,-167.5 5312,-173.5 5312,-173.5 5312,-208.5 5312,-208.5 5312,-214.5 5306,-220.5 5300,-220.5"/>
-<text text-anchor="start" x="5129" y="-200.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">get existing ID (serves</text>
-<text text-anchor="start" x="5129" y="-185.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">as img&amp;Row ID )</text>
-<text text-anchor="start" x="5204.5" y="-173.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="5129" y="-200.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">get existing ID (serves</text>
+<text text-anchor="start" x="5129" y="-185.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">as img&amp;Row ID )</text>
+<text text-anchor="start" x="5204.5" y="-173.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n33 -->
 <g id="node33" class="node">
 <title>n33</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M5451,-250C5451,-250 5390,-250 5390,-250 5384,-250 5378,-244 5378,-238 5378,-238 5378,-218 5378,-218 5378,-212 5384,-206 5390,-206 5390,-206 5451,-206 5451,-206 5457,-206 5463,-212 5463,-218 5463,-218 5463,-238 5463,-238 5463,-244 5457,-250 5451,-250"/>
-<text text-anchor="start" x="5392" y="-230" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Merge2</text>
-<text text-anchor="start" x="5402.5" y="-218.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">merge</text>
+<text text-anchor="start" x="5392" y="-230" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Merge2</text>
+<text text-anchor="start" x="5402.5" y="-218.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">merge</text>
 </g>
 <!-- n34 -->
 <g id="node34" class="node">
 <title>n34</title>
 <path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M198,-319.5C198,-319.5 12,-319.5 12,-319.5 6,-319.5 0,-313.5 0,-307.5 0,-307.5 0,-272.5 0,-272.5 0,-266.5 6,-260.5 12,-260.5 12,-260.5 198,-260.5 198,-260.5 204,-260.5 210,-266.5 210,-272.5 210,-272.5 210,-307.5 210,-307.5 210,-313.5 204,-319.5 198,-319.5"/>
-<text text-anchor="start" x="14" y="-299.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">on user filled content</text>
-<text text-anchor="start" x="14" y="-284.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">approve/rejection FORM</text>
-<text text-anchor="start" x="80.5" y="-272.7" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">webhook</text>
+<text text-anchor="start" x="14" y="-299.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">on user filled content</text>
+<text text-anchor="start" x="14" y="-284.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">approve/rejection FORM</text>
+<text text-anchor="start" x="80.5" y="-272.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#85daca">webhook</text>
 </g>
 <!-- n35 -->
 <g id="node35" class="node">
 <title>n35</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M359,-312C359,-312 269,-312 269,-312 263,-312 257,-306 257,-300 257,-300 257,-280 257,-280 257,-274 263,-268 269,-268 269,-268 359,-268 359,-268 365,-268 371,-274 371,-280 371,-280 371,-300 371,-300 371,-306 365,-312 359,-312"/>
-<text text-anchor="start" x="271" y="-292" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">If approved</text>
-<text text-anchor="start" x="310.5" y="-280.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="271" y="-292" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">If approved</text>
+<text text-anchor="start" x="310.5" y="-280.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n36 -->
 <g id="node36" class="node">
 <title>n36</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M6743,-280C6743,-280 6638,-280 6638,-280 6632,-280 6626,-274 6626,-268 6626,-268 6626,-248 6626,-248 6626,-242 6632,-236 6638,-236 6638,-236 6743,-236 6743,-236 6749,-236 6755,-242 6755,-248 6755,-248 6755,-268 6755,-268 6755,-274 6749,-280 6743,-280"/>
-<text text-anchor="start" x="6640" y="-260" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">log extradata</text>
-<text text-anchor="start" x="6651" y="-248.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="6640" y="-260" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">log extradata</text>
+<text text-anchor="start" x="6651" y="-248.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n37 -->
 <g id="node37" class="node">
 <title>n37</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6991,-209C6991,-209 6841,-209 6841,-209 6835,-209 6829,-203 6829,-197 6829,-197 6829,-177 6829,-177 6829,-171 6835,-165 6841,-165 6841,-165 6991,-165 6991,-165 6997,-165 7003,-171 7003,-177 7003,-177 7003,-197 7003,-197 7003,-203 6997,-209 6991,-209"/>
-<text text-anchor="start" x="6843" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Reply to a message</text>
-<text text-anchor="start" x="6900.5" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+<text text-anchor="start" x="6843" y="-189" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Reply to a message</text>
+<text text-anchor="start" x="6900.5" y="-177.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">gmail</text>
 </g>
 <!-- n38 -->
 <g id="node38" class="node">
 <title>n38</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6996,-138C6996,-138 6836,-138 6836,-138 6830,-138 6824,-132 6824,-126 6824,-126 6824,-106 6824,-106 6824,-100 6830,-94 6836,-94 6836,-94 6996,-94 6996,-94 7002,-94 7008,-100 7008,-106 7008,-106 7008,-126 7008,-126 7008,-132 7002,-138 6996,-138"/>
-<text text-anchor="start" x="6838" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Reply to a message1</text>
-<text text-anchor="start" x="6900.5" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">gmail</text>
+<text text-anchor="start" x="6838" y="-118" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Reply to a message1</text>
+<text text-anchor="start" x="6900.5" y="-106.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">gmail</text>
 </g>
 <!-- n39 -->
 <g id="node39" class="node">
 <title>n39</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6760,-209C6760,-209 6621,-209 6621,-209 6615,-209 6609,-203 6609,-197 6609,-197 6609,-177 6609,-177 6609,-171 6615,-165 6621,-165 6621,-165 6760,-165 6760,-165 6766,-165 6772,-171 6772,-177 6772,-177 6772,-197 6772,-197 6772,-203 6766,-209 6760,-209"/>
-<text text-anchor="start" x="6623" y="-189" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">sheet row to JSON</text>
-<text text-anchor="start" x="6677" y="-177.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="6623" y="-189" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">sheet row to JSON</text>
+<text text-anchor="start" x="6677" y="-177.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n40 -->
 <g id="node40" class="node">
 <title>n40</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M6765,-138C6765,-138 6616,-138 6616,-138 6610,-138 6604,-132 6604,-126 6604,-126 6604,-106 6604,-106 6604,-100 6610,-94 6616,-94 6616,-94 6765,-94 6765,-94 6771,-94 6777,-100 6777,-106 6777,-106 6777,-126 6777,-126 6777,-132 6771,-138 6765,-138"/>
-<text text-anchor="start" x="6618" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">sheet row to JSON1</text>
-<text text-anchor="start" x="6677" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="6618" y="-118" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">sheet row to JSON1</text>
+<text text-anchor="start" x="6677" y="-106.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n41 -->
 <g id="node41" class="node">
 <title>n41</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4582,-216C4582,-216 4464,-216 4464,-216 4458,-216 4452,-210 4452,-204 4452,-204 4452,-184 4452,-184 4452,-178 4458,-172 4464,-172 4464,-172 4582,-172 4582,-172 4588,-172 4594,-178 4594,-184 4594,-184 4594,-204 4594,-204 4594,-210 4588,-216 4582,-216"/>
-<text text-anchor="start" x="4466" y="-196" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">HTTP Request1</text>
-<text text-anchor="start" x="4487" y="-184.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+<text text-anchor="start" x="4466" y="-196" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">HTTP Request1</text>
+<text text-anchor="start" x="4487" y="-184.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request</text>
 </g>
 <!-- n42 -->
 <g id="node42" class="node">
 <title>n42</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4826,-223.5C4826,-223.5 4653,-223.5 4653,-223.5 4647,-223.5 4641,-217.5 4641,-211.5 4641,-211.5 4641,-176.5 4641,-176.5 4641,-170.5 4647,-164.5 4653,-164.5 4653,-164.5 4826,-164.5 4826,-164.5 4832,-164.5 4838,-170.5 4838,-176.5 4838,-176.5 4838,-211.5 4838,-211.5 4838,-217.5 4832,-223.5 4826,-223.5"/>
-<text text-anchor="start" x="4655" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">convert base64 img to</text>
-<text text-anchor="start" x="4655" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">binary img</text>
-<text text-anchor="start" x="4726" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="4655" y="-203.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">convert base64 img to</text>
+<text text-anchor="start" x="4655" y="-188.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">binary img</text>
+<text text-anchor="start" x="4726" y="-176.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n43 -->
 <g id="node43" class="node">
 <title>n43</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M3917,-223.5C3917,-223.5 3762,-223.5 3762,-223.5 3756,-223.5 3750,-217.5 3750,-211.5 3750,-211.5 3750,-176.5 3750,-176.5 3750,-170.5 3756,-164.5 3762,-164.5 3762,-164.5 3917,-164.5 3917,-164.5 3923,-164.5 3929,-170.5 3929,-176.5 3929,-176.5 3929,-211.5 3929,-211.5 3929,-217.5 3923,-223.5 3917,-223.5"/>
-<text text-anchor="start" x="3764" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">remove problematic</text>
-<text text-anchor="start" x="3764" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">characters</text>
-<text text-anchor="start" x="3826" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="3764" y="-203.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">remove problematic</text>
+<text text-anchor="start" x="3764" y="-188.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">characters</text>
+<text text-anchor="start" x="3826" y="-176.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n44 -->
 <g id="node44" class="node">
 <title>n44</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M4167,-223.5C4167,-223.5 3988,-223.5 3988,-223.5 3982,-223.5 3976,-217.5 3976,-211.5 3976,-211.5 3976,-176.5 3976,-176.5 3976,-170.5 3982,-164.5 3988,-164.5 3988,-164.5 4167,-164.5 4167,-164.5 4173,-164.5 4179,-170.5 4179,-176.5 4179,-176.5 4179,-211.5 4179,-211.5 4179,-217.5 4173,-223.5 4167,-223.5"/>
-<text text-anchor="start" x="3990" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">craft an image creation</text>
-<text text-anchor="start" x="3990" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">prompt</text>
-<text text-anchor="start" x="4056.5" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">open Ai</text>
+<text text-anchor="start" x="3990" y="-203.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">craft an image creation</text>
+<text text-anchor="start" x="3990" y="-188.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">prompt</text>
+<text text-anchor="start" x="4056.5" y="-176.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">open Ai</text>
 </g>
 <!-- n45 -->
 <g id="node45" class="node">
 <title>n45</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M4393,-223.5C4393,-223.5 4238,-223.5 4238,-223.5 4232,-223.5 4226,-217.5 4226,-211.5 4226,-211.5 4226,-176.5 4226,-176.5 4226,-170.5 4232,-164.5 4238,-164.5 4238,-164.5 4393,-164.5 4393,-164.5 4399,-164.5 4405,-170.5 4405,-176.5 4405,-176.5 4405,-211.5 4405,-211.5 4405,-217.5 4399,-223.5 4393,-223.5"/>
-<text text-anchor="start" x="4240" y="-203.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">remove problematic</text>
-<text text-anchor="start" x="4240" y="-188.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">characters1</text>
-<text text-anchor="start" x="4302" y="-176.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="4240" y="-203.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">remove problematic</text>
+<text text-anchor="start" x="4240" y="-188.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">characters1</text>
+<text text-anchor="start" x="4302" y="-176.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n46 -->
 <g id="node46" class="node">
 <title>n46</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M873,-362.5C873,-362.5 679,-362.5 679,-362.5 673,-362.5 667,-356.5 667,-350.5 667,-350.5 667,-315.5 667,-315.5 667,-309.5 673,-303.5 679,-303.5 679,-303.5 873,-303.5 873,-303.5 879,-303.5 885,-309.5 885,-315.5 885,-315.5 885,-350.5 885,-350.5 885,-356.5 879,-362.5 873,-362.5"/>
-<text text-anchor="start" x="681" y="-342.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab the row of approved</text>
-<text text-anchor="start" x="681" y="-327.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">content</text>
-<text text-anchor="start" x="736.5" y="-315.7" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="681" y="-342.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">grab the row of approved</text>
+<text text-anchor="start" x="681" y="-327.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">content</text>
+<text text-anchor="start" x="736.5" y="-315.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n47 -->
 <g id="node47" class="node">
 <title>n47</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1872,-354C1872,-354 1710,-354 1710,-354 1704,-354 1698,-348 1698,-342 1698,-342 1698,-322 1698,-322 1698,-316 1704,-310 1710,-310 1710,-310 1872,-310 1872,-310 1878,-310 1884,-316 1884,-322 1884,-322 1884,-342 1884,-342 1884,-348 1878,-354 1872,-354"/>
-<text text-anchor="start" x="1712" y="-334" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">get the image binary</text>
-<text text-anchor="start" x="1755" y="-322.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+<text text-anchor="start" x="1712" y="-334" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">get the image binary</text>
+<text text-anchor="start" x="1755" y="-322.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request</text>
 </g>
 <!-- n48 -->
 <g id="node48" class="node">
 <title>n48</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1639,-361.5C1639,-361.5 1475,-361.5 1475,-361.5 1469,-361.5 1463,-355.5 1463,-349.5 1463,-349.5 1463,-314.5 1463,-314.5 1463,-308.5 1469,-302.5 1475,-302.5 1475,-302.5 1639,-302.5 1639,-302.5 1645,-302.5 1651,-308.5 1651,-314.5 1651,-314.5 1651,-349.5 1651,-349.5 1651,-355.5 1645,-361.5 1639,-361.5"/>
-<text text-anchor="start" x="1477" y="-341.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">compine posts text &amp;</text>
-<text text-anchor="start" x="1477" y="-326.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">hashtags</text>
-<text text-anchor="start" x="1548" y="-314.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="1477" y="-341.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">compine posts text &amp;</text>
+<text text-anchor="start" x="1477" y="-326.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">hashtags</text>
+<text text-anchor="start" x="1548" y="-314.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n49 -->
 <g id="node49" class="node">
 <title>n49</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1104,-355C1104,-355 978,-355 978,-355 972,-355 966,-349 966,-343 966,-343 966,-323 966,-323 966,-317 972,-311 978,-311 978,-311 1104,-311 1104,-311 1110,-311 1116,-317 1116,-323 1116,-323 1116,-343 1116,-343 1116,-349 1110,-355 1104,-355"/>
-<text text-anchor="start" x="980" y="-335" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">instant posting?</text>
-<text text-anchor="start" x="1037.5" y="-323.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="980" y="-335" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">instant posting?</text>
+<text text-anchor="start" x="1037.5" y="-323.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n50 -->
 <g id="node50" class="node">
 <title>n50</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M2309.5,-247C2309.5,-247 2209.5,-247 2209.5,-247 2203.5,-247 2197.5,-241 2197.5,-235 2197.5,-235 2197.5,-215 2197.5,-215 2197.5,-209 2203.5,-203 2209.5,-203 2209.5,-203 2309.5,-203 2309.5,-203 2315.5,-203 2321.5,-209 2321.5,-215 2321.5,-215 2321.5,-235 2321.5,-235 2321.5,-241 2315.5,-247 2309.5,-247"/>
-<text text-anchor="start" x="2211.5" y="-227" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">grab the row</text>
-<text text-anchor="start" x="2220" y="-215.2" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="2211.5" y="-227" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">grab the row</text>
+<text text-anchor="start" x="2220" y="-215.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n51 -->
 <g id="node51" class="node">
 <title>n51</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M3025,-180.5C3025,-180.5 2861,-180.5 2861,-180.5 2855,-180.5 2849,-174.5 2849,-168.5 2849,-168.5 2849,-133.5 2849,-133.5 2849,-127.5 2855,-121.5 2861,-121.5 2861,-121.5 3025,-121.5 3025,-121.5 3031,-121.5 3037,-127.5 3037,-133.5 3037,-133.5 3037,-168.5 3037,-168.5 3037,-174.5 3031,-180.5 3025,-180.5"/>
-<text text-anchor="start" x="2863" y="-160.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">standardized content</text>
-<text text-anchor="start" x="2863" y="-145.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">field</text>
-<text text-anchor="start" x="2925" y="-133.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">merge</text>
+<text text-anchor="start" x="2863" y="-160.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">standardized content</text>
+<text text-anchor="start" x="2863" y="-145.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">field</text>
+<text text-anchor="start" x="2925" y="-133.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">merge</text>
 </g>
 <!-- n52 -->
 <g id="node52" class="node">
 <title>n52</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2785,-138C2785,-138 2665,-138 2665,-138 2659,-138 2653,-132 2653,-126 2653,-126 2653,-106 2653,-106 2653,-100 2659,-94 2665,-94 2665,-94 2785,-94 2785,-94 2791,-94 2797,-100 2797,-106 2797,-106 2797,-126 2797,-126 2797,-132 2791,-138 2785,-138"/>
-<text text-anchor="start" x="2667" y="-118" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">extract content</text>
-<text text-anchor="start" x="2716" y="-106.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="2667" y="-118" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">extract content</text>
+<text text-anchor="start" x="2716" y="-106.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n53 -->
 <g id="node53" class="node">
 <title>n53</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2790,-234C2790,-234 2660,-234 2660,-234 2654,-234 2648,-228 2648,-222 2648,-222 2648,-202 2648,-202 2648,-196 2654,-190 2660,-190 2660,-190 2790,-190 2790,-190 2796,-190 2802,-196 2802,-202 2802,-202 2802,-222 2802,-222 2802,-228 2796,-234 2790,-234"/>
-<text text-anchor="start" x="2662" y="-214" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">extract content1</text>
-<text text-anchor="start" x="2716" y="-202.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="2662" y="-214" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">extract content1</text>
+<text text-anchor="start" x="2716" y="-202.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n54 -->
 <g id="node54" class="node">
 <title>n54</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M3246,-180.5C3246,-180.5 3096,-180.5 3096,-180.5 3090,-180.5 3084,-174.5 3084,-168.5 3084,-168.5 3084,-133.5 3084,-133.5 3084,-127.5 3090,-121.5 3096,-121.5 3096,-121.5 3246,-121.5 3246,-121.5 3252,-121.5 3258,-127.5 3258,-133.5 3258,-133.5 3258,-168.5 3258,-168.5 3258,-174.5 3252,-180.5 3246,-180.5"/>
-<text text-anchor="start" x="3098" y="-160.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">if img generation is</text>
-<text text-anchor="start" x="3098" y="-145.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">needed</text>
-<text text-anchor="start" x="3167.5" y="-133.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="3098" y="-160.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">if img generation is</text>
+<text text-anchor="start" x="3098" y="-145.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">needed</text>
+<text text-anchor="start" x="3167.5" y="-133.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n55 -->
 <g id="node55" class="node">
 <title>n55</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1325.5,-386C1325.5,-386 1287.5,-386 1287.5,-386 1281.5,-386 1275.5,-380 1275.5,-374 1275.5,-374 1275.5,-354 1275.5,-354 1275.5,-348 1281.5,-342 1287.5,-342 1287.5,-342 1325.5,-342 1325.5,-342 1331.5,-342 1337.5,-348 1337.5,-354 1337.5,-354 1337.5,-374 1337.5,-374 1337.5,-380 1331.5,-386 1325.5,-386"/>
-<text text-anchor="start" x="1289.5" y="-366" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Wait</text>
-<text text-anchor="start" x="1294.5" y="-354.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">wait</text>
+<text text-anchor="start" x="1289.5" y="-366" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Wait</text>
+<text text-anchor="start" x="1294.5" y="-354.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">wait</text>
 </g>
 </g>
 </svg>

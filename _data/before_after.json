@@ -2,7 +2,7 @@
   "recruiting": {
     "before": {
       "en": "CVs arrived from Google Drive, the company website and a job platform. Some were scans, and some candidates had applied more than once.",
-      "ar": "كانت السير الذاتية تصل من Google Drive وموقع الشركة ومنصة توظيف. وكان بعضها ممسوحًا ضوئيًا، وبعض الطلبات مكررًا."
+      "ar": "كانت السير الذاتية تصل من Google Drive وموقع الشركة ومنصة توظيف. وكان بعضها ممسوحًا ضوئيًا، وبعض الطلبات مكرّرًا."
     },
     "after": {
       "en": ["One structured profile per candidate, including scanned CVs", "Candidates filtered by the job rules, then scored for the team to review", "Interview emails for the shortlist, and an alert if a workflow fails"],
@@ -11,8 +11,8 @@
   },
   "leads": {
     "before": {
-      "en": "The sales team needed business contacts it could reach in six Gulf countries, without searching for them by hand.",
-      "ar": "احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في ست دول خليجية، دون البحث عنها يدويًا."
+      "en": "The sales team needed business contacts it could reach in six Gulf countries.",
+      "ar": "احتاج فريق المبيعات إلى جهات اتصال تجارية يمكن الوصول إليها في ست دول خليجية."
     },
     "after": {
       "en": ["A scheduled search that adds new leads to a shared CRM pool", "Existing records skipped before any paid credit is used", "Daily and weekly reports, with alerts for low credit or a failed workflow"],

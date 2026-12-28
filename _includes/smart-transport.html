@@ -27,7 +27,8 @@
     <summary><span>{% if page.lang == "en" %}Follow a passenger booking{% else %}تتبّع حجز راكب{% endif %}</span></summary>
     <div class="practice-inner">
      <p><span>{% if page.lang == "en" %}Illustrative conversation for a trip with no remaining seats.{% else %}محادثة تجريبية لرحلة اكتمل عدد ركابها.{% endif %}</span></p>
-     <ol><li><span>{% if page.lang == "en" %}Passenger · I need one seat on the morning trip.{% else %}الراكب · أحتاج مقعدًا واحدًا في الرحلة الصباحية.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Assistant · That trip is full. Would you like the next departure?{% else %}المساعد · اكتملت مقاعد الرحلة. هل يناسبك الموعد التالي؟{% endif %}</span></li><li><span>{% if page.lang == "en" %}Passenger · Show me the time before I confirm. No seat has been booked yet.{% else %}الراكب · اعرض الموعد قبل التأكيد. يبقى الحجز معلّقًا إلى أن يختار الراكب رحلة متاحة.{% endif %}</span></li></ol>
+     <ol><li><span>{% if page.lang == "en" %}Passenger · I need one seat on the morning trip.{% else %}الراكب · أحتاج مقعدًا واحدًا في الرحلة الصباحية.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Assistant · That trip is full. Would you like the next departure?{% else %}المساعد · اكتملت مقاعد الرحلة. هل يناسبك الموعد التالي؟{% endif %}</span></li><li><span>{% if page.lang == "en" %}Passenger · Show me the time before I confirm.{% else %}الراكب · اعرض لي الموعد قبل أن أؤكّد.{% endif %}</span></li></ol>
+     <p><span>{% if page.lang == "en" %}No seat has been booked at this point.{% else %}لم يُحجز أي مقعد حتى هذه اللحظة.{% endif %}</span></p>
     </div>
    </details>
 
@@ -40,9 +41,9 @@
   <div class="transport-gallery">
    {% for shot in site.data.transport_images %}
    <figure class="workflow-image">
-    <a class="workflow-image-link" data-workflow-image href="/assets/img/smart-transport/{{ shot.file }}.webp">
-     <img src="/assets/thumb/smart-transport/{{ shot.file }}.webp" width="{{ shot.width }}" height="{{ shot.height }}" alt="{{ shot.title[page.lang] | escape }}" loading="lazy">
-     <span class="workflow-open"><span>{% if page.lang == "en" %}Open and zoom{% else %}افتح الصورة وكبّرها{% endif %}</span></span>
+    <a class="workflow-image-link" data-workflow-image data-width="{{ shot.width }}" data-height="{{ shot.height }}" href="/assets/img/smart-transport/{{ shot.file }}.webp">
+     <img src="/assets/thumb/smart-transport/{{ shot.file }}.webp" width="960" height="600" alt="{{ shot.title[page.lang] | escape }}" loading="lazy">
+     <span class="workflow-open"><span>{% if page.lang == "en" %}Close-up · open the full screen{% else %}لقطة مقرّبة · افتح الشاشة كاملة{% endif %}</span></span>
     </a>
     <figcaption class="transport-caption">
      <strong><span>{{ shot.title[page.lang] | escape }}</span></strong>

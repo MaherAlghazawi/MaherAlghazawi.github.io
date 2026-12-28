@@ -3,7 +3,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 1021.2)">
 <title>workflow</title>
 <polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-1021.2 2439.2,-1021.2 2439.2,25.2 -25.2,25.2"/>
-<text text-anchor="middle" x="1207" y="-972.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">WhatsApp sales and support assistant</text>
+<text text-anchor="middle" x="1207" y="-972.8" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="24.00" fill="#e8eff6">WhatsApp sales and support assistant</text>
 <!-- n0&#45;&gt;n1 -->
 <g id="edge0" class="edge">
 <title>n0&#45;&gt;n1</title>
@@ -260,295 +260,295 @@
 <g id="node0" class="node">
 <title>n0</title>
 <path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M613.5,-571C613.5,-571 457.5,-571 457.5,-571 451.5,-571 445.5,-565 445.5,-559 445.5,-559 445.5,-539 445.5,-539 445.5,-533 451.5,-527 457.5,-527 457.5,-527 613.5,-527 613.5,-527 619.5,-527 625.5,-533 625.5,-539 625.5,-539 625.5,-559 625.5,-559 625.5,-565 619.5,-571 613.5,-571"/>
-<text text-anchor="start" x="459.5" y="-551" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">WhatsApp Incoming</text>
-<text text-anchor="start" x="481.5" y="-539.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">webhook · Disabled</text>
+<text text-anchor="start" x="459.5" y="-551" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">WhatsApp Incoming</text>
+<text text-anchor="start" x="481.5" y="-539.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#85daca">webhook · Disabled</text>
 </g>
 <!-- n1 -->
 <g id="node1" class="node">
 <title>n1</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M843,-607C843,-607 715,-607 715,-607 709,-607 703,-601 703,-595 703,-595 703,-575 703,-575 703,-569 709,-563 715,-563 715,-563 843,-563 843,-563 849,-563 855,-569 855,-575 855,-575 855,-595 855,-595 855,-601 849,-607 843,-607"/>
-<text text-anchor="start" x="717" y="-587" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Extract Message</text>
-<text text-anchor="start" x="770" y="-575.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="717" y="-587" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Extract Message</text>
+<text text-anchor="start" x="770" y="-575.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n2 -->
 <g id="node2" class="node">
 <title>n2</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1335,-536C1335,-536 1266,-536 1266,-536 1260,-536 1254,-530 1254,-524 1254,-524 1254,-504 1254,-504 1254,-498 1260,-492 1266,-492 1266,-492 1335,-492 1335,-492 1341,-492 1347,-498 1347,-504 1347,-504 1347,-524 1347,-524 1347,-530 1341,-536 1335,-536"/>
-<text text-anchor="start" x="1268" y="-516" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">AI Agent</text>
-<text text-anchor="start" x="1284.5" y="-504.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+<text text-anchor="start" x="1268" y="-516" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">AI Agent</text>
+<text text-anchor="start" x="1284.5" y="-504.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">agent</text>
 </g>
 <!-- n3 -->
 <g id="node3" class="node">
 <title>n3</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1649.5,-571C1649.5,-571 1478.5,-571 1478.5,-571 1472.5,-571 1466.5,-565 1466.5,-559 1466.5,-559 1466.5,-539 1466.5,-539 1466.5,-533 1472.5,-527 1478.5,-527 1478.5,-527 1649.5,-527 1649.5,-527 1655.5,-527 1661.5,-533 1661.5,-539 1661.5,-539 1661.5,-559 1661.5,-559 1661.5,-565 1655.5,-571 1649.5,-571"/>
-<text text-anchor="start" x="1480.5" y="-551" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send WhatsApp Reply</text>
-<text text-anchor="start" x="1535" y="-539.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">whats App</text>
+<text text-anchor="start" x="1480.5" y="-551" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Send WhatsApp Reply</text>
+<text text-anchor="start" x="1535" y="-539.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">whats App</text>
 </g>
 <!-- n4 -->
 <g id="node4" class="node">
 <title>n4</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1901,-571C1901,-571 1738,-571 1738,-571 1732,-571 1726,-565 1726,-559 1726,-559 1726,-539 1726,-539 1726,-533 1732,-527 1738,-527 1738,-527 1901,-527 1901,-527 1907,-527 1913,-533 1913,-539 1913,-539 1913,-559 1913,-559 1913,-565 1907,-571 1901,-571"/>
-<text text-anchor="start" x="1740" y="-551" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Respond to Webhook</text>
-<text text-anchor="start" x="1762.5" y="-539.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">respond To Webhook</text>
+<text text-anchor="start" x="1740" y="-551" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Respond to Webhook</text>
+<text text-anchor="start" x="1762.5" y="-539.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">respond To Webhook</text>
 </g>
 <!-- n5 -->
 <g id="node5" class="node">
 <title>n5</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1085.5,-536C1085.5,-536 990.5,-536 990.5,-536 984.5,-536 978.5,-530 978.5,-524 978.5,-524 978.5,-504 978.5,-504 978.5,-498 984.5,-492 990.5,-492 990.5,-492 1085.5,-492 1085.5,-492 1091.5,-492 1097.5,-498 1097.5,-504 1097.5,-504 1097.5,-524 1097.5,-524 1097.5,-530 1091.5,-536 1085.5,-536"/>
-<text text-anchor="start" x="992.5" y="-516" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">GPT&#45;4o</text>
-<text text-anchor="start" x="992.5" y="-504.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
+<text text-anchor="start" x="992.5" y="-516" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">GPT&#45;4o</text>
+<text text-anchor="start" x="992.5" y="-504.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
 </g>
 <!-- n6 -->
 <g id="node6" class="node">
 <title>n6</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1122,-465C1122,-465 954,-465 954,-465 948,-465 942,-459 942,-453 942,-453 942,-433 942,-433 942,-427 948,-421 954,-421 954,-421 1122,-421 1122,-421 1128,-421 1134,-427 1134,-433 1134,-433 1134,-453 1134,-453 1134,-459 1128,-465 1122,-465"/>
-<text text-anchor="start" x="956" y="-445" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Conversation Memory</text>
-<text text-anchor="start" x="973" y="-433.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">memory Buffer Window</text>
+<text text-anchor="start" x="956" y="-445" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Conversation Memory</text>
+<text text-anchor="start" x="973" y="-433.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">memory Buffer Window</text>
 </g>
 <!-- n7 -->
 <g id="node7" class="node">
 <title>n7</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M135.5,-399C135.5,-399 32.5,-399 32.5,-399 26.5,-399 20.5,-393 20.5,-387 20.5,-387 20.5,-367 20.5,-367 20.5,-361 26.5,-355 32.5,-355 32.5,-355 135.5,-355 135.5,-355 141.5,-355 147.5,-361 147.5,-367 147.5,-367 147.5,-387 147.5,-387 147.5,-393 141.5,-399 135.5,-399"/>
-<text text-anchor="start" x="34.5" y="-379" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Email Trigger</text>
-<text text-anchor="start" x="37.5" y="-367.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">email Read Imap</text>
+<text text-anchor="start" x="34.5" y="-379" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Email Trigger</text>
+<text text-anchor="start" x="37.5" y="-367.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">email Read Imap</text>
 </g>
 <!-- n8 -->
 <g id="node8" class="node">
 <title>n8</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M368,-399C368,-399 243,-399 243,-399 237,-399 231,-393 231,-387 231,-387 231,-367 231,-367 231,-361 237,-355 243,-355 243,-355 368,-355 368,-355 374,-355 380,-361 380,-367 380,-367 380,-387 380,-387 380,-393 374,-399 368,-399"/>
-<text text-anchor="start" x="245" y="-379" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Is B2B Request?</text>
-<text text-anchor="start" x="302" y="-367.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="245" y="-379" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Is B2B Request?</text>
+<text text-anchor="start" x="302" y="-367.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n9 -->
 <g id="node9" class="node">
 <title>n9</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M587.5,-221C587.5,-221 483.5,-221 483.5,-221 477.5,-221 471.5,-215 471.5,-209 471.5,-209 471.5,-189 471.5,-189 471.5,-183 477.5,-177 483.5,-177 483.5,-177 587.5,-177 587.5,-177 593.5,-177 599.5,-183 599.5,-189 599.5,-189 599.5,-209 599.5,-209 599.5,-215 593.5,-221 587.5,-221"/>
-<text text-anchor="start" x="485.5" y="-201" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">B2B AI Agent</text>
-<text text-anchor="start" x="519.5" y="-189.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+<text text-anchor="start" x="485.5" y="-201" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">B2B AI Agent</text>
+<text text-anchor="start" x="519.5" y="-189.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">agent</text>
 </g>
 <!-- n10 -->
 <g id="node10" class="node">
 <title>n10</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M855,-252C855,-252 703,-252 703,-252 697,-252 691,-246 691,-240 691,-240 691,-220 691,-220 691,-214 697,-208 703,-208 703,-208 855,-208 855,-208 861,-208 867,-214 867,-220 867,-220 867,-240 867,-240 867,-246 861,-252 855,-252"/>
-<text text-anchor="start" x="705" y="-232" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Parse Agent Output</text>
-<text text-anchor="start" x="765.5" y="-220.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="705" y="-232" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Parse Agent Output</text>
+<text text-anchor="start" x="765.5" y="-220.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n11 -->
 <g id="node11" class="node">
 <title>n11</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1396,-323C1396,-323 1205,-323 1205,-323 1199,-323 1193,-317 1193,-311 1193,-311 1193,-291 1193,-291 1193,-285 1199,-279 1205,-279 1205,-279 1396,-279 1396,-279 1402,-279 1408,-285 1408,-291 1408,-291 1408,-311 1408,-311 1408,-317 1402,-323 1396,-323"/>
-<text text-anchor="start" x="1207" y="-303" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send Confirmation Email</text>
-<text text-anchor="start" x="1270" y="-291.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">email Send</text>
+<text text-anchor="start" x="1207" y="-303" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Send Confirmation Email</text>
+<text text-anchor="start" x="1270" y="-291.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">email Send</text>
 </g>
 <!-- n12 -->
 <g id="node12" class="node">
 <title>n12</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M357.5,-328C357.5,-328 253.5,-328 253.5,-328 247.5,-328 241.5,-322 241.5,-316 241.5,-316 241.5,-296 241.5,-296 241.5,-290 247.5,-284 253.5,-284 253.5,-284 357.5,-284 357.5,-284 363.5,-284 369.5,-290 369.5,-296 369.5,-296 369.5,-316 369.5,-316 369.5,-322 363.5,-328 357.5,-328"/>
-<text text-anchor="start" x="255.5" y="-308" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">GPT&#45;4o (B2B)</text>
-<text text-anchor="start" x="260" y="-296.2" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
+<text text-anchor="start" x="255.5" y="-308" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">GPT&#45;4o (B2B)</text>
+<text text-anchor="start" x="260" y="-296.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
 </g>
 <!-- n13 -->
 <g id="node13" class="node">
 <title>n13</title>
 <path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M847.5,-126C847.5,-126 710.5,-126 710.5,-126 704.5,-126 698.5,-120 698.5,-114 698.5,-114 698.5,-94 698.5,-94 698.5,-88 704.5,-82 710.5,-82 710.5,-82 847.5,-82 847.5,-82 853.5,-82 859.5,-88 859.5,-94 859.5,-94 859.5,-114 859.5,-114 859.5,-120 853.5,-126 847.5,-126"/>
-<text text-anchor="start" x="712.5" y="-106" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Daily 9AM Trigger</text>
-<text text-anchor="start" x="733.5" y="-94.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">schedule Trigger</text>
+<text text-anchor="start" x="712.5" y="-106" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Daily 9AM Trigger</text>
+<text text-anchor="start" x="733.5" y="-94.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#85daca">schedule Trigger</text>
 </g>
 <!-- n14 -->
 <g id="node14" class="node">
 <title>n14</title>
 <path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M156,-926C156,-926 12,-926 12,-926 6,-926 0,-920 0,-914 0,-914 0,-894 0,-894 0,-888 6,-882 12,-882 12,-882 156,-882 156,-882 162,-882 168,-888 168,-894 168,-894 168,-914 168,-914 168,-920 162,-926 156,-926"/>
-<text text-anchor="start" x="14" y="-906" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Odoo PO Webhook</text>
-<text text-anchor="start" x="59.5" y="-894.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">webhook</text>
+<text text-anchor="start" x="14" y="-906" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Odoo PO Webhook</text>
+<text text-anchor="start" x="59.5" y="-894.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#85daca">webhook</text>
 </g>
 <!-- n15 -->
 <g id="node15" class="node">
 <title>n15</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1134,-126C1134,-126 942,-126 942,-126 936,-126 930,-120 930,-114 930,-114 930,-94 930,-94 930,-88 936,-82 942,-82 942,-82 1134,-82 1134,-82 1140,-82 1146,-88 1146,-94 1146,-94 1146,-114 1146,-114 1146,-120 1140,-126 1134,-126"/>
-<text text-anchor="start" x="944" y="-106" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Calculate 90 Days Range</text>
-<text text-anchor="start" x="1029" y="-94.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="944" y="-106" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Calculate 90 Days Range</text>
+<text text-anchor="start" x="1029" y="-94.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n16 -->
 <g id="node16" class="node">
 <title>n16</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1392.5,-126C1392.5,-126 1208.5,-126 1208.5,-126 1202.5,-126 1196.5,-120 1196.5,-114 1196.5,-114 1196.5,-94 1196.5,-94 1196.5,-88 1202.5,-82 1208.5,-82 1208.5,-82 1392.5,-82 1392.5,-82 1398.5,-82 1404.5,-88 1404.5,-94 1404.5,-94 1404.5,-114 1404.5,-114 1404.5,-120 1398.5,-126 1392.5,-126"/>
-<text text-anchor="start" x="1210.5" y="-106" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Fetch Ink Orders (Odoo)</text>
-<text text-anchor="start" x="1264.5" y="-94.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request</text>
+<text text-anchor="start" x="1210.5" y="-106" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Fetch Ink Orders (Odoo)</text>
+<text text-anchor="start" x="1264.5" y="-94.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request</text>
 </g>
 <!-- n17 -->
 <g id="node17" class="node">
 <title>n17</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1882,-126C1882,-126 1757,-126 1757,-126 1751,-126 1745,-120 1745,-114 1745,-114 1745,-94 1745,-94 1745,-88 1751,-82 1757,-82 1757,-82 1882,-82 1882,-82 1888,-82 1894,-88 1894,-94 1894,-94 1894,-114 1894,-114 1894,-120 1888,-126 1882,-126"/>
-<text text-anchor="start" x="1759" y="-106" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Loop Customers</text>
-<text text-anchor="start" x="1777" y="-94.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">split In Batches</text>
+<text text-anchor="start" x="1759" y="-106" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Loop Customers</text>
+<text text-anchor="start" x="1777" y="-94.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">split In Batches</text>
 </g>
 <!-- n18 -->
 <g id="node18" class="node">
 <title>n18</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1658.5,-126C1658.5,-126 1469.5,-126 1469.5,-126 1463.5,-126 1457.5,-120 1457.5,-114 1457.5,-114 1457.5,-94 1457.5,-94 1457.5,-88 1463.5,-82 1469.5,-82 1469.5,-82 1658.5,-82 1658.5,-82 1664.5,-82 1670.5,-88 1670.5,-94 1670.5,-94 1670.5,-114 1670.5,-114 1670.5,-120 1664.5,-126 1658.5,-126"/>
-<text text-anchor="start" x="1471.5" y="-106" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build Reminder Message</text>
-<text text-anchor="start" x="1550.5" y="-94.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="1471.5" y="-106" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Build Reminder Message</text>
+<text text-anchor="start" x="1550.5" y="-94.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n19 -->
 <g id="node19" class="node">
 <title>n19</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2179,-158C2179,-158 1978,-158 1978,-158 1972,-158 1966,-152 1966,-146 1966,-146 1966,-126 1966,-126 1966,-120 1972,-114 1978,-114 1978,-114 2179,-114 2179,-114 2185,-114 2191,-120 2191,-126 2191,-126 2191,-146 2191,-146 2191,-152 2185,-158 2179,-158"/>
-<text text-anchor="start" x="1980" y="-138" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Send Reminder WhatsApp</text>
-<text text-anchor="start" x="2049.5" y="-126.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">whats App</text>
+<text text-anchor="start" x="1980" y="-138" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Send Reminder WhatsApp</text>
+<text text-anchor="start" x="2049.5" y="-126.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">whats App</text>
 </g>
 <!-- n20 -->
 <g id="node20" class="node">
 <title>n20</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2402,-126C2402,-126 2250,-126 2250,-126 2244,-126 2238,-120 2238,-114 2238,-114 2238,-94 2238,-94 2238,-88 2244,-82 2250,-82 2250,-82 2402,-82 2402,-82 2408,-82 2414,-88 2414,-94 2414,-94 2414,-114 2414,-114 2414,-120 2408,-126 2402,-126"/>
-<text text-anchor="start" x="2252" y="-106" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Wait 3s (Rate Limit)</text>
-<text text-anchor="start" x="2314" y="-94.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">wait</text>
+<text text-anchor="start" x="2252" y="-106" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Wait 3s (Rate Limit)</text>
+<text text-anchor="start" x="2314" y="-94.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">wait</text>
 </g>
 <!-- n21 -->
 <g id="node21" class="node">
 <title>n21</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M368,-926C368,-926 243,-926 243,-926 237,-926 231,-920 231,-914 231,-914 231,-894 231,-894 231,-888 237,-882 243,-882 243,-882 368,-882 368,-882 374,-882 380,-888 380,-894 380,-894 380,-914 380,-914 380,-920 374,-926 368,-926"/>
-<text text-anchor="start" x="245" y="-906" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Verify PO Secret</text>
-<text text-anchor="start" x="302" y="-894.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="245" y="-906" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Verify PO Secret</text>
+<text text-anchor="start" x="302" y="-894.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n22 -->
 <g id="node22" class="node">
 <title>n22</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M594.5,-962C594.5,-962 476.5,-962 476.5,-962 470.5,-962 464.5,-956 464.5,-950 464.5,-950 464.5,-930 464.5,-930 464.5,-924 470.5,-918 476.5,-918 476.5,-918 594.5,-918 594.5,-918 600.5,-918 606.5,-924 606.5,-930 606.5,-930 606.5,-950 606.5,-950 606.5,-956 600.5,-962 594.5,-962"/>
-<text text-anchor="start" x="478.5" y="-942" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Unauthorized</text>
-<text text-anchor="start" x="478.5" y="-930.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">respond To Webhook</text>
+<text text-anchor="start" x="478.5" y="-942" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Unauthorized</text>
+<text text-anchor="start" x="478.5" y="-930.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">respond To Webhook</text>
 </g>
 <!-- n23 -->
 <g id="node23" class="node">
 <title>n23</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M616,-891C616,-891 455,-891 455,-891 449,-891 443,-885 443,-879 443,-879 443,-859 443,-859 443,-853 449,-847 455,-847 455,-847 616,-847 616,-847 622,-847 628,-853 628,-859 628,-859 628,-879 628,-879 628,-885 622,-891 616,-891"/>
-<text text-anchor="start" x="457" y="-871" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Build PO Notification</text>
-<text text-anchor="start" x="522" y="-859.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="457" y="-871" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Build PO Notification</text>
+<text text-anchor="start" x="522" y="-859.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n24 -->
 <g id="node24" class="node">
 <title>n24</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M871,-891C871,-891 687,-891 687,-891 681,-891 675,-885 675,-879 675,-879 675,-859 675,-859 675,-853 681,-847 687,-847 687,-847 871,-847 871,-847 877,-847 883,-853 883,-859 883,-859 883,-879 883,-879 883,-885 877,-891 871,-891"/>
-<text text-anchor="start" x="689" y="-871" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Notify Admin WhatsApp</text>
-<text text-anchor="start" x="750" y="-859.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">whats App</text>
+<text text-anchor="start" x="689" y="-871" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Notify Admin WhatsApp</text>
+<text text-anchor="start" x="750" y="-859.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">whats App</text>
 </g>
 <!-- n25 -->
 <g id="node25" class="node">
 <title>n25</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1126,-891C1126,-891 950,-891 950,-891 944,-891 938,-885 938,-879 938,-879 938,-859 938,-859 938,-853 944,-847 950,-847 950,-847 1126,-847 1126,-847 1132,-847 1138,-853 1138,-859 1138,-859 1138,-879 1138,-879 1138,-885 1132,-891 1126,-891"/>
-<text text-anchor="start" x="952" y="-871" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">PO Webhook Response</text>
-<text text-anchor="start" x="981" y="-859.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">respond To Webhook</text>
+<text text-anchor="start" x="952" y="-871" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">PO Webhook Response</text>
+<text text-anchor="start" x="981" y="-859.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">respond To Webhook</text>
 </g>
 <!-- n26 -->
 <g id="node26" class="node">
 <title>n26</title>
 <path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M604.5,-642C604.5,-642 466.5,-642 466.5,-642 460.5,-642 454.5,-636 454.5,-630 454.5,-630 454.5,-610 454.5,-610 454.5,-604 460.5,-598 466.5,-598 466.5,-598 604.5,-598 604.5,-598 610.5,-598 616.5,-604 616.5,-610 616.5,-610 616.5,-630 616.5,-630 616.5,-636 610.5,-642 604.5,-642"/>
-<text text-anchor="start" x="468.5" y="-622" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">WhatsApp Trigger</text>
-<text text-anchor="start" x="485.5" y="-610.2" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">whats App Trigger</text>
+<text text-anchor="start" x="468.5" y="-622" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">WhatsApp Trigger</text>
+<text text-anchor="start" x="485.5" y="-610.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#85daca">whats App Trigger</text>
 </g>
 <!-- n27 -->
 <g id="node27" class="node">
 <title>n27</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1110.5,-607C1110.5,-607 965.5,-607 965.5,-607 959.5,-607 953.5,-601 953.5,-595 953.5,-595 953.5,-575 953.5,-575 953.5,-569 959.5,-563 965.5,-563 965.5,-563 1110.5,-563 1110.5,-563 1116.5,-563 1122.5,-569 1122.5,-575 1122.5,-575 1122.5,-595 1122.5,-595 1122.5,-601 1116.5,-607 1110.5,-607"/>
-<text text-anchor="start" x="967.5" y="-587" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Has Message Text?</text>
-<text text-anchor="start" x="1034.5" y="-575.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="967.5" y="-587" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Has Message Text?</text>
+<text text-anchor="start" x="1034.5" y="-575.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n28 -->
 <g id="node28" class="node">
 <title>n28</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1096.5,-394C1096.5,-394 979.5,-394 979.5,-394 973.5,-394 967.5,-388 967.5,-382 967.5,-382 967.5,-362 967.5,-362 967.5,-356 973.5,-350 979.5,-350 979.5,-350 1096.5,-350 1096.5,-350 1102.5,-350 1108.5,-356 1108.5,-362 1108.5,-362 1108.5,-382 1108.5,-382 1108.5,-388 1102.5,-394 1096.5,-394"/>
-<text text-anchor="start" x="981.5" y="-374" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">search_partner</text>
-<text text-anchor="start" x="989.5" y="-362.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="981.5" y="-374" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">search_partner</text>
+<text text-anchor="start" x="989.5" y="-362.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n29 -->
 <g id="node29" class="node">
 <title>n29</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1095.5,-323C1095.5,-323 980.5,-323 980.5,-323 974.5,-323 968.5,-317 968.5,-311 968.5,-311 968.5,-291 968.5,-291 968.5,-285 974.5,-279 980.5,-279 980.5,-279 1095.5,-279 1095.5,-279 1101.5,-279 1107.5,-285 1107.5,-291 1107.5,-291 1107.5,-311 1107.5,-311 1107.5,-317 1101.5,-323 1095.5,-323"/>
-<text text-anchor="start" x="982.5" y="-303" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">create_partner</text>
-<text text-anchor="start" x="989.5" y="-291.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="982.5" y="-303" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">create_partner</text>
+<text text-anchor="start" x="989.5" y="-291.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n30 -->
 <g id="node30" class="node">
 <title>n30</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1098,-820C1098,-820 978,-820 978,-820 972,-820 966,-814 966,-808 966,-808 966,-788 966,-788 966,-782 972,-776 978,-776 978,-776 1098,-776 1098,-776 1104,-776 1110,-782 1110,-788 1110,-788 1110,-808 1110,-808 1110,-814 1104,-820 1098,-820"/>
-<text text-anchor="start" x="980" y="-800" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">search_product</text>
-<text text-anchor="start" x="989.5" y="-788.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="980" y="-800" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">search_product</text>
+<text text-anchor="start" x="989.5" y="-788.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n31 -->
 <g id="node31" class="node">
 <title>n31</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1106.5,-749C1106.5,-749 969.5,-749 969.5,-749 963.5,-749 957.5,-743 957.5,-737 957.5,-737 957.5,-717 957.5,-717 957.5,-711 963.5,-705 969.5,-705 969.5,-705 1106.5,-705 1106.5,-705 1112.5,-705 1118.5,-711 1118.5,-717 1118.5,-717 1118.5,-737 1118.5,-737 1118.5,-743 1112.5,-749 1106.5,-749"/>
-<text text-anchor="start" x="971.5" y="-729" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">create_sale_order</text>
-<text text-anchor="start" x="989.5" y="-717.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="971.5" y="-729" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">create_sale_order</text>
+<text text-anchor="start" x="989.5" y="-717.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n32 -->
 <g id="node32" class="node">
 <title>n32</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1113.5,-678C1113.5,-678 962.5,-678 962.5,-678 956.5,-678 950.5,-672 950.5,-666 950.5,-666 950.5,-646 950.5,-646 950.5,-640 956.5,-634 962.5,-634 962.5,-634 1113.5,-634 1113.5,-634 1119.5,-634 1125.5,-640 1125.5,-646 1125.5,-646 1125.5,-666 1125.5,-666 1125.5,-672 1119.5,-678 1113.5,-678"/>
-<text text-anchor="start" x="964.5" y="-658" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">create_repair_order</text>
-<text text-anchor="start" x="989.5" y="-646.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="964.5" y="-658" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">create_repair_order</text>
+<text text-anchor="start" x="989.5" y="-646.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n33 -->
 <g id="node33" class="node">
 <title>n33</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M371,-257C371,-257 240,-257 240,-257 234,-257 228,-251 228,-245 228,-245 228,-225 228,-225 228,-219 234,-213 240,-213 240,-213 371,-213 371,-213 377,-213 383,-219 383,-225 383,-225 383,-245 383,-245 383,-251 377,-257 371,-257"/>
-<text text-anchor="start" x="242" y="-237" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">search_company</text>
-<text text-anchor="start" x="257" y="-225.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="242" y="-237" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">search_company</text>
+<text text-anchor="start" x="257" y="-225.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n34 -->
 <g id="node34" class="node">
 <title>n34</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M369.5,-186C369.5,-186 241.5,-186 241.5,-186 235.5,-186 229.5,-180 229.5,-174 229.5,-174 229.5,-154 229.5,-154 229.5,-148 235.5,-142 241.5,-142 241.5,-142 369.5,-142 369.5,-142 375.5,-142 381.5,-148 381.5,-154 381.5,-154 381.5,-174 381.5,-174 381.5,-180 375.5,-186 369.5,-186"/>
-<text text-anchor="start" x="243.5" y="-166" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">create_company</text>
-<text text-anchor="start" x="257" y="-154.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="243.5" y="-166" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">create_company</text>
+<text text-anchor="start" x="257" y="-154.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n35 -->
 <g id="node35" class="node">
 <title>n35</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M384,-115C384,-115 227,-115 227,-115 221,-115 215,-109 215,-103 215,-103 215,-83 215,-83 215,-77 221,-71 227,-71 227,-71 384,-71 384,-71 390,-71 396,-77 396,-83 396,-83 396,-103 396,-103 396,-109 390,-115 384,-115"/>
-<text text-anchor="start" x="229" y="-95" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">search_product_b2b</text>
-<text text-anchor="start" x="257" y="-83.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="229" y="-95" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">search_product_b2b</text>
+<text text-anchor="start" x="257" y="-83.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n36 -->
 <g id="node36" class="node">
 <title>n36</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M371.5,-44C371.5,-44 239.5,-44 239.5,-44 233.5,-44 227.5,-38 227.5,-32 227.5,-32 227.5,-12 227.5,-12 227.5,-6 233.5,0 239.5,0 239.5,0 371.5,0 371.5,0 377.5,0 383.5,-6 383.5,-12 383.5,-12 383.5,-32 383.5,-32 383.5,-38 377.5,-44 371.5,-44"/>
-<text text-anchor="start" x="241.5" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">create_quotation</text>
-<text text-anchor="start" x="257" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">http Request Tool</text>
+<text text-anchor="start" x="241.5" y="-24" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">create_quotation</text>
+<text text-anchor="start" x="257" y="-12.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">http Request Tool</text>
 </g>
 <!-- n37 -->
 <g id="node37" class="node">
 <title>n37</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1661,-500C1661,-500 1467,-500 1467,-500 1461,-500 1455,-494 1455,-488 1455,-488 1455,-468 1455,-468 1455,-462 1461,-456 1467,-456 1467,-456 1661,-456 1661,-456 1667,-456 1673,-462 1673,-468 1673,-468 1673,-488 1673,-488 1673,-494 1667,-500 1661,-500"/>
-<text text-anchor="start" x="1469" y="-480" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Fallback Reply WhatsApp</text>
-<text text-anchor="start" x="1535" y="-468.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">whats App</text>
+<text text-anchor="start" x="1469" y="-480" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Fallback Reply WhatsApp</text>
+<text text-anchor="start" x="1535" y="-468.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">whats App</text>
 </g>
 <!-- n38 -->
 <g id="node38" class="node">
 <title>n38</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1633.5,-225C1633.5,-225 1494.5,-225 1494.5,-225 1488.5,-225 1482.5,-219 1482.5,-213 1482.5,-213 1482.5,-193 1482.5,-193 1482.5,-187 1488.5,-181 1494.5,-181 1494.5,-181 1633.5,-181 1633.5,-181 1639.5,-181 1645.5,-187 1645.5,-193 1645.5,-193 1645.5,-213 1645.5,-213 1645.5,-219 1639.5,-225 1633.5,-225"/>
-<text text-anchor="start" x="1496.5" y="-205" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Format Error Alert</text>
-<text text-anchor="start" x="1555" y="-193.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="1496.5" y="-205" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Format Error Alert</text>
+<text text-anchor="start" x="1555" y="-193.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 <!-- n39 -->
 <g id="node39" class="node">
 <title>n39</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1907,-225C1907,-225 1732,-225 1732,-225 1726,-225 1720,-219 1720,-213 1720,-213 1720,-193 1720,-193 1720,-187 1726,-181 1732,-181 1732,-181 1907,-181 1907,-181 1913,-181 1919,-187 1919,-193 1919,-193 1919,-213 1919,-213 1919,-219 1913,-225 1907,-225"/>
-<text text-anchor="start" x="1734" y="-205" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Alert Admin WhatsApp</text>
-<text text-anchor="start" x="1790.5" y="-193.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">whats App</text>
+<text text-anchor="start" x="1734" y="-205" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Alert Admin WhatsApp</text>
+<text text-anchor="start" x="1790.5" y="-193.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">whats App</text>
 </g>
 <!-- n40 -->
 <g id="node40" class="node">
 <title>n40</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1082.5,-252C1082.5,-252 993.5,-252 993.5,-252 987.5,-252 981.5,-246 981.5,-240 981.5,-240 981.5,-220 981.5,-220 981.5,-214 987.5,-208 993.5,-208 993.5,-208 1082.5,-208 1082.5,-208 1088.5,-208 1094.5,-214 1094.5,-220 1094.5,-220 1094.5,-240 1094.5,-240 1094.5,-246 1088.5,-252 1082.5,-252"/>
-<text text-anchor="start" x="995.5" y="-232" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Parsed OK?</text>
-<text text-anchor="start" x="1034.5" y="-220.2" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="995.5" y="-232" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Parsed OK?</text>
+<text text-anchor="start" x="1034.5" y="-220.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n41 -->
 <g id="node41" class="node">
 <title>n41</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1367.5,-252C1367.5,-252 1233.5,-252 1233.5,-252 1227.5,-252 1221.5,-246 1221.5,-240 1221.5,-240 1221.5,-220 1221.5,-220 1221.5,-214 1227.5,-208 1233.5,-208 1233.5,-208 1367.5,-208 1367.5,-208 1373.5,-208 1379.5,-214 1379.5,-220 1379.5,-220 1379.5,-240 1379.5,-240 1379.5,-246 1373.5,-252 1367.5,-252"/>
-<text text-anchor="start" x="1235.5" y="-232" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">B2B Review Alert</text>
-<text text-anchor="start" x="1291.5" y="-220.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">set</text>
+<text text-anchor="start" x="1235.5" y="-232" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">B2B Review Alert</text>
+<text text-anchor="start" x="1291.5" y="-220.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">set</text>
 </g>
 </g>
 </svg>

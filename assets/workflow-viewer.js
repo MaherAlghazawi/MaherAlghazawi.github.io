@@ -90,8 +90,8 @@
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       const preview = link.querySelector('img');
-      fullWidth = Number(preview.getAttribute('width'));
-      fullHeight = Number(preview.getAttribute('height'));
+      fullWidth = Number(link.dataset.width || preview.getAttribute('width'));
+      fullHeight = Number(link.dataset.height || preview.getAttribute('height'));
       visual.alt = preview.alt;
       visual.src = link.href;
       stops = JSON.parse(link.dataset.stages || '[]');

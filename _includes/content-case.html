@@ -20,10 +20,10 @@
     <p>{% if page.lang == "en" %}<b>Brief</b> — “Announce a free workshop.”<br><b>Review</b> — Add the topic, date and how to register.<br><b>Approved copy</b> — “Join our free spreadsheet workshop on Thursday at 5 pm. Register through the link in our bio.”{% else %}<b>الوصف الأولي</b> — «أعلن عن ورشة مجانية».<br><b>ملاحظة المراجع</b> — أضف الموضوع والموعد وطريقة التسجيل.<br><b>النص بعد الموافقة</b> — «انضم إلى ورشتنا المجانية عن جداول البيانات يوم الخميس الساعة الخامسة مساءً. سجّل من الرابط في نبذة الحساب».{% endif %}</p>
    </div>
    <details class="practice" id="review-example">
-    <summary><span>{% if page.lang == "en" %}What if the reviewer rejects a draft?{% else %}ماذا لو رفض المسؤول المسودة؟{% endif %}</span></summary>
+    <summary><span>{% if page.lang == "en" %}What if the reviewer rejects a draft?{% else %}ماذا لو رفض المراجع المسوّدة؟{% endif %}</span></summary>
     <div class="practice-inner">
      <p><span>{% if page.lang == "en" %}Example of a workshop announcement with a missing registration link.{% else %}مثال لإعلان ورشة ينقصه رابط التسجيل.{% endif %}</span></p>
-     <ol><li><span>{% if page.lang == "en" %}The reviewer asks for a link. The draft stays unscheduled.{% else %}يطلب المراجع إضافة الرابط، وتبقى المسودة خارج جدول النشر.{% endif %}</span></li><li><span>{% if page.lang == "en" %}The editor adds the link and sends the revised draft back for review.{% else %}يضيف المحرّر الرابط ويعيد النسخة المعدلة إلى المراجع.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Only the approved version is scheduled.{% else %}تُجدول النسخة التي نالت الموافقة فقط.{% endif %}</span></li></ol>
+     <ol><li><span>{% if page.lang == "en" %}The reviewer asks for a link. The draft stays unscheduled.{% else %}يطلب المراجع إضافة الرابط، وتبقى المسوّدة خارج جدول النشر.{% endif %}</span></li><li><span>{% if page.lang == "en" %}The editor adds the link and sends the revised draft back for review.{% else %}يضيف المحرّر الرابط ويعيد النسخة المعدّلة إلى المراجع.{% endif %}</span></li><li><span>{% if page.lang == "en" %}Only the approved version is scheduled.{% else %}تُجدول النسخة التي نالت الموافقة فقط.{% endif %}</span></li></ol>
     </div>
    </details>
    {% include project-workflows.html project="content" heading="h2" %}

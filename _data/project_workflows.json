@@ -66,7 +66,11 @@
           "en": "Match open jobs",
           "ar": "مطابقة الوظائف"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 240
+      }
     },
     {
       "file": "cv-jd",
@@ -118,7 +122,11 @@
           "en": "Save requirements",
           "ar": "حفظ المتطلبات"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 206
+      }
     },
     {
       "file": "cv-job-matching",
@@ -178,7 +186,11 @@
           "en": "Save applications",
           "ar": "حفظ الطلبات"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 200
+      }
     },
     {
       "file": "cv-candidate-match",
@@ -228,7 +240,7 @@
           "w": 199,
           "h": 44,
           "en": "Score candidate",
-          "ar": "تقييم المرشّح"
+          "ar": "تقييم المرشح"
         },
         {
           "x": 2728,
@@ -238,7 +250,11 @@
           "en": "Save application",
           "ar": "حفظ الطلب"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 180
+      }
     },
     {
       "file": "cv-application",
@@ -255,7 +271,7 @@
       },
       "capture": {
         "width": 1084,
-        "height": 296
+        "height": 282
       },
       "stages": [
         {
@@ -290,7 +306,11 @@
           "en": "Alert the team",
           "ar": "تنبيه الفريق"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 175
+      }
     },
     {
       "file": "cv-interview",
@@ -306,8 +326,12 @@
         "ar": "يبحث دوريًا عن طلبات القائمة المختصرة التي تحتاج إلى مقابلة، وينشئ سجل المقابلة أو يحدّثه، ثم يرسل بريدًا لترتيب الموعد."
       },
       "capture": {
-        "width": 1084,
-        "height": 384
+        "width": 1045,
+        "height": 200,
+        "note": {
+          "en": "Shows the interview steps that are in use.",
+          "ar": "تُظهر خطوات المقابلات المستخدمة فقط."
+        }
       },
       "stages": [
         {
@@ -350,7 +374,11 @@
           "en": "Send email",
           "ar": "إرسال البريد"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 190
+      }
     },
     {
       "file": "cv-health",
@@ -402,7 +430,11 @@
           "en": "Email report",
           "ar": "إرسال التقرير"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 89
+      }
     },
     {
       "file": "cv-errors",
@@ -428,7 +460,7 @@
           "w": 188,
           "h": 59,
           "en": "Workflow failure",
-          "ar": "تعطل المسار"
+          "ar": "تعطّل المسار"
         },
         {
           "x": 330,
@@ -438,7 +470,12 @@
           "en": "Email alert",
           "ar": "تنبيه بالبريد"
         }
-      ]
+      ],
+      "preview": {
+        "width": 426,
+        "height": 144,
+        "whole": true
+      }
     }
   ],
   "leads": [
@@ -456,7 +493,7 @@
         "ar": "يبحث دوريًا في Apollo عن صنّاع قرار جدد، ويتحقّق من التكرار في CRM ويدير رصيد البحث، ثم يضيف جهات الاتصال المؤهلة إلى مجموعة المبيعات المشتركة."
       },
       "capture": {
-        "width": 1084,
+        "width": 1050,
         "height": 456
       },
       "stages": [
@@ -508,7 +545,11 @@
           "en": "Create CRM lead",
           "ar": "إضافة العميل"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 180
+      }
     },
     {
       "file": "lead-phone",
@@ -521,10 +562,10 @@
       },
       "summary": {
         "en": "A scheduled run selects CRM contacts that need phone enrichment, requests matches from Apollo, checks for conflicts and updates the records with usable numbers.",
-        "ar": "يختار دوريًا سجلات CRM التي تحتاج إلى استكمال أرقامها، ويطلب المطابقة عبر Apollo ويتحقق من تعارض الأرقام، ثم يحدّث السجلات بالأرقام الصالحة."
+        "ar": "يختار دوريًا سجلات CRM التي تحتاج إلى استكمال أرقامها، ويطلب المطابقة عبر Apollo ويتحقّق من تعارض الأرقام، ثم يحدّث السجلات بالأرقام الصالحة."
       },
       "capture": {
-        "width": 1084,
+        "width": 1050,
         "height": 314
       },
       "stages": [
@@ -568,7 +609,11 @@
           "en": "Save numbers",
           "ar": "حفظ الأرقام"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 160
+      }
     },
     {
       "file": "lead-company",
@@ -584,8 +629,8 @@
         "ar": "يعيد البحث في شركات اختيرت من التشغيلات السابقة، ويبحث عن صنّاع قرار إضافيين ويحدّث سجل البحث. وينقل جهات الاتصال ذات الأرقام الخليجية الصالحة إلى مجموعة المبيعات."
       },
       "capture": {
-        "width": 1084,
-        "height": 298
+        "width": 1050,
+        "height": 284
       },
       "stages": [
         {
@@ -628,7 +673,11 @@
           "en": "Save lead",
           "ar": "حفظ العميل"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 360
+      }
     },
     {
       "file": "lead-linkedin",
@@ -688,7 +737,11 @@
           "en": "Check next page",
           "ar": "فحص الصفحة التالية"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 180
+      }
     },
     {
       "file": "lead-daily",
@@ -697,7 +750,7 @@
       "nodes": 9,
       "title": {
         "en": "Daily lead-generation report",
-        "ar": "التقرير اليومي لتوليد العملاء"
+        "ar": "التقرير اليومي لاستقطاب العملاء"
       },
       "summary": {
         "en": "Combines CRM data with lead and company research records. It sends a daily email summary of activity and Apollo credit usage.",
@@ -740,7 +793,11 @@
           "en": "Send report",
           "ar": "إرسال التقرير"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 89
+      }
     },
     {
       "file": "lead-weekly",
@@ -749,11 +806,11 @@
       "nodes": 8,
       "title": {
         "en": "Weekly lead-generation report",
-        "ar": "التقرير الأسبوعي لتوليد العملاء"
+        "ar": "التقرير الأسبوعي لاستقطاب العملاء"
       },
       "summary": {
         "en": "Each week, it consolidates the CRM and research records and emails a summary of lead-generation activity and credit usage.",
-        "ar": "يجمع أسبوعيًا سجلات CRM والبحث عن الشركات، ويرسل ملخصًا بالبريد عن نشاط توليد العملاء واستخدام الرصيد."
+        "ar": "يجمع أسبوعيًا سجلات CRM والبحث عن الشركات، ويرسل ملخصًا بالبريد عن نشاط استقطاب العملاء واستخدام الرصيد."
       },
       "capture": {
         "width": 1051,
@@ -792,7 +849,11 @@
           "en": "Send report",
           "ar": "إرسال التقرير"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 89
+      }
     },
     {
       "file": "lead-errors",
@@ -801,15 +862,19 @@
       "nodes": 8,
       "title": {
         "en": "Lead-generation failure alerts",
-        "ar": "تنبيهات تعطل مسارات توليد العملاء"
+        "ar": "تنبيهات تعطّل مسارات استقطاب العملاء"
       },
       "summary": {
         "en": "Sends an alert when a workflow fails. A scheduled email connectivity check and a backup SMTP route help keep alerts available if the primary connection fails.",
-        "ar": "يرسل تنبيهًا عند تعطل أحد المسارات. ويتحقق دوريًا من اتصال البريد ويستخدم مسار SMTP احتياطيًا عند تعذّر الإرسال عبر الاتصال الأساسي."
+        "ar": "يرسل تنبيهًا عند تعطّل أحد المسارات. ويتحقّق دوريًا من اتصال البريد ويستخدم مسار SMTP احتياطيًا عند تعذّر الإرسال عبر الاتصال الأساسي."
       },
       "capture": {
         "width": 490,
-        "height": 605
+        "height": 400,
+        "note": {
+          "en": "Shows the alert email part. The diagram has the full workflow.",
+          "ar": "تُظهر الجزء الخاص برسالة التنبيه. المسار الكامل في المخطط."
+        }
       },
       "stages": [
         {
@@ -836,7 +901,11 @@
           "en": "Send email",
           "ar": "إرسال البريد"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 230
+      }
     }
   ],
   "content": [
@@ -854,7 +923,7 @@
         "ar": "يبدأ بملخّص أو ملاحظات واردة من نموذج. يُعدّ النص والصورة ويحفظ المراجعات، ثم يمرّر المحتوى للموافقة البشرية قبل النشر."
       },
       "capture": {
-        "width": 1084,
+        "width": 1050,
         "height": 358
       },
       "stages": [
@@ -898,7 +967,11 @@
           "en": "Publishing decision",
           "ar": "قرار النشر"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 230
+      }
     }
   ],
   "odoo": [
@@ -968,7 +1041,11 @@
           "en": "Reply to customer",
           "ar": "الرد على العميل"
         }
-      ]
+      ],
+      "preview": {
+        "width": 900,
+        "height": 380
+      }
     }
   ]
 }

@@ -18,11 +18,11 @@ A bilingual portfolio of production automations, AI products and robotics projec
 - **Smart Transport Assistant** · [Botpress screenshots](https://maheralghazawi.com/projects/smart-transport/#smart-transport-screenshots) show the routing menu, driver registration, approved-driver services and passenger booking.
 - **Mualimi** · [Product walkthrough](https://maheralghazawi.com/projects/mualimi/) with a screenshot from the published app and separately labelled prototype images.
 - **Arabic subtitle generator** · [Case study](https://maheralghazawi.com/projects/arabic-subtitles/) and [open-source code](https://github.com/MaherAlghazawi/arabic-subtitle-pipeline) for a tool that turns English speech into timed Arabic subtitles. 78.3% of subtitles met every display rule on a measured test clip with version 0.7, at about 3 US cents per video minute.
-- **Robotics** · [Warehouse management robot](https://maheralghazawi.com/projects/robotics/#arc9), awarded bronze at ARC9 Syria.
+- **Robotics** · [Warehouse robot](https://maheralghazawi.com/projects/robotics/#arc9), awarded bronze at ARC9 Syria.
 
 [![OCR and candidate-profile analysis in the dark n8n editor](assets/img/projects/n8n-cv-detail-dark.webp)](https://maheralghazawi.com/projects/ai-recruiting/#recruiting-screenshots)
 
-The screenshots show the n8n editor with workflow groups expanded. The export-based vector diagrams can be enlarged to read node labels. Internal URL and configuration details are obscured where they appear in the editor.
+The screenshots show the n8n editor with workflow groups expanded. The export-based vector diagrams can be enlarged to read node labels, and the pages show a close-up of each (`assets/n8n/preview/`). Internal URL and configuration details are obscured where they appear in the editor.
 
 ## Site structure
 

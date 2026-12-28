@@ -8,7 +8,7 @@
    {% include portrait.html sizes="(max-width: 680px) 19vw, (max-width: 900px) 21.6vw, (max-width: 1266px) 22.68vw, 288px" %}
   </div>
   <div class="intro">
-   <p>{% if ar %}أربط الأدوات التي يستخدمها فريقك، مثل واتساب وOdoo ونظام إدارة العملاء، عبر n8n وPython. وطوّرت أيضًا «مُعلّمي»، وهو معلّم ذكي لطلاب المنهاج السوري.{% else %}I connect the tools your team already uses, such as WhatsApp, Odoo and your CRM, with n8n and Python. I also created Mualimi, an AI tutor for students in Syria.{% endif %}</p>
+   <p>{% if ar %}أربط الأدوات التي يستخدمها فريقك، مثل واتساب وOdoo ونظام إدارة العملاء، عبر n8n وPython. وطوّرتُ أيضًا «مُعلّمي»، وهو معلّم ذكي لطلاب المنهاج السوري.{% else %}I connect the tools your team already uses, such as WhatsApp, Odoo and your CRM, with n8n and Python. I also created Mualimi, an AI tutor for students in Syria.{% endif %}</p>
    <div class="actions">
 {% if site.data.contact.booking_url and site.data.contact.booking_url != "" %}    <a class="button primary book" href="{{ site.data.contact.booking_url }}">{% include icon.html name="calendar" %}{% if ar %}احجز مكالمة{% else %}Book a call{% endif %}</a>
 {% endif %}    <a class="button" href="#featured">{% if ar %}استكشف أعمالي{% else %}Explore my work{% endif %}{% include icon.html name="down" %}</a>
@@ -23,7 +23,7 @@
   <ul class="highlights" id="hero-highlights" role="list">
    <li><a href="{{ project_index_path }}ai-recruiting/">{% include icon.html name="file" %}<b dir="ltr">2,000+</b><span>{% if ar %}سيرة ذاتية عالجها النظام منذ فبراير 2026{% else %}CVs processed since Feb 2026{% endif %}</span></a></li>
    <li><a href="{{ project_index_path }}gcc-lead-generation/">{% include icon.html name="globe" %}<b dir="ltr">6</b><span>{% if ar %}دول خليجية يغطيها نظام المبيعات{% else %}Gulf countries covered by the sales workflow{% endif %}</span></a></li>
-   <li><a href="{{ project_index_path }}mualimi/">{% include icon.html name="book" %}<b dir="ltr">53/53</b><span>{% if ar %}إجابة صحيحة للنموذج المعتمد في مُعلّمي ضمن اختبار علمي بالعربية{% else %}Arabic STEM test score of the model Mualimi uses first{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}mualimi/">{% include icon.html name="book" %}<b dir="ltr">53/53</b><span>{% if ar %}سؤالًا علميًا بالعربية أجاب عنها نموذج مُعلّمي إجابة صحيحة{% else %}Arabic STEM questions Mualimi’s model answered correctly{% endif %}</span></a></li>
    <li><a href="{{ project_index_path }}robotics/#students">{% include icon.html name="people" %}<b dir="ltr">50+</b><span>{% if ar %}طالب هندسة درّبتهم ضمن 10 فرق{% else %}Engineering students taught across 10 teams{% endif %}</span></a></li>
   </ul>
  </div>
@@ -63,8 +63,8 @@
   <div class="more-work">
    <h3>{% if ar %}أدوات للتعلّم والترجمة{% else %}Tools for learning and translation{% endif %}</h3>
    <div>
-    <a href="{{ project_index_path }}telegram-study-platform/">{% if ar %}منصة الاختبارات على تيليجرام{% else %}Telegram study platform{% endif %}{% include icon.html name="arrow" %}</a>
-    <a href="{{ project_index_path }}arabic-subtitles/">{% if ar %}أداة ترجمة الفيديو إلى العربية{% else %}Arabic subtitle generator{% endif %}{% include icon.html name="arrow" %}</a>
+    <a href="{{ project_index_path }}telegram-study-platform/">{% if ar %}منصة دراسية على تيليجرام{% else %}Telegram study platform{% endif %}{% include icon.html name="arrow" %}</a>
+    <a href="{{ project_index_path }}arabic-subtitles/">{% if ar %}مولّد الترجمة العربية للفيديو{% else %}Arabic subtitle generator{% endif %}{% include icon.html name="arrow" %}</a>
    </div>
   </div>
  </div>

@@ -12,7 +12,7 @@
  "leads": {
   "anchor":"dedup-demo",
   "en":["Which check caught the duplicate?", "Run the sample twice. One record already exists before the first run, while a second duplicate appears within the batch itself. Save the new entry before replaying the sample. The expected number of additional entries on the replay is zero."],
-  "ar":["أين اكتشفنا التكرار؟","شغّل المثال مرتين. أحد السجلات محفوظ مسبقًا، ويتكرّر سجل آخر ضمن الدفعة نفسها. احفظ الإدخال الجديد قبل إعادة التجربة. يفترض ألا تضيف الإعادة أي سجل جديد."]
+  "ar":["أين اكتشفنا التكرار؟","شغّل المثال مرتين. أحد السجلات محفوظ مسبقًا، ويتكرّر سجل آخر ضمن الدفعة نفسها. احفظ الإدخال الجديد قبل إعادة التجربة. يُفترض ألا تضيف الإعادة أي سجل جديد."]
  },
  "hardware": {
   "anchor":"sorting-example",
@@ -22,7 +22,7 @@
  "odoo": {
   "anchor":"stock-example",
   "en":["What quantity did the customer confirm?", "Try a request for two units with only one available. Ask for the price, then decline. There should be no order. In a separate test, confirm one unit and compare the order line in Odoo with the final offer."],
-  "ar":["ما الكمية التي وافق العميل عليها؟","اطلب قطعتين عند توفر قطعة واحدة. اسأل عن السعر ثم ارفض العرض. يُفترض ألا ينشأ أي أمر بيع. في اختبار منفصل أكّد شراء قطعة واحدة وقارن بند الطلب في Odoo بالعرض الأخير."]
+  "ar":["ما الكمية التي وافق العميل عليها؟","اطلب قطعتين عند توفّر قطعة واحدة. اسأل عن السعر ثم ارفض العرض. يُفترض ألا ينشأ أي أمر بيع. في اختبار منفصل أكّد شراء قطعة واحدة وقارن بند الطلب في Odoo بالعرض الأخير."]
  },
  "whatsapp": {
   "anchor":"seat-example",

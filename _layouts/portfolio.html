@@ -218,7 +218,7 @@
    <p class="project-back"><a href="{{ project_index_path }}">{% include icon.html name="back" %}<span>{% if page.lang == "en" %}All projects{% else %}جميع المشاريع{% endif %}</span></a></p>
    {% include {{ page.project_include }} %}
    {% if site.data.project_workflows[page.case_project] %}
-    <p class="note"><span>{% if page.lang == "en" %}Editor screenshots show the n8n workflows in dark mode. Open the vector diagrams for readable node labels. Internal configuration details are obscured where they appear.{% else %}تُظهر لقطات المحرّر مسارات n8n بالوضع الداكن. افتح المخططات القابلة للتكبير لقراءة أسماء العقد. حُجبت تفاصيل الإعدادات الداخلية في المواضع التي تظهر فيها.{% endif %}</span></p>
+    <p class="note"><span>{% if page.lang == "en" %}The diagrams are drawn from the n8n exports so that every step is readable. The original screenshots are trimmed, and internal configuration details are hidden where they appear.{% else %}رُسمت المخططات من ملفات n8n المصدَّرة لتسهل قراءة كل خطوة. اللقطات الأصلية مقصوصة الأطراف، وحُجبت تفاصيل الإعدادات الداخلية حيث تظهر.{% endif %}</span></p>
    {% endif %}
    {% include case-notes.html %}
    {% include related.html %}
@@ -236,8 +236,8 @@
   <div class="head"><h2><span>{% if page.lang == "en" %}Experience{% else %}الخبرة العملية{% endif %}</span></h2></div>
   <div class="experience-grid">
    <article><h3>We Got Nerds</h3><p class="sub"><span>{% if page.lang == "en" %}AI &amp; Automation Specialist · October 2025–present{% else %}أخصائي ذكاء اصطناعي وأتمتة · منذ أكتوبر 2025{% endif %}</span></p><p>{% if page.lang == "en" %}Built and monitored <a href="{{ project_index_path }}ai-recruiting/">recruiting workflows</a>, the <a href="{{ project_index_path }}gcc-lead-generation/">GCC lead integration</a>, and <a href="{{ project_index_path }}content-automation/">content approvals</a>.{% else %}طوّرتُ وتابعتُ عمل <a href="{{ project_index_path }}ai-recruiting/">مسارات التوظيف</a> و<a href="{{ project_index_path }}gcc-lead-generation/">نظام استقطاب العملاء في الخليج</a> و<a href="{{ project_index_path }}content-automation/">آلية اعتماد المحتوى</a>.{% endif %}</p></article>
-   <article><h3>2P PR &amp; Digital Marketing</h3><p class="sub"><span>{% if page.lang == "en" %}AI &amp; Automation Specialist · June–October 2025{% else %}أخصائي ذكاء اصطناعي وأتمتة · من يونيو إلى أكتوبر 2025{% endif %}</span></p><p>{% if page.lang == "en" %}Built the <a href="{{ project_index_path }}smart-transport/">driver onboarding and approval integration</a> for an Arabic WhatsApp transport assistant.{% else %}بنيت <a href="{{ project_index_path }}smart-transport/">تكامل تسجيل السائقين ومتابعة اعتمادهم</a> لمساعد نقل عربي عبر واتساب.{% endif %}</p></article>
-   <article><h3><span>{% if page.lang == "en" %}Freelance{% else %}العمل الحر{% endif %}</span></h3><p class="sub"><span>{% if page.lang == "en" %}Technical Mentor &amp; AI Trainer · Part-time since October 2022{% else %}مرشد تقني ومدرّب ذكاء اصطناعي · بدوام جزئي منذ أكتوبر 2022{% endif %}</span></p><p>{% if page.lang == "en" %}I teach AI and programming and build Arduino and ESP32 projects for student teams. I also built a <a href="{{ project_index_path }}odoo-automation/">WhatsApp sales and service integration for Odoo</a>.{% else %}أدرّب على الذكاء الاصطناعي والبرمجة، وأبني مشاريع Arduino وESP32 لفرق الطلاب. ونفّذت أيضًا <a href="{{ project_index_path }}odoo-automation/">تكاملًا مستقلًا للمبيعات والخدمة عبر واتساب وOdoo</a>.{% endif %}</p></article>
+   <article><h3>2P PR &amp; Digital Marketing</h3><p class="sub"><span>{% if page.lang == "en" %}AI &amp; Automation Specialist · June–October 2025{% else %}أخصائي ذكاء اصطناعي وأتمتة · من يونيو إلى أكتوبر 2025{% endif %}</span></p><p>{% if page.lang == "en" %}Built the <a href="{{ project_index_path }}smart-transport/">driver onboarding and approval integration</a> for an Arabic WhatsApp transport assistant.{% else %}بنيتُ <a href="{{ project_index_path }}smart-transport/">تكامل تسجيل السائقين ومتابعة اعتمادهم</a> لمساعد نقل عربي عبر واتساب.{% endif %}</p></article>
+   <article><h3><span>{% if page.lang == "en" %}Freelance{% else %}العمل الحر{% endif %}</span></h3><p class="sub"><span>{% if page.lang == "en" %}Technical Mentor &amp; AI Trainer · Part-time since October 2022{% else %}مرشد تقني ومدرّب ذكاء اصطناعي · بدوام جزئي منذ أكتوبر 2022{% endif %}</span></p><p>{% if page.lang == "en" %}I teach AI and programming and build Arduino and ESP32 projects for student teams. I also built a <a href="{{ project_index_path }}odoo-automation/">WhatsApp sales and service integration for Odoo</a>.{% else %}أدرّب على الذكاء الاصطناعي والبرمجة، وأبني مشاريع Arduino وESP32 لفرق الطلاب. ونفّذتُ أيضًا <a href="{{ project_index_path }}odoo-automation/">تكاملًا مستقلًا للمبيعات والخدمة عبر واتساب وOdoo</a>.{% endif %}</p></article>
   </div>
   <div class="experience-links">
    <a href="{{ about_path }}">{% if ar %}مسيرتي{% else %}My background{% endif %}</a>
@@ -275,7 +275,7 @@
    </article>
    <article class="item" id="pictoblox">
     <h3>{% if ar %}الذكاء الاصطناعي والبرمجة للأعمار من 7 إلى 17 عامًا{% else %}AI and coding for ages 7–17{% endif %}</h3>
-    <p>{% if ar %}درّبت على Python وScratch والذكاء الاصطناعي عبر مشاريع عملية، منها مصنّفات صور ولعبة بتتبّع اليد.{% else %}I taught Python, Scratch and AI through hands-on projects, including image classifiers and a hand-tracking game.{% endif %}</p>
+    <p>{% if ar %}درّبتُ على Python وScratch والذكاء الاصطناعي عبر مشاريع عملية، منها مصنّفات صور ولعبة بتتبّع اليد.{% else %}I taught Python, Scratch and AI through hands-on projects, including image classifiers and a hand-tracking game.{% endif %}</p>
    </article>
   </div>
  </div>
@@ -285,7 +285,7 @@
  <div class="wrap">
   <div class="section-row">
    <h2>{% if ar %}التعليم والجوائز{% else %}Education and awards{% endif %}</h2>
-   <a class="text-link" href="{{ portfolio_path }}certificates/">{% if ar %}كل الشهادات وروابط التحقق{% else %}Certificates and verification{% endif %}{% include icon.html name="arrow" %}</a>
+   <a class="text-link" href="{{ portfolio_path }}certificates/">{% if ar %}كل الشهادات وروابط التحقّق{% else %}Certificates and verification{% endif %}{% include icon.html name="arrow" %}</a>
   </div>
   <div class="two proof-grid">
    <div>
@@ -296,7 +296,7 @@
     <h3>{% if ar %}الجوائز{% else %}Awards{% endif %}</h3>
     <ul class="certs">
      <li><div>{% if ar %}الميدالية البرونزية في فئة مشاريع الروبوتات، مسابقة ARC9 سوريا{% else %}Bronze medal in Robotics Projects, ARC9 Syria{% endif %}<br><span>{% if ar %}أبريل 2024{% else %}Apr 2024{% endif %}</span></div><a href="{{ project_index_path }}robotics/#arc9">{% if ar %}شاهد الروبوت{% else %}See the robot{% endif %}</a></li>
-     <li><div>{% if ar %}المركز الثالث على مستوى سوريا، مسابقة Codeavour 5.0 الدولية، بصفة مدرب الفريق{% else %}3rd place in Syria, Codeavour 5.0 International, as team trainer{% endif %}<br><span><bdi dir="ltr">2023–2024</bdi></span></div><a href="{{ portfolio_path }}awards/">{% if ar %}اقرأ القصة{% else %}Read the story{% endif %}</a></li>
+     <li><div>{% if ar %}المركز الثالث على مستوى سوريا، مسابقة Codeavour 5.0 الدولية، بصفة مدرّب الفريق{% else %}3rd place in Syria, Codeavour 5.0 International, as team trainer{% endif %}<br><span><bdi dir="ltr">2023–2024</bdi></span></div><a href="{{ portfolio_path }}awards/">{% if ar %}اقرأ القصة{% else %}Read the story{% endif %}</a></li>
     </ul>
    </div>
   </div>

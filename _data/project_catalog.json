@@ -33,7 +33,7 @@
         },
         "summary": {
           "en": "Eight workflows read scanned CVs, merge duplicate applications and help recruiters shortlist candidates for interviews.",
-          "ar": "تقرأ ثمانية مسارات السير الذاتية الممسوحة ضوئيًا، وتدمج الطلبات المكررة، وتساعد فريق التوظيف على اختيار المرشحين للمقابلات."
+          "ar": "تقرأ ثمانية مسارات السير الذاتية الممسوحة ضوئيًا، وتدمج الطلبات المكرّرة، وتساعد فريق التوظيف على اختيار المرشحين للمقابلات."
         },
         "anchors": [
           "recruiting",
@@ -117,7 +117,7 @@
           "ar": "مُعلّمي · معلّم ذكي"
         },
         "summary": {
-          "en": "I built an app for Syrian students that explains photographed maths problems step by step and grades practice quizzes.",
+          "en": "I built an app for Syrian students that explains photographed problems step by step and grades practice quizzes.",
           "ar": "طوّرتُ تطبيقًا لطلاب المنهاج السوري يشرح حل المسائل المصوّرة خطوة بخطوة ويصحّح الاختبارات التدريبية تلقائيًا."
         },
         "anchors": [
@@ -144,8 +144,8 @@
           "quiz-demo",
           "teacher-dashboard"
         ],
-        "tools": "TypeScript · Cloudflare Workers · React Native",
-        "keywords": "Telegram D1 Android بوت تيليغرام تلغرام تليجرام تلجرام تليغرام تعليم اختبارات education learning GitHub"
+        "tools": "TypeScript · Cloudflare Workers · D1",
+        "keywords": "Telegram D1 Android React Native بوت تيليغرام تلغرام تليجرام تلجرام تليغرام تعليم اختبارات education learning GitHub"
       },
       {
         "slug": "arabic-subtitles",

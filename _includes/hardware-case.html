@@ -6,7 +6,7 @@
   </div>
   <article class="item" id="arc9">
    <span class="tag"><span>{% if page.lang == "en" %}Bronze medal, ARC9 Syria 2024{% else %}الميدالية البرونزية، ARC9 سوريا 2024{% endif %}</span></span>
-   <h2 class="case-subheading"><span>{% if page.lang == "en" %}Warehouse management robot{% else %}روبوت إدارة المستودعات{% endif %}</span></h2>
+   <h2 class="case-subheading"><span>{% if page.lang == "en" %}Warehouse robot{% else %}روبوت المستودعات{% endif %}</span></h2>
    <p class="sub"><span>{% if page.lang == "en" %}<strong>My role</strong> · I co-built the warehouse robot as one of two members of Machine Profs.{% else %}<strong>دوري</strong> · شاركتُ زميلي في فريق <bdi dir="ltr">Machine Profs</bdi> المكوّن من شخصين في بناء روبوت المستودعات.{% endif %}</span></p>
    <details class="practice" id="sorting-example">
     <summary><span>{% if page.lang == "en" %}Follow one item through the warehouse robot{% else %}تتبّع قطعة في روبوت المستودعات{% endif %}</span></summary>
@@ -24,13 +24,25 @@
      </figure>
     </div>
     <div>
-     <p>{% if page.lang == "en" %}A four-wheel robot with a servo arm and a cargo bay that sorts and counts stock. A camera with Python and OpenCV identifies products by QR code, and a fire detector triggers an alarm and a water pump. Arduino firmware drives the motors, servos and sensors, and a C# Windows Forms app controls the robot from a PC. Won 3rd place in the Robotics Projects category of the Syria Annual Robotic Competition.{% else %}روبوت بأربع عجلات مع ذراع سيرفو وحجرة حمولة، يفرز المخزون ويعدّه. تتعرف كاميرا تعمل بـ Python وOpenCV على المنتجات عبر رمز QR، ويطلق كاشف حريق إنذارًا ومضخة ماء. برمجيات Arduino تتحكم بالمحركات والسيرفو والحساسات، وتطبيق C# Windows Forms يتحكم بالروبوت من الحاسوب. حصل على المركز الثالث في فئة المشاريع الروبوتية في المسابقة السورية السنوية للروبوت.{% endif %}</p>
+     <ul>{% if page.lang == "en" %}
+      <li><strong>Sorting</strong> · four wheels, a servo arm and a cargo bay to sort and count stock.</li>
+      <li><strong>Vision</strong> · a camera with Python and OpenCV identifies products by QR code.</li>
+      <li><strong>Safety</strong> · a fire detector triggers an alarm and a water pump.</li>
+      <li><strong>Control</strong> · Arduino firmware drives the motors, servos and sensors. A C# Windows Forms app controls the robot from a PC.</li>
+      <li><strong>Result</strong> · third place in the Robotics Projects category of the Syria Annual Robotic Competition.</li>
+     {% else %}
+      <li><strong>الفرز</strong> · أربع عجلات وذراع سيرفو وحجرة حمولة لفرز المخزون وعدّه.</li>
+      <li><strong>الرؤية</strong> · كاميرا تتعرّف إلى المنتجات من رمز QR باستخدام Python وOpenCV.</li>
+      <li><strong>السلامة</strong> · كاشف حريق يطلق إنذارًا ويشغّل مضخة ماء.</li>
+      <li><strong>التحكّم</strong> · تدير برمجيات Arduino المحرّكات والسيرفو والحسّاسات، ويتحكّم تطبيق C# Windows Forms بالروبوت من الحاسوب.</li>
+      <li><strong>النتيجة</strong> · المركز الثالث في فئة مشاريع الروبوتات في المسابقة السورية السنوية للروبوتات.</li>
+     {% endif %}</ul>
     </div>
    </div>
    <div class="gallery">
-    <figure><a href="/assets/img/arc-2.jpg"><img src="/assets/thumb/arc-2.webp" width="660" height="371" alt="{{ page.warehouse_control_alt }}" loading="lazy"></a></figure>
-    <figure><a href="/assets/img/arc-3.jpg"><img src="/assets/thumb/arc-3.webp" width="660" height="371" alt="{{ page.warehouse_software_alt }}" loading="lazy"></a></figure>
-    <figure><a href="/assets/img/arc-poster.jpg"><img class="contain" src="/assets/thumb/arc-poster.webp" width="467" height="660" alt="{{ page.warehouse_poster_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Competition poster{% else %}ملصق المشروع في المسابقة{% endif %}</span></figcaption></figure>
+    <figure><a href="/assets/img/arc-2.jpg"><img src="/assets/thumb/arc-2.webp" width="660" height="371" alt="{{ page.warehouse_control_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Side view of the robot{% else %}الروبوت من الجانب{% endif %}</span></figcaption></figure>
+    <figure><a href="/assets/img/arc-3.jpg"><img src="/assets/thumb/arc-3.webp" width="660" height="371" alt="{{ page.warehouse_software_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Connected by USB, with the code open{% else %}موصول بالحاسوب وشيفرته مفتوحة{% endif %}</span></figcaption></figure>
+    <figure><a href="/assets/img/arc-poster.jpg"><img class="contain" src="/assets/thumb/arc-poster.webp" width="467" height="660" alt="{{ page.warehouse_poster_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Our original 2024 competition poster{% else %}ملصق فريقنا الأصلي في مسابقة 2024{% endif %}</span></figcaption></figure>
    </div>
    <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Raspberry Pi, Arduino (C/C++), Python, OpenCV, cvzone, C# Windows Forms.</div>
   </article>
@@ -38,16 +50,16 @@
   <details class="disclosure">
     <summary><span>{% if page.lang == "en" %}More robotics and student projects{% else %}المزيد من مشاريع الروبوتات والطلاب{% endif %}</span></summary>
   <article class="item" id="sdsar">
-   <span class="tag"><span>{% if page.lang == "en" %}Circuit designer and firmware developer, <bdi dir="ltr">2025–2026</bdi>{% else %}مصمم دارات ومطور برمجيات مدمجة، <bdi dir="ltr">2025–2026</bdi>{% endif %}</span></span>
+   <span class="tag"><span>{% if page.lang == "en" %}Circuit designer and firmware developer, <bdi dir="ltr">2025–2026</bdi>{% else %}مصمّم دارات ومطوّر برمجيات مدمجة، <bdi dir="ltr">2025–2026</bdi>{% endif %}</span></span>
    <h2 class="case-subheading"><span>{% if page.lang == "en" %}SD-SAR rescue-drone payload (ESP32){% else %}حمولة طائرة الإنقاذ SD-SAR (ESP32){% endif %}</span></h2>
    <ul>{% if page.lang == "en" %}
-    <li>ESP32 firmware that runs its own Wi-Fi access point and serves an Arabic web control panel: live status, pump, searchlight, payload arm and drop, and an emergency stop.</li>
+    <li>ESP32 firmware that runs its own Wi-Fi access point and serves an Arabic web control panel: live status, pump, searchlight, payload release and an emergency stop.</li>
     <li>Two independent payloads, a first-aid kit and a flotation device, with a safety interlock that never moves both at once.</li>
     <li>Water-level and light sensors; the searchlight turns on by itself in the dark. Circuit designed in Fritzing with MOSFET drivers and flyback diodes.</li>
    {% else %}
-    <li>برمجيات ESP32 تشغّل نقطة Wi-Fi خاصة بها وتقدّم لوحة تحكم ويب بالعربية: الحالة المباشرة، والمضخة، والكشاف، وتسليح الحمولة وإسقاطها، وزر إيقاف طارئ.</li>
+    <li>برمجيات ESP32 تشغّل نقطة Wi-Fi خاصة بها وتقدّم لوحة تحكّم ويب بالعربية: الحالة المباشرة، والمضخة، والكشاف، وتجهيز الحمولة وإطلاقها، وزر إيقاف طارئ.</li>
     <li>حمولتان مستقلتان، حقيبة إسعاف أولي وطوق نجاة، مع قفل أمان يمنع تحريكهما معًا.</li>
-    <li>حساس لمستوى الماء وآخر للضوء، ويعمل الكشاف تلقائيًا في الظلام. الدارة مصممة في Fritzing مع مشغلات MOSFET وثنائيات حماية.</li>
+    <li>حسّاس لمستوى الماء وآخر للضوء، ويعمل الكشاف تلقائيًا في الظلام. الدارة مصمّمة في Fritzing مع مشغّلات MOSFET وثنائيات حماية.</li>
    {% endif %}</ul>
    <div class="gallery">
     <figure><a href="/assets/img/sdsar-drone.jpg"><img src="/assets/thumb/sdsar-drone.webp" width="660" height="495" alt="{{ page.drone_alt }}" loading="lazy"></a></figure>
@@ -56,18 +68,18 @@
   </article>
 
   <article class="item" id="wheelchair">
-   <span class="tag"><span>{% if page.lang == "en" %}Diploma graduation project, 2022{% else %}مشروع تخرج الدبلوم، 2022{% endif %}</span></span>
-   <h2 class="case-subheading"><span>{% if page.lang == "en" %}Head-gesture wheelchair for quadriplegic patients{% else %}كرسي متحرك بحركة الرأس لمرضى الشلل الرباعي{% endif %}</span></h2>
-   <p>{% if page.lang == "en" %}An MPU6050 motion sensor reads the user's head tilt and the Arduino steers two DC motors with PWM; an ultrasonic sensor warns of obstacles with a buzzer. Team of 4.{% else %}يقرأ حساس الحركة MPU6050 ميلان رأس المستخدم، ويوجّه Arduino محركين بتقنية PWM، ويحذّر حساس فوق صوتي من العوائق بصافرة. فريق من 4 أشخاص.{% endif %}</p>
+   <span class="tag"><span>{% if page.lang == "en" %}Diploma graduation project, 2022{% else %}مشروع تخرّج الدبلوم، 2022{% endif %}</span></span>
+   <h2 class="case-subheading"><span>{% if page.lang == "en" %}Head-gesture wheelchair for people with quadriplegia{% else %}كرسي متحرّك بحركة الرأس للمصابين بالشلل الرباعي{% endif %}</span></h2>
+   <p>{% if page.lang == "en" %}An MPU6050 motion sensor reads the user's head tilt and the Arduino steers two DC motors with PWM; an ultrasonic sensor warns of obstacles with a buzzer. Team of 4.{% else %}يقرأ حسّاس الحركة MPU6050 ميلان رأس المستخدم، ويوجّه Arduino محرّكين بتقنية PWM، ويحذّر حسّاس فوق صوتي من العوائق بصافرة. فريق من 4 أشخاص.{% endif %}</p>
    <div class="gallery">
     <figure><a href="/assets/img/wheelchair.jpg"><img src="/assets/thumb/wheelchair.webp" width="660" height="581" alt="{{ page.wheelchair_alt }}" loading="lazy"></a></figure>
    </div>
   </article>
 
   <article class="item" id="students">
-   <span class="tag"><span>{% if page.lang == "en" %}Circuit designer, firmware developer and trainer, <bdi dir="ltr">2022–2026</bdi>{% else %}مصمم دارات ومطور برمجيات مدمجة ومدرّب، <bdi dir="ltr">2022–2026</bdi>{% endif %}</span></span>
+   <span class="tag"><span>{% if page.lang == "en" %}Circuit designer, firmware developer and trainer, <bdi dir="ltr">2022–2026</bdi>{% else %}مصمّم دارات ومطوّر برمجيات مدمجة ومدرّب، <bdi dir="ltr">2022–2026</bdi>{% endif %}</span></span>
    <h2 class="case-subheading"><span>{% if page.lang == "en" %}Nine student projects I designed and built{% else %}تسعة مشاريع طلابية صمّمتها وبنيتها{% endif %}</span></h2>
-   <p>{% if page.lang == "en" %}I designed the circuits and wrote the Arduino firmware, then taught each team step by step how its system works.{% else %}صمّمت الدارات وكتبت برمجيات Arduino، ثم شرحت لكل فريق خطوة بخطوة كيف يعمل نظامه.{% endif %}</p>
+   <p>{% if page.lang == "en" %}I designed the circuits and wrote the Arduino firmware, then taught each team step by step how its system works.{% else %}صمّمتُ الدارات وكتبتُ برمجيات Arduino، ثم شرحتُ لكل فريق خطوة بخطوة كيف يعمل نظامه.{% endif %}</p>
    <ul class="list-cols">{% if page.lang == "en" %}
     <li>Smart greenhouse</li><li>Smart nature reserve</li><li>Smart mosque</li><li>Smart school</li><li>Smart car</li><li>Train station</li><li>Navigation aid for blind users</li><li>Patient-care bed</li><li>Sign-language glove</li>
    {% else %}

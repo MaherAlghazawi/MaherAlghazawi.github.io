@@ -12,13 +12,13 @@
    {% include before-after.html %}
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I helped develop the CRM and built the n8n integration linking it to Apollo via REST. The integration checks for duplicate phone numbers before adding new leads.{% else %}ساهمتُ في تطوير نظام <bdi dir="ltr">CRM</bdi> وبنيتُ تكامل <bdi dir="ltr">n8n</bdi> لربطه بـ<bdi dir="ltr">Apollo</bdi> عبر <bdi dir="ltr">REST</bdi>. يتحقّق التكامل من تكرار أرقام الهاتف قبل إضافة السجلات الجديدة.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Check the CRM before spending Apollo credits, set a daily credit limit and flag workflow failures.{% else %}تحقّقت من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعت حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I check the CRM before spending Apollo credits, with a daily credit limit and alerts when a workflow fails.{% else %}تحقّقتُ من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعتُ حدًا يوميًا للرصيد وتنبيهات عند تعطّل المسار.{% endif %}</span></dd></div>
    </dl>
    <section class="case-flow" aria-labelledby="leads-flow-heading">
     <h2 id="leads-flow-heading">{% if page.lang == "en" %}How the automation works{% else %}كيف تعمل الأتمتة؟{% endif %}</h2>
     <ol role="list" class="route c-teal">
      <li><span>{% if page.lang == "en" %}Run a scheduled Apollo search{% else %}بحث مجدول عبر <bdi dir="ltr">Apollo</bdi>{% endif %}</span></li>
-     <li class="hub"><span>{% if page.lang == "en" %}Skip existing CRM records before using credits{% else %}تجاوز السجلات الموجودة قبل صرف الأرصدة{% endif %}</span></li>
+     <li class="hub"><span>{% if page.lang == "en" %}Skip existing CRM records before using credits{% else %}تجاوز السجلات الموجودة قبل صرف الرصيد{% endif %}</span></li>
      <li class="hub"><span>{% if page.lang == "en" %}Find a Gulf mobile number and save the lead{% else %}العثور على رقم جوّال خليجي وحفظ العميل المحتمل{% endif %}</span></li>
      <li><span>{% if page.lang == "en" %}Report daily and weekly{% else %}إعداد التقارير اليومية والأسبوعية{% endif %}</span></li>
     </ol>
@@ -40,6 +40,6 @@
      <p class="practice-links"><a href="https://github.com/MaherAlghazawi/MaherAlghazawi.github.io/tree/main/examples/lead-dedup"><span>{% if page.lang == "en" %}View the Node.js sample{% else %}عرض الشيفرة على GitHub{% endif %}</span></a> <a download href="/examples/lead-dedup/workflow.json"><span>{% if page.lang == "en" %}Get the n8n example{% else %}تنزيل مثال n8n{% endif %}</span></a></p>
     </div>
    </details>
-   <p class="note"><span>{% if page.lang == "en" %}New leads go into a shared CRM pool once their numbers have been checked. Six workflows support the core automation, including email alerts when a stage fails. The seventh handles the separate LinkedIn Sales Navigator import.{% else %}تدخل السجلات الجديدة إلى مجموعة مشتركة في نظام <bdi dir="ltr">CRM</bdi> بعد فحص أرقامها. تدعم ستة مسارات الأتمتة الأساسية، منها التنبيه بالبريد عند تعطل إحدى المراحل. ويختص المسار السابع بالاستيراد المستقل من <bdi dir="ltr">LinkedIn Sales Navigator</bdi>.{% endif %}</span></p>
+   <p class="note"><span>{% if page.lang == "en" %}New leads go into a shared CRM pool once their numbers have been checked. Six workflows support the core automation, including email alerts when a stage fails. The seventh handles the separate LinkedIn Sales Navigator import.{% else %}تدخل السجلات الجديدة إلى مجموعة مشتركة في نظام <bdi dir="ltr">CRM</bdi> بعد فحص أرقامها. تدعم ستة مسارات الأتمتة الأساسية، منها التنبيه بالبريد عند تعطّل إحدى المراحل. ويختص المسار السابع بالاستيراد المستقل من <bdi dir="ltr">LinkedIn Sales Navigator</bdi>.{% endif %}</span></p>
    {% include project-workflows.html project="leads" heading="h2" %}
   </article>

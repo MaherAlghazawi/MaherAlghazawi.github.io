@@ -21,7 +21,7 @@
       },
       "deliverables": {
         "en": ["New leads added after a duplicate check", "A daily limit on paid credits", "Daily and weekly reports"],
-        "ar": ["إضافة العملاء الجدد بعد التحقق من التكرار", "حدّ يومي لاستهلاك الرصيد المدفوع", "تقارير يومية وأسبوعية"]
+        "ar": ["إضافة العملاء الجدد بعد التحقّق من التكرار", "حدّ يومي لاستهلاك الرصيد المدفوع", "تقارير يومية وأسبوعية"]
       },
       "example_slug": "gcc-lead-generation",
       "example": {"en": "See the GCC sales project", "ar": "شاهد مشروع المبيعات في الخليج"}
@@ -34,7 +34,7 @@
       },
       "deliverables": {
         "en": ["An assistant that checks your own data", "Orders created only after the customer confirms", "Separate paths for sales and repairs"],
-        "ar": ["مساعد يتحقق من بياناتك مباشرةً", "إنشاء الطلب بعد تأكيد العميل فقط", "مساران منفصلان للمبيعات والصيانة"]
+        "ar": ["مساعد يتحقّق من بياناتك مباشرةً", "إنشاء الطلب بعد تأكيد العميل فقط", "مساران منفصلان للمبيعات والصيانة"]
       },
       "example_slug": "odoo-automation",
       "example": {"en": "See the Odoo project", "ar": "شاهد مشروع Odoo"}

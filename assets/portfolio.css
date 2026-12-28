@@ -159,6 +159,10 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
  .experience-grid,.case-summary{grid-template-columns:minmax(0,1fr)}
  .gallery.phones{grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr))}
 }
+@media (max-width:520px){
+ .gallery.phones{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gallery.phones figure:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}
+}
 
 .project-visuals{margin-block:20px}
 .project-visuals :is(h2,h4){margin:0;color:var(--heading);font-size:18px}
@@ -172,7 +176,7 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 .mualimi-preview .gallery,.robot-preview .gallery{grid-template-columns:minmax(0,1fr)}
 .mualimi-preview img,.robot-preview img{height:auto;aspect-ratio:auto}
 .robot-preview{grid-template-columns:minmax(0,340px) minmax(0,1fr)}
-.robot-preview p:first-child{margin-top:0}
+.robot-preview p:first-child,.robot-preview ul{margin-top:0}
 @media (max-width:760px){
  .project-visuals .workflow-shots,.robot-preview{grid-template-columns:minmax(0,1fr)}
 }
@@ -208,11 +212,11 @@ html:has(dialog[open]){overflow:hidden}
 .project-workflow p{margin-top:4px}
 .project-workflow .disclosure{margin-top:10px}
 .project-workflow .workflow-image{margin-top:0}
-.project-workflow .workflow-image-link img{max-height:300px;object-fit:contain}
+.project-workflow .workflow-image-link img{max-height:380px;object-fit:cover;object-position:left center}
 
 .transport-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:12px}
 .transport-gallery .workflow-image{margin:0}
-.transport-gallery img{height:clamp(140px,20vw,220px);object-fit:contain}
+.transport-gallery img{aspect-ratio:8/5;object-fit:cover}
 .transport-gallery .transport-caption{display:block}
 .transport-caption strong{display:block;color:var(--heading);margin-bottom:3px}
 @media (max-width:760px){
@@ -238,8 +242,12 @@ html:has(dialog[open]){overflow:hidden}
 .lang:hover{color:var(--deep)}
 .skip-link{color:var(--ink)}
 
-.project-workflow .editor-capture .workflow-image-link img{max-height:360px;object-fit:contain}
+.project-workflow .editor-capture .workflow-image-link img{max-height:440px;object-fit:contain;object-position:center;background:#171717}
 .project-workflow .editor-capture .workflow-image-link{background:#171717}
+@media (max-width:680px){
+ .project-workflow .workflow-diagram img{min-height:190px}
+ .project-workflow .editor-capture .workflow-image-link img{min-height:150px;object-fit:cover}
+}
 
 /* A compact native disclosure keeps all essentials visible without horizontal scrolling. */
 .nav-extra{display:none}
@@ -465,7 +473,9 @@ a,button,summary{touch-action:manipulation}
  .highlights li:nth-child(even) a{padding-inline-end:0}
 }
 @media(max-width:680px){
- .hero .wrap{grid-template-columns:1fr 24%;padding-block-start:27px}
+ .hero .wrap{grid-template-columns:1fr 24%;column-gap:12px;padding-block-start:27px}
+ .contact-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .contact-actions .primary{grid-column:1/-1}
  .identity{align-self:center}
  .role{font-size:clamp(14px,3.5vw,17px);margin-bottom:6px;line-height:1.55}
  .role::before{display:none}

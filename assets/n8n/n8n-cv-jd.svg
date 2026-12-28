@@ -3,7 +3,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 220.2)">
 <title>workflow</title>
 <polygon fill="#17212b" stroke="transparent" points="-25.2,25.2 -25.2,-220.2 2587.2,-220.2 2587.2,25.2 -25.2,25.2"/>
-<text text-anchor="middle" x="1281" y="-171.8" font-family="DejaVu Sans" font-size="24.00" fill="#e8eff6">Job description analysis</text>
+<text text-anchor="middle" x="1281" y="-171.8" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="24.00" fill="#e8eff6">Job description analysis</text>
 <!-- n0&#45;&gt;n2 -->
 <g id="edge0" class="edge">
 <title>n0&#45;&gt;n2</title>
@@ -104,102 +104,102 @@
 <g id="node0" class="node">
 <title>n0</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M563,-153.5C563,-153.5 458,-153.5 458,-153.5 452,-153.5 446,-147.5 446,-141.5 446,-141.5 446,-121.5 446,-121.5 446,-115.5 452,-109.5 458,-109.5 458,-109.5 563,-109.5 563,-109.5 569,-109.5 575,-115.5 575,-121.5 575,-121.5 575,-141.5 575,-141.5 575,-147.5 569,-153.5 563,-153.5"/>
-<text text-anchor="start" x="460" y="-133.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Has JD text?1</text>
-<text text-anchor="start" x="507" y="-121.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="460" y="-133.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Has JD text?1</text>
+<text text-anchor="start" x="507" y="-121.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n1 -->
 <g id="node1" class="node">
 <title>n1</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1201,-51.5C1201,-51.5 1042,-51.5 1042,-51.5 1036,-51.5 1030,-45.5 1030,-39.5 1030,-39.5 1030,-19.5 1030,-19.5 1030,-13.5 1036,-7.5 1042,-7.5 1042,-7.5 1201,-7.5 1201,-7.5 1207,-7.5 1213,-13.5 1213,-19.5 1213,-19.5 1213,-39.5 1213,-39.5 1213,-45.5 1207,-51.5 1201,-51.5"/>
-<text text-anchor="start" x="1044" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">OpenAI Chat Model2</text>
-<text text-anchor="start" x="1076" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
+<text text-anchor="start" x="1044" y="-31.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">OpenAI Chat Model2</text>
+<text text-anchor="start" x="1076" y="-19.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">lm Chat Open Ai</text>
 </g>
 <!-- n2 -->
 <g id="node2" class="node">
 <title>n2</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M1425,-122.5C1425,-122.5 1276,-122.5 1276,-122.5 1270,-122.5 1264,-116.5 1264,-110.5 1264,-110.5 1264,-90.5 1264,-90.5 1264,-84.5 1270,-78.5 1276,-78.5 1276,-78.5 1425,-78.5 1425,-78.5 1431,-78.5 1437,-84.5 1437,-90.5 1437,-90.5 1437,-110.5 1437,-110.5 1437,-116.5 1431,-122.5 1425,-122.5"/>
-<text text-anchor="start" x="1278" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">JD Analyzer Agent1</text>
-<text text-anchor="start" x="1334.5" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+<text text-anchor="start" x="1278" y="-102.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">JD Analyzer Agent1</text>
+<text text-anchor="start" x="1334.5" y="-90.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">agent</text>
 </g>
 <!-- n3 -->
 <g id="node3" class="node">
 <title>n3</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1615,-130C1615,-130 1496,-130 1496,-130 1490,-130 1484,-124 1484,-118 1484,-118 1484,-83 1484,-83 1484,-77 1490,-71 1496,-71 1496,-71 1615,-71 1615,-71 1621,-71 1627,-77 1627,-83 1627,-83 1627,-118 1627,-118 1627,-124 1621,-130 1615,-130"/>
-<text text-anchor="start" x="1498" y="-110" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Parse &amp; Format</text>
-<text text-anchor="start" x="1498" y="-95" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Requirements1</text>
-<text text-anchor="start" x="1542" y="-83.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="1498" y="-110" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Parse &amp; Format</text>
+<text text-anchor="start" x="1498" y="-95" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Requirements1</text>
+<text text-anchor="start" x="1542" y="-83.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n4 -->
 <g id="node4" class="node">
 <title>n4</title>
 <path fill="#243240" stroke="#93c5fd" stroke-width="1.6" d="M2550,-86.5C2550,-86.5 2341,-86.5 2341,-86.5 2335,-86.5 2329,-80.5 2329,-74.5 2329,-74.5 2329,-54.5 2329,-54.5 2329,-48.5 2335,-42.5 2341,-42.5 2341,-42.5 2550,-42.5 2550,-42.5 2556,-42.5 2562,-48.5 2562,-54.5 2562,-54.5 2562,-74.5 2562,-74.5 2562,-80.5 2556,-86.5 2550,-86.5"/>
-<text text-anchor="start" x="2343" y="-66.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Update Job_Requirements1</text>
-<text text-anchor="start" x="2406" y="-54.7" font-family="DejaVu Sans" font-size="11.00" fill="#93c5fd">google Sheets</text>
+<text text-anchor="start" x="2343" y="-66.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Update Job_Requirements1</text>
+<text text-anchor="start" x="2406" y="-54.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#93c5fd">google Sheets</text>
 </g>
 <!-- n5 -->
 <g id="node5" class="node">
 <title>n5</title>
 <path fill="#243240" stroke="#85daca" stroke-width="1.6" d="M176,-153.5C176,-153.5 12,-153.5 12,-153.5 6,-153.5 0,-147.5 0,-141.5 0,-141.5 0,-121.5 0,-121.5 0,-115.5 6,-109.5 12,-109.5 12,-109.5 176,-109.5 176,-109.5 182,-109.5 188,-115.5 188,-121.5 188,-121.5 188,-141.5 188,-141.5 188,-147.5 182,-153.5 176,-153.5"/>
-<text text-anchor="start" x="14" y="-133.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">On form submission1</text>
-<text text-anchor="start" x="60.5" y="-121.7" font-family="DejaVu Sans" font-size="11.00" fill="#85daca">form Trigger</text>
+<text text-anchor="start" x="14" y="-133.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">On form submission1</text>
+<text text-anchor="start" x="60.5" y="-121.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#85daca">form Trigger</text>
 </g>
 <!-- n6 -->
 <g id="node6" class="node">
 <title>n6</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M387,-161C387,-161 247,-161 247,-161 241,-161 235,-155 235,-149 235,-149 235,-114 235,-114 235,-108 241,-102 247,-102 247,-102 387,-102 387,-102 393,-102 399,-108 399,-114 399,-114 399,-149 399,-149 399,-155 393,-161 387,-161"/>
-<text text-anchor="start" x="249" y="-141" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Generate job_id &amp;</text>
-<text text-anchor="start" x="249" y="-126" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">normalize form1</text>
-<text text-anchor="start" x="303.5" y="-114.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="249" y="-141" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Generate job_id &amp;</text>
+<text text-anchor="start" x="249" y="-126" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">normalize form1</text>
+<text text-anchor="start" x="303.5" y="-114.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n7 -->
 <g id="node7" class="node">
 <title>n7</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M1835,-122.5C1835,-122.5 1686,-122.5 1686,-122.5 1680,-122.5 1674,-116.5 1674,-110.5 1674,-110.5 1674,-90.5 1674,-90.5 1674,-84.5 1680,-78.5 1686,-78.5 1686,-78.5 1835,-78.5 1835,-78.5 1841,-78.5 1847,-84.5 1847,-90.5 1847,-90.5 1847,-110.5 1847,-110.5 1847,-116.5 1841,-122.5 1835,-122.5"/>
-<text text-anchor="start" x="1688" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">JD JSON parse ok?1</text>
-<text text-anchor="start" x="1757" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="1688" y="-102.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">JD JSON parse ok?1</text>
+<text text-anchor="start" x="1757" y="-90.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n8 -->
 <g id="node8" class="node">
 <title>n8</title>
 <path fill="#243240" stroke="#c4b5fd" stroke-width="1.6" d="M2080,-51.5C2080,-51.5 1906,-51.5 1906,-51.5 1900,-51.5 1894,-45.5 1894,-39.5 1894,-39.5 1894,-19.5 1894,-19.5 1894,-13.5 1900,-7.5 1906,-7.5 1906,-7.5 2080,-7.5 2080,-7.5 2086,-7.5 2092,-13.5 2092,-19.5 2092,-19.5 2092,-39.5 2092,-39.5 2092,-45.5 2086,-51.5 2080,-51.5"/>
-<text text-anchor="start" x="1908" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">JD JSON Repair Agent1</text>
-<text text-anchor="start" x="1977" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#c4b5fd">agent</text>
+<text text-anchor="start" x="1908" y="-31.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">JD JSON Repair Agent1</text>
+<text text-anchor="start" x="1977" y="-19.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#c4b5fd">agent</text>
 </g>
 <!-- n9 -->
 <g id="node9" class="node">
 <title>n9</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M2270,-59C2270,-59 2151,-59 2151,-59 2145,-59 2139,-53 2139,-47 2139,-47 2139,-12 2139,-12 2139,-6 2145,0 2151,0 2151,0 2270,0 2270,0 2276,0 2282,-6 2282,-12 2282,-12 2282,-47 2282,-47 2282,-53 2276,-59 2270,-59"/>
-<text text-anchor="start" x="2153" y="-39" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Parse Repaired</text>
-<text text-anchor="start" x="2153" y="-24" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Requirements1</text>
-<text text-anchor="start" x="2197" y="-12.2" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="2153" y="-39" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Parse Repaired</text>
+<text text-anchor="start" x="2153" y="-24" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Requirements1</text>
+<text text-anchor="start" x="2197" y="-12.2" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n10 -->
 <g id="node10" class="node">
 <title>n10</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M967,-122.5C967,-122.5 809,-122.5 809,-122.5 803,-122.5 797,-116.5 797,-110.5 797,-110.5 797,-90.5 797,-90.5 797,-84.5 803,-78.5 809,-78.5 809,-78.5 967,-78.5 967,-78.5 973,-78.5 979,-84.5 979,-90.5 979,-90.5 979,-110.5 979,-110.5 979,-116.5 973,-122.5 967,-122.5"/>
-<text text-anchor="start" x="811" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Extract JD PDF Text1</text>
-<text text-anchor="start" x="841.5" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">extract From File</text>
+<text text-anchor="start" x="811" y="-102.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Extract JD PDF Text1</text>
+<text text-anchor="start" x="841.5" y="-90.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">extract From File</text>
 </g>
 <!-- n11 -->
 <g id="node11" class="node">
 <title>n11</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M1205,-122.5C1205,-122.5 1038,-122.5 1038,-122.5 1032,-122.5 1026,-116.5 1026,-110.5 1026,-110.5 1026,-90.5 1026,-90.5 1026,-84.5 1032,-78.5 1038,-78.5 1038,-78.5 1205,-78.5 1205,-78.5 1211,-78.5 1217,-84.5 1217,-90.5 1217,-90.5 1217,-110.5 1217,-110.5 1217,-116.5 1211,-122.5 1205,-122.5"/>
-<text text-anchor="start" x="1040" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Set JD text from PDF1</text>
-<text text-anchor="start" x="1108" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">code</text>
+<text text-anchor="start" x="1040" y="-102.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Set JD text from PDF1</text>
+<text text-anchor="start" x="1108" y="-90.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">code</text>
 </g>
 <!-- n12 -->
 <g id="node12" class="node">
 <title>n12</title>
 <path fill="#243240" stroke="#f5cb77" stroke-width="1.6" d="M738,-122.5C738,-122.5 634,-122.5 634,-122.5 628,-122.5 622,-116.5 622,-110.5 622,-110.5 622,-90.5 622,-90.5 622,-84.5 628,-78.5 634,-78.5 634,-78.5 738,-78.5 738,-78.5 744,-78.5 750,-84.5 750,-90.5 750,-90.5 750,-110.5 750,-110.5 750,-116.5 744,-122.5 738,-122.5"/>
-<text text-anchor="start" x="636" y="-102.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Has JD PDF?1</text>
-<text text-anchor="start" x="682.5" y="-90.7" font-family="DejaVu Sans" font-size="11.00" fill="#f5cb77">if</text>
+<text text-anchor="start" x="636" y="-102.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Has JD PDF?1</text>
+<text text-anchor="start" x="682.5" y="-90.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#f5cb77">if</text>
 </g>
 <!-- n13 -->
 <g id="node13" class="node">
 <title>n13</title>
 <path fill="#243240" stroke="#a0aebb" stroke-width="1.6" d="M944.5,-51.5C944.5,-51.5 831.5,-51.5 831.5,-51.5 825.5,-51.5 819.5,-45.5 819.5,-39.5 819.5,-39.5 819.5,-19.5 819.5,-19.5 819.5,-13.5 825.5,-7.5 831.5,-7.5 831.5,-7.5 944.5,-7.5 944.5,-7.5 950.5,-7.5 956.5,-13.5 956.5,-19.5 956.5,-19.5 956.5,-39.5 956.5,-39.5 956.5,-45.5 950.5,-51.5 944.5,-51.5"/>
-<text text-anchor="start" x="833.5" y="-31.5" font-family="DejaVu Sans" font-size="15.00" fill="#f5f7fa">Stop and Error</text>
-<text text-anchor="start" x="848" y="-19.7" font-family="DejaVu Sans" font-size="11.00" fill="#a0aebb">stop And Error</text>
+<text text-anchor="start" x="833.5" y="-31.5" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="15.00" fill="#f5f7fa">Stop and Error</text>
+<text text-anchor="start" x="848" y="-19.7" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="11.00" fill="#a0aebb">stop And Error</text>
 </g>
 </g>
 </svg>

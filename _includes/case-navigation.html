@@ -6,11 +6,11 @@
   <a href="#{{ include.screens }}">{% if ar %}لقطات الشاشة{% else %}Screenshots{% endif %}</a>
  {% endif %}
  {% if site.data.project_workflows[page.case_project] %}
-  <a href="#{{ page.case_project }}-workflows">{% if ar %}مسارات العمل{% else %}Workflows{% endif %} ({{ site.data.project_workflows[page.case_project].size }})</a>
+  <a href="#{{ page.case_project }}-workflows">{% if site.data.project_workflows[page.case_project].size == 1 %}{% if ar %}مسار العمل{% else %}The workflow{% endif %}{% else %}{% if ar %}مسارات العمل{% else %}Workflows{% endif %} ({{ site.data.project_workflows[page.case_project].size }}){% endif %}</a>
  {% endif %}
  {% if page.case_project == 'hardware' %}
   <a href="#sdsar">{% if ar %}طائرة الإنقاذ{% else %}Rescue drone{% endif %}</a>
-  <a href="#wheelchair">{% if ar %}الكرسي المتحرك{% else %}Wheelchair{% endif %}</a>
+  <a href="#wheelchair">{% if ar %}الكرسي المتحرّك{% else %}Wheelchair{% endif %}</a>
   <a href="#students">{% if ar %}مشاريع الطلاب{% else %}Student projects{% endif %}</a>
  {% endif %}
  {% if page.case_project == 'odoo' %}

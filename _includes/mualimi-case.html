@@ -5,13 +5,13 @@
    <dl class="case-summary">
     <div><dt><span>{% if page.lang == "en" %}Problem{% else %}المشكلة{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Grade 9 and grade 12 science students need practice and explanations aligned with the Syrian curriculum.{% else %}يحتاج طلاب الصف التاسع والبكالوريا العلمية إلى تمارين وشروح وفق المنهاج السوري.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built and published the Flutter app and implemented its AI features with Supabase Edge Functions.{% else %}بنيتُ التطبيق باستخدام <bdi dir="ltr">Flutter</bdi> ونشرتُه. ونفّذتُ ميزات الذكاء الاصطناعي باستخدام <bdi dir="ltr">Supabase Edge Functions</bdi>.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}Keep the AI calls on the server so the web and Android apps can use the same backend without embedding API credentials.{% else %}وضعت طلبات الذكاء الاصطناعي على الخادم حتى يستخدم تطبيقا الويب وأندرويد الخلفية نفسها دون تضمين مفاتيح API في التطبيق.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I kept the AI calls on the server so the web and Android apps can use the same backend without embedding API credentials.{% else %}وضعتُ طلبات الذكاء الاصطناعي على الخادم حتى يستخدم تطبيقا الويب وأندرويد الخلفية نفسها دون تضمين مفاتيح API في التطبيق.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Available now{% else %}المتاح الآن{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}<a href="https://mualimi-e5i.pages.dev/">Try the live web app</a>. I also built a signed Android version. The product supports student, parent and teacher accounts.{% else %}<a href="https://mualimi-e5i.pages.dev/">جرّب تطبيق الويب المنشور</a>. أعددتُ أيضًا نسخة أندرويد موقّعة. يدعم التطبيق حسابات الطلاب والأهل والمعلّمين.{% endif %}</span></dd></div>
    </dl>
    <details class="practice" id="practice-equation">
     <summary><span>{% if page.lang == "en" %}Try a question without signing in{% else %}جرّب مسألة دون تسجيل{% endif %}</span></summary>
     <div class="practice-inner">
-     <p><span>{% if page.lang == "en" %}Use the difference of two squares. Which expression equals <bdi dir="ltr">x² − 16</bdi>? This practice question runs on the portfolio.{% else %}باستخدام فرق مربعين، ما تحليل <bdi dir="ltr">x² − 16</bdi>؟ هذا تدريب قصير ضمن المعرض.{% endif %}</span></p>
+     <p><span>{% if page.lang == "en" %}Use the difference of two squares. Which expression equals <bdi dir="ltr">x² − 16</bdi>? The question runs on this page, with no account needed.{% else %}باستخدام فرق مربّعين، ما تحليل <bdi dir="ltr">x² − 16</bdi>؟ يعمل السؤال في هذه الصفحة دون حساب.{% endif %}</span></p>
      
      <div class="actions" dir="ltr" hidden><button type="button" data-choice="a">(x − 4)²</button><button type="button" data-choice="b">(x − 4)(x + 4)</button><button type="button" data-choice="c">(x − 8)(x + 2)</button></div>
      <p role="status" id="equation-answer"></p>
@@ -27,7 +27,7 @@
     </div>
     <div>
      <h2 id="model-comparison" class="case-subheading"><span>{% if page.lang == "en" %}Published app{% else %}التطبيق المنشور{% endif %}</span></h2>
-     <p>{% if ar %}قارنتُ سبعة نماذج لغوية على مجموعة من 53 سؤالًا بالعربية في العلوم والرياضيات والتقنية. أجاب <bdi dir="ltr">Gemma 4</bdi> عن الأسئلة الـ53 إجابة صحيحة في هذا الاختبار، وهو الخيار الأول للمستخدمين في سوريا.{% else %}I compared seven language models on 53 Arabic STEM questions. Gemma 4 answered all 53 correctly on this test set. It is the first choice for users in Syria.{% endif %}</p>
+     <p>{% if ar %}قارنتُ سبعة نماذج لغوية على مجموعة من 53 سؤالًا بالعربية في العلوم والتقنية والهندسة والرياضيات. أجاب <bdi dir="ltr">Gemma 4</bdi> عن الأسئلة الـ53 إجابة صحيحة في هذا الاختبار، وهو الخيار الأول للمستخدمين في سوريا.{% else %}I compared seven language models on 53 Arabic STEM questions. Gemma 4 answered all 53 correctly on this test set. It is the first choice for users in Syria.{% endif %}</p>
      <p class="project-links"><a href="https://mualimi-e5i.pages.dev/"><span>{% if page.lang == "en" %}Open the published app{% else %}افتح التطبيق المنشور{% endif %}</span></a></p>
     </div>
    </div>
@@ -40,12 +40,12 @@
     <p class="note"><span>{% if page.lang == "en" %}Screens from the interactive prototype, with sample data. The live app opens separately.{% else %}لقطات من النموذج التفاعلي ببيانات تجريبية. يفتح التطبيق المنشور عبر الرابط أعلاه.{% endif %}</span></p>
     <div class="gallery phones">
      <figure><a href="/assets/img/mualimi-student-home.jpg"><img src="/assets/thumb/mualimi-student-home.webp" width="531" height="1100" alt="{{ page.demo_home_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}1. Start from the student dashboard.{% else %}1. ابدأ من لوحة الطالب.{% endif %}</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-tutor.jpg"><img src="/assets/thumb/mualimi-tutor.webp" width="531" height="1100" alt="{{ page.demo_tutor_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}2. Ask the virtual teacher and read the worked explanation.{% else %}2. اسأل المعلم الافتراضي واطّلع على خطوات الحل.{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-tutor.jpg"><img src="/assets/thumb/mualimi-tutor.webp" width="531" height="1100" alt="{{ page.demo_tutor_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}2. Ask the virtual teacher and read the worked explanation.{% else %}2. اسأل المعلّم الافتراضي واطّلع على خطوات الحل.{% endif %}</span></figcaption></figure>
      <figure><a href="/assets/img/mualimi-auto-grade.jpg"><img src="/assets/thumb/mualimi-auto-grade.webp" width="531" height="1100" alt="{{ page.demo_grade_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}3. Practise and review the automatic grading.{% else %}3. تدرّب وراجع نتيجة التصحيح الآلي.{% endif %}</span></figcaption></figure>
     </div>
    </div>
    <div id="tutor-ai">
-   <p>{% if page.lang == "en" %}<strong>From Tutor AI to Mualimi.</strong> The Damascus University graduation project used RAG with Python, GPT-4, LangChain, ChromaDB and FastAPI. It grew through a 30-screen prototype into the current product.{% else %}<strong>من Tutor AI إلى مُعلّمي.</strong> استخدم مشروع التخرج في جامعة دمشق تقنية RAG مع Python وGPT-4 وLangChain وChromaDB وFastAPI. ثم تطوّر عبر نموذج تفاعلي من 30 واجهة إلى المنتج الحالي.{% endif %}</p>
+   <p>{% if page.lang == "en" %}<strong>From Tutor AI to Mualimi.</strong> The Damascus University graduation project used RAG with Python, GPT-4, LangChain, ChromaDB and FastAPI. It grew through a 30-screen prototype into the current product.{% else %}<strong>من Tutor AI إلى مُعلّمي.</strong> استخدم مشروع التخرّج في جامعة دمشق تقنية RAG مع Python وGPT-4 وLangChain وChromaDB وFastAPI. ثم تطوّر عبر نموذج تفاعلي من 30 واجهة إلى المنتج الحالي.{% endif %}</p>
    </div>
    <details class="disclosure">
     <summary><span>{% if page.lang == "en" %}More product features and screens{% else %}مزيد من الميزات والواجهات{% endif %}</span></summary>
@@ -53,7 +53,7 @@
     <div class="gallery phones">
      <figure><a href="/assets/img/mualimi-quiz-gen.jpg"><img src="/assets/thumb/mualimi-quiz-gen.webp" width="531" height="1100" alt="{{ page.demo_quiz_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Quiz generator{% else %}توليد الاختبارات{% endif %}</span></figcaption></figure>
      <figure><a href="/assets/img/mualimi-parent-reports.jpg"><img src="/assets/thumb/mualimi-parent-reports.webp" width="531" height="1100" alt="{{ page.demo_parent_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Parent reports{% else %}تقارير ولي الأمر{% endif %}</span></figcaption></figure>
-     <figure><a href="/assets/img/mualimi-teacher-grading.jpg"><img src="/assets/thumb/mualimi-teacher-grading.webp" width="531" height="1100" alt="{{ page.demo_teacher_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Teacher grading{% else %}تصحيح المعلم{% endif %}</span></figcaption></figure>
+     <figure><a href="/assets/img/mualimi-teacher-grading.jpg"><img src="/assets/thumb/mualimi-teacher-grading.webp" width="531" height="1100" alt="{{ page.demo_teacher_alt }}" loading="lazy"></a><figcaption><span>{% if page.lang == "en" %}Teacher grading{% else %}تصحيح المعلّم{% endif %}</span></figcaption></figure>
     </div>
    </details>
    <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> Flutter, Dart, Supabase (PostgreSQL, Auth, Edge Functions), TypeScript, Claude API, Gemma 4, Cloudflare Pages.</div>
