@@ -16,7 +16,7 @@
    </a>
    <figcaption>
     {% if flow.capture.note %}<span>{{ flow.capture.note[page.lang] | escape }}</span>{% endif %}
-    <a href="/assets/n8n/editor/{{ flow.file }}.webp" download><span>{% if page.lang == "en" %}Download screenshot{% else %}نزّل اللقطة{% endif %}</span></a>
+    <a href="/assets/n8n/editor/{{ flow.file }}.webp" download><span>{% if page.lang == "en" %}Download screenshot{% else %}نزّل اللقطة{% endif %}</span><span class="sr-only"> · {{ workflow_title | escape }}</span></a>
    </figcaption>
   </figure>
  </details>

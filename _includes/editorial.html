@@ -6,7 +6,8 @@
   </nav>
   <article>
    {% if page.kind == 'post' %}<p class="story-topic">{{ page.topic | escape }}</p>{% endif %}
-   <h1>{{ page.heading | escape }}</h1>
+   {% capture phone_break %}<br class="phone-break">{{ page.heading_break }}{% endcapture %}
+   <h1>{% if page.heading_break %}{{ page.heading | escape | replace_first: page.heading_break, phone_break }}{% else %}{{ page.heading | escape }}{% endif %}</h1>
    {% case page.kind %}
    {% when 'post' %}
     <div class="byline">
