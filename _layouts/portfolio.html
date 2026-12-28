@@ -52,21 +52,28 @@
 })();
 </script>
 {% assign asset_version = site.github.build_revision | default: '2' | slice: 0, 10 %}
-<script src="/assets/portfolio.js?v={{ asset_version }}" defer></script>{% if site.data.analytics.goatcounter_code != "" %}
-<script src="/assets/visits.js?v={{ asset_version }}" data-endpoint="https://{{ site.data.analytics.goatcounter_code }}.goatcounter.com/count" defer></script>{% endif %}
+{% assign home_page = false %}
+{% if page.permalink == "/" or page.permalink == "/ar/" %}{% assign home_page = true %}{% endif %}
+<link rel="stylesheet" href="/assets/portfolio.css?v={{ asset_version }}">
+<link rel="preload" href="/assets/fonts/dm-common.woff2" as="font" type="font/woff2" crossorigin>
+{% if page.lang == "ar" %}
+<link rel="preload" href="/assets/fonts/noto-common-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/noto-common-700.woff2" as="font" type="font/woff2" crossorigin>
+{% elsif page.kind == "about" %}
+<link rel="preload" href="/assets/fonts/noto-name-400.woff2" as="font" type="font/woff2" crossorigin>
+{% endif %}
+{% if home_page %}
+<link rel="preload" href="/assets/img/circuit.svg" as="image" media="(min-width: 681px)">
+{% endif %}
+<script src="/assets/portfolio.js?v={{ asset_version }}" defer></script>
 {% if page.project_index %}
 <script src="/assets/project-search.js?v={{ asset_version }}" defer></script>
 {% elsif page.case_project == "leads" or page.case_project == "mualimi" or page.case_project == "telegram" %}
 <script src="/assets/project-demos.js?v={{ asset_version }}" defer></script>
-{% elsif page.permalink == "/" or page.permalink == "/ar/" %}
-<link rel="preload" href="/assets/img/circuit.svg" as="image" media="(min-width: 681px)">
 {% endif %}
-<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-{% if page.lang == "ar" %}
-<link rel="preload" href="/assets/fonts/noto-common-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/noto-common-700.woff2" as="font" type="font/woff2" crossorigin>
+{% if site.data.analytics.goatcounter_code != "" %}
+<script src="/assets/visits.js?v={{ asset_version }}" fetchpriority="low" data-endpoint="https://{{ site.data.analytics.goatcounter_code }}.goatcounter.com/count" defer></script>
 {% endif %}
-<link rel="stylesheet" href="/assets/portfolio.css?v={{ asset_version }}">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">

@@ -81,9 +81,11 @@ python3 _checks/browser.py http://127.0.0.1:4000
 
 Set `CHROMIUM_PATH` to use an existing Chromium installation. Search terms are stored in the URL fragment so the server does not receive them. The category links restore the complete list.
 
-### Arabic fonts
+### Font subsets
 
 The common Arabic characters use smaller WOFF2 subsets. CSS loads the original Noto files for extended characters. Keep the two sets of Unicode ranges in sync with the 404 page. Both subsets retain the original layout features, including contextual letter forms and mark positioning. The [Noto license](assets/fonts/Noto-Sans-Arabic-LICENSE.txt) covers the original fonts and the subsets.
+
+The portfolio uses a smaller DM Sans file for common Latin characters and punctuation. The English about page also uses a subset for the Arabic name. Keep the character ranges and font preloads in sync with `assets/portfolio.css` and `_layouts/portfolio.html`.
 
 To regenerate the subsets, install FontTools with Brotli support and run the following in the repository root.
 
@@ -94,6 +96,13 @@ for weight in 400 700; do
     --unicodes='U+0600-0671,U+200C-200F,U+20,U+25CC' \
     --flavor=woff2 --layout-features='*' --name-IDs='*' --name-languages='*'
 done
+pyftsubset assets/fonts/noto-common-400.woff2 \
+  --output-file=assets/fonts/noto-name-400.woff2 --text="ماهر الغزاوي" \
+  --flavor=woff2 --layout-features='*' --name-IDs='*' --name-languages='*'
+pyftsubset assets/fonts/dm-sans.woff2 \
+  --output-file=assets/fonts/dm-common.woff2 \
+  --unicodes='U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B2,U+00B7,U+00BB,U+00E9,U+2010-2027,U+2212' \
+  --flavor=woff2 --layout-features='*' --name-IDs='*' --name-languages='*'
 ```
 
 ## Copyright

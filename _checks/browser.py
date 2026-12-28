@@ -121,6 +121,13 @@ def check_workflow(page, prefix, mobile):
 
 def check_localized_content(page, prefix):
     page.goto(ORIGIN + prefix + '/')
+    # Anchor jumps must still reveal sections whose offscreen layout is deferred.
+    page.locator('.intro .button[href="#contact"]').click()
+    expect(page.locator('#contact')).to_be_in_viewport()
+    page.locator('footer a[href="#top"]').click()
+    expect(page.locator('.intro')).to_be_in_viewport()
+    page.locator('.intro .button[href="#featured"]').click()
+    expect(page.locator('#featured')).to_be_in_viewport()
     resume = page.locator('.intro .resume')
     language = 'ar' if prefix else 'en'
     path = '/maher-alghazawi-cv-ar.pdf' if prefix else '/maher-alghazawi-cv.pdf'
