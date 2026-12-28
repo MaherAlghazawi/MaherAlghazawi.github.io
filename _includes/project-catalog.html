@@ -8,7 +8,7 @@
   </div>
   <nav class="categories" aria-label="{% if ar %}فئات المشاريع{% else %}Project categories{% endif %}">
    {% for group in site.data.project_catalog %}
-    <a href="#{{ group.id }}">{{ group.title[page.lang] | escape }}</a>
+    <a href="#{{ group.id }}">{{ group.short[page.lang] | escape }}</a>
    {% endfor %}
   </nav>
   <p id="result-count" role="status"></p>

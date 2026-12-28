@@ -1,6 +1,10 @@
 [
   {
     "id": "automation",
+    "short": {
+      "en": "Automation",
+      "ar": "الأتمتة"
+    },
     "title": {
       "en": "Automation and integrations",
       "ar": "الأتمتة وتكامل الأنظمة"
@@ -105,6 +109,10 @@
   },
   {
     "id": "products",
+    "short": {
+      "en": "AI and learning",
+      "ar": "الذكاء الاصطناعي"
+    },
     "title": {
       "en": "AI and learning applications",
       "ar": "تطبيقات الذكاء الاصطناعي والتعليم"
@@ -169,6 +177,10 @@
   },
   {
     "id": "robotics",
+    "short": {
+      "en": "Robotics",
+      "ar": "الروبوتات"
+    },
     "title": {
       "en": "Robotics and hardware",
       "ar": "الروبوتات والعتاد"

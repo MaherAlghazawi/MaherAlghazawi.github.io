@@ -577,6 +577,10 @@ a,button,summary{touch-action:manipulation}
 [dir=rtl] .tools{text-align:right}
 .featured-copy .text-link{margin-block-start:auto;justify-content:start;padding-block-start:12px}
 .catalog-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* A project left alone on the last row fills it, also after a search. */
+@media(min-width:651px){
+ .catalog-card:nth-last-child(1 of :not([hidden])):nth-child(odd of :not([hidden])){grid-column:1/-1}
+}
 .catalog-card h3 a{display:flex;justify-content:space-between;gap:10px}
 .catalog-card .icon{color:var(--accent);margin-top:4px}
 .catalog-group{margin-block:36px 0}
@@ -605,6 +609,8 @@ a,button,summary{touch-action:manipulation}
 }
 @media(max-width:650px){
  .catalog-list{grid-template-columns:1fr}
+ .categories{gap:6px}
+ .categories a{padding-inline:9px}
  .featured-card{display:flex}
  .art{width:100%;margin:0;border-radius:17px 17px 0 0}
  .section-row{gap:8px;margin-bottom:16px}
@@ -791,6 +797,8 @@ html[lang=en] .about-lead [lang=ar]{font-family:"DM Sans","Noto Name","Noto Sans
 .prose li{padding-inline-start:5px;margin-block:12px}
 .prose li::marker{font-weight:700;color:var(--accent)}
 .reading-links,.case-note{margin-block-start:32px;border-block-start:1px solid var(--line);padding-block-start:16px}
+/* The list already ends with a divider. */
+.certs+.reading-links{margin-block-start:0;border-block-start:0}
 .case-note{padding:clamp(18px,3vw,30px);background:var(--paper);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:8px}
 .case-note h2{margin-block-start:0}
 .case-note p{max-width:70ch;margin-block:10px}
