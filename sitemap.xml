@@ -16,7 +16,7 @@ permalink: /sitemap.xml
  <url>
   <loc>https://maheralghazawi.com{{ p.permalink }}</loc>
   {%- if p.last_modified_at %}
-  <lastmod>{{ p.last_modified_at }}</lastmod>
+  <lastmod>{{ p.last_modified_at | slice: 0, 10 }}</lastmod>
   {%- endif %}
   <xhtml:link rel="alternate" hreflang="en" href="https://maheralghazawi.com{{ en_path }}"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://maheralghazawi.com{{ ar_path }}"/>

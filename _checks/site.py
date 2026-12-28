@@ -1,4 +1,5 @@
 """Run after jekyll build. No network or third-party packages required."""
+from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -132,9 +133,12 @@ for entry in ElementTree.parse(ROOT / "sitemap.xml").findall("{*}url"):
     assert page.meta["og:description"] == page.meta["description"] != "", url
     assert "noindex" not in page.meta.get("robots", "").lower(), url
     content = next(x for x in page.schema if x.get("url") == url and x["@type"] != "WebSite")
-    assert content["dateModified"] == entry.find("{*}lastmod").text, url
+    modified = datetime.fromisoformat(content["dateModified"])
+    assert modified.date().isoformat() == entry.find("{*}lastmod").text, url
     assert content["inLanguage"] == lang and content["description"] == page.meta["description"], url
     if content["@type"] == "ProfilePage":
+        # Google's profile rich result requires a DateTime when dateModified is supplied.
+        assert "T" in content["dateModified"] and modified.tzinfo is not None, url
         person = content["mainEntity"]
         assert len(set(person["sameAs"])) >= 3, url
     else:
