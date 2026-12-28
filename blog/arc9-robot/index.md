@@ -1,6 +1,6 @@
 ---
 layout: "portfolio"
-last_modified_at: "2026-12-23"
+last_modified_at: "2026-12-28"
 lang: "en"
 direction: "ltr"
 og_locale: "en_US"
@@ -27,7 +27,7 @@ excerpt_text: "A camera can read the same label in several frames. When should i
 ---
 A box can sit in front of a camera for several frames. Each frame can contain a perfectly valid QR code. How many items should the warehouse record?
 
-My teammate and I built a four-wheel warehouse robot as Machine Profs. Our project took bronze in the Robotics Projects category at ARC9 Syria in April 2024. [The competition photos](/projects/robotics/#arc9) show the servo arm and the space it had to work in.
+My teammate and I built a tracked warehouse robot as Machine Profs. Our project took bronze in the Robotics Projects category at ARC9 Syria in April 2024. [The competition photos](/projects/robotics/#arc9) show the servo arm and the space it had to work in.
 
 ## Follow one box {#sorting}
 
