@@ -328,6 +328,7 @@ html:has(dialog[open]){overflow:hidden}
 .practice .demo-list{list-style:none;padding:0;margin:12px 0}
 .practice .demo-list li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 12px;border-bottom:1px solid var(--line);padding-block:5px}
 .demo-list span{font-size:.94em}
+.practice [aria-pressed=true]{background:var(--highlight);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
 .practice .try-status:not(:empty),#equation-answer:not(:empty){font-weight:600;color:var(--emphasis);margin-block:14px 0}
 #workflow-viewer.compact #workflow-stages,#workflow-viewer.compact .workflow-touch-hint{display:none}
 #workflow-compact[hidden]{display:none}

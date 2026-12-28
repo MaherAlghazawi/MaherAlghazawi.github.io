@@ -139,15 +139,20 @@ def check_localized_content(page, prefix):
     page.locator('.more-work a[href$="/telegram-study-platform/"]').click()
     page.locator('#quiz-demo summary').click()
     output = page.locator('#score-output')
-    pending = output.inner_text()
     sign = '٪' if prefix else '%'
-    assert '50' + sign in pending
-    for choice, score in (('1', '100'), ('0', '50')):
-        page.locator(f'[data-score="{choice}"]').click()
-        expect(output).to_contain_text(score + sign)
-        expect(output).not_to_have_text(pending)
-    page.locator('[data-score="reset"]').click()
-    expect(output).to_have_text(pending)
+    first = page.locator('[aria-labelledby="quiz-q1"] button')
+    second = page.locator('[aria-labelledby="quiz-q2"] button')
+    for q1, q2, scores in ((1, 0, ('50', '100')), (0, 0, ('0', '50')), (2, 1, ('0', '0'))):
+        page.locator('#quiz-reset').click()
+        expect(output).to_be_empty()
+        first.nth(q1).click()
+        expect(output).to_contain_text(' ' + scores[0] + sign)
+        # A saved answer cannot be replaced.
+        first.nth(1 if q1 != 1 else 0).click()
+        expect(output).to_contain_text(' ' + scores[0] + sign)
+        expect(first.nth(q1)).to_have_attribute('aria-pressed', 'true')
+        second.nth(q2).click()
+        expect(output).to_contain_text(' ' + scores[1] + sign)
 
 
 def check_articles(page, prefix, mobile):

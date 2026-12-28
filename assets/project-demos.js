@@ -50,13 +50,29 @@
   const quiz = document.getElementById('quiz-demo');
   if (quiz) {
     const status = document.getElementById('score-output');
-    const pending = status.textContent;
-    quiz.querySelector('.actions').hidden = false;
-    quiz.querySelectorAll('[data-score]').forEach(button => button.addEventListener('click', () => {
-      const score = button.dataset.score;
-      status.textContent = score === 'reset' ? pending : score === '1'
-        ? local('2 of 2 points · 100% final · Both answers graded', 'نقطتان من نقطتين، النتيجة النهائية 100٪، اكتمل التصحيح')
-        : local('1 of 2 points · 50% final · Both answers graded', 'نقطة من نقطتين، النتيجة النهائية 50٪، اكتمل التصحيح');
+    const groups = [...quiz.querySelectorAll('[role="group"]')];
+    const answers = quiz.querySelectorAll('[data-score]');
+    const chosen = () => [...quiz.querySelectorAll('[data-score][aria-pressed="true"]')];
+    const reset = () => {
+      answers.forEach(button => button.setAttribute('aria-pressed', 'false'));
+      status.textContent = '';
+    };
+    reset();
+    quiz.querySelectorAll('.actions').forEach(row => { row.hidden = false; });
+    document.getElementById('quiz-reset').addEventListener('click', reset);
+    answers.forEach(button => button.addEventListener('click', () => {
+      // As in the bot, a saved answer is final and a repeat is not counted.
+      const repeat = button.parentElement.querySelector('[aria-pressed="true"]');
+      if (!repeat) button.setAttribute('aria-pressed', 'true');
+      const saved = chosen();
+      const score = saved.filter(answer => answer.dataset.score === '1').length;
+      const percent = Math.round(score / groups.length * 100);
+      const result = repeat
+        ? local('This answer is already saved, so it is not counted again.', 'حُفظت إجابة هذا السؤال، ولا تُحسب مرة أخرى.')
+        : button.dataset.score === '1' ? local('Correct.', 'إجابة صحيحة.') : local('Not correct.', 'إجابة خاطئة.');
+      const total = saved.length === groups.length
+        ? local('Final score: ', 'النتيجة النهائية: ') : local('Score so far: ', 'النتيجة حتى الآن: ');
+      status.textContent = result + ' ' + total + local(score + ' of ' + groups.length + ' · ' + percent + '%', score + ' من ' + groups.length + ' · ' + percent + '٪');
     }));
   }
 })();

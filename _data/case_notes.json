@@ -36,8 +36,8 @@
  },
  "telegram": {
   "anchor":"quiz-demo",
-  "en":["Does a pending answer change the result?", "Give the Telegram bot and Android app the same quiz answers, including one that needs a teacher’s review. Compare the displayed score and the pending count. After the teacher grades the answer, check both again against the same saved result."],
-  "ar":["كيف تؤثر الإجابة المعلّقة في النتيجة؟","أدخل الإجابات نفسها في بوت تيليجرام وتطبيق أندرويد، واترك إجابة تنتظر تقييم المعلّم. قارن الدرجة وعدد الإجابات المعلّقة. بعد التصحيح قارن ما يظهر في الواجهتين بالنتيجة المحفوظة نفسها."]
+  "en":["Can an answer be counted twice?", "Take the same quiz in the Telegram bot and the Android app, then compare the scores. Try to answer a question again after its answer is saved. The repeat should be rejected, and both places should show the same saved result."],
+  "ar":["هل يمكن أن تُحسب الإجابة مرتين؟","أجب عن الاختبار نفسه في بوت تيليجرام وتطبيق أندرويد وقارن الدرجتين. ثم حاول الإجابة مجددًا عن سؤال حُفظت إجابته. يُفترض أن تُرفض الإجابة المكرّرة، وأن تعرض الواجهتان النتيجة المحفوظة نفسها."]
  },
  "subtitles": {
   "anchor":"subtitles-screenshots",

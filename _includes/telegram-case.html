@@ -15,12 +15,16 @@
     <div><dt><span>{% if page.lang == "en" %}Setup for a new teacher{% else %}التجهيز لمعلّم جديد{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}One command prepares the platform for a new teacher. Checks run before each release, and backups are scheduled. Students can sign in with Telegram or Google.{% else %}يُجهّز أمر واحد المنصة لمعلّم جديد. وتُجرى فحوص قبل كل إصدار، وتُحفظ نسخ احتياطية مجدولة. ويمكن للطلاب تسجيل الدخول عبر تيليجرام أو Google.{% endif %}</span></dd></div>
    </dl>
    <details class="practice" id="quiz-demo">
-    <summary><span>{% if page.lang == "en" %}See how a pending answer affects the score{% else %}جرّب تقييم إجابة قيد التصحيح{% endif %}</span></summary>
+    <summary><span>{% if page.lang == "en" %}Try the automatic grading{% else %}جرّب التصحيح التلقائي{% endif %}</span></summary>
     <div class="practice-inner">
-     <p><span>{% if page.lang == "en" %}In this sample, a student earns one point on a two-question quiz. The second answer is still pending. The same calculation is available in the public TypeScript sample.{% else %}في هذا المثال نال الطالب نقطة في اختبار من سؤالين. الإجابة الثانية قيد المراجعة. يمكنك الاطلاع على طريقة الحساب نفسها في عيّنة الشيفرة المنشورة.{% endif %}</span></p>
-     
-     <p class="try-status" role="status" id="score-output"><span>{% if page.lang == "en" %}1 of 2 points · 50% so far · 1 answer pending{% else %}نقطة من نقطتين، النتيجة المؤقتة 50٪، وإجابة واحدة قيد التصحيح{% endif %}</span></p>
-     <div class="actions" hidden><button type="button" data-score="1"><span>{% if page.lang == "en" %}Award the point{% else %}احتساب النقطة{% endif %}</span></button><button type="button" data-score="0"><span>{% if page.lang == "en" %}No point{% else %}دون نقطة{% endif %}</span></button><button type="button" data-score="reset"><span>{% if page.lang == "en" %}Reset{% else %}إعادة{% endif %}</span></button></div>
+     <p><span>{% if page.lang == "en" %}The bot grades multiple-choice and true-or-false questions as soon as a student answers. This simplified two-question sample works the same way and runs on this page.{% else %}يصحّح البوت أسئلة الاختيار من متعدد وأسئلة الصح والخطأ فور إجابة الطالب. يعمل هذا المثال المبسّط من سؤالين بالطريقة نفسها داخل هذه الصفحة.{% endif %}</span></p>
+     <p id="quiz-q1"><span>{% if page.lang == "en" %}1. Who is known for “I think, therefore I am”?{% else %}1. من صاحب عبارة «أنا أفكّر، إذن أنا موجود»؟{% endif %}</span></p>
+     <div class="actions" role="group" aria-labelledby="quiz-q1" hidden><button type="button" data-score="0">{% if page.lang == "en" %}Plato{% else %}أفلاطون{% endif %}</button><button type="button" data-score="1">{% if page.lang == "en" %}Descartes{% else %}ديكارت{% endif %}</button><button type="button" data-score="0">{% if page.lang == "en" %}Kant{% else %}كانط{% endif %}</button></div>
+     <p id="quiz-q2"><span>{% if page.lang == "en" %}2. Logic is a branch of philosophy.{% else %}2. المنطق فرع من فروع الفلسفة.{% endif %}</span></p>
+     <div class="actions" role="group" aria-labelledby="quiz-q2" hidden><button type="button" data-score="1">{% if page.lang == "en" %}True{% else %}صح{% endif %}</button><button type="button" data-score="0">{% if page.lang == "en" %}False{% else %}خطأ{% endif %}</button></div>
+     <p class="try-status" role="status" id="score-output"></p>
+     <div class="actions" hidden><button type="button" id="quiz-reset">{% if page.lang == "en" %}Start again{% else %}ابدأ من جديد{% endif %}</button></div>
+     <noscript>{% if page.lang == "en" %}Answers: 1. Descartes, 2. True.{% else %}الإجابات: 1. ديكارت، 2. صح.{% endif %}</noscript>
     </div>
    </details>
    <div class="project-visuals" id="teacher-dashboard">
