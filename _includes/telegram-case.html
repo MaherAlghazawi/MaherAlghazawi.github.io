@@ -9,7 +9,7 @@
    </p>
    {% include before-after.html %}
    <dl class="case-summary">
-    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built the Telegram bot, the API for its companion Android app, and a web dashboard for teachers.{% else %}بنيتُ بوت تيليجرام والواجهة البرمجية لتطبيق أندرويد المرافق، ولوحة إدارة ويب للمعلّمين.{% endif %}</span></dd></div>
+    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I built the Telegram bot, its companion Android app, the API they share and a web dashboard for teachers.{% else %}بنيتُ بوت تيليجرام وتطبيق أندرويد المرافق والواجهة البرمجية المشتركة بينهما، ولوحة إدارة ويب للمعلّمين.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}The bot and app share the same logic for quizzes, registration and support. I documented the versioned REST API in OpenAPI.{% else %}يستخدم البوت والتطبيق المنطق البرمجي نفسه للاختبارات والتسجيل والدعم. ووثّقتُ واجهة REST ذات الإصدارات بمواصفة OpenAPI.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Shared quiz scoring{% else %}تصحيح موحّد للاختبارات{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}When a student submits answers in the Android app, the API calls the same grading logic the bot uses. Both interfaces apply the same rules to the answers.{% else %}عندما يرسل الطالب إجاباته من تطبيق أندرويد، تستدعي الواجهة البرمجية منطق التصحيح نفسه الذي يستخدمه البوت. بذلك تُطبّق القواعد نفسها في الواجهتين.{% endif %}</span></dd></div>
     <div><dt><span>{% if page.lang == "en" %}Setup for a new teacher{% else %}التجهيز لمعلّم جديد{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}One command prepares the platform for a new teacher. Checks run before each release, and backups are scheduled. Students can sign in with Telegram or Google.{% else %}يُجهّز أمر واحد المنصة لمعلّم جديد. وتُجرى فحوص قبل كل إصدار، وتُحفظ نسخ احتياطية مجدولة. ويمكن للطلاب تسجيل الدخول عبر تيليجرام أو Google.{% endif %}</span></dd></div>
@@ -31,5 +31,5 @@
      <figure><a href="/assets/img/projects/teacher-sign-in-mobile.webp"><img src="/assets/thumb/teacher-sign-in-mobile.webp" width="390" height="760" alt="{% if page.lang == 'ar' %}واجهة تسجيل دخول المعلّم على الهاتف بالوضع الفاتح{% else %}Teacher sign-in on mobile in light mode{% endif %}" loading="lazy"></a></figure>
     </div>
    </div>
-   <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> TypeScript, Cloudflare Workers, Cloudflare D1, Telegram Bot API, OpenAPI. {% if page.lang == "en" %}The companion Android app uses React Native (Expo).{% else %}ويستخدم تطبيق أندرويد المرافق <bdi dir="ltr">React Native (Expo)</bdi>.{% endif %}</div>
+   <div class="stack"><b><span>{% if page.lang == "en" %}Stack{% else %}التقنيات{% endif %}</span></b> TypeScript, Cloudflare Workers, Cloudflare D1, Telegram Bot API, React Native (Expo), OpenAPI.</div>
   </article>

@@ -142,6 +142,11 @@
   }
   followFragment();
   window.addEventListener('hashchange', followFragment);
+  // The browser sometimes stays at the top when a link opens another page at a section.
+  window.addEventListener('load', () => {
+    if (!location.hash || window.scrollY > 0) return;
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }, {once: true});
   // A repeated click on the same fragment does not fire hashchange.
   document.querySelectorAll('.case-navigation a').forEach(link => {
     link.addEventListener('click', () => {
