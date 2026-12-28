@@ -8,7 +8,9 @@
  </{{ workflow_heading }}>
  <ol role="list" class="project-workflow-list">
  {% for workflow in project_workflows %}
-  {% include project-workflow-item.html workflow=workflow expanded=forloop.first heading=workflow_item_heading %}
+  {% assign workflow_open = forloop.first %}
+  {% if include.project == "recruiting" %}{% assign workflow_open = false %}{% endif %}
+  {% include project-workflow-item.html workflow=workflow expanded=workflow_open heading=workflow_item_heading %}
  {% endfor %}
  </ol>
 </section>

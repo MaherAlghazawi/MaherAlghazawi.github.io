@@ -10,7 +10,8 @@
   <div class="intro">
    <p>{% if ar %}أربط الأدوات التي يستخدمها فريقك، مثل واتساب وOdoo ونظام إدارة العملاء، عبر n8n وPython. وطوّرت أيضًا «مُعلّمي»، وهو معلّم ذكي لطلاب المنهاج السوري.{% else %}I connect the tools your team already uses, such as WhatsApp, Odoo and your CRM, with n8n and Python. I also created Mualimi, an AI tutor for students in Syria.{% endif %}</p>
    <div class="actions">
-    <a class="button primary" href="#featured">{% if ar %}استكشف أعمالي{% else %}Explore my work{% endif %}{% include icon.html name="down" %}</a>
+{% if site.data.contact.booking_url and site.data.contact.booking_url != "" %}    <a class="button primary book" href="{{ site.data.contact.booking_url }}">{% include icon.html name="calendar" %}{% if ar %}احجز مكالمة{% else %}Book a call{% endif %}</a>
+{% endif %}    <a class="button" href="#featured">{% if ar %}استكشف أعمالي{% else %}Explore my work{% endif %}{% include icon.html name="down" %}</a>
     <a class="button" href="#contact">{% if ar %}ناقش مشروعك معي{% else %}Discuss a project{% endif %}</a>
     <a class="resume" href="{% if ar %}{{ site.data.contact.resume_ar_url }}{% else %}{{ site.data.contact.resume_url }}{% endif %}" type="application/pdf" hreflang="{{ page.lang }}">{% include icon.html name="file" %}{% if ar %}السيرة الذاتية بالعربية (PDF){% else %}Résumé (PDF){% endif %}</a>
    </div>

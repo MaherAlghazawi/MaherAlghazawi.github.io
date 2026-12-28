@@ -47,14 +47,10 @@
    <div id="recruiting-screenshots" class="project-visuals">
     <{{ recruiting_subheading }}><span>{% if page.lang == "en" %}Inside the CV processing workflow{% else %}داخل مسار معالجة السير الذاتية{% endif %}</span></{{ recruiting_subheading }}>
     <p>{% if page.lang == "en" %}This workflow reads incoming CVs, uses OCR when a PDF lacks usable text, and structures the extracted information before handing the profile to job matching.{% else %}يقرأ هذا المسار السير الذاتية الواردة، ويستخدم التعرّف الضوئي على الحروف (OCR) عند تعذّر استخراج النص من ملف PDF، ثم ينظّم البيانات ويُحيل الملف إلى مسار المطابقة مع الوظائف.{% endif %}</p>
-    <div class="gallery workflow-shots">
+    <div class="gallery workflow-shots single">
      <figure>
       <a href="/assets/img/projects/n8n-cv-detail-dark.webp"><img src="/assets/img/projects/n8n-cv-detail-dark.webp" width="780" height="291" alt="{{ page.cv_detail_alt }}" loading="lazy"></a>
       <figcaption><span>{% if page.lang == "en" %}Close-up of the OCR fallback and profile analysis.{% else %}لقطة مقرّبة لمسار OCR وتحليل بيانات السيرة الذاتية.{% endif %}</span></figcaption>
-     </figure>
-     <figure>
-      <a href="/assets/img/projects/n8n-cv-overview-dark.webp"><img src="/assets/img/projects/n8n-cv-overview-dark.webp" width="884" height="118" alt="{{ page.cv_overview_alt }}" loading="lazy"></a>
-      <figcaption><span>{% if page.lang == "en" %}Dark-mode capture of the full CV processing workflow in n8n.{% else %}لقطة داكنة لمسار معالجة السير الذاتية كاملًا في n8n.{% endif %}</span></figcaption>
      </figure>
     </div>
    </div>

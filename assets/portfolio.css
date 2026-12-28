@@ -164,6 +164,7 @@ dialog::backdrop{background:rgba(9,25,34,.86)}
 .project-visuals :is(h2,h4){margin:0;color:var(--heading);font-size:18px}
 .project-visuals .gallery{margin-top:0}
 .project-visuals .workflow-shots{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px}
+.project-visuals .workflow-shots.single{grid-template-columns:minmax(0,1fr);max-width:780px}
 .workflow-shots a{background:#181818}
 .workflow-shots img{height:auto;aspect-ratio:8/3;object-fit:contain}
 .mualimi-preview,.robot-preview{display:grid;align-items:start;gap:12px 20px}
@@ -416,7 +417,7 @@ a,button,summary{touch-action:manipulation}
 .intro p{max-width:min(94%,49ch);margin:18px 0 0;font-size:clamp(18px,1.55vw,21px);line-height:1.6;color:var(--muted);text-wrap:pretty}
 [dir=rtl] .intro p{line-height:1.9;max-width:94%}
 .intro .actions,.availability,.contact-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-block-start:26px}
-.resume{margin-inline-start:6px;gap:6px}
+.resume{gap:6px}
 .availability{font-size:14.5px;color:var(--secondary);gap:5px 21px;margin-block-start:20px}
 .availability span{display:inline-flex;align-items:center;gap:7px}
 .availability .icon{width:17px}
@@ -445,7 +446,7 @@ a,button,summary{touch-action:manipulation}
 @media(max-width:1050px){
  .intro .actions{column-gap:9px}
  .button,.resume{font-size:15px;padding-inline:12px}
- .resume{margin:0;padding:0}
+ .resume{padding:0}
  .highlights span{grid-column:1/-1}
 }
 @media(max-width:900px){
@@ -476,7 +477,8 @@ a,button,summary{touch-action:manipulation}
  .intro p,[dir=rtl] .intro p{margin-block-start:16px;font-size:16px;max-width:none;line-height:1.7}
  .intro .actions{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}
  .intro .button{padding-inline:4px;font-size:clamp(13px,3.7vw,16px);gap:6px}
- .resume{grid-column:1/-1;justify-self:start}
+ .intro .book,.resume{grid-column:1/-1}
+ .resume{justify-self:start}
  .availability{font-size:13px;margin-top:4px}
  .highlights{margin-top:22px}
  .highlights span{font-size:13px}
