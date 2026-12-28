@@ -26,7 +26,7 @@
    {% when 'about' %}
     <div class="about-lead">
      {% include portrait.html sizes="(max-width: 760px) 104px, 144px" %}
-     <p class="reading-lead">{% if ar %}أنا ماهر الغزاوي <bdi lang="en">(Maher Alghazawi)</bdi>، مهندس ذكاء اصطناعي وأتمتة من دمشق، سوريا. أبني أدوات تساعد فرق التوظيف والمبيعات وخدمة العملاء على تنظيم عملها، وأطوّر تطبيقات تعليمية للطلاب.{% else %}I’m Maher Alghazawi (<bdi lang="ar">ماهر الغزاوي</bdi>), an AI and automation engineer based in Damascus, Syria. I build tools for recruiting, sales and customer support teams, and educational apps for students.{% endif %}</p>
+     <p class="reading-lead">{% if ar %}أنا ماهر الغزاوي <bdi lang="en">(Maher Alghazawi)</bdi>، مهندس ذكاء اصطناعي وأتمتة من دمشق، سوريا. أبني مسارات أتمتة عبر <bdi dir="ltr">n8n</bdi> لفرق التوظيف والمبيعات وخدمة العملاء. وطوّرتُ «مُعلّمي» لطلاب المنهاج السوري.{% else %}I’m Maher Alghazawi (<bdi lang="ar">ماهر الغزاوي</bdi>), an AI and automation engineer based in Damascus, Syria. I build n8n workflows for recruiting, sales and customer support. I also developed Mualimi for students following the Syrian curriculum.{% endif %}</p>
     </div>
     <div class="prose">
     {% if ar %}
@@ -40,6 +40,7 @@
      <p>قد يصعب على المشاهد قراءة ترجمة دقيقة إذا اختفت عن الشاشة بسرعة. لذلك صمّمتُ <a href="{{ project_index_path }}arabic-subtitles/">مولّدًا مفتوح المصدر للترجمة العربية</a> يراعي حدود العبارات عند تقسيم النص، ويحدّد للمترجم الأسطر التي تحتاج إلى مراجعة أولًا.</p>
      <h2>أتمتة أعمال الشركات</h2>
      <p>في عام 2025 ربطتُ تسجيل السائقين عبر واتساب بمراجعة الطلبات في شركة 2P PR &amp; Digital Marketing. ومنذ أكتوبر 2025 أعمل في We Got Nerds، حيث بنيتُ <a href="{{ project_index_path }}ai-recruiting/">نظامًا عالج أكثر من 2,000 سيرة ذاتية منذ فبراير 2026</a>، وربطتُ <a href="{{ project_index_path }}gcc-lead-generation/">منصة Apollo بنظام إدارة العملاء</a> لفريق مبيعات يعمل في ست دول خليجية.</p>
+     <p>وفي مشروع مستقل لمتجر طابعات وأحبار، <a href="{{ project_index_path }}odoo-automation/">ربطتُ واتساب مع أودو</a> باستخدام Python و<bdi dir="ltr">n8n</bdi>. يتحقّق المساعد من المخزون وينتظر موافقة العميل قبل تسجيل الطلب.</p>
      <p>أعمل عن بُعد وأستقبل مشاريع مستقلة. <a href="#contact">أخبرني عن العملية التي تريد أتمتتها</a>.</p>
     {% else %}
      <h2>From the robotics lab to teaching</h2>
@@ -52,6 +53,7 @@
      <p>Even an accurate translation can disappear before a viewer finishes reading it. My <a href="{{ project_index_path }}arabic-subtitles/">open-source Arabic subtitle generator</a> splits captions at phrase boundaries and flags the lines a translator should review first.</p>
      <h2>Building tools for business teams</h2>
      <p>At 2P PR &amp; Digital Marketing in 2025, I connected driver sign-ups on WhatsApp to an approval process. I joined We Got Nerds in October 2025. There, I built a <a href="{{ project_index_path }}ai-recruiting/">system that has processed over 2,000 CVs since February 2026</a> and <a href="{{ project_index_path }}gcc-lead-generation/">connected Apollo to the internal CRM</a> for sales across six Gulf countries.</p>
+     <p>For a printer and ink retailer, I <a href="{{ project_index_path }}odoo-automation/">connected WhatsApp to Odoo</a> using Python and n8n. The assistant checks stock and waits for confirmation before placing an order.</p>
      <p>I’m available for remote roles and freelance work. <a href="#contact">Tell me about a process you’d like to automate</a>.</p>
     {% endif %}
     </div>

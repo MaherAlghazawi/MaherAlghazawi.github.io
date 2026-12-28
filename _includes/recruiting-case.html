@@ -6,12 +6,12 @@
 {% endif %}
   <article class="item" id="recruiting">
    <span class="tag">We Got Nerds, n8n</span>
-   <{{ recruiting_heading }}>{% if page.lang == "en" %}CV screening and interview coordination{% else %}فرز السير الذاتية وتنسيق المقابلات{% endif %}</{{ recruiting_heading }}>
+   <{{ recruiting_heading }}>{% if ar %}فرز السير الذاتية بالذكاء الاصطناعي وجدولة المقابلات{% else %}CV screening and interview scheduling with n8n{% endif %}</{{ recruiting_heading }}>
    <p class="case-outcome case-outcome--brief">
-    {% if page.lang == "en" %}
-    Eight connected workflows have processed <strong>2,000+ CVs since February 2026</strong>.
+    {% if ar %}
+    بنيتُ ثمانية مسارات مترابطة عبر <bdi dir="ltr">n8n</bdi> عالجت <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية منذ فبراير 2026</strong>. تجمع الطلبات المكرّرة في ملف واحد يراجعه فريق التوظيف قبل اختيار من يدعوهم للمقابلة.
     {% else %}
-    عالج النظام <strong>أكثر من <bdi dir="ltr">2,000</bdi> سيرة ذاتية منذ فبراير 2026</strong> عبر ثمانية مسارات مترابطة.
+    I built eight connected workflows that have processed <strong>over 2,000 CVs since February 2026</strong>. They merge repeat applications into a single profile so recruiters can review each candidate before shortlisting.
     {% endif %}
    </p>
    {% include case-navigation.html example="ocr-example" screens="recruiting-screenshots" %}
@@ -31,15 +31,32 @@
     </ol>
    </section>
    <details class="practice" id="ocr-example">
-    <summary><span>{% if page.lang == "en" %}Example of a scanned CV with one unreadable field{% else %}مثال على سيرة ممسوحة فيها حقل غير مقروء{% endif %}</span></summary>
+    <summary>{% if ar %}ماذا لو تعذّرت قراءة بريد المرشّح؟{% else %}What if the candidate’s email is unreadable?{% endif %}</summary>
     <div class="practice-inner">
-     <p><span>{% if page.lang == "en" %}Illustrative test using a fictional record, CV-014. No applicant data is shown.{% else %}مثال توضيحي لسجل افتراضي يحمل الرمز CV-014، دون استخدام بيانات متقدمين.{% endif %}</span></p>
-     <ol><li><span>{% if page.lang == "en" %}A scanned PDF has no selectable text, so the document needs OCR.{% else %}يصل ملف ممسوح ضوئيًا دون نص قابل للتحديد، فيحتاج إلى قراءة ضوئية.{% endif %}</span></li><li><span>{% if page.lang == "en" %}The scan yields a name and a job title but no readable contact address.{% else %}تظهر نتيجة القراءة الاسم والمسمّى الوظيفي، بينما يتعذّر تمييز عنوان التواصل.{% endif %}</span></li><li><span>{% if page.lang == "en" %}In this example, a reviewer checks the original before any invitation is sent. The missing address stays empty.{% else %}في هذا المثال يراجع الموظف الأصل قبل إرسال أي دعوة، ويُترك العنوان الناقص فارغًا.{% endif %}</span></li></ol>
+     {% if ar %}
+     <p><strong>يبقى حقل البريد فارغًا.</strong> في هذا المثال يراجع موظف التوظيف السيرة الأصلية ويطلب عنوانًا واضحًا عند الحاجة قبل إرسال أي دعوة.</p>
+     <p>في اختبار محلي مستقل عن نظام التوظيف، قرأ برنامج <bdi dir="ltr">Tesseract 5.5</bdi> صورتين لسيرة عربية افتراضية (<bdi dir="ltr">CV-014</bdi>) بحجمَي خط مختلفين. حُجب البريد عمدًا.</p>
+     <ul>
+      <li>استخرج الاسم «نور أحمد» من الصورتين.</li>
+      <li>قرأ المسمّى «محلل بيانات» في صورة واحدة فقط.</li>
+      <li>ظهرت حروف بلا معنى مكان البريد في إحدى القراءتين. لم تعطِ أيّ منهما عنوانًا صالحًا.</li>
+     </ul>
+     <p>يوضّح المثال سبب المراجعة البشرية. لا تكفي سيرة واحدة لقياس دقة قراءة السير العربية.</p>
+     {% else %}
+     <p><strong>Leave the email field blank.</strong> In this example a recruiter checks the original CV and requests a legible address if needed before sending an invitation.</p>
+     <p>A separate local OCR test used Tesseract 5.5 on two images of one fictional Arabic CV (CV-014) at different font sizes. The email was deliberately masked.</p>
+     <ul>
+      <li>Both images yielded the name <bdi lang="ar">نور أحمد</bdi> (Nour Ahmad).</li>
+      <li>Only one yielded the job title <bdi lang="ar">محلل بيانات</bdi> (data analyst).</li>
+      <li>One reading produced stray characters in the email field. Neither produced a valid address.</li>
+     </ul>
+     <p>This example illustrates when to review a scan. A single CV cannot establish the production system’s accuracy on Arabic documents.</p>
+     {% endif %}
     </div>
    </details>
    <ul>{% if page.lang == "en" %}
-    <li>CVs arrive from Google Drive, the company website and a job platform; an OpenAI agent turns each one into a structured profile, with OCR for scanned PDFs, and merges duplicate applications.</li>
-    <li>Job descriptions become structured requirements, and candidates are ranked in two stages: a rule-based prefilter, then GPT scoring against the requirements.</li>
+    <li>CVs arrive from Google Drive, the company website and a job platform. An OpenAI agent turns each one into a structured profile, with OCR for scanned PDFs, and merges duplicate applications.</li>
+    <li>Job descriptions become structured requirements, and candidates are first filtered by rules and then scored against the requirements with GPT.</li>
    {% else %}
     <li>تصل السير الذاتية من Google Drive وموقع الشركة ومنصة توظيف، فيحوّل وكيل OpenAI كل سيرة إلى ملف منظّم، مع OCR للملفات الممسوحة ضوئيًا، ويدمج الطلبات المكرّرة.</li>
     <li>يتحوّل كل وصف وظيفي إلى متطلبات منظّمة، ويُرتَّب المرشحون على مرحلتين: فلترة بالقواعد أولًا، ثم تقييم GPT مقابل المتطلبات.</li>

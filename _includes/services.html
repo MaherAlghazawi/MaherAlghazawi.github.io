@@ -1,12 +1,12 @@
 <section id="services" aria-labelledby="services-heading">
  <div class="wrap">
   <div class="head">
-   <h2 id="services-heading">{% if ar %}كيف يمكنني مساعدتك؟{% else %}What I can build for you{% endif %}</h2>
-   <p>{% if ar %}ثلاثة أنواع من المشاريع، مع مثال نفّذته لكل منها.{% else %}Three kinds of project, each with an example I have already built.{% endif %}</p>
+   <h2 id="services-heading">{% if ar %}خدمات أتمتة الأعمال{% else %}Business automation services{% endif %}</h2>
+   <p>{% if ar %}اختر المهمة التي تستغرق وقت فريقك، واطّلع على مثال نفّذته.{% else %}Choose a task your team handles by hand and see how I automated it.{% endif %}</p>
   </div>
   <div class="service-grid">
    {% for service in site.data.services.offers %}
-   <article class="service">
+   <article class="service" id="service-{{ service.example_slug }}">
     <h3>{{ service.title[page.lang] | escape }}</h3>
     <p>{{ service.problem[page.lang] | escape }}</p>
     <h4>{% if ar %}ما ستحصل عليه{% else %}What you get{% endif %}</h4>

@@ -13,12 +13,12 @@
       {
         "slug": "gcc-lead-generation",
         "title": {
-          "ar": "استقطاب عملاء للشركات في الخليج",
-          "en": "GCC B2B lead generation"
+          "ar": "منع تكرار العملاء في مبيعات الخليج عبر Apollo",
+          "en": "Apollo CRM deduplication for GCC sales"
         },
         "summary": {
-          "en": "I connected Apollo to a sales CRM across six Gulf countries. The workflow skips existing contacts before spending credits.",
-          "ar": "ربطتُ Apollo بنظام إدارة العملاء في ست دول خليجية. يتجاوز المسار جهات الاتصال المسجّلة قبل استهلاك الرصيد."
+          "en": "I built an n8n workflow for B2B sales in six Gulf countries. It checks the CRM before spending Apollo credits. Try the same sample batch twice.",
+          "ar": "بنيتُ مسارًا لمبيعات الشركات في ست دول خليجية يفحص سجلّات العملاء قبل استهلاك رصيد Apollo. جرّب تشغيل الدفعة نفسها مرتين."
         },
         "anchors": [
           "leads",
@@ -26,18 +26,18 @@
         ],
         "workflow_group": "leads",
         "tools": "n8n · Apollo · CRM REST API",
-        "keywords": "مبيعات sales linkedin Gulf leads GitHub",
+        "keywords": "مبيعات sales linkedin Gulf leads GitHub B2B lead generation duplicate check استقطاب العملاء المحتملين إدارة العلاقات منع التكرار",
         "featured": "pipeline"
       },
       {
         "slug": "ai-recruiting",
         "title": {
-          "en": "CV screening and interview coordination",
-          "ar": "فرز السير الذاتية وتنسيق المقابلات"
+          "en": "CV screening and interview scheduling with n8n",
+          "ar": "فرز السير الذاتية وتنسيق المقابلات عبر n8n"
         },
         "summary": {
-          "en": "Eight workflows read scanned CVs, merge duplicate applications and help recruiters shortlist candidates for interviews.",
-          "ar": "تقرأ ثمانية مسارات السير الذاتية الممسوحة ضوئيًا، وتدمج الطلبات المكرّرة، وتساعد فريق التوظيف على اختيار المرشحين للمقابلات."
+          "en": "My eight workflows have processed over 2,000 CVs. See how a recruiter handles an unreadable email address in a scanned CV.",
+          "ar": "عالجت المسارات الثمانية التي بنيتُها أكثر من 2,000 سيرة ذاتية. شاهد كيف يراجع الموظف سيرة ممسوحة ضوئيًا تعذّرت قراءة البريد فيها."
         },
         "anchors": [
           "recruiting",
@@ -46,18 +46,18 @@
         ],
         "workflow_group": "recruiting",
         "tools": "n8n · OpenAI · OCR",
-        "keywords": "توظيف مقابلات recruiting AI ذكاء اصطناعي recruitment resume سيرة ذاتية Google Drive GPT",
+        "keywords": "توظيف مقابلات recruiting AI ذكاء اصطناعي recruitment resume سيرة ذاتية Google Drive GPT Arabic scanned CV screening مسح ضوئي بالذكاء الاصطناعي",
         "featured": "screening"
       },
       {
         "slug": "odoo-automation",
         "title": {
-          "en": "Odoo sales and customer support",
-          "ar": "المبيعات وخدمة العملاء عبر Odoo"
+          "en": "Odoo WhatsApp integration for sales and repairs",
+          "ar": "ربط واتساب مع أودو للمبيعات والصيانة"
         },
         "summary": {
-          "en": "A Python REST API links four automation branches to Odoo, including WhatsApp orders after customer confirmation.",
-          "ar": "تربط واجهة Python REST API أربعة فروع أتمتة بنظام Odoo، منها تسجيل طلبات واتساب بعد تأكيد العميل."
+          "en": "I connected WhatsApp to Odoo with Python and n8n. Follow an order for two ink cartridges when only one is in stock.",
+          "ar": "ربطتُ واتساب بنظام أودو باستخدام Python وn8n. تابع طلب خرطوشتَي حبر عندما تتوفر واحدة فقط في المخزون."
         },
         "anchors": [
           "odoo",
@@ -66,7 +66,7 @@
         ],
         "workflow_group": "odoo",
         "tools": "Python · Odoo · WhatsApp · n8n",
-        "keywords": "GPT-4o واتساب مخزون AI ذكاء اصطناعي أودو واتس اب inventory"
+        "keywords": "GPT-4o واتساب مخزون AI ذكاء اصطناعي أودو واتس اب inventory تكامل ربط مبيعات repairs sales orders integration"
       },
       {
         "slug": "content-automation",

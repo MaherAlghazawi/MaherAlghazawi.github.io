@@ -518,7 +518,10 @@ a,button,summary{touch-action:manipulation}
   .hero ~ #writing{--section-size:440px}
   .hero ~ #teaching{--section-size:300px}
   .hero ~ #proof{--section-size:320px}
-  .home-footer{--section-size:370px}
+  .home-footer{--section-size:390px}
+}
+@media screen and (max-width:860px) {
+  .home-footer{--section-size:625px}
 }
 @media screen and (max-width:850px) {
   .hero ~ #services{--section-size:1100px}
@@ -528,14 +531,13 @@ a,button,summary{touch-action:manipulation}
   .hero ~ #writing{--section-size:490px}
   .hero ~ #teaching{--section-size:450px}
   .hero ~ #proof{--section-size:400px}
-  .home-footer{--section-size:530px}
 }
 @media screen and (max-width:650px) {
   .hero ~ #featured{--section-size:1610px}
   .hero ~ #experience{--section-size:620px}
   .hero ~ #teaching{--section-size:530px}
   .hero ~ #proof{--section-size:570px}
-  .home-footer{--section-size:600px}
+  .home-footer{--section-size:675px}
 }
 @media screen and (max-width:520px) {
   .hero ~ #services{--section-size:1300px}
@@ -545,6 +547,13 @@ a,button,summary{touch-action:manipulation}
   .hero ~ #teaching{--section-size:600px}
   .hero ~ #proof{--section-size:640px}
   .home-footer{--section-size:730px}
+}
+@media screen and (max-width:410px) {
+  .hero ~ #services{--section-size:1410px}
+  .home-footer{--section-size:820px}
+}
+@media screen and (max-width:350px) {
+  .home-footer{--section-size:895px}
 }
 
 /* Project cards */

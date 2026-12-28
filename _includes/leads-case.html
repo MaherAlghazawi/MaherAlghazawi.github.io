@@ -1,32 +1,44 @@
   <article class="item" id="leads">
    <span class="tag">We Got Nerds, n8n</span>
-   <h1>{% if page.lang == "en" %}GCC B2B lead generation{% else %}استقطاب عملاء للشركات في الخليج{% endif %}</h1>
+   <h1>{% if ar %}منع تكرار العملاء قبل استهلاك رصيد <bdi dir="ltr">Apollo</bdi> في الخليج{% else %}Apollo CRM deduplication for GCC sales teams with n8n{% endif %}</h1>
    <p class="case-outcome case-outcome--brief">
-    {% if page.lang == "en" %}
-    The integration supports B2B sales across six Gulf countries. At the latest documented count, the internal CRM held <strong>8,000+ records in total</strong>.
+    {% if ar %}
+    ربطتُ منصة Apollo بنظام إدارة العملاء لفريق مبيعات يعمل في ست دول خليجية. يتحقّق المسار من السجلات المعروفة قبل طلب بيانات مدفوعة. في المحاكاة المحلية لأربعة سجلات، <strong>يُضاف سجل واحد أولًا، ولا يُضاف أي سجل عند الإعادة</strong>.
     {% else %}
-    يدعم التكامل مبيعات الشركات في ست دول خليجية. بلغ إجمالي السجلات في نظام <bdi dir="ltr">CRM</bdi> الداخلي <strong><bdi dir="ltr">8,000+</bdi> سجل</strong> عند آخر إحصاء موثّق.
+    I connected Apollo to an internal CRM for B2B sales in six Gulf countries. The workflow skips known contacts before a paid lookup. Run the four-record simulation twice. It adds <strong>one record on the first run and none on the second</strong>.
     {% endif %}
    </p>
    {% include case-navigation.html example="dedup-demo" interactive=true %}
    {% include before-after.html %}
    <dl class="case-summary">
-    <div><dt><span>{% if page.lang == "en" %}My role{% else %}دوري{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I helped develop the CRM and built the n8n integration linking it to Apollo via REST. The integration checks for duplicate phone numbers before adding new leads.{% else %}ساهمتُ في تطوير نظام <bdi dir="ltr">CRM</bdi> وبنيتُ تكامل <bdi dir="ltr">n8n</bdi> لربطه بـ<bdi dir="ltr">Apollo</bdi> عبر <bdi dir="ltr">REST</bdi>. يتحقّق التكامل من تكرار أرقام الهاتف قبل إضافة السجلات الجديدة.{% endif %}</span></dd></div>
-    <div><dt><span>{% if page.lang == "en" %}Engineering decision{% else %}القرار الهندسي{% endif %}</span></dt><dd><span>{% if page.lang == "en" %}I check the CRM before spending Apollo credits, with a daily credit limit and alerts when a workflow fails.{% else %}تحقّقتُ من وجود العميل في CRM قبل صرف رصيد Apollo، ووضعتُ حدًا يوميًا للرصيد وتنبيهات عند تعطّل المسار.{% endif %}</span></dd></div>
+    <div>
+     <dt>{% if ar %}دوري{% else %}My role{% endif %}</dt>
+     <dd>{% if ar %}ساهمتُ في تطوير نظام إدارة العملاء وبنيتُ التكامل مع Apollo عبر <bdi dir="ltr">n8n</bdi> وواجهة <bdi dir="ltr">REST</bdi>. ضمّ النظام الداخلي إجمالًا أكثر من <bdi dir="ltr">8,000</bdi> سجل عند آخر إحصاء موثّق.{% else %}I helped build the CRM and developed the n8n integration with Apollo’s REST API. The internal CRM held over 8,000 records in total at the last documented count.{% endif %}</dd>
+    </div>
+    <div>
+     <dt>{% if ar %}لماذا نفحص التكرار مرتين؟{% else %}Why check for duplicates twice?{% endif %}</dt>
+     <dd>{% if ar %}قبل استهلاك رصيد Apollo، أقارن المعرّفات المتاحة بالسجلات المحفوظة. وبعد ظهور رقم الهاتف، أتحقّق من صيغته وفق البلد وأبحث عنه مرة أخرى قبل الحفظ. وضعتُ أيضًا حدًا يوميًا للرصيد وتنبيهات عند تعطل المسار.{% else %}Before spending an Apollo credit, I check the identifiers already available against the CRM. Once the number arrives, I validate it for the country and check for a matching phone number before saving. I also set a daily credit limit and failure alerts.{% endif %}</dd>
+    </div>
    </dl>
    <section class="case-flow" aria-labelledby="leads-flow-heading">
     <h2 id="leads-flow-heading">{% if page.lang == "en" %}How the automation works{% else %}كيف تعمل الأتمتة؟{% endif %}</h2>
     <ol role="list" class="route c-teal">
      <li><span>{% if page.lang == "en" %}Run a scheduled Apollo search{% else %}بحث مجدول عبر <bdi dir="ltr">Apollo</bdi>{% endif %}</span></li>
      <li class="hub"><span>{% if page.lang == "en" %}Skip existing CRM records before using credits{% else %}تجاوز السجلات الموجودة قبل صرف الرصيد{% endif %}</span></li>
-     <li class="hub"><span>{% if page.lang == "en" %}Find a Gulf mobile number and save the lead{% else %}العثور على رقم جوّال خليجي وحفظ العميل المحتمل{% endif %}</span></li>
+     <li class="hub"><span>{% if page.lang == "en" %}Check the returned mobile number before saving{% else %}فحص رقم الجوّال قبل حفظ السجل{% endif %}</span></li>
      <li><span>{% if page.lang == "en" %}Report daily and weekly{% else %}إعداد التقارير اليومية والأسبوعية{% endif %}</span></li>
     </ol>
    </section>
    <details class="practice" id="dedup-demo">
     <summary><span>{% if page.lang == "en" %}Try the duplicate check{% else %}جرّب منع التكرار{% endif %}</span></summary>
     <div class="practice-inner">
-     <p><span>{% if page.lang == "en" %}Four sample records arrive. DEMO0100 is already in the CRM. Run the same batch twice and see why the second run adds no records. The demo runs in your browser without contacting a service.{% else %}تصل أربعة سجلات تجريبية، أحدها يحمل المعرّف <bdi dir="ltr">DEMO0100</bdi> الموجود مسبقًا. شغّل الدفعة نفسها مرتين لترى لماذا لا يُضاف أي سجل في الجولة الثانية. تعمل التجربة في متصفحك دون الاتصال بأي خدمة.{% endif %}</span></p>
+     {% if ar %}
+     <p>شغّل الدفعة نفسها مرتين. المعرّف <bdi dir="ltr">DEMO0100</bdi> محفوظ مسبقًا، ويتكرّر المعرّف <bdi dir="ltr">DEMO0101</bdi> بصيغتين. السجل الأخير بلا معرّف صالح.</p>
+     <p>تستخدم المحاكاة معرّفات افتراضية بدل أرقام الهواتف. تعمل في المتصفح دون الاتصال بمنصة Apollo أو بنظام العملاء، ودون استهلاك رصيد.</p>
+     {% else %}
+     <p>Run the same batch twice. DEMO0100 is already saved. DEMO0101 appears in two formats. The last record has no valid identifier.</p>
+     <p>This browser simulation uses fictional IDs in place of phone numbers. It never contacts Apollo or a CRM and uses no credits.</p>
+     {% endif %}
      
      <ul class="demo-list" id="lead-list" dir="ltr">
       <li><code>Demo-0100</code><span></span></li>

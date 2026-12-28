@@ -8,7 +8,7 @@
    {% include portrait.html sizes="(max-width: 680px) 19vw, (max-width: 900px) 21.6vw, (max-width: 1266px) 22.68vw, 288px" %}
   </div>
   <div class="intro">
-   <p>{% if ar %}أربط الأدوات التي يستخدمها فريقك، مثل واتساب وOdoo ونظام إدارة العملاء، عبر n8n وPython. وطوّرتُ أيضًا «مُعلّمي»، وهو معلّم ذكي لطلاب المنهاج السوري.{% else %}I connect the tools your team already uses, such as WhatsApp, Odoo and your CRM, with n8n and Python. I also created Mualimi, an AI tutor for students in Syria.{% endif %}</p>
+   <p>{% if ar %}أستخدم <bdi dir="ltr">n8n</bdi> وPython لربط واتساب بأودو ومنصة Apollo بنظام إدارة العملاء. وطوّرتُ «مُعلّمي»، وهو معلّم ذكي لطلاب المنهاج السوري.{% else %}I use n8n and Python to connect WhatsApp to Odoo and check Apollo leads against your CRM. I also built Mualimi, an AI tutor for the Syrian curriculum.{% endif %}</p>
    <div class="actions">
 {% if site.data.contact.booking_url and site.data.contact.booking_url != "" %}    <a class="button primary book" href="{{ site.data.contact.booking_url }}">{% include icon.html name="calendar" %}{% if ar %}احجز مكالمة{% else %}Book a call{% endif %}</a>
 {% endif %}    <a class="button" href="#featured">{% if ar %}استكشف أعمالي{% else %}Explore my work{% endif %}{% include icon.html name="down" %}</a>

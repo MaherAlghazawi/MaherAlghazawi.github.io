@@ -141,6 +141,17 @@ for entry in ElementTree.parse(ROOT / "sitemap.xml").findall("{*}url"):
         assert "T" in content["dateModified"] and modified.tzinfo is not None, url
         person = content["mainEntity"]
         assert len(set(person["sameAs"])) >= 3, url
+        offers = [offer["itemOffered"] for offer in person["makesOffer"]]
+        assert len({service["@id"] for service in offers}) == len(offers) == 3, url
+        for service in offers:
+            assert service["@type"] == "Service" and service["name"], url
+            assert service["provider"]["@id"] == author_id, url
+            assert service["@id"].startswith(url + "#service-"), url
+            assert urlsplit(service["@id"]).fragment in page.ids, url
+            case = service["subjectOf"]
+            assert case["url"] in page.outbound and case["url"].startswith(url + "projects/"), url
+            assert any(item.get("@id") == case["@id"] and item["@type"] == "CreativeWork"
+                       for item in pages[urlsplit(case["url"]).path].schema), url
     else:
         assert content["author"]["@id"] == author_id, url
         person = next((x for x in page.schema if x["@type"] == "Person"), content["author"])

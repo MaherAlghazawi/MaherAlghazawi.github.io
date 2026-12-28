@@ -11,8 +11,8 @@
  },
  "leads": {
   "anchor":"dedup-demo",
-  "en":["Which check caught the duplicate?", "Run the sample twice. One record already exists before the first run, while a second duplicate appears within the batch itself. Save the new entry before replaying the sample. The expected number of additional entries on the replay is zero."],
-  "ar":["أين اكتشفنا التكرار؟","شغّل المثال مرتين. أحد السجلات محفوظ مسبقًا، ويتكرّر سجل آخر ضمن الدفعة نفسها. احفظ الإدخال الجديد قبل إعادة التجربة. يُفترض ألا تضيف الإعادة أي سجل جديد."]
+  "en":["Which check caught the duplicate?", "Run the sample twice. One record already exists before the first run, while a second duplicate appears within the batch itself. The first run saves one new entry. Replay the batch and check that the count drops to zero."],
+  "ar":["أين اكتشفنا التكرار؟","شغّل المثال مرتين. أحد السجلات محفوظ مسبقًا، ويتكرّر سجل آخر ضمن الدفعة نفسها. يحفظ المسار سجلًا جديدًا واحدًا في الجولة الأولى. أعد التشغيل وتحقّق من أن عدد السجلات الجديدة أصبح صفرًا."]
  },
  "hardware": {
   "anchor":"sorting-example",

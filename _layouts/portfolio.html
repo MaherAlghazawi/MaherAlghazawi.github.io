@@ -68,7 +68,7 @@
 <script src="/assets/portfolio.js?v={{ asset_version }}" defer></script>
 {% if page.project_index %}
 <script src="/assets/project-search.js?v={{ asset_version }}" defer></script>
-{% elsif page.case_project == "leads" or page.case_project == "mualimi" or page.case_project == "telegram" %}
+{% elsif page.case_project == "leads" or page.case_project == "mualimi" or page.case_project == "telegram" or page.case_project == "odoo" %}
 <script src="/assets/project-demos.js?v={{ asset_version }}" defer></script>
 {% endif %}
 {% if site.data.analytics.goatcounter_code != "" %}
@@ -126,6 +126,20 @@
         "address": {"@type": "PostalAddress", "addressLocality": "Damascus", "addressCountry": "SY"},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Damascus University"},
         "knowsAbout": ["AI agents", "Workflow automation", "n8n", "Python", "Large language models", "Retrieval-augmented generation", "API integrations", "Robotics"],
+        "makesOffer": [
+          {% for service in site.data.services.offers %}
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://maheralghazawi.com{{ portfolio_path }}#service-{{ service.example_slug }}",
+              "name": {{ service.title[page.lang] | jsonify }},
+              "provider": {"@id": "https://maheralghazawi.com/#person"},
+              "subjectOf": {"@type": "CreativeWork", "@id": "https://maheralghazawi.com{{ project_index_path }}{{ service.example_slug }}/#work", "url": "https://maheralghazawi.com{{ project_index_path }}{{ service.example_slug }}/"}
+            }
+          }{% unless forloop.last %},{% endunless %}
+          {% endfor %}
+        ],
         "award": {% if ar %}"برونزية فئة مشاريع الروبوتات مع فريق Machine Profs في مسابقة ARC9 سوريا 2024"{% else %}"ARC9 Syria 2024 bronze in Robotics Projects with Machine Profs"{% endif %},
         "sameAs": [{{ site.data.contact.linkedin_url | jsonify }}, {{ site.data.contact.github_url | jsonify }}, {{ site.data.contact.krown_url | jsonify }}]
       }

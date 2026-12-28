@@ -1,6 +1,25 @@
 (() => {
   const language = document.documentElement.lang;
   const local = (en, ar) => language === 'ar' ? ar : en;
+  const stock = document.getElementById('stock-example');
+  if (stock) {
+    // Each reply is an independent outcome for the same one-item offer.
+    const outcomes = {
+      price: local('No order yet. Asking about the price leaves the offer open.',
+        'لم يُسجّل طلب بعد. السؤال عن السعر يترك العرض بانتظار الموافقة.'),
+      one: local('One cartridge confirmed. The simulated Odoo order contains one item.',
+        'وافق العميل على خرطوشة واحدة. يتضمّن أمر البيع التجريبي في أودو خرطوشة واحدة.'),
+      decline: local('Offer declined. No sales order is created.',
+        'رفض العميل العرض. لم يُنشأ أمر بيع.')
+    };
+    const choices = stock.querySelectorAll('button[data-reply]');
+    const result = stock.querySelector('#stock-result');
+    choices.forEach(button => button.addEventListener('click', () => {
+      choices.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+      result.textContent = outcomes[button.dataset.reply];
+    }));
+    stock.querySelector('.actions').hidden = false;
+  }
   const demo = document.getElementById('dedup-demo');
   if (demo) {
     const rows = [...demo.querySelectorAll('li')];

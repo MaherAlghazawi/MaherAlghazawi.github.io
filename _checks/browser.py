@@ -119,6 +119,30 @@ def check_workflow(page, prefix, mobile):
     expect(page.locator('#workflow-viewer')).to_be_hidden()
 
 
+def check_service_examples(page, prefix):
+    base = ORIGIN + prefix + "/projects/"
+    page.goto(base + "odoo-automation/#stock-example")
+    stock = page.locator("#stock-example")
+    expect(stock).to_have_attribute("open", "")
+    for reply, result in (("price", ("No order yet", "لم يُسجّل")),
+                          ("one", ("One cartridge confirmed", "وافق العميل")),
+                          ("decline", ("Offer declined", "رفض العميل"))):
+        stock.locator(f'[data-reply="{reply}"]').click()
+        expect(stock.locator('[aria-pressed="true"]')).to_have_count(1)
+        expect(stock.locator("#stock-result")).to_contain_text(result[1 if prefix else 0])
+    page.goto(base + "gcc-lead-generation/#dedup-demo")
+    for count in ("1", "0"):
+        page.locator("#lead-next").click()
+        assert page.locator("#lead-result").inner_text().endswith(count)
+    page.locator("#lead-reset").click()
+    expect(page.locator("#lead-result")).to_be_empty()
+    page.goto(base + "ai-recruiting/#ocr-example")
+    example = page.locator("#ocr-example")
+    expect(example).to_have_attribute("open", "")
+    expect(example).to_contain_text("CV-014")
+    expect(example).to_contain_text("محلل بيانات")
+
+
 def check_localized_content(page, prefix):
     page.goto(ORIGIN + prefix + '/')
     # Anchor jumps must still reveal sections whose offscreen layout is deferred.
@@ -195,6 +219,7 @@ with sync_playwright() as pw:
             assert results == baseline
             check_gallery(page, prefix, mobile)
             check_localized_content(page, prefix)
+            check_service_examples(page, prefix)
             check_articles(page, prefix, mobile)
             check_workflow(page, prefix, mobile)
             page.close()
