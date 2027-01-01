@@ -12,6 +12,16 @@ A bilingual portfolio of production automations, AI products and robotics projec
 
 [Check a synthetic batch](https://maheralghazawi.com/projects/gcc-lead-generation/#dedup-demo) · [Node.js example and importable n8n workflow](examples/lead-dedup/) · [جرّب منع التكرار بالعربية](https://maheralghazawi.com/ar/projects/gcc-lead-generation/#dedup-demo)
 
+Run the [CRM example](examples/lead-dedup/) from the repository root with Node.js 20 or later. It uses four synthetic records and runs offline.
+
+```sh
+node examples/lead-dedup/index.mjs
+```
+
+The first pass adds one contact. Replaying the batch after saving adds zero. The [n8n workflow](examples/lead-dedup/workflow.json) also simulates a failed write and a retry.
+
+شغّل الأمر أعلاه من جذر المستودع. تُضاف جهة اتصال واحدة، وعند إعادة الدفعة بعد الحفظ لا يُضاف أي سجل جديد. يعرض مسار n8n أيضًا ما يحدث إذا تعذّر الحفظ في المحاولة الأولى.
+
 ## Project evidence
 
 - **Production automation** · [Recruiting](https://maheralghazawi.com/projects/ai-recruiting/#recruiting-workflows), [GCC lead generation](https://maheralghazawi.com/projects/gcc-lead-generation/#leads-workflows), [social content](https://maheralghazawi.com/projects/content-automation/#content-workflows) and [Odoo sales support](https://maheralghazawi.com/projects/odoo-automation/#odoo-workflows). The portfolio includes 17 dark-mode editor screenshots, bilingual descriptions, and vector diagrams across the four projects.

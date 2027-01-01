@@ -26,3 +26,20 @@ The example inserts one contact on the first run and none after replaying the ba
 ## تجربة n8n
 
 [جرّب المثال في المتصفح](https://maheralghazawi.com/ar/projects/gcc-lead-generation/#dedup-demo) أو نزّل [ملف المسار](./workflow.json) واستورده من ملف في n8n. شغّل المسار يدويًا وافتح نتيجة الخطوة الأخيرة. تُضاف جهة واحدة في المرة الأولى، ولا تُضاف أي جهة عند إعادة الدفعة بعد الحفظ. تتم المحاكاة في الذاكرة ضمن تشغيل واحد، وتبدأ ببيانات جديدة في كل تشغيل مستقل.
+
+
+## What happens if the CRM is unavailable?
+
+The final node simulates a failed write before any change is committed. Inspect `recovery` in its output.
+
+| Event | Expected result |
+| --- | --- |
+| Write fails | `afterFailure` still contains only `DEMO0100` |
+| Retry succeeds | `retry` contains `DEMO0101` |
+| Same request arrives again | `replay` is empty |
+
+This models a known failure before commit. If a real CRM times out after accepting a write, check its state or use an idempotency key before retrying.
+
+## ماذا يحدث إذا تعذّر الحفظ؟
+
+تحاكي العقدة الأخيرة انقطاع الخدمة قبل حفظ السجل. يبقى السجل الأصلي وحده، ثم تنجح المحاولة الثانية بإضافة `DEMO0101` مرة واحدة. عند تكرار الطلب تبقى قائمة `replay` فارغة. إذا انقطع الاتصال بعد إرسال الطلب ولم تتضح نتيجة الحفظ، تحقّق من حالة السجل قبل إعادة المحاولة.
