@@ -66,7 +66,9 @@
 <link rel="preload" href="/assets/img/circuit.svg" as="image" media="(min-width: 681px)">
 {% endif %}
 <script src="/assets/portfolio.js?v={{ asset_version }}" defer></script>
-{% if page.project_index %}
+{% if page.kind == "service" %}
+<script src="/assets/savings.js?v={{ asset_version }}" defer></script>
+{% elsif page.project_index %}
 <script src="/assets/project-search.js?v={{ asset_version }}" defer></script>
 {% elsif page.case_project == "leads" or page.case_project == "mualimi" or page.case_project == "telegram" or page.case_project == "odoo" %}
 <script src="/assets/project-demos.js?v={{ asset_version }}" defer></script>
@@ -132,6 +134,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
+              "url": "https://maheralghazawi.com{{ portfolio_path }}services/{{ service.slug }}/",
               "@id": "https://maheralghazawi.com{{ portfolio_path }}#service-{{ service.example_slug }}",
               "name": {{ service.title[page.lang] | jsonify }},
               "provider": {"@id": "https://maheralghazawi.com/#person"},
@@ -224,7 +227,9 @@
 </header>
 
 <main id="main-content" tabindex="-1">
-{% if page.kind %}
+{% if page.kind == "service" %}
+ {% include service.html %}
+{% elsif page.kind %}
  {% include editorial.html %}
 {% elsif page.case_project %}
  <section class="case-page">

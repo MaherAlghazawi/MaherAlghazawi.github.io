@@ -1,6 +1,6 @@
 {% assign subject = site.data.contact.email_subject[page.lang] %}
 {% assign message = site.data.contact.whatsapp_text[page.lang] %}
-{% if page.case_project %}
+{% if page.case_project or page.kind == "service" %}
  {% assign topic = page.title | split: " | " | first %}
  {% if ar %}
   {% assign subject = topic | prepend: 'استفسار عن مشروع ' %}
@@ -9,9 +9,18 @@
   {% assign subject = topic | prepend: 'Project inquiry – ' %}
   {% assign message = 'Hi Maher, I would like to discuss a project similar to this one. ' %}
  {% endif %}
+ {% if page.kind == "service" %}
+  {% if ar %}
+   {% assign subject = page.heading | prepend: 'طلب عرض سعر لخدمة ' %}
+   {% assign message = 'مرحبًا ماهر، أودّ طلب عرض سعر لهذه الخدمة. ' %}
+  {% else %}
+   {% assign subject = page.heading | prepend: 'Quote request for ' %}
+   {% assign message = 'Hi Maher, please quote me for this service. ' %}
+  {% endif %}
+ {% endif %}
  {% assign subject = subject | url_encode | replace: '+', '%20' %}
  {% assign message = message | append: 'https://maheralghazawi.com' | append: page.permalink | url_encode | replace: '+', '%20' %}
 {% endif %}
 <a class="button primary" href="mailto:{{ site.data.contact.email }}?subject={{ subject }}">{% include icon.html name="mail" %}{% if ar %}راسلني بالبريد{% else %}Email me{% endif %}</a>{% if site.data.contact.booking_url and site.data.contact.booking_url != "" %}
-<a class="button" href="{{ site.data.contact.booking_url }}">{% include icon.html name="calendar" %}{% if ar %}احجز مكالمة{% else %}Book a call{% endif %}</a>{% endif %}
+<a class="button" href="{{ site.data.contact.booking_url }}?utm_source=maheralghazawi.com&amp;utm_medium=website&amp;utm_campaign={{ page.service | default: "portfolio" }}&amp;utm_content={{ page.lang }}-footer">{% include icon.html name="calendar" %}{% if ar %}احجز مكالمة{% else %}Book a call{% endif %}</a>{% endif %}
 <a class="button" href="{{ site.data.contact.whatsapp_url }}?text={{ message }}">{% if ar %}واتساب{% else %}WhatsApp{% endif %}</a>

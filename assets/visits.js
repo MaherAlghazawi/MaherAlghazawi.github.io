@@ -26,6 +26,16 @@
   if (document.visibilityState === 'visible') countView();
   else document.addEventListener('visibilitychange', countView, {once: true});
 
+  // The replay demonstrates idempotency. Count each milestone once per page.
+  const language = document.documentElement.lang;
+  const demo = document.getElementById('lead-next');
+  if (demo) {
+    for (const stage of ['start', 'complete']) {
+      demo.addEventListener('dedup-' + stage, () => {
+        send({p: 'dedup-' + stage + '-' + language, t: 'Duplicate check ' + stage, e: 'true', r: location.pathname});
+      }, {once: true});
+    }
+  }
   const clicks = [
     ['https://cal.com/', 'book-call', 'Book a call'],
     ['mailto:', 'email', 'Email'],
@@ -37,7 +47,10 @@
     if (event.type === 'auxclick' && event.button !== 1) return;
     const link = event.target.closest('a[href]');
     const match = link && clicks.find(([start]) => link.href.startsWith(start));
-    if (match) send({p: match[1], t: match[2], e: 'true', r: location.pathname});
+    if (!match) return;
+    const placement = link.closest('.hero') ? 'hero' : 'footer';
+    const name = match[1] === 'book-call' ? 'book-call-' + language + '-' + placement : match[1];
+    send({p: name, t: match[2], e: 'true', r: location.pathname});
   }
   document.addEventListener('click', countClick);
   document.addEventListener('auxclick', countClick);

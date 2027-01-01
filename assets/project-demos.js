@@ -52,6 +52,7 @@
         }
       }
       runs++;
+      if (runs <= 2) start.dispatchEvent(new Event(runs === 1 ? 'dedup-start' : 'dedup-complete'));
       status.textContent = local('Run ' + runs + ' · New records added: ', 'التشغيل ' + runs + ' · عدد السجلات الجديدة ') + (saved.size - known.size);
       start.textContent = local('Run the same batch again', 'أعد تشغيل الدفعة نفسها');
     });

@@ -24,7 +24,19 @@
    {% if page.kind == "blog" %}
    "blogPost": [{% for post in articles %}{"@id": "{{ origin }}{{ post.permalink }}#content", "@type":"BlogPosting", "headline": {{ post.heading | jsonify }}, "url":"{{ origin }}{{ post.permalink }}"}{% unless forloop.last %},{% endunless %}{% endfor %}],
    {% else %}
+   {% if page.kind == "service" %}
+   {% assign offer = site.data.services.offers | where: "slug", page.service | first %}
+   "mainEntity": {
+    "@type": "Service",
+    "@id": "{{ origin }}{{ portfolio_path }}#service-{{ offer.example_slug }}",
+    "name": {{ offer.title[page.lang] | jsonify }},
+    "url": "{{ absolute }}",
+    "provider": {"@id": "{{ origin }}/#person"},
+    "subjectOf": {"@id": "{{ origin }}{{ project_index_path }}{{ offer.example_slug }}/#work"}
+   },
+   {% else %}
    "about": {"@id": "{{ origin }}/#person"},
+   {% endif %}
    {% endif %}
    "isPartOf": {"@id": "{{ origin }}/#website"}
    {% endif %}

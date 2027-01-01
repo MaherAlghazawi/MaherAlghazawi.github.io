@@ -2,7 +2,7 @@
  <div class="wrap">
   <div>
    <h2 id="project-contact-heading">{% if ar %}لنتحدث عن مشروعك{% else %}Let’s talk about your project{% endif %}</h2>
-   <p>{% if page.case_project %}{{ site.data.contact.project_prompts[page.case_project][page.lang] | escape }}{% elsif ar %}ما المهمة التي تكرّرها يوميًا؟ أخبرني كيف تنجزها الآن وما الذي تودّ تغييره.{% else %}What task do you repeat every day? Tell me how you do it now and what you’d like to change.{% endif %}</p>
+   <p>{% if page.kind == "service" %}{% if ar %}لطلب عرض سعر، اذكر الأدوات الحالية وعدد الحالات شهريًا وما تريد تغييره. لا ترسل بيانات العملاء أو كلمات المرور.{% else %}For a quote, describe your tools, monthly volume and desired outcome. Please omit customer records and passwords.{% endif %}{% elsif page.case_project %}{{ site.data.contact.project_prompts[page.case_project][page.lang] | escape }}{% elsif ar %}ما المهمة التي تكرّرها يوميًا؟ أخبرني كيف تنجزها الآن وما الذي تودّ تغييره.{% else %}What task do you repeat every day? Tell me how you do it now and what you’d like to change.{% endif %}</p>
    <div class="contact-actions">
     {% include project-contact.html %}
    </div>

@@ -10,6 +10,7 @@
         "en": ["OCR for scanned CVs and forms", "Structured records with duplicates merged", "Alerts when a step fails"],
         "ar": ["قراءة السير والنماذج الممسوحة ضوئيًا", "سجلات منظّمة بعد دمج المكرّر منها", "تنبيهات عند تعطّل أي خطوة"]
       },
+      "slug": "cv-screening",
       "example_slug": "ai-recruiting",
       "example": {"en": "See how recruiters review a scan", "ar": "شاهد كيف يراجع الفريق سيرة ممسوحة"}
     },
@@ -23,6 +24,7 @@
         "en": ["New leads added after a duplicate check", "A daily limit on paid credits", "Daily and weekly reports"],
         "ar": ["إضافة العملاء الجدد بعد التحقّق من التكرار", "حدّ يومي لاستهلاك الرصيد المدفوع", "تقارير يومية وأسبوعية"]
       },
+      "slug": "apollo-crm",
       "example_slug": "gcc-lead-generation",
       "example": {"en": "See the GCC duplicate check", "ar": "استكشف منع التكرار في مبيعات الخليج"}
     },
@@ -36,6 +38,7 @@
         "en": ["Stock checks against your Odoo records", "Orders created only after the customer confirms", "Separate paths for sales and repairs"],
         "ar": ["قراءة الكمية المتاحة من سجلات أودو", "إنشاء الطلب بعد تأكيد العميل فقط", "مساران منفصلان للمبيعات والصيانة"]
       },
+      "slug": "whatsapp-odoo",
       "example_slug": "odoo-automation",
       "example": {"en": "Follow a WhatsApp order in Odoo", "ar": "تابع طلب واتساب في أودو"}
     }

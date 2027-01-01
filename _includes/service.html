@@ -1,0 +1,44 @@
+{% assign offer = site.data.services.offers | where: "slug", page.service | first %}
+{% assign study = project_index_path | append: offer.example_slug | append: "/" %}
+<div class="wrap service-page">
+ <a class="text-link" href="{{ portfolio_path }}#services">{% if ar %}جميع خدمات الأتمتة{% else %}All automation services{% endif %}</a>
+ <div class="scope-grid">
+  <div>
+   <h1>{{ page.heading | escape }}</h1>
+   <p>{{ page.description | escape }}</p>
+   <div class="scope-actions">
+    <a class="button primary" href="#contact">{% if ar %}اطلب عرض سعر{% else %}Request a quote{% endif %}</a>
+    <a class="button" href="{{ study }}#{{ page.demo }}">{{ page.action | escape }}</a>
+   </div>
+  </div>
+  <div class="service">
+   <h2>{% if ar %}ما ستحصل عليه{% else %}What you get{% endif %}</h2>
+   <ul>{% for item in offer.deliverables[page.lang] %}<li>{{ item | escape }}</li>{% endfor %}</ul>
+   <a class="text-link" href="{{ study }}">{{ offer.example[page.lang] | escape }}{% include icon.html name="arrow" %}</a>
+  </div>
+ </div>
+ <div class="scope-notes">
+  <div><h2>{% if ar %}ما نحتاجه للبدء{% else %}What to prepare{% endif %}</h2><p>{{ page.inputs | escape }}</p></div>
+  <div><h2>{% if ar %}متى يتدخّل الفريق؟{% else %}When staff step in{% endif %}</h2><p>{{ page.limits | escape }}</p></div>
+  <div><h2>{% if ar %}كيف نختبر التسليم؟{% else %}How we test delivery{% endif %}</h2><p>{{ page.acceptance | escape }}</p></div>
+ </div>
+ <section class="estimate" aria-labelledby="estimate-heading" hidden>
+  <div>
+   <h2 id="estimate-heading">{% if ar %}كم توفّر شهريًا؟{% else %}What could you save each month?{% endif %}</h2>
+   <p>{% if ar %}عدّل المثال حسب عمل فريقك. تُجرى الحسابات على جهازك وتبقى القيم فيه.{% else %}Adjust this example to match your team. Your numbers stay on this device.{% endif %}</p>
+   <div class="estimate-fields">
+    <label>{% if ar %}ساعات العمل يوميًا{% else %}Hours per day{% endif %}<input type="number" min="0" max="24" step="any" value="4" required></label>
+    <label>{% if ar %}أيام العمل شهريًا{% else %}Days per month{% endif %}<input type="number" min="1" max="31" value="22" required></label>
+    <label>{% if ar %}تكلفة الساعة بالدولار{% else %}Hourly cost (USD){% endif %}<input type="number" min="0" max="1000000" step="any" value="10" required></label>
+    <label>{% if ar %}نسبة الوقت الموفّر (%){% else %}Time saved (%){% endif %}<input type="number" min="0" max="100" step="any" value="80" required></label>
+    <label>{% if ar %}التشغيل الشهري بالدولار{% else %}Monthly operating cost (USD){% endif %}<input type="number" min="0" max="1000000000" step="any" value="0" required></label>
+    <button class="button" type="button" id="estimate-reset">{% if ar %}استعد المثال{% else %}Reset example{% endif %}</button>
+   </div>
+  </div>
+  <div class="estimate-summary">
+   <h3>{% if ar %}صافي القيمة الشهرية التقديرية{% else %}Estimated monthly net value{% endif %}</h3>
+   <div role="status" aria-atomic="true"><strong id="net" dir="ltr"></strong><p id="hours"></p></div>
+   <p>{% if ar %}نضرب الساعات الموفّرة في تكلفة الساعة ونطرح تكلفة التشغيل. لا يشمل التقدير تكلفة التأسيس، وقد يتحوّل الوقت المتاح إلى إنتاج إضافي دون خفض النفقات.{% else %}Hours saved × hourly cost, less monthly running costs. Setup costs are excluded. Time saved may increase capacity without reducing spending.{% endif %}</p>
+  </div>
+ </section>
+</div>

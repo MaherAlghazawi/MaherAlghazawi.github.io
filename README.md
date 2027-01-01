@@ -120,3 +120,36 @@ pyftsubset assets/fonts/dm-sans.woff2 \
 © 2026 Maher Alghazawi. All rights reserved. The code, text, design and images in this repository may not be reused or republished without my written permission. Third-party materials, including the fonts in [assets/fonts/](assets/fonts/), company names and certificates, belong to their respective owners and keep their own licenses.
 
 © 2026 ماهر الغزاوي. جميع الحقوق محفوظة. لا يجوز إعادة استخدام الكود أو النصوص أو التصميم أو الصور الموجودة في هذا المستودع أو إعادة نشرها دون إذن كتابي مني. أما مواد الجهات الأخرى، ومنها الخطوط وأسماء الشركات والشهادات، فتبقى حقوقها لأصحابها وتخضع لتراخيصها.
+
+## Service pages and measurement
+
+The three offers in `_data/services.json` link to matching pages under
+`services/` and `ar/services/`. Keep both locales in sync. The calculator
+runs locally. It values saved hours less monthly running costs, excluding
+setup costs. No input values are logged. After the usual checks, run
+`python3 _checks/services.py http://127.0.0.1:4000`.
+
+Booking clicks now use `book-call-{en|ar}-{hero|footer}` in place of
+`book-call`. Sum the four when comparing against that older series.
+The first CRM sample run and first replay count once per page load as
+`dedup-start-{en|ar}` and `dedup-complete-{en|ar}`. These events measure
+interactions, not unique visitors or successful appointments.
+
+For confirmed calls, use the booking provider's current records for a
+specific creation period. Check that the source tags survive a completed
+booking before relying on attribution. If unavailable, keep confirmed
+totals separate and report website attribution as unknown.
+For local reconciliation prepare a private CSV outside this repository,
+one row per booking with its latest status. Use only these columns:
+
+```csv
+booking_id,status,utm_source,utm_campaign,utm_content
+sample-1,accepted,maheralghazawi.com,apollo-crm,ar-footer
+sample-2,cancelled,maheralghazawi.com,portfolio,en-hero
+```
+
+Run `python3 _checks/bookings.py /path/to/private.csv`. The adapter accepts
+normalized accepted or confirmed statuses, rejects duplicate IDs and
+only prints aggregates. Leave missing tags blank. Do not commit exports.
+Compare equal periods by language and placement, and count only bookings
+with a verified site source when computing bookings per 100 visits.

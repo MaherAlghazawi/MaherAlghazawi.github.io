@@ -10,7 +10,7 @@
   <div class="intro">
    <p>{% if ar %}أستخدم <bdi dir="ltr">n8n</bdi> وPython لربط واتساب بأودو ومنصة Apollo بنظام إدارة العملاء. وطوّرتُ «مُعلّمي»، وهو معلّم ذكي لطلاب المنهاج السوري.{% else %}I use n8n and Python to connect WhatsApp to Odoo and check Apollo leads against your CRM. I also built Mualimi, an AI tutor for the Syrian curriculum.{% endif %}</p>
    <div class="actions">
-{% if site.data.contact.booking_url and site.data.contact.booking_url != "" %}    <a class="button primary book" href="{{ site.data.contact.booking_url }}">{% include icon.html name="calendar" %}{% if ar %}احجز مكالمة{% else %}Book a call{% endif %}</a>
+{% if site.data.contact.booking_url and site.data.contact.booking_url != "" %}    <a class="button primary book" href="{{ site.data.contact.booking_url }}?utm_source=maheralghazawi.com&amp;utm_medium=website&amp;utm_campaign={{ page.service | default: "portfolio" }}&amp;utm_content={{ page.lang }}-hero">{% include icon.html name="calendar" %}{% if ar %}احجز مكالمة{% else %}Book a call{% endif %}</a>
 {% endif %}    <a class="button" href="#featured">{% if ar %}استكشف أعمالي{% else %}Explore my work{% endif %}{% include icon.html name="down" %}</a>
     <a class="button" href="#contact">{% if ar %}ناقش مشروعك معي{% else %}Discuss a project{% endif %}</a>
     <a class="resume" href="{% if ar %}{{ site.data.contact.resume_ar_url }}{% else %}{{ site.data.contact.resume_url }}{% endif %}" type="application/pdf" hreflang="{{ page.lang }}">{% include icon.html name="file" %}{% if ar %}السيرة الذاتية بالعربية (PDF){% else %}Résumé (PDF){% endif %}</a>
@@ -23,7 +23,7 @@
   <ul class="highlights" id="hero-highlights" role="list">
    <li><a href="{{ project_index_path }}ai-recruiting/">{% include icon.html name="file" %}<b dir="ltr">2,000+</b><span>{% if ar %}سيرة ذاتية عالجها النظام منذ فبراير 2026{% else %}CVs processed since Feb 2026{% endif %}</span></a></li>
    <li><a href="{{ project_index_path }}gcc-lead-generation/">{% include icon.html name="globe" %}<b dir="ltr">6</b><span>{% if ar %}دول خليجية يغطيها نظام المبيعات{% else %}Gulf countries covered by the sales workflow{% endif %}</span></a></li>
-   <li><a href="{{ project_index_path }}mualimi/">{% include icon.html name="book" %}<b dir="ltr">53/53</b><span>{% if ar %}سؤالًا علميًا بالعربية أجاب عنها نموذج مُعلّمي إجابة صحيحة{% else %}Arabic STEM questions Mualimi’s model answered correctly{% endif %}</span></a></li>
+   <li><a href="{{ project_index_path }}mualimi/">{% include icon.html name="book" %}<b dir="ltr">53/53</b><span>{% if ar %}إجابة صحيحة لنموذج Gemma 4 في اختبارنا العلمي بالعربية{% else %}correct answers by Gemma 4 on our Arabic STEM test{% endif %}</span></a></li>
    <li><a href="{{ project_index_path }}robotics/#students">{% include icon.html name="people" %}<b dir="ltr">50+</b><span>{% if ar %}طالب هندسة درّبتهم ضمن 10 فرق{% else %}Engineering students taught across 10 teams{% endif %}</span></a></li>
   </ul>
  </div>
@@ -54,6 +54,9 @@
         <h3><a href="{{ project_index_path }}{{ project.slug }}/">{{ project.title[page.lang] | escape }}</a></h3>
         <p>{{ project.summary[page.lang] | escape }}</p>
         <span class="text-link" aria-hidden="true">{% if ar %}اقرأ دراسة الحالة{% else %}Read case study{% endif %}{% include icon.html name="arrow" %}</span>
+        {% if project.slug == "gcc-lead-generation" %}
+        <a class="button demo-link" href="{{ project_index_path }}{{ project.slug }}/#dedup-demo">{% if ar %}جرّب منع التكرار بأربعة سجلات{% else %}Test four sample contacts{% endif %}</a>
+        {% endif %}
        </div>
       </article>
      {% endif %}
