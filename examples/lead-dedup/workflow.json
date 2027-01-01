@@ -30,7 +30,7 @@
     {
       "parameters": {
         "mode": "runOnceForAllItems",
-        "jsCode": "function contactKey(value) {\n  if (typeof value !== 'string') return null;\n  const key = value.trim().toUpperCase().replace(/[\\s-]/g, '');\n  return /^DEMO\\d{4}$/.test(key) ? key : null;\n}\n\nfunction partitionLeads(incoming, savedContacts) {\n  const seen = new Set(savedContacts.map(contactKey).filter(Boolean));\n  const insert = [];\n  const skipped = [];\n\n  for (const lead of incoming) {\n    const key = contactKey(lead.contact);\n    if (!key || seen.has(key)) {\n      skipped.push({ id: lead.id, reason: key ? 'duplicate' : 'invalid contact key' });\n      continue;\n    }\n    seen.add(key);\n    insert.push({ id: lead.id, contact: key });\n  }\n  return { insert, skipped };\n}\n\n\nconst { saved, batch } = $input.first().json;\nconst firstRun = partitionLeads(batch, saved);\nconst secondRun = partitionLeads(batch, [...saved, ...firstRun.insert.map(row => row.contact)]);\nreturn [{json: {firstRun, secondRun}}];"
+        "jsCode": "function contactKey(value) {\n  if (typeof value !== 'string') return null;\n  const key = value.trim().toUpperCase().replace(/[\\s-]/g, '');\n  return /^DEMO\\d{4}$/.test(key) ? key : null;\n}\n\nfunction partitionLeads(incoming, savedContacts) {\n  const seen = new Set(savedContacts.map(contactKey).filter(Boolean));\n  const insert = [];\n  const skipped = [];\n\n  for (const lead of incoming) {\n    const key = contactKey(lead.contact);\n    if (!key || seen.has(key)) {\n      skipped.push({ id: lead.id, reason: key ? 'duplicate' : 'invalid contact key' });\n      continue;\n    }\n    seen.add(key);\n    insert.push({ id: lead.id, contact: key });\n  }\n  return { insert, skipped };\n}\n\n\nconst { saved, batch } = $input.first().json;\nconst firstRun = partitionLeads(batch, saved);\nconst secondRun = partitionLeads(batch, [...saved, ...firstRun.insert.map(row => row.contact)]);\nreturn [{ json: { saved, batch, firstRun, secondRun } }];"
       },
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -40,6 +40,20 @@
       ],
       "name": "Check keys and replay",
       "id": "653ffd13-0d25-469a-9b64-af3be2550122"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const { saved, batch, firstRun, secondRun } = $input.first().json;\nconst committed = new Set(saved);\nconst failures = [];\nfunction write(rows, available) {\n  if (!available) throw new Error('Simulated CRM outage before commit');\n  const added = [];\n  for (const row of rows) {\n    if (committed.has(row.contact)) continue;\n    committed.add(row.contact);\n    added.push(row.contact);\n  }\n  return added;\n}\n\ntry {\n  write(firstRun.insert, false);\n} catch (error) {\n  failures.push(error.message);\n}\nconst afterFailure = [...committed];\nconst retry = write(firstRun.insert, true);\nconst replay = write(firstRun.insert, true);\nreturn [{ json: {\n  received: batch.length, firstRun, secondRun,\n  recovery: { failures, afterFailure, retry, replay }\n} }];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        0
+      ],
+      "name": "Simulate write failure and retry",
+      "id": "46bbd614-e655-47b9-8261-e29e777834c6"
     }
   ],
   "connections": {
@@ -59,6 +73,17 @@
         [
           {
             "node": "Check keys and replay",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check keys and replay": {
+      "main": [
+        [
+          {
+            "node": "Simulate write failure and retry",
             "type": "main",
             "index": 0
           }
